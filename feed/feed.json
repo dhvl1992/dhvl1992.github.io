@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-11-28T22:14:31.228Z",
+   "stories": [
+    {
+     "id": "904afb96199e",
+     "topic": "Wow",
+     "emoji": "🌟",
+     "headline": "Triple-Star System Defies Astronomers' Expectations",
+     "body": "Astronomers discovered a triple-star system 28 light‑years away. It contains a red dwarf, a distant white dwarf, and a hidden inner white dwarf. Velocity changes of the red dwarf revealed the massive inner companion. White dwarfs are Earth‑sized but about 200,000 times heavier than Earth. The inner white dwarf once expanded to 40% larger than the Sun. Its expansion should have swallowed the red dwarf, yet the dwarf survived. Scientists call the system Welopōʻai and plan more observations.",
+     "aha": "The red dwarf survived a star’s deadly expansion, challenging how we think stellar interactions work.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
+     "published": "2026-11-28T13:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "bf9e1c07c54e",
+     "topic": "Math",
+     "emoji": "🍺",
+     "headline": "Brewers Can Use Half Smoke‑Taunted Hops",
+     "body": "Oregon wildfires spread smoke that tainted hops used for beer. Scientists studied how hop smoke affects flavor and aroma. They found using up to 50% tainted hops keeps taste acceptable. Timing of hop addition during brewing changes the impact. Dry‑hopping after fermentation increases re‑fermentation pressure. Excessive re‑fermentation can cause bottle explosions. The study suggests careful hop management protects beer quality.",
+     "aha": "Even smoky hops can stay hidden in the brew, letting breweries keep production steady.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/",
+     "published": "2026-11-24T18:18:37.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "4b91d6dcfdba",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Anthropic IPO Sparks Market Turbulence",
+     "body": "Moody's chief economist Mark Zandi discussed Anthropic's Wall Street debut. The AI company's IPO coincided with noticeable market volatility. Zandi explained that large tech listings can move investor sentiment. He noted that sudden capital flows affect stock price stability. The conversation highlighted how new AI firms influence broader markets. Analysts watch such events to gauge future economic impacts. Understanding IPO effects helps investors navigate rapid market changes.",
+     "aha": "A single AI IPO can ripple through markets, showing how tech hype drives overall financial swings.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/11/23/nx-s1-6048611/chief-economist-for-moodys-analytics-on-why-anthropics-ipo-caused-market-volatility",
+     "published": "2026-11-23T11:46:24.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "9b7e2899a5a1",
+     "topic": "Mind",
+     "emoji": "🕵️‍",
+     "headline": "Curiosity Drives True Crime Fascination",
+     "body": "A study surveyed 571 adults about true‑crime consumption. Participants cited curiosity about dangerous minds, excitement, and safety learning. Researchers linked these motives to morbid curiosity, a desire for threat information. They also examined if true‑crime interest relates to aggression or anxiety. Women showed particular interest, possibly for personal safety insights. The study measured personality traits like the dark triad alongside habits. Findings suggest true‑crime appeal stems from complex psychological needs.",
+     "aha": "People watch true crime not just for thrills but to learn hidden safety cues for everyday life.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/why-do-people-love-true-crime-new-study-points-to-curiosity-about-dangerous-minds/",
+     "published": "2026-11-28T21:00:55.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "8c87d0cafd31",
+     "topic": "Science",
+     "emoji": "🚀",
+     "headline": "Webb Finds Ancient Galaxy With Minimal Oxygen",
+     "body": "James Webb Telescope used gravitational lensing to view galaxy LAP1‑B. LAP1‑B existed 800 million years after the Big Bang. Its oxygen level is about 1/240 of the Sun’s, the lowest recorded. Such low metals indicate it is chemically primitive, like early galaxies. The galaxy likely represents ancestors of faint galaxies near the Milky Way. Studying it helps trace how first stars created life‑essential elements. The discovery offers a rare glimpse into the universe’s early chemical evolution.",
+     "aha": "This tiny galaxy preserves the universe’s original chemistry, acting as a time capsule of star‑birth history.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+     "published": "2026-11-28T01:30:16.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "a4b81e4d8266",
+    "topic": "Mind",
+    "emoji": "🧠",
+    "title": "Why Metabolism Matters in Mind Models",
+    "body": "Philosophers and scientists build many models of the mind without metabolism. Metabolism powers the brain’s energy use, waste removal, and regulation. Ignoring metabolic constraints can make mind theories unrealistic. Including metabolism could link mental processes to real‑world biology.",
+    "dig": [
+     {
+      "q": "How does brain energy use affect cognition?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20brain%20energy%20use%20affect%20cognition%3F"
+     },
+     {
+      "q": "What are examples of metabolic‑based mind models?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20examples%20of%20metabolic%E2%80%91based%20mind%20models%3F"
+     },
+     {
+      "q": "Can metabolism explain mental fatigue?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20metabolism%20explain%20mental%20fatigue%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+   }
+  },
+  {
    "at": "2026-11-28T19:30:54.129Z",
    "stories": [
     {
@@ -1098,5 +1186,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T19:30:54.129Z"
+ "updated": "2026-11-28T22:14:31.228Z"
 }
