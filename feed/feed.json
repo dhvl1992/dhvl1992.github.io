@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-11-29T16:28:53.434Z",
+   "stories": [
+    {
+     "id": "a929230c38f2",
+     "topic": "History",
+     "emoji": "🪨",
+     "headline": "Early Humans Collected Souvenirs 500,000 Years Ago",
+     "body": "Researchers found colorful stones and flint tools in Israel caves. The objects had no practical use but were kept as keepsakes. Keepsakes may have reminded owners of past places or experiences. Such reminders could help develop personal memory and identity. Evidence comes from Qesem Cave and Sakhnin Valley sites. The study was published in Evolutionary Anthropology by Tel Aviv University. The team suggests this habit shaped human memory evolution.",
+     "aha": "You'd think collecting random stones was pointless, but it may have shaped human memory.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+     "published": "2026-11-29T13:37:04.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "9dbb9507c022",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Few Teens Use AI Chatbots for Mental Health Support",
+     "body": "Only a small minority of English secondary students use chatbots. Those users also seek help from friends, family, or professionals. Chatbots are general‑purpose AI, not designed for therapy. Teens describe them as an emotional sanctuary. Memory limits and safety guardrails sometimes cause rejection feelings. Most students use multiple support sources. The study suggests chatbots supplement rather than replace care.",
+     "aha": "So what: AI chatbots are just another tool in a teen’s support toolbox, not a stand‑alone therapist.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+     "published": "2026-11-29T14:00:22.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "7e74daf136ae",
+     "topic": "Business",
+     "emoji": "⚡️",
+     "headline": "Harsh European Winter Could Push Energy Prices Even Higher",
+     "body": "IEA head warns harsh winter may raise prices. He says the energy system cannot return to pre‑Iran war state. UK gas prices rose after the war, raising bills. Wholesale gas prices have more than doubled since late 2025. Energy price cap will increase by about £37 a month. Higher prices affect fuel and other costs across the economy. Birol says no credible path to previous energy system.",
+     "aha": "Even a mild winter could send bills up, showing how politics and weather mix.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T08:54:20.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "50965b191457",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Mind Models Miss Metabolism, Says New Study",
+     "body": "Many mind models ignore brain metabolism. Metabolism includes energy use, maintenance, waste removal. Models focus on computation or neural signals. Without metabolism, models risk being unrealistic. Brain uses about 20% of body energy. Researchers argue metabolism should inform thinking models. Current models may become untethered from real constraints.",
+     "aha": "Hidden link: the brain’s energy budget is the missing piece in mind theories.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+     "published": "2026-11-27T11:00:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "4882b63037ba",
+     "topic": "Wow",
+     "emoji": "🐾",
+     "headline": "Bigfoot Footprints Documented, But Scientists Remain Skeptical",
+     "body": "U.S. Forest Service released reports on large footprints. Tracks measured 15 inches long, 7 inches wide. Researchers noted stride did not change with slope. Prints were shallow, unlike human or bipedal steps. Boots sank deeper than the prints, suggesting smaller size. Report concluded tracks likely made by something other than a large biped. No definitive conclusion, but evidence points to non‑human origin.",
+     "aha": "Striking detail: the prints stayed the same on uphill and downhill, breaking normal walking rules.",
+     "source": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+     "published": "2026-11-29T16:21:00.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "f9811c6d16ed",
+    "topic": "Science",
+    "emoji": "❄️",
+    "title": "Why Mars' North Pole Ice Is Cleaner Than Thought",
+    "body": "New study shows Martian north pole ice has less dust. Dust makes ice darker and warms faster. Researchers used Phoenix mission data and orbiting spacecraft. Cleaner ice could affect climate and potential life clues.",
+    "dig": [
+     {
+      "q": "How does dust affect ice temperature?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20dust%20affect%20ice%20temperature%3F"
+     },
+     {
+      "q": "What tools measured dust content?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20tools%20measured%20dust%20content%3F"
+     },
+     {
+      "q": "Could cleaner ice mean habitable conditions?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Could%20cleaner%20ice%20mean%20habitable%20conditions%3F"
+     }
+    ],
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   }
+  },
+  {
    "at": "2026-11-29T07:47:01.012Z",
    "stories": [
     {
@@ -791,183 +879,7 @@
     "source": "The Conversation",
     "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646"
    }
-  },
-  {
-   "at": "2026-11-27T16:23:02.074Z",
-   "stories": [
-    {
-     "id": "0b84457f7deb",
-     "topic": "History",
-     "emoji": "⚓",
-     "headline": "Medieval armor found on 500-year-old Swedish shipwreck",
-     "body": "Archaeologists found chain mail armor on a shipwreck off Sweden. The wreck is Gribshunden, a Danish flagship that sank in 1495. They discovered the armor next to a rare munitions chest. The ship carried German mercenaries called Landsknechts during its voyage. Historical records suggest these soldiers likely owned the found armor. This find points to a dedicated military storage zone on the ship. It shows how much equipment remains hidden on the seafloor.",
-     "aha": "You'd think royal ships carried only nobles, but this flagship was packed with hired soldiers and their gear.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
-     "published": "2026-11-25T20:44:21.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "be722ca0d5d6",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Energy bills set to jump twenty-six percent in January",
-     "body": "Energy bills will rise sharply for many households in January. Gas prices surged recently due to conflicts involving Iran. This price increase affects millions of people's monthly costs. The spike makes heating and electricity significantly more expensive.",
-     "aha": "Global wars can directly dictate how much you pay for a hot cup of tea at home.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T16:05:32.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "45bf85215b6d",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Men ignore conversations more than women while multitasking",
-     "body": "Researchers tested how men and women handle multiple tasks at once. Participants performed five different activities in a simulated daily routine. Men and women performed similarly well on four of the tasks. However, men ignored conversational questions more than twice as often. When men did answer, their responses were just as fast. Observers watching videos noticed this difference in behavior clearly. This suggests men prioritize tasks over social interaction in busy moments.",
-     "aha": "The difference isn't about skill level, but men silently dropping the social thread to focus on work.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
-     "published": "2026-11-26T11:21:47.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "33bbc8519c05",
-     "topic": "Wow",
-     "emoji": "🕳️",
-     "headline": "Hidden caves under Australia could reveal alien world secrets",
-     "body": "Vast limestone plains hide complex cave networks deep underground. Water carved these tunnels over millions of years in Australia. Researchers found shallow trenches on the surface using digital models. These trenches were not created by rivers or flowing water. The study offers a new way to find hidden caves. This method could help scientists study similar features on other planets.",
-     "aha": "Studying dry Australian plains might actually help us understand how caves form on Mars.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-     "published": "2026-11-26T11:06:15.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "bb90cdb4ff7f",
-     "topic": "Geopolitics",
-     "emoji": "🥩",
-     "headline": "Brazil rejects France's claim its meat is doped",
-     "body": "French President Macron called Brazilian meat doped during a meeting. France banned Brazilian meat imports due to antimicrobial use concerns. Brazil's government said this claim spreads misinformation. Brazil argues its food safety systems meet strict scientific standards. The EU and Mercosur are currently in a trade dispute. Brazil exported over one billion dollars of meat to the EU. Brazil urges France to base decisions on evidence, not politics.",
-     "aha": "A label like doped is not just an insult; it is a weapon in a trade war.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T15:54:15.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "908372ca1eca",
-    "topic": "Business",
-    "emoji": "🎭",
-    "title": "How narcissistic employees climb the corporate ladder",
-    "body": "Narcissistic employees actively try to bond with their bosses. They ask for favors and gossip about coworkers to gain status. They believe their managers prefer them over their peers. This manipulation helps them secure promotions and resources.",
-    "dig": [
-     {
-      "q": "How do bosses spot workplace narcissism?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20bosses%20spot%20workplace%20narcissism%3F"
-     },
-     {
-      "q": "Does gossiping actually help promotions?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20gossiping%20actually%20help%20promotions%3F"
-     },
-     {
-      "q": "Can companies train managers to resist flattery?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20companies%20train%20managers%20to%20resist%20flattery%3F"
-     }
-    ],
-    "source": "PsyPost",
-    "url": "https://www.psypost.org/how-narcissistic-employees-manipulate-their-way-to-the-top/"
-   }
-  },
-  {
-   "at": "2026-11-27T12:42:43.232Z",
-   "stories": [
-    {
-     "id": "820e6024d34e",
-     "topic": "Business",
-     "emoji": "🛍️",
-     "headline": "Macy's Turns to Luxury to Stay Alive",
-     "body": "Macy's flagship shows 2026 holiday display. The store faces shrinking profits and online competition. It plans to become a luxury destination. It wants to keep old shoppers and attract new ones. It is neither a discount nor an upscale store. It has struggled since the pandemic hit. It hopes luxury will save the brand.",
-     "aha": "You'd think a big department store would stay mid‑tier, but Macy's is trying to leap into high‑end retail.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-     "published": "2026-11-27T10:01:00.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "dcbee2fc29c2",
-     "topic": "Science",
-     "emoji": "🔬",
-     "headline": "PVC Plastic Turns into Engine Oil Ingredient",
-     "body": "Researchers at Virginia Tech made a chemical conversion. They turn PVC into polyalphaolefin, used in lubricants. PVC is hard to recycle because of chlorine and additives. The process uses a solvent, a catalyst, and heat. It produces a thick lubricating oil after three hours. The oil can replace synthetic base oils. This could reduce plastic waste and oil production costs.",
-     "aha": "The trick shows that even stubborn plastic can become a useful part of a machine, turning trash into treasure.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-     "published": "2026-11-27T09:52:24.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "072c1e025aac",
-     "topic": "History",
-     "emoji": "🏺",
-     "headline": "Archaeology Used as National Propaganda",
-     "body": "Archaeologists uncover past to build identity. Some groups use findings to support political goals. Peking Man fossils are cited as proof of Chinese primacy. Scientists say most humans originated in Africa. Chinese officials sometimes misinterpret the evidence. They claim Peking Man was the first human. This fuels nationalistic narratives.",
-     "aha": "It reveals how a single fossil find can be twisted into a story that boosts national pride.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/history-society/how-propagandists-weaponize-archaeology/",
-     "published": "2026-11-26T15:30:00.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "05ed41fcd5fb",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "Heating Fear as Gas Prices Rise",
-     "body": "Gas prices surged after the Iran war. Energy bills will climb 26% in January. Many households fear turning on their heating. The increase affects millions of families. The rise reflects global market shocks. It highlights the link between politics and household costs. Consumers must plan for higher expenses.",
-     "aha": "So what: a spike in gas prices means families will have to cut heating to avoid bills.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T08:47:00.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "286b8fcfed26",
-     "topic": "Science",
-     "emoji": "🦄",
-     "headline": "Narwhal Tusk’s Twisting Secret Revealed",
-     "body": "Narwhal tusks are long, corkscrew teeth. Scientists used X‑ray imaging to study them. They found two intertwined helices twist opposite ways. This structure gives the tusk extreme stability. The tusk may help in mating displays. Its growth continues throughout life. The study explains the engineering of a natural marvel.",
-     "aha": "The tusk’s double‑helix design shows nature’s engineering can inspire new materials.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-     "published": "2026-11-27T10:01:39.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "62a059c3b959",
-    "topic": "Science",
-    "emoji": "🚀",
-    "title": "What Did DART Leave Behind on Dimorphos?",
-    "body": "DART hit Dimorphos, changing its orbit. Hera spacecraft now views the scar left behind. The impact carved a crater almost as big as the asteroid. The images reveal a chaotic, stadium‑sized mess.",
-    "dig": [
-     {
-      "q": "How big was the crater?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20big%20was%20the%20crater%3F"
-     },
-     {
-      "q": "What did Hera find on the surface?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20did%20Hera%20find%20on%20the%20surface%3F"
-     },
-     {
-      "q": "Why is the impact significant for asteroid defense?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20the%20impact%20significant%20for%20asteroid%20defense%3F"
-     }
-    ],
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
-   }
   }
  ],
- "updated": "2026-11-29T07:47:01.012Z"
+ "updated": "2026-11-29T16:28:53.434Z"
 }
