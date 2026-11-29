@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-11-29T07:47:01.012Z",
+   "stories": [
+    {
+     "id": "5f988667e680",
+     "topic": "Geopolitics",
+     "emoji": "🌍",
+     "headline": "Russia Pushes New Security Plan for Europe and Asia",
+     "body": "Negotiators met in Abu Dhabi to discuss ending Ukraine war. Russia demanded a new security architecture for all of Europe and Asia. Lavrov said NATO promised not to expand east, but did. He compared the plan to Soviet Cold War alliances. Russia claims it wants peace, not war, with Europe. Europe sees Russia as a major threat, unlikely to join. The plan excludes European voices from future talks.",
+     "aha": "You'd think a new framework would ease tensions, but it may deepen distrust.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
+     "published": "2026-11-27T01:19:26.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "447fec2d018b",
+     "topic": "Business",
+     "emoji": "🛍️",
+     "headline": "Lincoln Shops Hope Christmas Events Boost Quiet Sales",
+     "body": "Lincoln turned on festive lights, opening late-night shopping. Shop owner Johann Bridges notes shoppers wait for paychecks. She worries the lost Christmas Market hurt visitor numbers. Lindum Books saw quieter November after busy October. They hope events bring more customers to local shops. Lincoln BIG reports footfall fell 10.3% from previous year. Organised events still create busy days for the town.",
+     "aha": "The holiday lights may bring shoppers, but only if they see value in buying.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T07:36:49.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "fb4c6caa71c5",
+     "topic": "Economics",
+     "emoji": "📈",
+     "headline": "Can AI Write Like an Economist?",
+     "body": "Researchers fine‑tuned an AI model on economic texts. They used 5,267 draft-author pairs for training. An adversarial judge rewarded accurate authorship style. The AI improved its writing after this training. Tests showed it matched human economists’ prose. The study highlights AI’s potential in economic analysis. It raises questions about future economic research tools.",
+     "aha": "The AI learns economics by mimicking, not understanding, the language of experts.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+     "published": "2026-11-28T19:24:06.000Z",
+     "readSec": 21
+    },
+    {
+     "id": "f6e70e5bfc6a",
+     "topic": "Economics",
+     "emoji": "💼",
+     "headline": "AI Squeezes Young Workers From Job Market",
+     "body": "NPR interview discusses new report on AI impact. AI tools reduce job openings for young jobseekers. Burning Glass Institute president explains findings. The report shows AI replacing routine tasks. Young workers face harder job searches. The study warns of growing skill gaps. It calls for new training strategies.",
+     "aha": "AI may cut jobs, but it also creates new roles that need fresh skills.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says",
+     "published": "2026-11-23T09:42:40.000Z",
+     "readSec": 21
+    },
+    {
+     "id": "e7ac777eafab",
+     "topic": "Science",
+     "emoji": "🦜",
+     "headline": "Blackbirds Avoid Venomous Snakes Without Prior Contact",
+     "body": "Researchers tested blackbirds against snake models near nests. They used rattlesnakes, gopher snakes, and other predators. Blackbirds struck gopher snakes many times. They struck rattlesnakes only once. Birds likely recognized danger from snake features. The study shows parental instinct adapts to threats. It informs how animals balance risk and care.",
+     "aha": "Birds may learn danger from shape alone, not just experience.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+     "published": "2026-11-29T03:18:11.000Z",
+     "readSec": 20
+    }
+   ],
+   "rabbit": {
+    "id": "a97a58c549a8",
+    "topic": "Ethics",
+    "emoji": "🤖",
+    "title": "How AI Is Changing the Job Hunt for Young Workers",
+    "body": "NPR report shows AI reduces entry-level job openings. Young jobseekers find it harder to secure positions. The study highlights AI’s growing market influence. It raises ethical questions about automation and fairness.",
+    "dig": [
+     {
+      "q": "What jobs are most affected by AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20jobs%20are%20most%20affected%20by%20AI%3F"
+     },
+     {
+      "q": "How can young workers adapt?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20young%20workers%20adapt%3F"
+     },
+     {
+      "q": "What policies can protect new entrants?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20policies%20can%20protect%20new%20entrants%3F"
+     }
+    ],
+    "source": "NPR Economy",
+    "url": "https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says"
+   }
+  },
+  {
    "at": "2026-11-28T22:14:31.228Z",
    "stories": [
     {
@@ -879,312 +967,7 @@
     "source": "Ars Technica",
     "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
    }
-  },
-  {
-   "at": "2026-11-27T06:09:38.916Z",
-   "stories": [
-    {
-     "id": "68d12cc1e2c8",
-     "topic": "Business",
-     "emoji": "💹",
-     "headline": "Nvidia’s Surge Shakes Asian Tech Markets",
-     "body": "Nvidia’s share price jumped nearly a trillion dollars, lifting Asian tech indices. Investors cheered the rise, then worried about political scrutiny. The chipmaker is seen as a key AI bellwether for South Korea, Taiwan, Singapore, Malaysia. These economies depend on Nvidia for chip manufacturing, data centres, and AI exports. Taiwan’s growth since 2024 is tied to AI-related exports, per research firm East Asia Econ. Nvidia plans to invest $150bn a year in Taiwan, boosting local industry. The company outsources most production to TSMC, linking Taiwan’s economy to AI demand.",
-     "aha": "You’d think a single chip company would only affect tech stocks, but it now shapes entire economies.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-26T23:08:12.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "f5f3b4f6b4c3",
-     "topic": "Geopolitics",
-     "emoji": "🌍",
-     "headline": "Ukraine Attacks Russian Ships in Libya, Africa’s New Proxy War",
-     "body": "Ukraine launched drone strikes on Russian vessels docked in Benghazi. Zelensky called the operation exemplary, a response to Russia’s war. UN mission UNSMIL urged an independent investigation, warning Libya should not become a battleground. Both Libyan governments denounced the attacks, while Russia seeks new African bases. The strikes raise fears that Africa could become a proxy theater in the Russia‑Ukraine conflict.",
-     "aha": "You’d think Ukraine’s war would stay in Europe, but it now reaches African seas.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/",
-     "published": "2026-11-26T00:00:59.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "9c34aef61329",
-     "topic": "Communication",
-     "emoji": "🗣️",
-     "headline": "Labeling AI‑Generated Texts Doesn’t Change How People Rate Them",
-     "body": "An online German study tested if AI labels affect text ratings. Participants read nutrition texts with or without an AI label. Only 42% noticed the label, yet ratings stayed similar across groups. The study suggests people often ignore AI source information in health advice.",
-     "aha": "You’d expect a label to warn readers, but most simply read on.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/",
-     "published": "2026-11-26T21:00:08.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "91c2507a28b4",
-     "topic": "Wow",
-     "emoji": "🐠",
-     "headline": "Deep‑Sea Species Face Hidden Extinction Crisis",
-     "body": "Researchers examined 12 years of genetic data from Gulf deep‑sea species. Five species showed signs of extinction risk, including lanternfish and shrimp. One lanternfish lost 8% genetic diversity in 12 years, matching endangered land animals. Small effective population sizes mean few individuals pass genes to next generation. The study challenges the idea that deep ocean life is naturally resilient.",
-     "aha": "You’d think the deep sea is safe, but its species are losing genetic diversity.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-     "published": "2026-11-27T01:55:42.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "086c38bcd379",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Most Brain Cells Are Generalists, Not Specialists",
-     "body": "Scientists studied mouse brain recordings to test neuron specialization. Findings show most neurons respond to many types of information. Only a few neurons act as specialists, like dedicated tools. This flexibility helps the brain solve many tasks and adapt to changes.",
-     "aha": "You’d think each neuron has a single job, but most are versatile Swiss Army knives.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-     "published": "2026-11-26T21:36:09.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "4e6a6085b669",
-    "topic": "Money",
-    "emoji": "💸",
-    "title": "AI Boom Fuels Inflation, Shakes Markets",
-    "body": "The U.S. economy grew fast during summer and early fall. Artificial intelligence growth contributed to higher inflation. Higher inflation rattles the stock market. The AI boom is a new driver of economic change.",
-    "dig": [
-     {
-      "q": "How does AI increase inflation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20increase%20inflation%3F"
-     },
-     {
-      "q": "What sectors feel AI’s inflationary impact?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20sectors%20feel%20AI%E2%80%99s%20inflationary%20impact%3F"
-     },
-     {
-      "q": "Can markets stabilize amid AI‑driven inflation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20markets%20stabilize%20amid%20AI%E2%80%91driven%20inflation%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/11/25/nx-s1-6053958/inflation-is-still-hot-fueled-in-part-by-the-ai-boom"
-   }
-  },
-  {
-   "at": "2026-11-27T06:04:04.015Z",
-   "stories": [
-    {
-     "id": "b1139b396949",
-     "topic": "Science",
-     "emoji": "🦖",
-     "headline": "Uintatheres May Not Have Been Sexually Dimorphic",
-     "body": "Paleontologists long thought male uintatheres were much larger than females. New Kansas study measured many skulls and found less size difference. Researchers compared a broken tooth to many museum specimens. Statistical analysis showed skull measurements formed a single range, not two. The finding challenges the classic view of strong sexual dimorphism.",
-     "aha": "You’d expect obvious male‑female size gaps, but the fossils show a smooth variation instead.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-     "published": "2026-11-27T01:05:56.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "488f394ae9e8",
-     "topic": "Communication",
-     "emoji": "📡",
-     "headline": "Four Simple Network Shapes Guarantee Perfect Resilience",
-     "body": "Scientists proved only four minimal structures stop perfect resilience. If a network lacks these shapes, routing rules can always deliver packets. Perfect resilience means any single link failure still allows communication. The proof was presented at a major computing symposium in 2026. Researchers called the result elegant and rare in network theory.",
-     "aha": "We assume complex designs are needed, yet avoiding just four tiny patterns ensures flawless data flow.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-     "published": "2026-11-20T14:50:41.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "303cd1b2b8d1",
-     "topic": "Mind",
-     "emoji": "💭",
-     "headline": "Remembering an Ex Can Boost Current Relationship Happiness",
-     "body": "Korean study split dating adults into three writing groups. One group recalled a nostalgic memory of an ex partner. Another wrote about a sweet moment with their current partner. Both memory groups reported higher happiness with their current partner afterwards. The neutral writing group showed no change in relationship happiness.",
-     "aha": "Surprisingly, thinking about a former lover lifts mood more than reminiscing about today’s partner.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/reminiscing-about-an-ex-isnt-always-bad-for-your-love-life-a-psychology-experiment-found-it-left-dating-adults-happier-with-their-partner/",
-     "published": "2026-11-26T19:00:15.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "006da6a8204f",
-     "topic": "History",
-     "emoji": "🌾",
-     "headline": "Flax Linen Fueled American Revolutionary Unity",
-     "body": "Washington’s tent was made of linen, a fabric from flax fibers. Colonists spun and wove flax as a protest against British taxes. Women’s spinning bees let them join the revolutionary effort. Flax textiles symbolized self‑sufficiency and resistance during the war. Linen’s durability made it a practical choice for military camps.",
-     "aha": "While cotton dominates textile history, flax’s role stitched together early American patriotism.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/flax-seeds-of-revolution/",
-     "published": "2026-11-25T14:33:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "f9fb9773b067",
-     "topic": "Money",
-     "emoji": "🛠️",
-     "headline": "Elevator ‘Wizards’ Scarce, Yet Essential for Urban Life",
-     "body": "Jim Lembesis has repaired Chicago lifts for 47 years. Nationwide shortage of lift and escalator mechanics has worsened. Most elevator failures involve door components wearing out quickly. Mechanics keep spare door parts in their vehicles for quick fixes. The job is risky, but technicians enjoy camaraderie and problem‑solving.",
-     "aha": "Despite high salaries, the trade’s danger and skill demands keep new workers away.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T00:02:19.000Z",
-     "readSec": 21
-    }
-   ],
-   "rabbit": {
-    "id": "be6f259f60bf",
-    "topic": "Mind",
-    "emoji": "🤔",
-    "title": "Why Do Some Physicists Reject Simulation Theory?",
-    "body": "Rovelli claims the search for ultimate reality is a mistake. He connects physics, Buddhism, and Wittgenstein to support his view. The Big Think interview asks what remains after dropping foundations.",
-    "dig": [
-     {
-      "q": "What alternatives replace a foundational reality?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20alternatives%20replace%20a%20foundational%20reality%3F"
-     },
-     {
-      "q": "How does Buddhist philosophy influence modern physics?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Buddhist%20philosophy%20influence%20modern%20physics%3F"
-     },
-     {
-      "q": "What criticisms exist against simulation theory?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20criticisms%20exist%20against%20simulation%20theory%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/conversations/rovelli-simulation-theory/"
-   }
-  },
-  {
-   "at": "2026-11-27T06:00:02.760Z",
-   "stories": [
-    {
-     "id": "3351794e6a63",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "New bionic hand lets users feel pressure",
-     "body": "Avi Davidson lost his left hand as a teenager. He tried several prosthetic devices over the years. The newest hand connects to nerves in his forearm. It transmits pressure signals so he can feel objects. He can now handle delicate items with his left limb.",
-     "aha": "You’d expect a prosthetic to only move, but this one restores sensation, changing daily tasks.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-     "published": "2026-11-26T09:59:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "23c78c040b7d",
-     "topic": "Geopolitics",
-     "emoji": "🌍",
-     "headline": "Europe relies more on U.S. despite sovereignty promises",
-     "body": "Europe says it wants economic independence from the United States. In practice, its dependence on U.S. resources has increased. Promises to diversify have not turned into real actions yet. American influence remains strong across European markets. The gap between talk and action widens daily.",
-     "aha": "Talk of sovereignty masks continued reliance, showing political statements can differ from economic reality.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/11/26/eu-europe-economic-security-sovereignty-derisking-decoupling-dependence-united-states-china/",
-     "published": "2026-11-26T12:33:15.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "224ca0e3af2b",
-     "topic": "Business",
-     "emoji": "🍽️",
-     "headline": "Solo dining reshapes restaurant industry trends",
-     "body": "Eating alone is becoming a popular self‑care habit. People spend about two hundred pounds each month on meals. Restaurants adapt menus and spaces for single diners. The trend influences how chefs design portion sizes. Industry analysts note growing revenue from solo customers.",
-     "aha": "Solo meals are not just personal choice; they drive major changes in how restaurants operate.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T00:54:45.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "4fb681672252",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "Do AI labels really change how we trust information?",
-    "body": "A German study tested if labeling text as AI‑generated affects ratings. Participants read nutrition advice marked as AI‑generated or not. The label had little impact on how they judged the advice. Most readers seemed to overlook the AI label entirely. The result suggests labels may not alter trust as expected.",
-    "dig": [
-     {
-      "q": "Will AI labels affect other types of content?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Will%20AI%20labels%20affect%20other%20types%20of%20content%3F"
-     },
-     {
-      "q": "How can we make AI disclosures more noticeable?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20we%20make%20AI%20disclosures%20more%20noticeable%3F"
-     },
-     {
-      "q": "What ethical rules should guide AI‑generated information?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20ethical%20rules%20should%20guide%20AI%E2%80%91generated%20information%3F"
-     }
-    ],
-    "source": "PsyPost",
-    "url": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/"
-   }
-  },
-  {
-   "at": "2026-11-27T05:46:47.864Z",
-   "stories": [
-    {
-     "id": "05b1b424b020",
-     "topic": "Science",
-     "emoji": "🌌",
-     "headline": "New Experiments Chase Elusive Ultralight Dark Matter",
-     "body": "Scientists are creating fresh experiments to look for ultralight dark matter, a type of invisible material thought to make up most of the universe’s mass. These experiments use clever techniques that can detect tiny vibrations or energy shifts caused by the particles. By expanding the search methods, researchers hope to catch signals that older tools missed. Finding ultralight dark matter would help explain why galaxies spin faster than visible matter alone can account for.",
-     "aha": "Detecting ultralight dark matter could finally reveal the hidden mass that holds galaxies together.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-     "published": "2026-11-25T14:00:49.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "ea8acbe657f6",
-     "topic": "Mind",
-     "emoji": "📱",
-     "headline": "Two Childhood Stages Most Sensitive to Screen Time",
-     "body": "Researchers have pinpointed two age windows when screen exposure can hurt learning and memory the most: early infancy and the beginning of school. Children who spend more time on screens during these periods later show lower grades and weaker working memory. The study links heavy screen use to lasting impacts on academic performance years after the exposure. Parents and teachers can use this information to limit screen time during these critical stages.",
-     "aha": "Limiting screens in infancy and early school years protects kids’ long‑term learning ability.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-     "published": "2026-11-27T03:56:06.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "6baa707e74ec",
-     "topic": "Wow",
-     "emoji": "🌟",
-     "headline": "Rare Triple-Star System Defies Stellar Theory",
-     "body": "Astronomers have accidentally discovered a nearby triple-star system named Welopō'ai that should not exist according to current models. The system contains a red dwarf star tightly orbiting two dense white dwarfs, the remnants of dead stars. Normally, when the original star became a white dwarf, it would have swallowed the red dwarf, but the red dwarf survived. This odd arrangement forces scientists to rethink how close‑orbiting stars evolve.",
-     "aha": "A surviving red dwarf near two white dwarfs shows stars can survive explosions we thought would destroy them.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
-     "published": "2026-11-25T16:37:34.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "e97fae54855e",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "AI Tools Redefine Work of Theoretical Physicists",
-     "body": "Cutting‑edge artificial intelligence programs are now solving physics problems that once required a day of work by top researchers. These AI systems can crunch equations, test hypotheses, and suggest new models at lightning speed. As a result, the daily tasks of theoretical physicists are shifting from manual calculations to guiding and interpreting AI output. The change promises faster discoveries but also raises questions about the future role of human scientists.",
-     "aha": "AI can now do a physicist’s day‑long calculations in minutes, reshaping the field.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-     "published": "2026-11-25T12:00:28.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "5594f20b25dd",
-     "topic": "History",
-     "emoji": "⚓",
-     "headline": "Treasure Hunt Fuels Fierce Shipwreck Battles",
-     "body": "For centuries, the wreckage of lost ships has sparked violent contests over who can claim the sunken cargo. Salvagers, governments, and treasure hunters often fought each other, sometimes using legal tricks or force to secure rights. The high value of recovered goods turned shipwreck sites into lucrative, cut‑throat markets. Understanding this history shows how the lure of treasure can drive intense competition on the high seas.",
-     "aha": "Shipwrecks have long been a battlefield where treasure drives ruthless competition.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/",
-     "published": "2026-11-26T14:52:00.000Z",
-     "readSec": 25
-    }
-   ]
   }
  ],
- "updated": "2026-11-28T22:14:31.228Z"
+ "updated": "2026-11-29T07:47:01.012Z"
 }
