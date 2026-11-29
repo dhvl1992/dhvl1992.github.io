@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-11-29T19:55:25.290Z",
+   "stories": [
+    {
+     "id": "160fcf0a7d8f",
+     "topic": "History",
+     "emoji": "📜",
+     "headline": "Gen Z protests force education minister's resignation",
+     "body": "Gen Z students protested in July, demanding the minister quit after student suicides. The suicides followed a leaked exam paper and cancelled medical training test. Millions joined peaceful protests across India, leading to the minister's resignation. Later protests flared when a voter list deletion scandal surfaced. The incident showed India’s long tradition of non‑violent protest. Gandhi’s movements set the pattern for peaceful change. The protests echo Gandhi’s legacy of mass, peaceful action.",
+     "aha": "You’d think modern India’s protests are new, but they echo Gandhi’s century‑old non‑violent tactics.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/from-gandhi-to-gen-z-a-century-of-protest/",
+     "published": "2026-11-27T14:37:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "8a4f588b43de",
+     "topic": "History",
+     "emoji": "⚔️",
+     "headline": "Union veterans fought for recognition after Civil War",
+     "body": "After the war, many Union soldiers felt ignored by society. Employers often refused to hire wounded veterans, offering little support. Veterans protested, staging mock battles to remind towns of war’s cost. They demanded better benefits and recognition for their sacrifices. The Grand Army of the Republic formed to lobby for veterans’ rights. Some veterans wanted Jefferson Davis executed for treason. Yet Davis was released and became a Lost Cause symbol.",
+     "aha": "So what? Veterans’ anger shows that even heroes can feel forgotten after war.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/union-veterans-and-the-bitter-aftermath-of-the-civil-war/",
+     "published": "2026-11-24T14:34:41.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "ed7d5a599c7f",
+     "topic": "Geopolitics",
+     "emoji": "🇮🇱",
+     "headline": "Netanyahu and Eisenkot halt unity government talks",
+     "body": "Netanyahu and Eisenkot met to bridge differences after Israel’s election. They discussed a rotating premiership and a national unity government. But serious gaps remained, so no further meetings were scheduled. Eisenkot will now negotiate with his own bloc to form a government. Netanyahu offered to be alternate prime minister initially. The talks ended without a new coalition agreement. Israel’s political deadlock continues with no clear leader.",
+     "aha": "Hidden link: a rotating premiership could keep both leaders in power, but it stalled negotiations.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T14:47:03.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "fa13264356db",
+     "topic": "Business",
+     "emoji": "🚍",
+     "headline": "Translink ends 25% off peak fares after 09:30",
+     "body": "Translink will no longer offer a 25% discount after 09:30. The change is due to financial pressures on the transport system. Passengers will pay full fare during off‑peak hours. The decision affects commuters across the region.",
+     "aha": "Daily life impact: commuters must budget more for early‑morning travel.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T06:50:21.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "696306cad3c8",
+     "topic": "Wow",
+     "emoji": "🕳️",
+     "headline": "Black hole mergers follow simple thermodynamic law",
+     "body": "Researchers found a thermodynamic principle predicts black hole merger outcomes. Black holes merge, releasing gravitational waves that ripple spacetime. Scientists usually need supercomputers to model these events. The new approach uses only two final numbers: mass and spin. The law links black hole physics to everyday thermodynamics. It offers a shortcut for predicting merger remnants. The finding may deepen understanding of gravity.",
+     "aha": "Striking detail: black holes obey a simple rule like a bell ringing down to two numbers.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+     "published": "2026-11-29T11:03:12.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "b8deb9d1c64e",
+    "topic": "Economics",
+    "emoji": "💰",
+    "title": "Why US government is buying stakes in private companies",
+    "body": "NPR interview reveals government deals to acquire private company shares. The trend shows increasing state involvement in the economy. The conversation explores motivations behind these acquisitions. It raises questions about market influence and regulation.",
+    "dig": [
+     {
+      "q": "What motivates government stake purchases?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20motivates%20government%20stake%20purchases%3F"
+     },
+     {
+      "q": "How does this affect market competition?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20market%20competition%3F"
+     },
+     {
+      "q": "What sectors are most targeted?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20sectors%20are%20most%20targeted%3F"
+     }
+    ],
+    "source": "NPR Economy",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
+   }
+  },
+  {
    "at": "2026-11-29T16:28:53.434Z",
    "stories": [
     {
@@ -703,183 +791,7 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm"
    }
-  },
-  {
-   "at": "2026-11-27T17:02:10.553Z",
-   "stories": [
-    {
-     "id": "c77508be8bf2",
-     "topic": "Economics",
-     "emoji": "📈",
-     "headline": "AI boom lifts growth and fuels inflation",
-     "body": "The U.S. economy grew quickly during summer and early fall. Analysts link this rapid growth to the artificial intelligence boom. AI expansion also pushes consumer prices higher, raising inflation. Higher inflation unsettles the stock market and investors. The rise in prices means everyday goods become costlier. Inflation can reduce purchasing power for families. Policymakers watch AI’s impact on both growth and prices.",
-     "aha": "The AI surge is a double‑edged sword: it spikes growth but also lifts the cost of living.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/11/25/nx-s1-6053958/inflation-is-still-hot-fueled-in-part-by-the-ai-boom",
-     "published": "2026-11-25T22:04:36.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "540b51f49497",
-     "topic": "Business",
-     "emoji": "💶",
-     "headline": "UK agrees to pay participation fee for EU deals",
-     "body": "The United Kingdom will pay a participation fee to the EU for two agreements. Legal documents show the fee covers running costs of EU agencies. Payments are calculated as a share of the UK’s economy size. An extra 4% surcharge adds to the main contribution figure. The fee mirrors how EU members split their budget contributions. Britain expects the deals to boost the economy by billions yearly. Opponents may criticize the additional cost despite projected gains.",
-     "aha": "Even after Brexit, the UK still funds EU systems to keep trade flowing smoothly.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-26T23:17:12.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "a416b5c8c584",
-     "topic": "Ethics",
-     "emoji": "⚖️",
-     "headline": "Canada's top court largely upholds Quebec religious‑symbol ban",
-     "body": "The Supreme Court mostly upheld Quebec’s law banning religious symbols for public workers. The law, Bill 21, was passed using the constitution’s notwithstanding clause. Challenges claimed the ban violated fundamental rights like freedom of religion. The court said the law infringes democratic rights for elected officials. Justices warned the clause cannot override Canada’s democratic character. The decision affects teachers, police and other public servants. The ruling will shape debates on religious freedom across Canada.",
-     "aha": "The court kept most of the ban, yet it flagged limits on using the loophole that overrides rights.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T16:53:46.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "34e52cea82e0",
-     "topic": "Science",
-     "emoji": "🦎",
-     "headline": "Ancient fossil thought reptile turns out to be fish‑like creature",
-     "body": "A 345‑million‑year‑old fossil from Scotland was long called an early reptile. Scientists named it Westlothiana lizziae and used its surface features for classification. New X‑ray imaging revealed a primitive skull and internal gills. The fossil also has a fish‑like mouth with thousands of tiny teeth. These traits contradict its previous placement among early amniotes. Amniotes include reptiles, birds and mammals that live on land. The find reshapes understanding of early vertebrate evolution.",
-     "aha": "What seemed like a land‑dwelling ancestor actually retained fish‑like breathing structures.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-     "published": "2026-11-26T10:46:17.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "e9630063abc0",
-     "topic": "Mind",
-     "emoji": "📺",
-     "headline": "Love Island pressure predicts dieting and cosmetic desires",
-     "body": "Young viewers feeling appearance pressure from Love Island report more dieting. Mid‑season pressure also links to increased muscle‑building efforts. Those viewers show higher interest in cosmetic procedures later on. Early‑week pressure did not show the same behavior connection. The study suggests a two‑way cycle between desire and pressure. Participants on the show often display slim, toned, enhanced bodies. Researchers debate how media ideals affect body image overall.",
-     "aha": "The show’s influence grows over time, turning early admiration into later body‑changing actions.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/testing-the-love-island-effect-midseason-body-pressure-predicts-dieting-exercise-and-cosmetic-desires/",
-     "published": "2026-11-27T15:00:14.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "a4b81e4d8266",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "Why metabolism matters for models of the mind",
-    "body": "Philosophers and scientists create many mind models, like computers or language codes. Most models ignore metabolism, the brain’s energy‑use and waste processes. Metabolism powers neurons and keeps the brain’s internal balance. Without metabolic limits, mind theories risk becoming unrealistic.",
-    "dig": [
-     {
-      "q": "How does brain energy use affect thinking?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20brain%20energy%20use%20affect%20thinking%3F"
-     },
-     {
-      "q": "What are examples of metabolic constraints on cognition?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20examples%20of%20metabolic%20constraints%20on%20cognition%3F"
-     },
-     {
-      "q": "Can metabolic models improve AI design?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20metabolic%20models%20improve%20AI%20design%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
-   }
-  },
-  {
-   "at": "2026-11-27T16:56:21.942Z",
-   "stories": [
-    {
-     "id": "5ebf1b09ffa6",
-     "topic": "Economics",
-     "emoji": "🛍️",
-     "headline": "Americans keep buying on Black Friday despite tight wallets",
-     "body": "Professors note shoppers still rush stores during holidays. They cite surveys showing many feel financial pressure. Gaffney explains people seek deals to feel normal. Spending helps boost the economy even when money is scarce.",
-     "aha": "People think tight budgets stop holiday splurges, but sales still lift the economy.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/11/27/nx-s1-6054846/why-americans-are-still-black-friday-shopping-despite-strained-wallets",
-     "published": "2026-11-27T09:45:35.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "2ef3104a86ba",
-     "topic": "Ethics",
-     "emoji": "🔧",
-     "headline": "Rogue tradesmen scam customers with huge fake invoices",
-     "body": "BBC uncovered networks of plumbers and electricians ripping off people. TikTok star ThatGuyNess bragged about making thousands from desperate clients. Victims like Clive paid over nine thousand for a simple socket. Authorities say such scams now cost victims around ten thousand pounds.",
-     "aha": "The scammers pose as entertainers online, yet they run real‑world fraud operations.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-27T00:58:49.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "99727b65c290",
-     "topic": "Tech",
-     "emoji": "🐦",
-     "headline": "Researchers plant two million digital canaries in AI services",
-     "body": "Scientists seeded unique secrets into AI prompts to track leaks. They sent nearly two million requests through many AI routers. The experiment showed sensitive data easily escaped through the chain. Findings reveal AI ecosystems act like sieves, leaking private information.",
-     "aha": "AI routers meant to protect users instead become highways for data leaks.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-     "published": "2026-11-20T20:59:08.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "9b5da64acfbf",
-     "topic": "Math",
-     "emoji": "🔬",
-     "headline": "Do atoms ever truly touch when fingers meet?",
-     "body": "Big Think explains forces can act without physical contact. Atoms are mostly empty space, filled by electron clouds. When fingers approach, electron clouds repel before atoms meet. Thus, on a tiny scale, objects never actually touch.",
-     "aha": "Even when you feel contact, it’s just electron clouds pushing each other, not solid atoms.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/starts-with-a-bang/do-atoms-touch/",
-     "published": "2026-11-27T07:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "429fe93a563d",
-     "topic": "Communication & Persuasion",
-     "emoji": "🗣️",
-     "headline": "Narcissistic workers use friendship and gossip to climb ladders",
-     "body": "Researchers studied how self‑absorbed employees seek boss approval. They found such workers bond with managers and ask for favors. They also spread negative gossip to weaken rivals. These tactics help them gain status despite being lower‑rank.",
-     "aha": "Instead of competence, they rely on flattery and sabotage to rise.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/how-narcissistic-employees-manipulate-their-way-to-the-top/",
-     "published": "2026-11-27T14:00:11.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "cdcdfc17cacf",
-    "topic": "Tech",
-    "emoji": "🌌",
-    "title": "How a million new satellites could change our night sky",
-    "body": "FCC approved SpaceX’s plan for one million AI data‑centre satellites. Such a fleet would multiply current satellites fifty‑fold. Burning satellites deposit metals like aluminium into the upper atmosphere. Aluminium can damage ozone, increasing UV light reaching Earth.",
-    "dig": [
-     {
-      "q": "Will the sky look crowded with satellites?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Will%20the%20sky%20look%20crowded%20with%20satellites%3F"
-     },
-     {
-      "q": "How does metal deposition affect ozone?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20metal%20deposition%20affect%20ozone%3F"
-     },
-     {
-      "q": "What happens to satellites after five years?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20happens%20to%20satellites%20after%20five%20years%3F"
-     }
-    ],
-    "source": "The Conversation",
-    "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646"
-   }
   }
  ],
- "updated": "2026-11-29T16:28:53.434Z"
+ "updated": "2026-11-29T19:55:25.290Z"
 }
