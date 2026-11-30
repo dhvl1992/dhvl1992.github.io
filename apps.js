@@ -30,7 +30,7 @@
     },
     apps: [
       { name: "MyBrain",        desc: "To-do + notes",        icon: "brain", url: "/mybrain/" },
-      { name: "SIP Calculator", desc: "Monthly ETF splitter", icon: "sip",   url: "/sipcalc/" },
+      { name: "Investing",      desc: "ETF SIP + Momentum",   icon: "sip",   url: "/sipcalc/" }, // repo name stays "sipcalc" so old links work
       { name: "Quiet Reader",   desc: "Markdown book reader", icon: "book",  url: "/reader/" },
       { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/" },
       { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/" }, // repo name has a capital R; web addresses are case-sensitive
