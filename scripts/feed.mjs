@@ -61,12 +61,10 @@ const SOURCES = [
   { name: "Finshots", url: "https://finshots.in/rss/" },
   { name: "The Daily Brief (Zerodha)", url: "https://thedailybrief.zerodha.com/feed" },
   { name: "Indian Express Explained Economics", url: "https://feeds.feedburner.com/indianexpress/vqnaEQzoiIy" },
-  { name: "Indian Express Everyday Explainers", url: "https://indianexpress.com/section/explained/everyday-explainers/feed/" },
-  { name: "Indian Express Explained Sci-Tech", url: "https://indianexpress.com/section/explained/explained-sci-tech/feed/" },
 ];
 // Always offered to the AI, whatever topics are needed (you like Indian stories most)
-const INDIA_SOURCES = ["Finshots", "The Daily Brief (Zerodha)", "Indian Express Explained Economics",
-  "Indian Express Everyday Explainers", "Indian Express Explained Sci-Tech"];
+const INDIA_SOURCES = ["Finshots", "The Daily Brief (Zerodha)", "Indian Express Explained Economics"];
+// (Indian Express Everyday Explainers + Sci-Tech feeds block GitHub with 403, so they are not used)
 
 // ---------- small helpers ----------
 const log = (...a) => console.log(...a);
@@ -164,7 +162,7 @@ Ethics = right and wrong, moral dilemmas, fairness, what we owe each other. Math
 Tech = how computers, software, the internet and chips work (not AI; that is AI). Geopolitics = why countries act as they do: trade, borders, resources, alliances, power.
 Money = personal money, savings, prices in daily life, jobs. Business = companies and how industries work. Wow = surprising facts.
 Give each story its TRUE topic. If no candidate truly fits a needed topic, skip that topic — never force a label.
-Label honestly: physics, space, biology = Science (not Math). Math only if the story is about a mathematical idea.
+Label honestly: physics, space, biology, the human body, medicine = Science (not Math, not Tech). Math only if the story is about a mathematical idea.
 Ethics only if the article itself discusses a moral question; a crime or scam report is not Ethics.
 SKIP: election fights, party politics, crime, war casualties, deaths, celebrity gossip, sales/deals, product launches, gadget reviews.
 Math, Tech and Economics stories are welcome when the core idea can be explained simply; skip ones that need heavy jargon.
@@ -174,6 +172,7 @@ Reply with JSON only: {"stories":[{"id":<number>,"topic":""}],"rabbit":{"id":<nu
 // Pass 2 — write from the real article text.
 const WRITE_PROMPT = `You write cards for a "Curiosity Feed" for a busy teacher in India. You get the text of each chosen article.
 
+Write a card for EVERY story you are given (all of them), plus the rabbit hole.
 For each STORY write:
 - "headline": max 10 words, a curious hook. A "Why…" or "How…" question is welcome. No clickbait, no exaggeration.
 - "body": a LIST of 7 short sentences told as a STORY, not a report (the Aevy TV / Zero1 style):
