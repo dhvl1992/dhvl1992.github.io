@@ -9,7 +9,8 @@ import { createHash } from "node:crypto";
 
 const FEED_FILE = "feed/feed.json";
 const SEEN_FILE = "feed/seen.json";
-const KEEP_HOURS = 48;          // keep 2 days of runs (≈ 8 runs × 5 = 40 stories)
+const KEEP_HOURS = 48;          // keep 2 days of runs…
+const MAX_RUNS = 8;             // …but at most the latest 8 refreshes (≈ 56 cards), even with many ↻ taps
 const PICK = 5;                 // stories per run
 const PER_SOURCE = 2;           // newest N candidates from each source
 const MAX_CANDIDATES = 40;      // keeps one request under Groq free limit (8,000 tokens/min)
@@ -415,7 +416,7 @@ export async function main() {
   const feed = await readJson(FEED_FILE, { runs: [] });
   const now = new Date().toISOString();
   const keepFrom = Date.now() - KEEP_HOURS * 3600e3;
-  feed.runs = [{ at: now, stories, ...(rabbit ? { rabbit } : {}), ...(tryThis ? { try: tryThis } : {}) }, ...(feed.runs || []).filter((r) => Date.parse(r.at) >= keepFrom)];
+  feed.runs = [{ at: now, stories, ...(rabbit ? { rabbit } : {}), ...(tryThis ? { try: tryThis } : {}) }, ...(feed.runs || []).filter((r) => Date.parse(r.at) >= keepFrom)].slice(0, MAX_RUNS);
   feed.updated = now;
   await mkdir("feed", { recursive: true });
   await writeFile(FEED_FILE, JSON.stringify(feed, null, 1));

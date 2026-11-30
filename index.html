@@ -286,14 +286,22 @@ async function loadFeed() {
 }
 
 // Biggest text (up to 140%) that still fits each card, so short stories don't leave empty space
+// Each card shrinks its text until it fits the window. Measuring is slow (every step re-measures the page),
+// so a card is fitted only when it comes near the screen — load time stays the same for 20 or 200 cards.
+function fitCard(card) {
+  let f = 1.4;
+  card.style.setProperty("--fit", f);
+  card.classList.remove("tight");
+  while (f > 1 && card.scrollHeight > card.clientHeight + 1) { f = Math.round((f - 0.05) * 100) / 100; card.style.setProperty("--fit", f); }
+  if (card.scrollHeight > card.clientHeight + 1) card.classList.add("tight"); // long story: no room for "Up next"
+}
+let fitObs;
 function fitText() {
-  for (const card of document.querySelectorAll("#feed .story")) {
-    let f = 1.4;
-    card.style.setProperty("--fit", f);
-    card.classList.remove("tight");
-    while (f > 1 && card.scrollHeight > card.clientHeight + 1) { f = Math.round((f - 0.05) * 100) / 100; card.style.setProperty("--fit", f); }
-    if (card.scrollHeight > card.clientHeight + 1) card.classList.add("tight"); // long story: no room for "Up next"
-  }
+  fitObs?.disconnect();
+  fitObs = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { fitCard(e.target); fitObs.unobserve(e.target); }
+  }), { root: document.getElementById("feed"), rootMargin: "200% 0px" }); // the card on screen + 2 above + 2 below
+  document.querySelectorAll("#feed .story").forEach((card) => fitObs.observe(card));
 }
 let fitTimer;
 window.addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitText, 150); });
