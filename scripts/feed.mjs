@@ -251,11 +251,23 @@ async function askGroq(model, system, user) {
   const json = await res.json();
   const out = json.choices?.[0]?.message?.content || "";
   log(`  reply: ${out.length} chars, tokens used: ${json.usage?.total_tokens ?? "?"}`);
-  const m = out.match(/\{[\s\S]*\}/);
-  if (!m) throw new Error("no JSON in reply");
-  return JSON.parse(m[0]);
+  return firstJson(out);
 }
 
+// Take the FIRST complete {...} in the reply (models sometimes add text or a second object after it)
+export function firstJson(out) {
+  const start = out.indexOf("{");
+  if (start < 0) throw new Error("no JSON in reply");
+  let depth = 0, inStr = false, esc = false;
+  for (let i = start; i < out.length; i++) {
+    const ch = out[i];
+    if (inStr) { if (esc) esc = false; else if (ch === "\\") esc = true; else if (ch === '"') inStr = false; continue; }
+    if (ch === '"') inStr = true;
+    else if (ch === "{") depth++;
+    else if (ch === "}" && --depth === 0) return JSON.parse(out.slice(start, i + 1));
+  }
+  throw new Error("unfinished JSON in reply");
+}
 const toIdx = (id) => parseInt(String(id ?? "").replace(/[^0-9]/g, ""), 10); // accepts 3, "3", "#3"
 const words = (s) => String(s || "").trim().split(/\s+/).filter(Boolean).length;
 export function validate(stories, candidates) {
