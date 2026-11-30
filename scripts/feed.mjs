@@ -15,7 +15,7 @@ const PER_SOURCE = 2;           // newest N candidates from each source
 const MAX_CANDIDATES = 40;      // keeps one request under Groq free limit (8,000 tokens/min)
 const SUMMARY_CHARS = 420;      // per candidate
 const MAX_AGE_DAYS = 7;         // ignore older items (some sources publish weekly)
-const MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]; // tried in order
+const MODELS = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"]; // tried in order (qwen handles the story style best; gpt-oss often drops fields)
 // Topic mix modelled on Aevy TV (long videos + shorts): weight 3 = shows up about 3× as often as weight 1.
 const TOPIC_WEIGHT = {
   AI: 3, Mind: 3, Business: 3, // AI & future of work · psychology & brain glitches · Indian business & consumers
@@ -30,7 +30,7 @@ const TOPIC_SOURCES = {
   Tech: ["Ars Technica Tech"], "Communication & Persuasion": ["Psyche", "Greater Good (Berkeley)", "PsyPost"],
   Mind: ["PsyPost", "Psyche", "ScienceDaily Mind & Brain"], Geopolitics: ["Foreign Policy", "BBC World"], History: ["Smithsonian", "JSTOR Daily"],
   AI: ["Hacker News", "TechCrunch AI", "The Verge AI"], Business: ["Inc42", "Finshots", "The Daily Brief (Zerodha)"],
-  Society: ["The Conversation", "Psyche", "Aeon"], Health: ["ScienceDaily Health", "EurekAlert!"],
+  Society: ["The Conversation", "Psyche", "Aeon"], Health: ["ScienceDaily Health"],
   Science: ["New Scientist", "ScienceDaily"], Wow: ["ScienceDaily Strange & Offbeat", "Atlas Obscura"],
 };
 const OLD_NAMES = { Communication: "Communication & Persuasion" }; // older stories used these names
@@ -74,7 +74,6 @@ const SOURCES = [
   { name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/" },
   { name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
   { name: "Inc42", url: "https://inc42.com/feed/" },
-  { name: "EurekAlert!", url: "https://www.eurekalert.org/rss.xml" },
   { name: "New Scientist", url: "https://www.newscientist.com/feed/home/" },
   { name: "ScienceDaily Strange & Offbeat", url: "https://www.sciencedaily.com/rss/strange_offbeat.xml" },
   { name: "ScienceDaily Mind & Brain", url: "https://www.sciencedaily.com/rss/mind_brain.xml" },
@@ -153,7 +152,7 @@ async function fetchArticle(c) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 15000);
   try {
-    const res = await fetch(c.url, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (CuriosityFeed; +https://dhvl1992.github.io)" } });
+    const res = await fetch(c.url, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (CuriosityFeed; +https://dhvl1992.github.io)", Accept: "text/html,application/xhtml+xml" } });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const body = articleText(await res.text());
     if (body.length < 500) throw new Error(`only ${body.length} chars`);
@@ -224,6 +223,7 @@ For TRY THIS (if given) write:
 - "name": the website or app name. "emoji": one fitting emoji.
 - "what": a LIST of 2–3 short sentences: what it is and what you can do with it.
 - "why": ONE sentence: why it is fun or useful to try.
+  If you only get a title (no page text), describe ONLY what the title says, in 2 sentences. Never guess features.
 
 STRICT FACT RULE: every fact must come from that article's text. Do not add numbers, times, speeds, names, dates, causes,
 "experts say" lines, or background facts that are not in the text. Write in your own words; never copy sentences.
@@ -267,7 +267,7 @@ export function validate(stories, candidates) {
     const why = !c ? `unknown id ${JSON.stringify(s.id)}` : used.has(idx) ? "duplicate"
       : !s.headline || !s.body || !s.aha ? "missing headline/body/aha"
       : words(s.body) < 30 || words(s.body) > 140 ? `body has ${words(s.body)} words` : ""; // keeps the 30–40 s read time
-    if (why) { log(`    rejected: ${why} — ${String(s.headline || "").slice(0, 50)}`); continue; }
+    if (why) { log(`    rejected: ${why} — ${String(s.headline || "").slice(0, 50)} (keys: ${Object.keys(s).join(",")})`); continue; }
     used.add(idx);
     ok.push({
       id: sha(c.url),
