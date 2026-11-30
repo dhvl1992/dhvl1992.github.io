@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-11-30T08:46:51.182Z",
+   "stories": [
+    {
+     "id": "cd6f082cff7a",
+     "topic": "Business",
+     "emoji": "🚆",
+     "headline": "Why did Indian Railways drop Tatkal on new trains?",
+     "body": "Passengers often complain about high last-minute ticket prices during holidays. But running passenger trains actually loses money every single year. So the government uses profit from moving goods to cover these losses. Now, new premium sleeper trains have no separate last-minute quota. This seems odd because last-minute tickets usually bring in extra cash. However, past attempts at dynamic pricing faced strong public backlash. So they chose stable general quotas to avoid angering regular travelers.",
+     "aha": "You'd think premium trains would charge more, but they avoided it to stop public outrage.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/indian-railways-abandoning-tatkal/",
+     "published": "2026-11-24T01:30:58.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "36fd2de527ad",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "How do investor moods drive copper prices up and down?",
+     "body": "Copper prices recently jumped after hitting an eleven-month low. This happened because investors felt safer about spending on AI tech. But earlier, prices fell when doubts about AI spending grew strong. So the metal’s value moves with market feelings, not just need. Indian wire makers suffer because they buy copper at peak prices. They pass costs to customers later, which squeezes their profits. Thus, a simple mood shift can hurt local businesses significantly.",
+     "aha": "Copper prices move with investor confidence in AI, not just actual industrial demand.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-15",
+     "published": "2026-11-28T05:00:13.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "ab5e1d380a43",
+     "topic": "AI",
+     "emoji": "💻",
+     "headline": "Why did a promising Indian AI coding startup shut down?",
+     "body": "Rocket, an Indian AI startup, announced it is closing down soon. It had raised money and claimed high revenue from users. But investors canceled funding after the CEO got seriously ill. So the company ran out of cash within just months. Reports also said financial checks found discrepancies in their numbers. The startup disputed these claims, saying the process was incomplete. Ultimately, health issues and funding trouble forced the shutdown.",
+     "aha": "Even with big user numbers, a startup can fail if its financial story doesn't add up.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "published": "2026-11-29T15:36:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "b642ccb0d12b",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Is memory loss really the first sign of Alzheimer's?",
+     "body": "People usually think memory loss is the first sign of Alzheimer's. But new research suggests something else happens much earlier. Animals with the disease struggled to adapt to changing rules. This happened months before they showed any memory problems. So the brain loses flexibility to learn new things first. Doctors might check this ability to catch the disease sooner. This could help patients get treatment before memory fades completely.",
+     "aha": "Adaptability to change may fail long before you forget names or appointments.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+     "published": "2026-11-29T13:17:14.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "48e6eb0f71e2",
+     "topic": "Wow",
+     "emoji": "🧱",
+     "headline": "Can you send a message through a brick wall?",
+     "body": "Radio waves get blocked by thick walls and tunnels. But gravity passes through solid materials without any trouble. Researchers moved a heavy elevator weight to create binary signals. A sensitive device on the other side detected these tiny shifts. They successfully decoded the word 'Gravity' through the wall. This method cannot be blocked by ordinary physical barriers. So it offers a new, unblockable way to communicate securely.",
+     "aha": "Gravity is the only force that can send data through a wall without losing signal.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+     "published": "2026-11-25T02:29:38.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "b8deb9d1c64e",
+    "topic": "Economics",
+    "emoji": "🏛️",
+    "title": "Why is the US government buying private companies?",
+    "body": "The US government is increasingly buying stakes in private firms. This shift changes how public money interacts with markets. Experts debate if this helps or hurts economic freedom. It raises questions about the government's role in business.",
+    "dig": [
+     {
+      "q": "Which US companies got government stakes?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Which%20US%20companies%20got%20government%20stakes%3F"
+     },
+     {
+      "q": "Does this reduce private sector risk?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20this%20reduce%20private%20sector%20risk%3F"
+     },
+     {
+      "q": "How does this affect stock prices?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20stock%20prices%3F"
+     }
+    ],
+    "source": "NPR Economy",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
+   }
+  },
+  {
    "at": "2026-11-30T04:06:38.944Z",
    "stories": [
     {
@@ -873,95 +961,7 @@
     "source": "Aeon",
     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
    }
-  },
-  {
-   "at": "2026-11-28T06:14:05.455Z",
-   "stories": [
-    {
-     "id": "56af4a064171",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Strong AI May Empower Humans, Not Just Disempower",
-     "body": "Discussions about AI disempowerment are common. Some argue humans lose control with strong AI. Others point out AI can increase human agency. They give examples of AI aiding decision making. They show AI helping people see new options. They argue AI can free humans from routine tasks. They conclude net empowerment is possible.",
-     "aha": "You'd think AI only takes jobs, but it can also give people more time for creativity.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
-     "published": "2026-11-28T06:02:07.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "16dfb72df17e",
-     "topic": "Science",
-     "emoji": "🧪",
-     "headline": "Scientists Trap Single Antimatter Particle in Vacuum",
-     "body": "Physicists at Northwestern captured a moving positron. They slowed it and cooled it near absolute zero. They confined it in a near-perfect vacuum. They called the setup a one-positron quantum cyclotron. The positron behaves like an artificial atom. They can measure its energy levels precisely. They hope to test symmetry with electrons.",
-     "aha": "The trick is not just trapping antimatter, but using it to challenge our biggest physics model.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-     "published": "2026-11-25T10:06:22.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "8f5e714b16e1",
-     "topic": "Science",
-     "emoji": "🌌",
-     "headline": "Space Telescope Finds First Comet in Solar System",
-     "body": "ESA’s Euclid telescope captured a new comet. It was found while looking at distant galaxies. Researchers used software to spot streaks in images. They confirmed the comet with Earth telescopes. The comet is far above the planet plane. It could be a target for future missions. Its discovery shows Euclid’s versatility.",
-     "aha": "A telescope built for galaxies can also find comets, showing science tools can surprise us.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-     "published": "2026-11-25T10:35:04.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "c331218a77ca",
-     "topic": "Business",
-     "emoji": "💼",
-     "headline": "Trump Tariffs Shift to Negotiation, Not Shock",
-     "body": "Trump announced new tariffs this week. They are not immediate but require negotiation. The rates are upper ceilings, not fixed. They replace earlier forced‑labour basis. They aim to curb excess production abroad. They face legal challenges from allies. They may be repealed by a new Congress.",
-     "aha": "The tariffs are more about legal footing than a sudden trade war.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-26T19:55:58.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "82ccc10d643e",
-     "topic": "Economics",
-     "emoji": "🏠",
-     "headline": "Insurers Test Houses Like Crash‑Test Dummies",
-     "body": "Insurance firms study houses for fire risk. They light mock houses to see damage. They test wind and hail resistance too. They use results to set premiums. Homeowners invest in fire‑proofing. But insurance costs stay high. The goal is safer, cheaper coverage.",
-     "aha": "Testing houses is like crash tests for cars, but the savings are still elusive.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/11/24/g-s1-154477/what-should-it-cost-to-insure-a-home-in-wildfire-country",
-     "published": "2026-11-24T11:30:00.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "a4b81e4d8266",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "Why Mind Models Ignore Brain Metabolism",
-    "body": "Models of mind often ignore energy use. They focus on computation, not metabolism. Metabolism keeps the brain alive and working. Without it models drift from reality. Energy use shapes brain function in learning. Understanding metabolism could fix gaps. It shows mind models need biological limits.",
-    "dig": [
-     {
-      "q": "How does metabolism affect learning?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20metabolism%20affect%20learning%3F"
-     },
-     {
-      "q": "What models include energy use?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20models%20include%20energy%20use%3F"
-     },
-     {
-      "q": "Can brain energy limits change AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20brain%20energy%20limits%20change%20AI%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
-   }
   }
  ],
- "updated": "2026-11-30T04:06:38.944Z"
+ "updated": "2026-11-30T08:46:51.182Z"
 }
