@@ -16,14 +16,22 @@ const MAX_CANDIDATES = 40;      // keeps one request under Groq free limit (8,00
 const SUMMARY_CHARS = 420;      // per candidate
 const MAX_AGE_DAYS = 7;         // ignore older items (some sources publish weekly)
 const MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]; // tried in order
-const TOPICS = ["AI", "Science", "Money", "Mind", "History", "Business", "Geopolitics", "Communication & Persuasion", "Wow",
-  "Economics", "Ethics", "Math", "Tech"];
+// Topic mix modelled on Aevy TV (long videos + shorts): weight 3 = shows up about 3× as often as weight 1.
+const TOPIC_WEIGHT = {
+  AI: 3, Mind: 3, Business: 3, // AI & future of work · psychology & brain glitches · Indian business & consumers
+  Money: 2, Society: 2, Tech: 2, Science: 2, Health: 2,
+  "Communication & Persuasion": 1, Economics: 1, Wow: 1, Geopolitics: 1, History: 1, Ethics: 1, Math: 1,
+};
+const TOPICS = Object.keys(TOPIC_WEIGHT);
 const NEEDED = 3; // topics to ask for each run (asking for many made the AI stretch labels)
 // Sources that reliably cover a topic: when that topic is needed, their stories are always among the candidates
 const TOPIC_SOURCES = {
   Math: ["Quanta Magazine"], Ethics: ["Aeon", "Psyche"], Economics: ["Marginal Revolution", "NPR Economy"],
   Tech: ["Ars Technica Tech"], "Communication & Persuasion": ["Psyche", "Greater Good (Berkeley)", "PsyPost"],
-  Mind: ["PsyPost", "Psyche"], Geopolitics: ["Foreign Policy", "BBC World"], History: ["Smithsonian", "JSTOR Daily"],
+  Mind: ["PsyPost", "Psyche", "ScienceDaily Mind & Brain"], Geopolitics: ["Foreign Policy", "BBC World"], History: ["Smithsonian", "JSTOR Daily"],
+  AI: ["Hacker News", "TechCrunch AI", "The Verge AI"], Business: ["Inc42", "Finshots", "The Daily Brief (Zerodha)"],
+  Society: ["The Conversation", "Psyche", "Aeon"], Health: ["ScienceDaily Health", "EurekAlert!"],
+  Science: ["New Scientist", "ScienceDaily"], Wow: ["ScienceDaily Strange & Offbeat", "Atlas Obscura"],
 };
 const OLD_NAMES = { Communication: "Communication & Persuasion" }; // older stories used these names
 const DRY = process.env.DRY_RUN === "1"; // DRY_RUN=1 → print candidates, don't call AI or write files
@@ -61,6 +69,19 @@ const SOURCES = [
   { name: "Finshots", url: "https://finshots.in/rss/" },
   { name: "The Daily Brief (Zerodha)", url: "https://thedailybrief.zerodha.com/feed" },
   { name: "Indian Express Explained Economics", url: "https://feeds.feedburner.com/indianexpress/vqnaEQzoiIy" },
+  // Aevy-style additions: AI wow + builder stories, studies, weird science, Indian startups
+  { name: "Hacker News", url: "https://hnrss.org/best", titleOnly: true }, // top-voted links; RSS text is only metadata
+  { name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/" },
+  { name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
+  { name: "Inc42", url: "https://inc42.com/feed/" },
+  { name: "EurekAlert!", url: "https://www.eurekalert.org/rss.xml" },
+  { name: "New Scientist", url: "https://www.newscientist.com/feed/home/" },
+  { name: "ScienceDaily Strange & Offbeat", url: "https://www.sciencedaily.com/rss/strange_offbeat.xml" },
+  { name: "ScienceDaily Mind & Brain", url: "https://www.sciencedaily.com/rss/mind_brain.xml" },
+  { name: "ScienceDaily Health", url: "https://www.sciencedaily.com/rss/top/health.xml" },
+  // "Try this" card: websites and apps people built (never used as stories)
+  { name: "Show HN", url: "https://hnrss.org/show?points=60", tool: true, titleOnly: true },
+  { name: "Product Hunt", url: "https://www.producthunt.com/feed", tool: true },
 ];
 // Always offered to the AI, whatever topics are needed (you like Indian stories most)
 const INDIA_SOURCES = ["Finshots", "The Daily Brief (Zerodha)", "Indian Express Explained Economics"];
@@ -110,7 +131,8 @@ async function fetchSource(src) {
   try {
     const res = await fetch(src.url, { signal: ctrl.signal, headers: { "User-Agent": "CuriosityFeed/1.0 (+https://dhvl1992.github.io)", Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml" } });
     if (!res.ok) throw new Error("HTTP " + res.status);
-    const items = parseFeed(await res.text(), src.name);
+    const items = parseFeed(await res.text(), src.name).map((it) => ({ ...it, tool: !!src.tool, titleOnly: !!src.titleOnly,
+      summary: src.titleOnly ? it.title : it.summary })); // title-only feeds: RSS text is just "points / comments"
     log(`  ✓ ${src.name}: ${items.length} items`);
     return items;
   } catch (e) {
@@ -138,6 +160,7 @@ async function fetchArticle(c) {
     log(`  ✓ article ${c.source}: ${body.length} chars`);
     return body;
   } catch (e) {
+    if (c.titleOnly) { log(`  ✗ article ${c.source}: ${e.message} — dropped (no facts without the article)`); return null; }
     log(`  ✗ article ${c.source}: ${e.message} — using RSS summary`);
     return c.summary.slice(0, ARTICLE_CHARS);
   } finally { clearTimeout(t); }
@@ -160,14 +183,18 @@ Communication & Persuasion = how PEOPLE talk, listen, persuade, influence, write
 Economics = microeconomics and game theory: incentives, how people and firms make choices, prices, competition, strategy.
 Ethics = right and wrong, moral dilemmas, fairness, what we owe each other. Math = mathematical ideas, puzzles, proofs, patterns.
 Tech = how computers, software, the internet and chips work (not AI; that is AI). Geopolitics = why countries act as they do: trade, borders, resources, alliances, power.
-Money = personal money, savings, prices in daily life, jobs. Business = companies and how industries work. Wow = surprising facts.
+Money = personal money, savings, prices in daily life, jobs. Business = companies, startups, brands, how industries and consumers work.
+Society = how people live: loneliness, cities, culture, migration, education, trends in Indian life. Health = the body, food, sleep, medicine.
+AI = what AI can do now, AI tools, people who built something with AI, AI and jobs. Wow = surprising facts and strange-but-true science.
 Give each story its TRUE topic. If no candidate truly fits a needed topic, skip that topic — never force a label.
 Label honestly: physics, space, biology, the human body, medicine = Science (not Math, not Tech). Math only if the story is about a mathematical idea.
 Ethics only if the article itself discusses a moral question; a crime or scam report is not Ethics.
 SKIP: election fights, party politics, crime, war casualties, deaths, celebrity gossip, sales/deals, product launches, gadget reviews.
 Math, Tech and Economics stories are welcome when the core idea can be explained simply; skip ones that need heavy jargon.
 RABBIT HOLE: one more candidate (not one of the stories) that opens a deeper question worth exploring.
-Reply with JSON only: {"stories":[{"id":<number>,"topic":""}],"rabbit":{"id":<number>,"topic":""}}`;
+TRY THIS: from the separate "T" list (websites and apps people made), pick the ONE most fun or useful thing a curious
+non-programmer could open and try today. Skip developer-only tools, libraries, frameworks and paid-only products. If none fits, use null.
+Reply with JSON only: {"stories":[{"id":<number>,"topic":""}],"rabbit":{"id":<number>,"topic":""},"try":{"id":"T<number>"}}`;
 
 // Pass 2 — write from the real article text.
 const WRITE_PROMPT = `You write cards for a "Curiosity Feed" for a busy teacher in India. You get the text of each chosen article.
@@ -193,12 +220,18 @@ For the RABBIT HOLE write:
 - "body": a LIST of 4 short sentences (max 15 words each): what the article says and why it is worth digging into.
 - "dig": exactly 3 short follow-up questions (max 10 words each) a curious person would search next.
 
+For TRY THIS (if given) write:
+- "name": the website or app name. "emoji": one fitting emoji.
+- "what": a LIST of 2–3 short sentences: what it is and what you can do with it.
+- "why": ONE sentence: why it is fun or useful to try.
+
 STRICT FACT RULE: every fact must come from that article's text. Do not add numbers, times, speeds, names, dates, causes,
 "experts say" lines, or background facts that are not in the text. Write in your own words; never copy sentences.
 
 Reply with JSON only:
 {"stories":[{"id":<number>,"topic":"","emoji":"","headline":"","body":["",""],"aha":""}],
- "rabbit":{"id":<number>,"topic":"","emoji":"","title":"","body":["",""],"dig":["","",""]}}`;
+ "rabbit":{"id":<number>,"topic":"","emoji":"","title":"","body":["",""],"dig":["","",""]},
+ "try":{"id":"T<number>","name":"","emoji":"","what":["",""],"why":""}}`;
 
 const GROQ_URL = process.env.GROQ_URL || "https://api.groq.com/openai/v1/chat/completions"; // override only for tests
 async function askGroq(model, system, user) {
@@ -275,6 +308,14 @@ export function validateRabbit(r, candidates) {
   };
 }
 
+export function validateTry(t, tools) {
+  const c = t && tools[toIdx(t.id)];
+  if (t && Array.isArray(t.what)) t.what = t.what.map((x) => String(x).trim()).filter(Boolean).join(" ");
+  if (!c || !t.name || !t.what || !t.why || words(t.what) < 12 || words(t.what) > 80) return null;
+  return { id: sha("try:" + c.url), name: String(t.name).trim().slice(0, 60), emoji: String(t.emoji || "🌐").slice(0, 4),
+    what: String(t.what).trim(), why: String(t.why).trim(), url: c.url, source: c.source };
+}
+
 // ---------- main ----------
 export async function main() {
   // Safety lock: skip if the feed was updated recently (stops double taps / two devices wasting a run)
@@ -290,11 +331,12 @@ export async function main() {
   const all = (await Promise.all(SOURCES.map(fetchSource))).flat();
 
   const cutoff = Date.now() - MAX_AGE_DAYS * 86400e3;
-  const bySource = {};
+  const bySource = {}, toolsBySource = {};
   for (const it of all) {
     if (seen.has(sha(it.url))) continue;
     if (it.published && Date.parse(it.published) < cutoff) continue;
-    if (it.summary.length < 80) continue; // not enough facts to write from safely
+    if (!it.titleOnly && it.summary.length < 80) continue; // not enough facts to write from safely
+    if (it.tool) { (toolsBySource[it.source] ||= []).push(it); continue; } // "Try this" pool, not stories
     (bySource[it.source] ||= []).push(it);
   }
   // Topic balance: which topics showed up least in the last 2 days → ask for those first
@@ -302,7 +344,7 @@ export async function main() {
   const count = Object.fromEntries(TOPICS.map((t) => [t, 0]));
   (old.runs || []).forEach((r) => (r.stories || []).forEach((st) => { const t = OLD_NAMES[st.topic] || st.topic; if (t in count) count[t]++; }));
   const needed = TOPICS.slice().sort(() => Math.random() - 0.5) // shuffle first so ties don't always favour the same topic
-    .sort((a, b) => count[a] - count[b]).slice(0, NEEDED);
+    .sort((a, b) => count[a] / TOPIC_WEIGHT[a] - count[b] / TOPIC_WEIGHT[b]).slice(0, NEEDED); // weighted: heavy topics come back sooner
   log("Topics needed most:", needed.join(", "));
   // Candidates: newest few from every source. Sources that suit the needed topics always get in;
   // the rest are shuffled so no source always wins. Final order shuffled too.
@@ -312,15 +354,18 @@ export async function main() {
   const rest = Object.keys(bySource).filter((n) => !sure.has(n)).flatMap((n) => newest(bySource[n])).sort(() => Math.random() - 0.5);
   const candidates = [...first, ...rest].slice(0, MAX_CANDIDATES).sort(() => Math.random() - 0.5);
   log(`Candidates: ${candidates.length} from ${Object.keys(bySource).length} sources`);
+  const tools = Object.values(toolsBySource).flatMap((l) => l.slice(0, 4)).slice(0, 8); // newest 4 per tool source
+  log(`Try-this candidates: ${tools.length}`);
   if (DRY) { candidates.forEach((c, i) => log(`#${i} [${c.source}] ${c.title}`)); return; }
   if (candidates.length < PICK) { log("Not enough new stories — keeping the old feed."); return; }
   if (!process.env.GROQ_API_KEY) throw new Error("GROQ_API_KEY secret is missing");
 
-  const listText = candidates.map((c, i) => `#${i} [${c.source}] ${c.title}\n${c.summary.slice(0, SUMMARY_CHARS)}`).join("\n\n");
+  const listText = candidates.map((c, i) => `#${i} [${c.source}] ${c.title}\n${c.summary.slice(0, SUMMARY_CHARS)}`).join("\n\n")
+    + (tools.length ? "\n\nT list (websites and apps for TRY THIS):\n" + tools.map((c, i) => `T${i} [${c.source}] ${c.title}${c.titleOnly ? "" : " — " + c.summary.slice(0, 160)}`).join("\n") : "");
   const pickSystem = PICK_PROMPT + `\n\nTopics needed most right now: ${needed.join(", ")}.`;
 
   // Try models in order. For each: pass 1 pick → read articles → pass 2 write.
-  let stories = [], rabbit = null, articles = {};
+  let stories = [], rabbit = null, tryThis = null, articles = {};
   for (const model of MODELS) {
     try {
       log("Pass 1 (pick) with", model);
@@ -332,10 +377,15 @@ export async function main() {
 
       log("Reading articles…");
       const want = [...chosen.map((x) => x.idx), ...(candidates[rIdx] ? [rIdx] : [])];
-      for (const i of want) if (!articles[i]) articles[i] = await fetchArticle(candidates[i]);
+      for (const i of want) if (!(i in articles)) articles[i] = await fetchArticle(candidates[i]);
+      const usable = chosen.filter((x) => articles[x.idx]); // title-only stories whose article could not be read are dropped
+      if (usable.length < 3) { log("  too few readable articles"); continue; }
+      const tIdx = toIdx(pick.try?.id), tool = tools[tIdx];
+      const toolText = tool ? (await fetchArticle({ ...tool, titleOnly: false }))?.slice(0, 1200) : null;
 
-      const writeUser = chosen.map((x) => `STORY id ${x.idx} · topic ${x.topic} · [${candidates[x.idx].source}] ${candidates[x.idx].title}\n${articles[x.idx]}`).join("\n\n---\n\n")
-        + (candidates[rIdx] ? `\n\n---\n\nRABBIT HOLE id ${rIdx} · topic ${pick.rabbit.topic} · [${candidates[rIdx].source}] ${candidates[rIdx].title}\n${articles[rIdx]}` : "");
+      const writeUser = usable.map((x) => `STORY id ${x.idx} · topic ${x.topic} · [${candidates[x.idx].source}] ${candidates[x.idx].title}\n${articles[x.idx]}`).join("\n\n---\n\n")
+        + (candidates[rIdx] && articles[rIdx] ? `\n\n---\n\nRABBIT HOLE id ${rIdx} · topic ${pick.rabbit.topic} · [${candidates[rIdx].source}] ${candidates[rIdx].title}\n${articles[rIdx]}` : "")
+        + (tool ? `\n\n---\n\nTRY THIS id T${tIdx} · [${tool.source}] ${tool.title}\n${tool.titleOnly ? "" : tool.summary.slice(0, 300) + "\n"}${toolText || ""}` : "");
       log("  waiting 65 s (Groq free limit: tokens per minute)…");
       await sleep(Number(process.env.FEED_WAIT_MS ?? 65000));
       log("Pass 2 (write) with", model);
@@ -343,7 +393,8 @@ export async function main() {
       if (!Array.isArray(out.stories)) log("    reply keys:", Object.keys(out).join(", "));
       stories = validate(out.stories || [], candidates);
       rabbit = validateRabbit(out.rabbit, candidates);
-      log(`  got ${stories.length} good stories, rabbit hole: ${rabbit ? "yes" : "no"}`);
+      tryThis = validateTry(out.try, tools);
+      log(`  got ${stories.length} good stories, rabbit hole: ${rabbit ? "yes" : "no"}, try this: ${tryThis ? "yes" : "no"}`);
       if (stories.length >= 3) break; // 3+ is a usable run; else try the next model
     } catch (e) { log("  failed:", e.message); await sleep(Number(process.env.FEED_WAIT_MS ?? 30000)); }
   }
@@ -352,15 +403,16 @@ export async function main() {
   const feed = await readJson(FEED_FILE, { runs: [] });
   const now = new Date().toISOString();
   const keepFrom = Date.now() - KEEP_HOURS * 3600e3;
-  feed.runs = [{ at: now, stories, ...(rabbit ? { rabbit } : {}) }, ...(feed.runs || []).filter((r) => Date.parse(r.at) >= keepFrom)];
+  feed.runs = [{ at: now, stories, ...(rabbit ? { rabbit } : {}), ...(tryThis ? { try: tryThis } : {}) }, ...(feed.runs || []).filter((r) => Date.parse(r.at) >= keepFrom)];
   feed.updated = now;
   await mkdir("feed", { recursive: true });
   await writeFile(FEED_FILE, JSON.stringify(feed, null, 1));
-  const newSeen = [...stories.map((s) => s.id), ...seenList].slice(0, 2000); // remember used stories
+  const newSeen = [...stories.map((s) => s.id), ...(tryThis ? [sha(tryThis.url)] : []), ...seenList].slice(0, 2000); // remember used stories
   await writeFile(SEEN_FILE, JSON.stringify(newSeen));
   log(`Saved ${stories.length} stories. Feed now has ${feed.runs.reduce((n, r) => n + r.stories.length, 0)} stories in ${feed.runs.length} runs.`);
   stories.forEach((s) => log(`  [${s.topic}] ${s.headline} — ${s.source}`));
   if (rabbit) log(`  🕳️ [${rabbit.topic}] ${rabbit.title} — ${rabbit.source}`);
+  if (tryThis) log(`  🌐 Try this: ${tryThis.name} — ${tryThis.url}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e); process.exit(1); });

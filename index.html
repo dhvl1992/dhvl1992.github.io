@@ -107,6 +107,9 @@
   .src:hover{color:var(--ink)}
   .rabbit{background:var(--soft); box-shadow:none}
   .rabbit .topic{background:var(--surface)}
+  .trythis .why{margin-top:var(--s2); font-weight:600}
+  .trythis .go{display:block; margin-top:var(--s3); padding:12px 16px; border-radius:var(--r-pill); background:var(--accent); color:var(--on-accent);
+    text-align:center; text-decoration:none; font-weight:600}
   .dig{display:flex; flex-direction:column; gap:var(--s1); margin-top:var(--s2)}
   .dig a{display:flex; justify-content:space-between; gap:var(--s1); background:var(--surface); border-radius:var(--r-ctl); padding:12px var(--s2);
          text-decoration:none; font-size:15px}
@@ -237,6 +240,19 @@ const rabbitHtml = (r, when, next) => `
     ${nextHtml(next)}
   </article></div>`;
 
+// "Try this": one website or app per refresh, like Aevy TV's shorts. Link goes straight to the thing itself.
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "it"; } };
+const tryHtml = (t, when, next) => `
+  <div class="slide"><article class="story trythis">
+    <div class="story-top"><span class="topic"><span class="em">🌐</span>Try this</span><span class="read">${esc(when)}</span></div>
+    <h3>${esc(t.emoji)} ${esc(t.name)}</h3>
+    ${paras(t.what)}
+    <p class="why">${esc(t.why)}</p>
+    <a class="go" href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">Open ${esc(host(t.url))} ›</a>
+    <span class="src">Found on ${esc(t.source)}</span>
+    ${nextHtml(next)}
+  </article></div>`;
+
 async function loadFeed() {
   const box = document.getElementById("feed");
   let lastVisit = 0;
@@ -255,9 +271,10 @@ async function loadFeed() {
       const isNew = lastVisit && Date.parse(r.at) > lastVisit, when = runLabel(r.at);
       r.stories.forEach(s => cards.push({ kind: "story", d: s, isNew, when, title: s.headline, emoji: s.emoji }));
       if (r.rabbit) cards.push({ kind: "rabbit", d: r.rabbit, when, title: r.rabbit.title, emoji: "🕳️" });
+      if (r.try) cards.push({ kind: "try", d: r.try, when, title: "Try this: " + r.try.name, emoji: "🌐" });
     });
-    box.innerHTML = cards.map((c, i) => c.kind === "story"
-      ? storyHtml(c.d, c.isNew, c.when, cards[i + 1]) : rabbitHtml(c.d, c.when, cards[i + 1])).join("");
+    const html = { story: (c, n) => storyHtml(c.d, c.isNew, c.when, n), rabbit: (c, n) => rabbitHtml(c.d, c.when, n), try: (c, n) => tryHtml(c.d, c.when, n) };
+    box.innerHTML = cards.map((c, i) => html[c.kind](c, cards[i + 1])).join("");
     box.scrollTop = 0;
     fitText();
     updateCount();
