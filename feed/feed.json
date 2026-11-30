@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-11-30T04:06:38.944Z",
+   "stories": [
+    {
+     "id": "511037e83a51",
+     "topic": "Business",
+     "emoji": "✈️",
+     "headline": "Why does SpiceJet keep flying despite shrinking fleet?",
+     "body": "SpiceJet faced a steep drop in market share, falling to 0.6% by 2026. But it still managed to raise billions of rupees and negotiate with lessors. So it reported a brief profit of ₹58 crore in FY25, sparking hope. But auditors flagged huge operating losses and uncertainty about survival. So creditors chose settlement over forcing bankruptcy, preferring some recovery. Because the airline’s assets still held value for future restructuring. Thus the airline survives by trading debt relief for a chance to rebuild.",
+     "aha": "Creditors often settle to preserve a failing business’s assets, hoping a turnaround later.",
+     "source": "Finshots",
+     "url": "https://finshots.in/markets/how-is-spicejet-still-surviving/",
+     "published": "2026-11-27T01:30:58.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "16ee42a207ea",
+     "topic": "Society",
+     "emoji": "🍚",
+     "headline": "How does free grain distribution persist as poverty falls?",
+     "body": "India’s extreme poverty dropped to 2.6% by 2023, a historic decline. But the Public Distribution System still feeds over half the population. So the system originated in wartime rationing and survived post‑independence inflation. Because it became a safety net tied to farmer price supports and buffer stocks. Thus political and institutional inertia keep the programme alive despite reduced need.",
+     "aha": "The PDS remains because it also stabilizes farmer prices, not just poverty relief.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/why-is-india-distributing-free-rations-if-poverty-is-falling/",
+     "published": "2026-11-25T01:30:10.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "ccabe31084ea",
+     "topic": "Health",
+     "emoji": "💧",
+     "headline": "Why did a single Bisleri bottle spark a water safety scare?",
+     "body": "A lab test found bromate at 12 mg/L in one Bisleri batch, above the 10 mg limit. But five other samples met safety standards, showing the issue was isolated. So regulators announced possible prosecution, raising public alarm. Because bromate can form during ozone disinfection and is linked to cancer, trust eroded. Thus the incident highlighted India’s reliance on bottled water amid unsafe taps.",
+     "aha": "A single contaminated batch can damage brand trust, even when most products are safe.",
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-30T00:20:52.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "cc89761acfdc",
+     "topic": "Tech",
+     "emoji": "👁️",
+     "headline": "How could smart lenses replace multiple wearables?",
+     "body": "Current wearables like watches and glasses each serve separate functions. But Xpanceo aims to merge display, power, connectivity, and health monitoring into one contact lens. So they plan a fully integrated prototype for early 2027, to be demonstrated live. Because switching devices fragments user experience and distracts from reality. Thus merging tech onto the eye could simplify daily digital interactions.",
+     "aha": "Integrating many gadgets onto a lens could free users from juggling multiple devices.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+     "published": "2026-11-29T21:54:57.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "7c217d3a7896",
+     "topic": "Money",
+     "emoji": "🧾",
+     "headline": "How can a tax code mistake cost you money?",
+     "body": "Your tax code tells employers how much tax to deduct each payday. But if the code is wrong, you may overpay or underpay tax. So HMRC now sends codes digitally to cut paper costs and improve accuracy. Because many still receive paper notices, errors persist for millions. Thus checking your code regularly prevents unexpected tax bills.",
+     "aha": "A simple code check can save you from costly tax overpayments.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-30T00:01:31.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "d00ca791402c",
+    "topic": "Ethics",
+    "emoji": "📱",
+    "title": "Why recording dates for AI feedback crosses ethical lines",
+    "body": "A hedge‑fund manager secretly recorded conversations to feed an AI chatbot. The recordings were legal in a one‑party consent state but felt invasive. Because the AI gave questionable dating advice, the practice sparked backlash. Thus the story raises questions about consent, privacy, and AI’s role in relationships.",
+    "dig": [
+     {
+      "q": "Is one‑party consent enough for ethical recording?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20one%E2%80%91party%20consent%20enough%20for%20ethical%20recording%3F"
+     },
+     {
+      "q": "How do dating apps detect AI‑assisted cheating?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20dating%20apps%20detect%20AI%E2%80%91assisted%20cheating%3F"
+     },
+     {
+      "q": "What regulations could govern AI‑driven personal advice?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20regulations%20could%20govern%20AI%E2%80%91driven%20personal%20advice%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+   },
+   "try": {
+    "id": "cc618ccb5fd8",
+    "name": "Archive95",
+    "emoji": "📚",
+    "what": "Archive95 preserves snapshots of early websites for free access. You can browse historic pages to see how the web looked years ago.",
+    "why": "Exploring it feels like time‑travel for internet history.",
+    "url": "https://archive95.net/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-11-30T04:02:43.269Z",
    "stories": [
     {
@@ -866,5 +963,5 @@
    }
   }
  ],
- "updated": "2026-11-30T04:02:43.269Z"
+ "updated": "2026-11-30T04:06:38.944Z"
 }
