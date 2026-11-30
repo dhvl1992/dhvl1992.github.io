@@ -1,12 +1,109 @@
 {
  "runs": [
   {
+   "at": "2026-11-30T20:28:06.841Z",
+   "stories": [
+    {
+     "id": "dc902ab0ee5a",
+     "topic": "Math",
+     "emoji": "🧠",
+     "headline": "AI solved math's hardest problem. What happens next?",
+     "body": "Mathematicians once thought the Riemann hypothesis was impossible to solve. But an AI model helped a researcher crack it recently. So experts are now feeling numb to these sudden shocks. Now companies are racing to solve even harder problems. Some worry this speed signals dangerous artificial general intelligence. Others hope it will soon help cure major diseases. The field now waits to see what comes after the top prize.",
+     "aha": "Solving the hardest math problem did not end the race; it shifted the goalpost to biology and security.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+     "published": "2026-11-30T18:19:07.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "37f760625fef",
+     "topic": "Tech",
+     "emoji": "📐",
+     "headline": "Is math dead because AI writes the proofs?",
+     "body": "AI recently generated a massive proof for a famous math problem. But the solution is too long for humans to check easily. So mathematicians worry about losing the deep understanding behind answers. They are now rethinking what makes their work valuable. This matters because math powers essential tech like MRI scans. The field must move from just solving to truly digesting ideas. This shift ensures math remains useful for real-world technology.",
+     "aha": "The crisis is not about finding answers, but about losing the human understanding that makes those answers useful.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-1287177/",
+     "published": "2026-11-30T18:30:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "75cd53ab9577",
+     "topic": "Mind",
+     "emoji": "🧘",
+     "headline": "Does mindfulness make manipulative coworkers more dangerous?",
+     "body": "Companies use mindfulness to help workers feel calmer and happier. But a new study found a surprising dark side. Participants who were naturally manipulative became more aware of their feelings. So they felt stronger contempt and anger toward their coworkers. This sharpened their negative traits instead of calming them down. The mindful group reported more hostile behavior at work. This shows awareness alone does not automatically make people better.",
+     "aha": "You'd think mindfulness makes everyone nicer, but for some personalities, it just sharpens their existing negative traits.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186/",
+     "published": "2026-11-30T19:30:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "5e3f8f205f78",
+     "topic": "Health",
+     "emoji": "🎨",
+     "headline": "Why doctors are now prescribing art gallery visits",
+     "body": "Doctors in Canada now prescribe time in art galleries. Patients visit to look at nature paintings by famous artists. This program combines the healing power of nature with visual art. It is the first such partnership between a gallery and a health program. Visitors use guides to practice slow looking and observation. This helps combat isolation and encourages mental engagement. The goal is to make nature healing accessible to everyone.",
+     "aha": "Art galleries are becoming medical tools, proving that looking at nature paintings can be a formal health treatment.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/when_your_doctor_prescribes_a_visit_to_an_art_gallery",
+     "published": "2026-11-24T12:04:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "3eadcaf1eff8",
+     "topic": "AI",
+     "emoji": "🕵️",
+     "headline": "AI solved a 200-year-old art mystery in 20 minutes",
+     "body": "Historians could not identify the artist of an old sketchbook. But an AI model found the answer in just twenty minutes. It linked the sketch to a forgotten French nobleman's diary. The AI searched databases that human scholars would never connect. This proves AI can solve problems outside of math and code. Historians are now both excited and frightened by this speed. The discovery shows AI can bridge unrelated historical records.",
+     "aha": "AI's ability to connect unrelated archives means historical research is changing faster than the field can adapt.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "published": "2026-11-30T20:09:28.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "6b85eabd3d11",
+    "topic": "Tech",
+    "emoji": "🔐",
+    "title": "Can AI crack the codes that protect the internet?",
+    "body": "Anthropic recently presented new results in theoretical cryptanalysis. These findings were shared at a private, invitation-only workshop. Security experts discussed how to handle such dangerous breakthroughs. This raises urgent questions about the future of digital safety.",
+    "dig": [
+     {
+      "q": "What is theoretical cryptanalysis?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20theoretical%20cryptanalysis%3F"
+     },
+     {
+      "q": "Why was the workshop invitation-only?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20the%20workshop%20invitation-only%3F"
+     },
+     {
+      "q": "How do we protect data now?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20protect%20data%20now%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
+   },
+   "try": {
+    "id": "145a62a39ba6",
+    "name": "Show HN: I made a tiny live replica of SFO",
+    "emoji": "✈️",
+    "what": "This is a small, live digital replica of San Francisco International Airport. It likely shows real-time data or a visual simulation of the airport.",
+    "why": "It is a fun way to watch airport activity from anywhere without traveling.",
+    "url": "https://tinysfo.com/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-11-30T08:46:51.182Z",
    "stories": [
     {
      "id": "cd6f082cff7a",
      "topic": "Business",
-     "emoji": "\ud83d\ude86",
+     "emoji": "🚆",
      "headline": "Why did Indian Railways drop Tatkal on new trains?",
      "body": "Passengers often complain about high last-minute ticket prices during holidays. But running passenger trains actually loses money every single year. So the government uses profit from moving goods to cover these losses. Now, new premium sleeper trains have no separate last-minute quota. This seems odd because last-minute tickets usually bring in extra cash. However, past attempts at dynamic pricing faced strong public backlash. So they chose stable general quotas to avoid angering regular travelers.",
      "aha": "You'd think premium trains would charge more, but they avoided it to stop public outrage.",
@@ -18,9 +115,9 @@
     {
      "id": "36fd2de527ad",
      "topic": "Money",
-     "emoji": "\ud83d\udcc9",
+     "emoji": "📉",
      "headline": "How do investor moods drive copper prices up and down?",
-     "body": "Copper prices recently jumped after hitting an eleven-month low. This happened because investors felt safer about spending on AI tech. But earlier, prices fell when doubts about AI spending grew strong. So the metal\u2019s value moves with market feelings, not just need. Indian wire makers suffer because they buy copper at peak prices. They pass costs to customers later, which squeezes their profits. Thus, a simple mood shift can hurt local businesses significantly.",
+     "body": "Copper prices recently jumped after hitting an eleven-month low. This happened because investors felt safer about spending on AI tech. But earlier, prices fell when doubts about AI spending grew strong. So the metal’s value moves with market feelings, not just need. Indian wire makers suffer because they buy copper at peak prices. They pass costs to customers later, which squeezes their profits. Thus, a simple mood shift can hurt local businesses significantly.",
      "aha": "Copper prices move with investor confidence in AI, not just actual industrial demand.",
      "source": "The Daily Brief (Zerodha)",
      "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-15",
@@ -30,7 +127,7 @@
     {
      "id": "ab5e1d380a43",
      "topic": "AI",
-     "emoji": "\ud83d\udcbb",
+     "emoji": "💻",
      "headline": "Why did a promising Indian AI coding startup shut down?",
      "body": "Rocket, an Indian AI startup, announced it is closing down soon. It had raised money and claimed high revenue from users. But investors canceled funding after the CEO got seriously ill. So the company ran out of cash within just months. Reports also said financial checks found discrepancies in their numbers. The startup disputed these claims, saying the process was incomplete. Ultimately, health issues and funding trouble forced the shutdown.",
      "aha": "Even with big user numbers, a startup can fail if its financial story doesn't add up.",
@@ -42,7 +139,7 @@
     {
      "id": "b642ccb0d12b",
      "topic": "Health",
-     "emoji": "\ud83e\udde0",
+     "emoji": "🧠",
      "headline": "Is memory loss really the first sign of Alzheimer's?",
      "body": "People usually think memory loss is the first sign of Alzheimer's. But new research suggests something else happens much earlier. Animals with the disease struggled to adapt to changing rules. This happened months before they showed any memory problems. So the brain loses flexibility to learn new things first. Doctors might check this ability to catch the disease sooner. This could help patients get treatment before memory fades completely.",
      "aha": "Adaptability to change may fail long before you forget names or appointments.",
@@ -54,7 +151,7 @@
     {
      "id": "48e6eb0f71e2",
      "topic": "Wow",
-     "emoji": "\ud83e\uddf1",
+     "emoji": "🧱",
      "headline": "Can you send a message through a brick wall?",
      "body": "Radio waves get blocked by thick walls and tunnels. But gravity passes through solid materials without any trouble. Researchers moved a heavy elevator weight to create binary signals. A sensitive device on the other side detected these tiny shifts. They successfully decoded the word 'Gravity' through the wall. This method cannot be blocked by ordinary physical barriers. So it offers a new, unblockable way to communicate securely.",
      "aha": "Gravity is the only force that can send data through a wall without losing signal.",
@@ -67,7 +164,7 @@
    "rabbit": {
     "id": "b8deb9d1c64e",
     "topic": "Economics",
-    "emoji": "\ud83c\udfdb\ufe0f",
+    "emoji": "🏛️",
     "title": "Why is the US government buying private companies?",
     "body": "The US government is increasingly buying stakes in private firms. This shift changes how public money interacts with markets. Experts debate if this helps or hurts economic freedom. It raises questions about the government's role in business.",
     "dig": [
@@ -94,10 +191,10 @@
     {
      "id": "511037e83a51",
      "topic": "Business",
-     "emoji": "\u2708\ufe0f",
+     "emoji": "✈️",
      "headline": "Why does SpiceJet keep flying despite shrinking fleet?",
-     "body": "SpiceJet faced a steep drop in market share, falling to 0.6% by 2026. But it still managed to raise billions of rupees and negotiate with lessors. So it reported a brief profit of \u20b958 crore in FY25, sparking hope. But auditors flagged huge operating losses and uncertainty about survival. So creditors chose settlement over forcing bankruptcy, preferring some recovery. Because the airline\u2019s assets still held value for future restructuring. Thus the airline survives by trading debt relief for a chance to rebuild.",
-     "aha": "Creditors often settle to preserve a failing business\u2019s assets, hoping a turnaround later.",
+     "body": "SpiceJet faced a steep drop in market share, falling to 0.6% by 2026. But it still managed to raise billions of rupees and negotiate with lessors. So it reported a brief profit of ₹58 crore in FY25, sparking hope. But auditors flagged huge operating losses and uncertainty about survival. So creditors chose settlement over forcing bankruptcy, preferring some recovery. Because the airline’s assets still held value for future restructuring. Thus the airline survives by trading debt relief for a chance to rebuild.",
+     "aha": "Creditors often settle to preserve a failing business’s assets, hoping a turnaround later.",
      "source": "Finshots",
      "url": "https://finshots.in/markets/how-is-spicejet-still-surviving/",
      "published": "2026-11-27T01:30:58.000Z",
@@ -106,9 +203,9 @@
     {
      "id": "16ee42a207ea",
      "topic": "Society",
-     "emoji": "\ud83c\udf5a",
+     "emoji": "🍚",
      "headline": "How does free grain distribution persist as poverty falls?",
-     "body": "India\u2019s extreme poverty dropped to 2.6% by 2023, a historic decline. But the Public Distribution System still feeds over half the population. So the system originated in wartime rationing and survived post\u2011independence inflation. Because it became a safety net tied to farmer price supports and buffer stocks. Thus political and institutional inertia keep the programme alive despite reduced need.",
+     "body": "India’s extreme poverty dropped to 2.6% by 2023, a historic decline. But the Public Distribution System still feeds over half the population. So the system originated in wartime rationing and survived post‑independence inflation. Because it became a safety net tied to farmer price supports and buffer stocks. Thus political and institutional inertia keep the programme alive despite reduced need.",
      "aha": "The PDS remains because it also stabilizes farmer prices, not just poverty relief.",
      "source": "Finshots",
      "url": "https://finshots.in/archive/why-is-india-distributing-free-rations-if-poverty-is-falling/",
@@ -118,9 +215,9 @@
     {
      "id": "ccabe31084ea",
      "topic": "Health",
-     "emoji": "\ud83d\udca7",
+     "emoji": "💧",
      "headline": "Why did a single Bisleri bottle spark a water safety scare?",
-     "body": "A lab test found bromate at 12\u202fmg/L in one Bisleri batch, above the 10\u202fmg limit. But five other samples met safety standards, showing the issue was isolated. So regulators announced possible prosecution, raising public alarm. Because bromate can form during ozone disinfection and is linked to cancer, trust eroded. Thus the incident highlighted India\u2019s reliance on bottled water amid unsafe taps.",
+     "body": "A lab test found bromate at 12 mg/L in one Bisleri batch, above the 10 mg limit. But five other samples met safety standards, showing the issue was isolated. So regulators announced possible prosecution, raising public alarm. Because bromate can form during ozone disinfection and is linked to cancer, trust eroded. Thus the incident highlighted India’s reliance on bottled water amid unsafe taps.",
      "aha": "A single contaminated batch can damage brand trust, even when most products are safe.",
      "source": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
@@ -130,7 +227,7 @@
     {
      "id": "cc89761acfdc",
      "topic": "Tech",
-     "emoji": "\ud83d\udc41\ufe0f",
+     "emoji": "👁️",
      "headline": "How could smart lenses replace multiple wearables?",
      "body": "Current wearables like watches and glasses each serve separate functions. But Xpanceo aims to merge display, power, connectivity, and health monitoring into one contact lens. So they plan a fully integrated prototype for early 2027, to be demonstrated live. Because switching devices fragments user experience and distracts from reality. Thus merging tech onto the eye could simplify daily digital interactions.",
      "aha": "Integrating many gadgets onto a lens could free users from juggling multiple devices.",
@@ -142,7 +239,7 @@
     {
      "id": "7c217d3a7896",
      "topic": "Money",
-     "emoji": "\ud83e\uddfe",
+     "emoji": "🧾",
      "headline": "How can a tax code mistake cost you money?",
      "body": "Your tax code tells employers how much tax to deduct each payday. But if the code is wrong, you may overpay or underpay tax. So HMRC now sends codes digitally to cut paper costs and improve accuracy. Because many still receive paper notices, errors persist for millions. Thus checking your code regularly prevents unexpected tax bills.",
      "aha": "A simple code check can save you from costly tax overpayments.",
@@ -155,20 +252,20 @@
    "rabbit": {
     "id": "d00ca791402c",
     "topic": "Ethics",
-    "emoji": "\ud83d\udcf1",
+    "emoji": "📱",
     "title": "Why recording dates for AI feedback crosses ethical lines",
-    "body": "A hedge\u2011fund manager secretly recorded conversations to feed an AI chatbot. The recordings were legal in a one\u2011party consent state but felt invasive. Because the AI gave questionable dating advice, the practice sparked backlash. Thus the story raises questions about consent, privacy, and AI\u2019s role in relationships.",
+    "body": "A hedge‑fund manager secretly recorded conversations to feed an AI chatbot. The recordings were legal in a one‑party consent state but felt invasive. Because the AI gave questionable dating advice, the practice sparked backlash. Thus the story raises questions about consent, privacy, and AI’s role in relationships.",
     "dig": [
      {
-      "q": "Is one\u2011party consent enough for ethical recording?",
+      "q": "Is one‑party consent enough for ethical recording?",
       "url": "https://en.wikipedia.org/w/index.php?search=Is%20one%E2%80%91party%20consent%20enough%20for%20ethical%20recording%3F"
      },
      {
-      "q": "How do dating apps detect AI\u2011assisted cheating?",
+      "q": "How do dating apps detect AI‑assisted cheating?",
       "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20dating%20apps%20detect%20AI%E2%80%91assisted%20cheating%3F"
      },
      {
-      "q": "What regulations could govern AI\u2011driven personal advice?",
+      "q": "What regulations could govern AI‑driven personal advice?",
       "url": "https://en.wikipedia.org/w/index.php?search=What%20regulations%20could%20govern%20AI%E2%80%91driven%20personal%20advice%3F"
      }
     ],
@@ -178,9 +275,9 @@
    "try": {
     "id": "cc618ccb5fd8",
     "name": "Archive95",
-    "emoji": "\ud83d\udcda",
+    "emoji": "📚",
     "what": "Archive95 preserves snapshots of early websites for free access. You can browse historic pages to see how the web looked years ago.",
-    "why": "Exploring it feels like time\u2011travel for internet history.",
+    "why": "Exploring it feels like time‑travel for internet history.",
     "url": "https://archive95.net/",
     "source": "Show HN"
    }
@@ -191,7 +288,7 @@
     {
      "id": "6a66f01d55bb",
      "topic": "Business",
-     "emoji": "\ud83d\udcc9",
+     "emoji": "📉",
      "headline": "Why do poor countries beg to stay poor?",
      "body": "Nepal and Bangladesh were set to lose their least developed country status. But both nations asked the UN for three extra years instead. This label sounds bad, yet it brings special trade benefits. So they chose to keep the disadvantage for financial safety. The UN agreed to their unusual request for more time. This shows that economic labels can be strategic tools. It matters because status changes affect global trade deals.",
      "aha": "You'd think countries want to drop poor labels, but they keep them to save money.",
@@ -203,7 +300,7 @@
     {
      "id": "ae053a3f86fa",
      "topic": "Money",
-     "emoji": "\u2696\ufe0f",
+     "emoji": "⚖️",
      "headline": "Can fake gold fool even official purity tests?",
      "body": "Gold lovers trust hallmarks to prove their jewelry is pure. But a metal called rhenium can hide inside gold pieces. Its density is so close that standard tests miss it completely. So fake gold passes certification while losing real value. Jewelers face huge losses when old gold exchanges fail. This trick works because rhenium does not mix evenly. It matters because your trusted brand may not protect you.",
      "aha": "Official hallmarks are not enough protection if the metal hides from basic tests.",
@@ -215,7 +312,7 @@
     {
      "id": "09cea78ee5bc",
      "topic": "Health",
-     "emoji": "\ud83c\udf19",
+     "emoji": "🌙",
      "headline": "Do night owls retire early due to poor health?",
      "body": "People have natural preferences for when they feel most alert. Researchers tracked thousands of people over twelve long years. They found night owls had a much higher risk of disability. So their body clocks may hurt their long-term health. This link held true for both men and women. The study suggests sleep timing affects future work ability. It matters because your sleep schedule shapes your career.",
      "aha": "Your natural sleep time might predict your ability to work in old age.",
@@ -227,7 +324,7 @@
     {
      "id": "85d050654355",
      "topic": "Society",
-     "emoji": "\ud83c\udf93",
+     "emoji": "🎓",
      "headline": "Why do rich graduates earn more with same degrees?",
      "body": "Students from poor backgrounds often earn less than rich peers. This gap starts small but grows over ten years. Even with identical degrees, the pay difference remains wide. So social connections and class rules likely play a role. Rich students seem to understand unwritten workplace rules better. This advantage persists even in the most prestigious jobs. It matters because a degree alone does not ensure equality.",
      "aha": "A degree opens the door, but social capital decides how far you go.",
@@ -239,7 +336,7 @@
     {
      "id": "ee86de2a480b",
      "topic": "Mind",
-     "emoji": "\ud83e\udde0",
+     "emoji": "🧠",
      "headline": "Do different psychedelics leave different marks on brains?",
      "body": "Scientists often group all psychedelic drugs together as one type. But new brain scans show they actually work differently. Each drug affects specific brain networks in unique ways. So LSD, psilocybin, and 2C-B leave distinct traces. These differences remain visible even a week later. This means one drug may not fit all mental health needs. It matters because treatment should match the specific brain effect.",
      "aha": "One-size-fits-all psychedelic therapy might be wrong because each drug targets different brain areas.",
@@ -252,7 +349,7 @@
    "rabbit": {
     "id": "be6f259f60bf",
     "topic": "Science",
-    "emoji": "\ud83c\udf00",
+    "emoji": "🌀",
     "title": "Is searching for ultimate reality a mistake?",
     "body": "A famous physicist calls simulation theory a stupid idea. He argues physics and philosophy point to the same place. Giving up on foundations might reveal a deeper truth. It is worth digging into how we define reality itself.",
     "dig": [
@@ -275,7 +372,7 @@
    "try": {
     "id": "9eeacd3912aa",
     "name": "Venndetta",
-    "emoji": "\ud83d\udcca",
+    "emoji": "📊",
     "what": "It is a website with daily Venn diagram puzzles. You solve them using real-world data sets.",
     "why": "It makes learning data visualization fun through daily challenges.",
     "url": "https://trost.co/venndetta/",
@@ -288,7 +385,7 @@
     {
      "id": "ab3cc514ca13",
      "topic": "Business",
-     "emoji": "\ud83d\ude80",
+     "emoji": "🚀",
      "headline": "Why is a drone maker betting big on ships?",
      "body": "Sagar Defence builds drones and robots for the Indian military. But it now wants to build autonomous ships in Andhra Pradesh. So it is raising huge money to start this new shipyard. Its sales grew fast, but almost all come from the government. The government takes over nine months to pay its bills. This leaves the company with very little cash to run daily. The IPO is a risky bet on future growth and better payments.",
      "aha": "High profits can hide a cash trap if your only customer pays slowly.",
@@ -300,9 +397,9 @@
     {
      "id": "cb24373c9817",
      "topic": "Business",
-     "emoji": "\ud83d\udcf1",
+     "emoji": "📱",
      "headline": "How did Apple win while phone sales crashed?",
-     "body": "India\u2019s total phone sales dropped by 23% last quarter. But Apple made its highest-ever revenue in the same time. This happened because cheap phones became too expensive to make. So buyers shifted to pricier models to avoid bad quality. Apple sells only premium phones, so it captured these new buyers. The average phone price jumped by 26% due to chip costs. Apple\u2019s strategy works now, but it may fail if prices rise too much.",
+     "body": "India’s total phone sales dropped by 23% last quarter. But Apple made its highest-ever revenue in the same time. This happened because cheap phones became too expensive to make. So buyers shifted to pricier models to avoid bad quality. Apple sells only premium phones, so it captured these new buyers. The average phone price jumped by 26% due to chip costs. Apple’s strategy works now, but it may fail if prices rise too much.",
      "aha": "When the whole market shrinks, selling only to the rich can still grow your business.",
      "source": "Finshots",
      "url": "https://finshots.in/archive/how-is-apple-winning-in-a-shrinking-smartphone-market/",
@@ -312,7 +409,7 @@
     {
      "id": "b80c607cfb59",
      "topic": "Science",
-     "emoji": "\ud83e\uddec",
+     "emoji": "🧬",
      "headline": "Why does your DNA break 100,000 times a day?",
      "body": "Your DNA is a working document, not a locked safe. So it gets damaged constantly by daily cell activities. Scientists say some cells face 100,000 damage events daily. If left alone, this damage would cause cancer or death. But your cells have native repair teams that fix it fast. These repair systems evolved at the same time as DNA. Without this constant repair, life could not have survived for billions of years.",
      "aha": "Your body is not a static blueprint; it is a construction site under constant repair.",
@@ -324,8 +421,8 @@
     {
      "id": "1308f742546a",
      "topic": "Geopolitics",
-     "emoji": "\ud83c\udf0e",
-     "headline": "Is Latin America really rejecting China\u2019s investments?",
+     "emoji": "🌎",
+     "headline": "Is Latin America really rejecting China’s investments?",
      "body": "Latin American leaders recently paused some Chinese projects and raised tariffs. This looks like a strong victory for US pressure against China. But trade data shows business ties with China are still growing. So the visible political moves do not match the actual money flow. Many countries are balancing US security needs with Chinese trade benefits. The 'orange wave' is more about optics than real economic shifts. This means US influence is weaker than the headlines suggest.",
      "aha": "Political posturing against a rival does not always stop the actual trade from flowing.",
      "source": "Foreign Policy",
@@ -336,9 +433,9 @@
     {
      "id": "e96a2bd9c406",
      "topic": "History",
-     "emoji": "\ud83c\udf48",
+     "emoji": "🍈",
      "headline": "Did ancient Chinese melons taste like modern sweets?",
-     "body": "Scientists found 1,000-year-old melon seeds in a Chinese site. They analyzed the DNA to understand what these fruits were like. The results show these ancient melons were not sweet at all. So they likely tasted quite different from today\u2019s dessert melons. The seeds also suggest melons may have started in South Asia. This challenges the old belief that melons came from Africa. It shows how human taste preferences shaped which crops survived.",
+     "body": "Scientists found 1,000-year-old melon seeds in a Chinese site. They analyzed the DNA to understand what these fruits were like. The results show these ancient melons were not sweet at all. So they likely tasted quite different from today’s dessert melons. The seeds also suggest melons may have started in South Asia. This challenges the old belief that melons came from Africa. It shows how human taste preferences shaped which crops survived.",
      "aha": "The food you love today might have been a bitter or bland vegetable a millennium ago.",
      "source": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
@@ -349,7 +446,7 @@
    "rabbit": {
     "id": "f277c05e9590",
     "topic": "Money",
-    "emoji": "\ud83d\udcc9",
+    "emoji": "📉",
     "title": "Why do copper prices swing with investor mood?",
     "body": "Copper prices jumped after hitting an 11-month low. This happened because tech stocks recovered and investors felt safer. Copper is needed for AI data centers and power cables. So its price moves with tech hype, not just real demand.",
     "dig": [
@@ -376,9 +473,9 @@
     {
      "id": "f1c6b6201d33",
      "topic": "Communication & Persuasion",
-     "emoji": "\ud83c\udf93",
+     "emoji": "🎓",
      "headline": "French Teacher Turns Bullying into Confidence",
-     "body": "A French teacher, Philippe, changed a student's outlook. The student had been bullied by a classmate named Lucy. Lucy constantly criticized his choices, making him feel small. Philippe, known as \u201cFat Philippe,\u201d was confident and friendly. He showed the student how to ignore hurtful comments. The student learned to stand firm and trust his own decisions. This lesson helped him grow beyond the bullying.",
+     "body": "A French teacher, Philippe, changed a student's outlook. The student had been bullied by a classmate named Lucy. Lucy constantly criticized his choices, making him feel small. Philippe, known as “Fat Philippe,” was confident and friendly. He showed the student how to ignore hurtful comments. The student learned to stand firm and trust his own decisions. This lesson helped him grow beyond the bullying.",
      "aha": "You'd think a strict teacher would worsen bullying, but Philippe turned it into growth.",
      "source": "Big Think",
      "url": "https://bigthink.com/mini-philosophy/be-more-like-fat-philippe/",
@@ -388,9 +485,9 @@
     {
      "id": "f4e4840a9f08",
      "topic": "Ethics",
-     "emoji": "\ud83c\udf3f",
-     "headline": "When Identity Is Invented: The Rise of Self\u2011Indigenisation",
-     "body": "Some people claim to be Indigenous without real ancestry. This is called self\u2011indigenisation. The article explains why people do it. They often seek cultural benefits and social status. Indigenous communities base identity on family and clan ties. The United Nations allows self\u2011identification as a factor. The trend is growing in North America and beyond.",
+     "emoji": "🌿",
+     "headline": "When Identity Is Invented: The Rise of Self‑Indigenisation",
+     "body": "Some people claim to be Indigenous without real ancestry. This is called self‑indigenisation. The article explains why people do it. They often seek cultural benefits and social status. Indigenous communities base identity on family and clan ties. The United Nations allows self‑identification as a factor. The trend is growing in North America and beyond.",
      "aha": "Hidden link: claiming Indigenous status can unlock resources that ordinary citizens cannot access.",
      "source": "Aeon",
      "url": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
@@ -400,9 +497,9 @@
     {
      "id": "68d1821653db",
      "topic": "Money",
-     "emoji": "\ud83c\udf84",
-     "headline": "Christmas on a Shoestring: \u00a320 Dinner and Free Fun",
-     "body": "Families want cheap Christmas celebrations. Mitch Lane offers a \u00a320 dinner for six. He recommends chicken instead of turkey. He suggests simple buffets or spaghetti. Homemade gifts like pickles add thoughtfulness. Hayley Ward shares free local attractions. Both tips keep joy high while budgets stay low.",
+     "emoji": "🎄",
+     "headline": "Christmas on a Shoestring: £20 Dinner and Free Fun",
+     "body": "Families want cheap Christmas celebrations. Mitch Lane offers a £20 dinner for six. He recommends chicken instead of turkey. He suggests simple buffets or spaghetti. Homemade gifts like pickles add thoughtfulness. Hayley Ward shares free local attractions. Both tips keep joy high while budgets stay low.",
      "aha": "So what: a simple chicken meal can replace a pricey turkey and still feel festive.",
      "source": "BBC Business",
      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
@@ -413,9 +510,9 @@
    "rabbit": {
     "id": "cdcdfc17cacf",
     "topic": "Tech",
-    "emoji": "\ud83d\ude80",
+    "emoji": "🚀",
     "title": "What Happens When One Million Satellites Fly Over Earth?",
-    "body": "FCC approved SpaceX\u2019s plan for a million AI satellites. The plan would multiply current satellites by fifty. Many satellites would burn up, releasing metals into the atmosphere. The extra satellites could harm the ozone layer and change night skies.",
+    "body": "FCC approved SpaceX’s plan for a million AI satellites. The plan would multiply current satellites by fifty. Many satellites would burn up, releasing metals into the atmosphere. The extra satellites could harm the ozone layer and change night skies.",
     "dig": [
      {
       "q": "How many satellites are currently orbiting Earth?",
@@ -440,10 +537,10 @@
     {
      "id": "160fcf0a7d8f",
      "topic": "History",
-     "emoji": "\ud83d\udcdc",
+     "emoji": "📜",
      "headline": "Gen Z protests force education minister's resignation",
-     "body": "Gen Z students protested in July, demanding the minister quit after student suicides. The suicides followed a leaked exam paper and cancelled medical training test. Millions joined peaceful protests across India, leading to the minister's resignation. Later protests flared when a voter list deletion scandal surfaced. The incident showed India\u2019s long tradition of non\u2011violent protest. Gandhi\u2019s movements set the pattern for peaceful change. The protests echo Gandhi\u2019s legacy of mass, peaceful action.",
-     "aha": "You\u2019d think modern India\u2019s protests are new, but they echo Gandhi\u2019s century\u2011old non\u2011violent tactics.",
+     "body": "Gen Z students protested in July, demanding the minister quit after student suicides. The suicides followed a leaked exam paper and cancelled medical training test. Millions joined peaceful protests across India, leading to the minister's resignation. Later protests flared when a voter list deletion scandal surfaced. The incident showed India’s long tradition of non‑violent protest. Gandhi’s movements set the pattern for peaceful change. The protests echo Gandhi’s legacy of mass, peaceful action.",
+     "aha": "You’d think modern India’s protests are new, but they echo Gandhi’s century‑old non‑violent tactics.",
      "source": "JSTOR Daily",
      "url": "https://daily.jstor.org/from-gandhi-to-gen-z-a-century-of-protest/",
      "published": "2026-11-27T14:37:00.000Z",
@@ -452,10 +549,10 @@
     {
      "id": "8a4f588b43de",
      "topic": "History",
-     "emoji": "\u2694\ufe0f",
+     "emoji": "⚔️",
      "headline": "Union veterans fought for recognition after Civil War",
-     "body": "After the war, many Union soldiers felt ignored by society. Employers often refused to hire wounded veterans, offering little support. Veterans protested, staging mock battles to remind towns of war\u2019s cost. They demanded better benefits and recognition for their sacrifices. The Grand Army of the Republic formed to lobby for veterans\u2019 rights. Some veterans wanted Jefferson Davis executed for treason. Yet Davis was released and became a Lost Cause symbol.",
-     "aha": "So what? Veterans\u2019 anger shows that even heroes can feel forgotten after war.",
+     "body": "After the war, many Union soldiers felt ignored by society. Employers often refused to hire wounded veterans, offering little support. Veterans protested, staging mock battles to remind towns of war’s cost. They demanded better benefits and recognition for their sacrifices. The Grand Army of the Republic formed to lobby for veterans’ rights. Some veterans wanted Jefferson Davis executed for treason. Yet Davis was released and became a Lost Cause symbol.",
+     "aha": "So what? Veterans’ anger shows that even heroes can feel forgotten after war.",
      "source": "JSTOR Daily",
      "url": "https://daily.jstor.org/union-veterans-and-the-bitter-aftermath-of-the-civil-war/",
      "published": "2026-11-24T14:34:41.000Z",
@@ -464,9 +561,9 @@
     {
      "id": "ed7d5a599c7f",
      "topic": "Geopolitics",
-     "emoji": "\ud83c\uddee\ud83c\uddf1",
+     "emoji": "🇮🇱",
      "headline": "Netanyahu and Eisenkot halt unity government talks",
-     "body": "Netanyahu and Eisenkot met to bridge differences after Israel\u2019s election. They discussed a rotating premiership and a national unity government. But serious gaps remained, so no further meetings were scheduled. Eisenkot will now negotiate with his own bloc to form a government. Netanyahu offered to be alternate prime minister initially. The talks ended without a new coalition agreement. Israel\u2019s political deadlock continues with no clear leader.",
+     "body": "Netanyahu and Eisenkot met to bridge differences after Israel’s election. They discussed a rotating premiership and a national unity government. But serious gaps remained, so no further meetings were scheduled. Eisenkot will now negotiate with his own bloc to form a government. Netanyahu offered to be alternate prime minister initially. The talks ended without a new coalition agreement. Israel’s political deadlock continues with no clear leader.",
      "aha": "Hidden link: a rotating premiership could keep both leaders in power, but it stalled negotiations.",
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
@@ -476,10 +573,10 @@
     {
      "id": "fa13264356db",
      "topic": "Business",
-     "emoji": "\ud83d\ude8d",
+     "emoji": "🚍",
      "headline": "Translink ends 25% off peak fares after 09:30",
-     "body": "Translink will no longer offer a 25% discount after 09:30. The change is due to financial pressures on the transport system. Passengers will pay full fare during off\u2011peak hours. The decision affects commuters across the region.",
-     "aha": "Daily life impact: commuters must budget more for early\u2011morning travel.",
+     "body": "Translink will no longer offer a 25% discount after 09:30. The change is due to financial pressures on the transport system. Passengers will pay full fare during off‑peak hours. The decision affects commuters across the region.",
+     "aha": "Daily life impact: commuters must budget more for early‑morning travel.",
      "source": "BBC Business",
      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
      "published": "2026-11-29T06:50:21.000Z",
@@ -488,7 +585,7 @@
     {
      "id": "696306cad3c8",
      "topic": "Wow",
-     "emoji": "\ud83d\udd73\ufe0f",
+     "emoji": "🕳️",
      "headline": "Black hole mergers follow simple thermodynamic law",
      "body": "Researchers found a thermodynamic principle predicts black hole merger outcomes. Black holes merge, releasing gravitational waves that ripple spacetime. Scientists usually need supercomputers to model these events. The new approach uses only two final numbers: mass and spin. The law links black hole physics to everyday thermodynamics. It offers a shortcut for predicting merger remnants. The finding may deepen understanding of gravity.",
      "aha": "Striking detail: black holes obey a simple rule like a bell ringing down to two numbers.",
@@ -501,7 +598,7 @@
    "rabbit": {
     "id": "b8deb9d1c64e",
     "topic": "Economics",
-    "emoji": "\ud83d\udcb0",
+    "emoji": "💰",
     "title": "Why US government is buying stakes in private companies",
     "body": "NPR interview reveals government deals to acquire private company shares. The trend shows increasing state involvement in the economy. The conversation explores motivations behind these acquisitions. It raises questions about market influence and regulation.",
     "dig": [
@@ -528,7 +625,7 @@
     {
      "id": "a929230c38f2",
      "topic": "History",
-     "emoji": "\ud83e\udea8",
+     "emoji": "🪨",
      "headline": "Early Humans Collected Souvenirs 500,000 Years Ago",
      "body": "Researchers found colorful stones and flint tools in Israel caves. The objects had no practical use but were kept as keepsakes. Keepsakes may have reminded owners of past places or experiences. Such reminders could help develop personal memory and identity. Evidence comes from Qesem Cave and Sakhnin Valley sites. The study was published in Evolutionary Anthropology by Tel Aviv University. The team suggests this habit shaped human memory evolution.",
      "aha": "You'd think collecting random stones was pointless, but it may have shaped human memory.",
@@ -540,10 +637,10 @@
     {
      "id": "9dbb9507c022",
      "topic": "AI",
-     "emoji": "\ud83e\udd16",
+     "emoji": "🤖",
      "headline": "Few Teens Use AI Chatbots for Mental Health Support",
-     "body": "Only a small minority of English secondary students use chatbots. Those users also seek help from friends, family, or professionals. Chatbots are general\u2011purpose AI, not designed for therapy. Teens describe them as an emotional sanctuary. Memory limits and safety guardrails sometimes cause rejection feelings. Most students use multiple support sources. The study suggests chatbots supplement rather than replace care.",
-     "aha": "So what: AI chatbots are just another tool in a teen\u2019s support toolbox, not a stand\u2011alone therapist.",
+     "body": "Only a small minority of English secondary students use chatbots. Those users also seek help from friends, family, or professionals. Chatbots are general‑purpose AI, not designed for therapy. Teens describe them as an emotional sanctuary. Memory limits and safety guardrails sometimes cause rejection feelings. Most students use multiple support sources. The study suggests chatbots supplement rather than replace care.",
+     "aha": "So what: AI chatbots are just another tool in a teen’s support toolbox, not a stand‑alone therapist.",
      "source": "PsyPost",
      "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
      "published": "2026-11-29T14:00:22.000Z",
@@ -552,9 +649,9 @@
     {
      "id": "7e74daf136ae",
      "topic": "Business",
-     "emoji": "\u26a1\ufe0f",
+     "emoji": "⚡️",
      "headline": "Harsh European Winter Could Push Energy Prices Even Higher",
-     "body": "IEA head warns harsh winter may raise prices. He says the energy system cannot return to pre\u2011Iran war state. UK gas prices rose after the war, raising bills. Wholesale gas prices have more than doubled since late 2025. Energy price cap will increase by about \u00a337 a month. Higher prices affect fuel and other costs across the economy. Birol says no credible path to previous energy system.",
+     "body": "IEA head warns harsh winter may raise prices. He says the energy system cannot return to pre‑Iran war state. UK gas prices rose after the war, raising bills. Wholesale gas prices have more than doubled since late 2025. Energy price cap will increase by about £37 a month. Higher prices affect fuel and other costs across the economy. Birol says no credible path to previous energy system.",
      "aha": "Even a mild winter could send bills up, showing how politics and weather mix.",
      "source": "BBC Business",
      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
@@ -564,10 +661,10 @@
     {
      "id": "50965b191457",
      "topic": "Mind",
-     "emoji": "\ud83e\udde0",
+     "emoji": "🧠",
      "headline": "Mind Models Miss Metabolism, Says New Study",
      "body": "Many mind models ignore brain metabolism. Metabolism includes energy use, maintenance, waste removal. Models focus on computation or neural signals. Without metabolism, models risk being unrealistic. Brain uses about 20% of body energy. Researchers argue metabolism should inform thinking models. Current models may become untethered from real constraints.",
-     "aha": "Hidden link: the brain\u2019s energy budget is the missing piece in mind theories.",
+     "aha": "Hidden link: the brain’s energy budget is the missing piece in mind theories.",
      "source": "Aeon",
      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
      "published": "2026-11-27T11:00:00.000Z",
@@ -576,9 +673,9 @@
     {
      "id": "4882b63037ba",
      "topic": "Wow",
-     "emoji": "\ud83d\udc3e",
+     "emoji": "🐾",
      "headline": "Bigfoot Footprints Documented, But Scientists Remain Skeptical",
-     "body": "U.S. Forest Service released reports on large footprints. Tracks measured 15 inches long, 7 inches wide. Researchers noted stride did not change with slope. Prints were shallow, unlike human or bipedal steps. Boots sank deeper than the prints, suggesting smaller size. Report concluded tracks likely made by something other than a large biped. No definitive conclusion, but evidence points to non\u2011human origin.",
+     "body": "U.S. Forest Service released reports on large footprints. Tracks measured 15 inches long, 7 inches wide. Researchers noted stride did not change with slope. Prints were shallow, unlike human or bipedal steps. Boots sank deeper than the prints, suggesting smaller size. Report concluded tracks likely made by something other than a large biped. No definitive conclusion, but evidence points to non‑human origin.",
      "aha": "Striking detail: the prints stayed the same on uphill and downhill, breaking normal walking rules.",
      "source": "Atlas Obscura",
      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
@@ -589,7 +686,7 @@
    "rabbit": {
     "id": "f9811c6d16ed",
     "topic": "Science",
-    "emoji": "\u2744\ufe0f",
+    "emoji": "❄️",
     "title": "Why Mars' North Pole Ice Is Cleaner Than Thought",
     "body": "New study shows Martian north pole ice has less dust. Dust makes ice darker and warms faster. Researchers used Phoenix mission data and orbiting spacecraft. Cleaner ice could affect climate and potential life clues.",
     "dig": [
@@ -609,95 +706,7 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
    }
-  },
-  {
-   "at": "2026-11-29T07:47:01.012Z",
-   "stories": [
-    {
-     "id": "5f988667e680",
-     "topic": "Geopolitics",
-     "emoji": "\ud83c\udf0d",
-     "headline": "Russia Pushes New Security Plan for Europe and Asia",
-     "body": "Negotiators met in Abu Dhabi to discuss ending Ukraine war. Russia demanded a new security architecture for all of Europe and Asia. Lavrov said NATO promised not to expand east, but did. He compared the plan to Soviet Cold War alliances. Russia claims it wants peace, not war, with Europe. Europe sees Russia as a major threat, unlikely to join. The plan excludes European voices from future talks.",
-     "aha": "You'd think a new framework would ease tensions, but it may deepen distrust.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
-     "published": "2026-11-27T01:19:26.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "447fec2d018b",
-     "topic": "Business",
-     "emoji": "\ud83d\udecd\ufe0f",
-     "headline": "Lincoln Shops Hope Christmas Events Boost Quiet Sales",
-     "body": "Lincoln turned on festive lights, opening late-night shopping. Shop owner Johann Bridges notes shoppers wait for paychecks. She worries the lost Christmas Market hurt visitor numbers. Lindum Books saw quieter November after busy October. They hope events bring more customers to local shops. Lincoln BIG reports footfall fell 10.3% from previous year. Organised events still create busy days for the town.",
-     "aha": "The holiday lights may bring shoppers, but only if they see value in buying.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-29T07:36:49.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "fb4c6caa71c5",
-     "topic": "Economics",
-     "emoji": "\ud83d\udcc8",
-     "headline": "Can AI Write Like an Economist?",
-     "body": "Researchers fine\u2011tuned an AI model on economic texts. They used 5,267 draft-author pairs for training. An adversarial judge rewarded accurate authorship style. The AI improved its writing after this training. Tests showed it matched human economists\u2019 prose. The study highlights AI\u2019s potential in economic analysis. It raises questions about future economic research tools.",
-     "aha": "The AI learns economics by mimicking, not understanding, the language of experts.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
-     "published": "2026-11-28T19:24:06.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "f6e70e5bfc6a",
-     "topic": "Economics",
-     "emoji": "\ud83d\udcbc",
-     "headline": "AI Squeezes Young Workers From Job Market",
-     "body": "NPR interview discusses new report on AI impact. AI tools reduce job openings for young jobseekers. Burning Glass Institute president explains findings. The report shows AI replacing routine tasks. Young workers face harder job searches. The study warns of growing skill gaps. It calls for new training strategies.",
-     "aha": "AI may cut jobs, but it also creates new roles that need fresh skills.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says",
-     "published": "2026-11-23T09:42:40.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "e7ac777eafab",
-     "topic": "Science",
-     "emoji": "\ud83e\udd9c",
-     "headline": "Blackbirds Avoid Venomous Snakes Without Prior Contact",
-     "body": "Researchers tested blackbirds against snake models near nests. They used rattlesnakes, gopher snakes, and other predators. Blackbirds struck gopher snakes many times. They struck rattlesnakes only once. Birds likely recognized danger from snake features. The study shows parental instinct adapts to threats. It informs how animals balance risk and care.",
-     "aha": "Birds may learn danger from shape alone, not just experience.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-     "published": "2026-11-29T03:18:11.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "a97a58c549a8",
-    "topic": "Ethics",
-    "emoji": "\ud83e\udd16",
-    "title": "How AI Is Changing the Job Hunt for Young Workers",
-    "body": "NPR report shows AI reduces entry-level job openings. Young jobseekers find it harder to secure positions. The study highlights AI\u2019s growing market influence. It raises ethical questions about automation and fairness.",
-    "dig": [
-     {
-      "q": "What jobs are most affected by AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20jobs%20are%20most%20affected%20by%20AI%3F"
-     },
-     {
-      "q": "How can young workers adapt?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20young%20workers%20adapt%3F"
-     },
-     {
-      "q": "What policies can protect new entrants?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20policies%20can%20protect%20new%20entrants%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says"
-   }
   }
  ],
- "updated": "2026-11-30T08:46:51.182Z"
+ "updated": "2026-11-30T20:28:06.841Z"
 }
