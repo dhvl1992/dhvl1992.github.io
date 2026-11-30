@@ -57,7 +57,16 @@ const SOURCES = [
   { name: "Marginal Revolution", url: "https://marginalrevolution.com/feed" },
   { name: "Aeon", url: "https://aeon.co/feed.rss" },
   { name: "Ars Technica Tech", url: "https://feeds.arstechnica.com/arstechnica/technology-lab" },
+  // Indian explainers (the Aevy TV / Zero1 kind of story: Indian business, money, why things happen)
+  { name: "Finshots", url: "https://finshots.in/rss/" },
+  { name: "The Daily Brief (Zerodha)", url: "https://thedailybrief.zerodha.com/feed" },
+  { name: "Indian Express Explained Economics", url: "https://feeds.feedburner.com/indianexpress/vqnaEQzoiIy" },
+  { name: "Indian Express Everyday Explainers", url: "https://indianexpress.com/section/explained/everyday-explainers/feed/" },
+  { name: "Indian Express Explained Sci-Tech", url: "https://indianexpress.com/section/explained/explained-sci-tech/feed/" },
 ];
+// Always offered to the AI, whatever topics are needed (you like Indian stories most)
+const INDIA_SOURCES = ["Finshots", "The Daily Brief (Zerodha)", "Indian Express Explained Economics",
+  "Indian Express Everyday Explainers", "Indian Express Explained Sci-Tech"];
 
 // ---------- small helpers ----------
 const log = (...a) => console.log(...a);
@@ -142,6 +151,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const PICK_PROMPT = `You pick stories for a "Curiosity Feed" for a busy teacher in India who loves learning.
 From the numbered candidates, choose exactly ${PICK} STORIES and 1 RABBIT HOLE.
 CHOOSE stories that are surprising, useful or fun (a real "Aha!"), not routine news.
+TASTE: the reader loves Aevy TV and Zero1 by Zerodha: Indian business case studies, why a company or idea won or failed,
+how money really works for ordinary Indians, and the psychology behind people's choices.
+- Prefer "why / how" stories (a puzzle with an answer) over "what happened today" reports.
+- At least 2 stories about India, Indian companies or Indian money, if any candidate fits.
 - Use ${PICK} different topics from: ${TOPICS.join(", ")}. Prefer the "topics needed" listed below.
 - At least one Money or Business story if any candidate fits. At least 3 different sources.
 Topic meanings: Mind = psychology, habits, brain, why people think and feel as they do.
@@ -162,12 +175,14 @@ Reply with JSON only: {"stories":[{"id":<number>,"topic":""}],"rabbit":{"id":<nu
 const WRITE_PROMPT = `You write cards for a "Curiosity Feed" for a busy teacher in India. You get the text of each chosen article.
 
 For each STORY write:
-- "headline": max 10 words, plain and curious. No clickbait, no question marks.
-- "body": a LIST of 7 short sentences that tell the story in order: what happened, how we know, the key detail, why it matters.
+- "headline": max 10 words, a curious hook. A "Why…" or "How…" question is welcome. No clickbait, no exaggeration.
+- "body": a LIST of 7 short sentences told as a STORY, not a report (the Aevy TV / Zero1 style):
+  start with the puzzle or problem, then let each beat follow from the last with "but" or "so" (cause and effect),
+  never a flat "and then…" list. End with why it worked, failed or matters.
   Each sentence 10–15 words. Simple English a 12-year-old understands. Explain hard words in a few words.
   If the article text is short, write only 4 sentences. Never pad with general statements.
-- "aha": ONE sentence, max 25 words. It must say something the headline does NOT: a flipped expectation ("You'd think X, but Y"), a hidden link, or what it means for daily life.
-  VARY the style across cards: a flipped expectation, a hidden link, a "so what" for daily life, or a striking detail.
+- "aha": ONE sentence, max 25 words. It must say something the headline does NOT: the lesson (for business, money or life), a flipped expectation ("You'd think X, but Y"), a hidden link, or what it means for daily life.
+  VARY the style across cards: a lesson, a flipped expectation, a hidden link, a "so what" for daily life, or a striking detail.
   Use "You'd think…" at most once per run.
   The aha must be TRUE to the article: no comparisons, numbers or claims ("more than", "despite high pay", "cotton dominates") unless the article says them.
    BAD aha: "Shipwrecks have long been a battlefield where treasure drives competition." (only repeats)
@@ -293,7 +308,7 @@ export async function main() {
   // Candidates: newest few from every source. Sources that suit the needed topics always get in;
   // the rest are shuffled so no source always wins. Final order shuffled too.
   const newest = (list) => list.sort((a, b) => Date.parse(b.published || 0) - Date.parse(a.published || 0)).slice(0, PER_SOURCE);
-  const sure = new Set(needed.flatMap((t) => TOPIC_SOURCES[t] || []));
+  const sure = new Set([...INDIA_SOURCES, ...needed.flatMap((t) => TOPIC_SOURCES[t] || [])]);
   const first = [...sure].flatMap((name) => newest(bySource[name] || []));
   const rest = Object.keys(bySource).filter((n) => !sure.has(n)).flatMap((n) => newest(bySource[n])).sort(() => Math.random() - 0.5);
   const candidates = [...first, ...rest].slice(0, MAX_CANDIDATES).sort(() => Math.random() - 0.5);
