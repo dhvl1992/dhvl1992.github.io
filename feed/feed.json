@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-01T00:57:27.991Z",
+   "stories": [
+    {
+     "id": "ebf7c38b1984",
+     "topic": "Science",
+     "emoji": "👂",
+     "headline": "How the inner ear really hears low sounds",
+     "body": "Scientists thought the ear worked like a piano keyboard. But new tests showed low sounds vibrate many spots at once. So the old theory of hearing is likely incomplete. This means current hearing aids might miss key details. Future implants could copy these complex vibration patterns. That change would make artificial hearing feel much richer. The discovery helps us understand how brains decode sound.",
+     "aha": "You'd think hearing is simple location mapping, but low sounds trigger a whole network of vibrations simultaneously.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+     "published": "2026-11-30T12:34:53.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "b59f535d2996",
+     "topic": "Society",
+     "emoji": "🤝",
+     "headline": "Why relationships are the real secret to happiness",
+     "body": "Top experts studied happiness for six hundred collective years. They found that people, not money, drive life satisfaction. But happiness is a daily process, not a permanent state. So even happy people face hard times and sadness. Yet having just one reliable friend changes everything. More connections compound that feeling of well-being. Deliberate choices matter more than ideal life circumstances.",
+     "aha": "Happiness is not a destination you reach, but a daily practice built on reliable human connections.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+     "published": "2026-11-30T12:25:06.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "1e1be0b6fe0d",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How a gaming chip company became an AI giant",
+     "body": "Nvidia started by making graphics chips for video games. But its powerful processors found uses in many fields. Then ChatGPT launched, creating massive demand for computing power. So data centers rushed to buy Nvidia's specific chips. This pushed the company past Apple and Microsoft in value. It briefly became the world's first five-trillion-dollar firm. Now personal scandals have caused its stock to slip.",
+     "aha": "A company built for gaming graphics unexpectedly became the backbone of the entire artificial intelligence revolution.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-01T00:04:39.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "66740861c05c",
+     "topic": "Wow",
+     "emoji": "🐛",
+     "headline": "A deep-sea worm hides a microscopic dragon ball",
+     "body": "A strange worm lives where no sunlight ever reaches. It survives without oxygen by hosting helpful bacteria. Scientists found a special cell structure for these bugs. This organelle acts like a tiny dragon ball. It feeds the worm energy from chemical reactions. This discovery proves animals can evolve such tools. It opens new doors for studying deep-sea life.",
+     "aha": "Animals can evolve specialized internal structures just to house bacteria that provide them with food.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+     "published": "2026-11-30T02:03:01.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "963a21ada03a",
+     "topic": "Communication & Persuasion",
+     "emoji": "📱",
+     "headline": "Why viral social media campaigns can still lose elections",
+     "body": "Spain's left dominated housing debates on most social apps. But the right won more views on TikTok videos. So the right's immigration message felt more urgent. Voters cared more about border issues than housing. The left failed to connect its message to feelings. This shows that reach does not equal persuasion power. Elections are won by framing, not just posting volume.",
+     "aha": "Dominating a social media topic is useless if your message does not match the voters' deepest fears.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
+     "published": "2026-11-30T16:15:55.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "6b85eabd3d11",
+    "topic": "Tech",
+    "emoji": "🔐",
+    "title": "Can AI crack all our secret codes?",
+    "body": "Anthropic researchers claimed a major cryptanalysis breakthrough. They presented it at a secret MIT workshop. Experts worry it could break current encryption methods. This raises urgent questions about digital security.",
+    "dig": [
+     {
+      "q": "What is theoretical cryptanalysis?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20theoretical%20cryptanalysis%3F"
+     },
+     {
+      "q": "How does post-quantum encryption work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20post-quantum%20encryption%20work%3F"
+     },
+     {
+      "q": "Why was this meeting secret?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20this%20meeting%20secret%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
+   },
+   "try": {
+    "id": "ac3ef0d3ef17",
+    "name": "Device",
+    "emoji": "🎹",
+    "what": "It is a free, open-source digital audio workstation. You can create music on Mac, Windows, or Linux.",
+    "why": "It offers professional music tools without any cost.",
+    "url": "https://devicedaw.github.io/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-11-30T20:28:06.841Z",
    "stories": [
     {
@@ -618,95 +715,7 @@
     "source": "NPR Economy",
     "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
    }
-  },
-  {
-   "at": "2026-11-29T16:28:53.434Z",
-   "stories": [
-    {
-     "id": "a929230c38f2",
-     "topic": "History",
-     "emoji": "🪨",
-     "headline": "Early Humans Collected Souvenirs 500,000 Years Ago",
-     "body": "Researchers found colorful stones and flint tools in Israel caves. The objects had no practical use but were kept as keepsakes. Keepsakes may have reminded owners of past places or experiences. Such reminders could help develop personal memory and identity. Evidence comes from Qesem Cave and Sakhnin Valley sites. The study was published in Evolutionary Anthropology by Tel Aviv University. The team suggests this habit shaped human memory evolution.",
-     "aha": "You'd think collecting random stones was pointless, but it may have shaped human memory.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-     "published": "2026-11-29T13:37:04.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "9dbb9507c022",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Few Teens Use AI Chatbots for Mental Health Support",
-     "body": "Only a small minority of English secondary students use chatbots. Those users also seek help from friends, family, or professionals. Chatbots are general‑purpose AI, not designed for therapy. Teens describe them as an emotional sanctuary. Memory limits and safety guardrails sometimes cause rejection feelings. Most students use multiple support sources. The study suggests chatbots supplement rather than replace care.",
-     "aha": "So what: AI chatbots are just another tool in a teen’s support toolbox, not a stand‑alone therapist.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
-     "published": "2026-11-29T14:00:22.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "7e74daf136ae",
-     "topic": "Business",
-     "emoji": "⚡️",
-     "headline": "Harsh European Winter Could Push Energy Prices Even Higher",
-     "body": "IEA head warns harsh winter may raise prices. He says the energy system cannot return to pre‑Iran war state. UK gas prices rose after the war, raising bills. Wholesale gas prices have more than doubled since late 2025. Energy price cap will increase by about £37 a month. Higher prices affect fuel and other costs across the economy. Birol says no credible path to previous energy system.",
-     "aha": "Even a mild winter could send bills up, showing how politics and weather mix.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-29T08:54:20.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "50965b191457",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Mind Models Miss Metabolism, Says New Study",
-     "body": "Many mind models ignore brain metabolism. Metabolism includes energy use, maintenance, waste removal. Models focus on computation or neural signals. Without metabolism, models risk being unrealistic. Brain uses about 20% of body energy. Researchers argue metabolism should inform thinking models. Current models may become untethered from real constraints.",
-     "aha": "Hidden link: the brain’s energy budget is the missing piece in mind theories.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-     "published": "2026-11-27T11:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "4882b63037ba",
-     "topic": "Wow",
-     "emoji": "🐾",
-     "headline": "Bigfoot Footprints Documented, But Scientists Remain Skeptical",
-     "body": "U.S. Forest Service released reports on large footprints. Tracks measured 15 inches long, 7 inches wide. Researchers noted stride did not change with slope. Prints were shallow, unlike human or bipedal steps. Boots sank deeper than the prints, suggesting smaller size. Report concluded tracks likely made by something other than a large biped. No definitive conclusion, but evidence points to non‑human origin.",
-     "aha": "Striking detail: the prints stayed the same on uphill and downhill, breaking normal walking rules.",
-     "source": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
-     "published": "2026-11-29T16:21:00.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "f9811c6d16ed",
-    "topic": "Science",
-    "emoji": "❄️",
-    "title": "Why Mars' North Pole Ice Is Cleaner Than Thought",
-    "body": "New study shows Martian north pole ice has less dust. Dust makes ice darker and warms faster. Researchers used Phoenix mission data and orbiting spacecraft. Cleaner ice could affect climate and potential life clues.",
-    "dig": [
-     {
-      "q": "How does dust affect ice temperature?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20dust%20affect%20ice%20temperature%3F"
-     },
-     {
-      "q": "What tools measured dust content?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20tools%20measured%20dust%20content%3F"
-     },
-     {
-      "q": "Could cleaner ice mean habitable conditions?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Could%20cleaner%20ice%20mean%20habitable%20conditions%3F"
-     }
-    ],
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-   }
   }
  ],
- "updated": "2026-11-30T20:28:06.841Z"
+ "updated": "2026-12-01T00:57:27.991Z"
 }
