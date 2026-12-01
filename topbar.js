@@ -51,27 +51,29 @@
     root.innerHTML = `
 <style>
   .bar{all:initial; display:block; box-sizing:border-box; height:${BAR_H}px;
-       font:400 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:#111; text-align:left; background:rgba(250,250,250,.88); -webkit-backdrop-filter:saturate(1.4) blur(12px); backdrop-filter:saturate(1.4) blur(12px);
-       box-shadow:0 1px 0 rgba(0,0,0,.04)}
+       font:400 15px/1.5 var(--font, "Montserrat", system-ui, sans-serif); color:var(--ink, #ece7dd); text-align:left;
+       background:rgba(18,18,20,.78); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+       box-shadow:0 1px 0 rgba(201,169,110,.14)}
   .in{max-width:1180px; height:100%; margin:0 auto; padding:0 24px; display:flex; align-items:center; justify-content:space-between; box-sizing:border-box}
   a{color:inherit; text-decoration:none}
-  .brand{display:flex; align-items:center; gap:12px; min-width:0; font-size:20px; font-weight:500; letter-spacing:-.01em}
-  .brand svg{width:36px; height:36px; flex:none}
-  .crumb{color:var(--muted, #757575); font-weight:400; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .brand{display:flex; align-items:center; gap:14px; min-width:0; font-size:12px; font-weight:400; text-transform:uppercase; letter-spacing:.28em}
+  .brand svg{width:28px; height:28px; flex:none}
+  .crumb{color:var(--accent, #c9a96e); font-weight:400; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .acct{position:relative}
-  .avatar{width:40px; height:40px; border-radius:50%; border:0; background:var(--soft, #efefef); color:var(--muted, #757575); cursor:pointer;
-          display:grid; place-items:center; font-family:inherit; font-size:16px; font-weight:500; line-height:1; padding:0}
-  .avatar svg{width:22px; height:22px}
-  .avatar.on{background:var(--ink, #111); color:#fff}
-  .menu{position:absolute; right:0; top:48px; min-width:280px; max-width:calc(100vw - 32px); background:#fff; border-radius:16px;
-        box-shadow:0 8px 30px rgba(0,0,0,.12); padding:8px; display:flex; flex-direction:column; box-sizing:border-box}
+  .avatar{width:36px; height:36px; border-radius:50%; border:1px solid rgba(201,169,110,.42); background:transparent; color:var(--muted, #958f85); cursor:pointer;
+          display:grid; place-items:center; font-family:inherit; font-size:12px; font-weight:400; letter-spacing:.06em; line-height:1; padding:0}
+  .avatar svg{width:18px; height:18px}
+  .avatar.on{color:var(--accent, #c9a96e); border-color:var(--accent, #c9a96e)}
+  .menu{position:absolute; right:0; top:48px; min-width:280px; max-width:calc(100vw - 32px); background:var(--surface, #18181b); border-radius:3px;
+        box-shadow:0 0 0 1px rgba(201,169,110,.18), 0 18px 40px rgba(0,0,0,.5); padding:8px; display:flex; flex-direction:column; box-sizing:border-box}
   .menu[hidden]{display:none}
-  .who{font-size:14px; color:var(--muted, #757575); padding:8px 12px 12px; overflow-wrap:anywhere}
-  .menu a, .menu button{display:block; text-align:left; border:0; background:none; padding:12px; border-radius:12px; font:inherit; font-size:15px; color:inherit; cursor:pointer}
-  .menu a:hover, .menu button:hover{background:var(--soft, #efefef)}
-  .out{color:var(--warn, #c2562a) !important}
+  .who{font-size:12px; color:var(--muted, #958f85); padding:10px 12px 14px; overflow-wrap:anywhere; letter-spacing:.02em}
+  .menu a, .menu button{display:block; text-align:left; border:0; background:none; padding:12px; border-radius:2px; font:inherit; font-size:11px; font-weight:500;
+        text-transform:uppercase; letter-spacing:.18em; color:inherit; cursor:pointer}
+  .menu a:hover, .menu button:hover{background:rgba(201,169,110,.08); color:var(--accent, #c9a96e)}
+  .out{color:var(--warn, #d98b6f) !important}
   [hidden]{display:none !important}
-  @media (max-width:600px){ .in{padding:0 16px} .brand{font-size:18px; gap:10px} .brand svg{width:32px; height:32px} }
+  @media (max-width:600px){ .in{padding:0 16px} .brand{font-size:11px; gap:12px; letter-spacing:.22em} .brand svg{width:26px; height:26px} }
 </style>
 <div class="bar"><div class="in">
   <a class="brand" href="${esc(H.home || "/")}" id="home" aria-label="${esc(H.name)} home">
