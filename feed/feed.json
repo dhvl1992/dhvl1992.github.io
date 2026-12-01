@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-01T16:20:51.564Z",
+   "stories": [
+    {
+     "id": "5037e1622cc7",
+     "topic": "AI",
+     "emoji": "🎅",
+     "headline": "Why parents pay more for a human Santa than AI?",
+     "body": "A mom in Iowa sells live phone calls with real Santas. But new competitors now offer cheaper calls from AI Santas. So she worries kids will talk to a soulless chatbot. This makes children question if Santa is even real. She started her business because mall Santas scared children. Now she faces a choice between cost and human warmth. The value of a human touch is becoming a premium price.",
+     "aha": "You'd think AI wins on cost, but parents may pay extra for the emotional safety of a real human.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+     "published": "2026-12-01T11:30:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "bb88e6699f47",
+     "topic": "Economics",
+     "emoji": "🏢",
+     "headline": "Why do startups gain more from remote work than giants?",
+     "body": "Researchers studied how remote work changes company productivity. They found startups benefit more than large established firms. This happens because startups can scale their labor markets faster. So new companies grow more efficiently with flexible work. The result shows remote work helps young businesses expand.",
+     "aha": "Remote work is not just a perk; it is a growth engine specifically for young, scaling companies.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
+     "published": "2026-12-01T08:16:23.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "0a315266a6ce",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Can autistic people read emotions better than neurotypical peers?",
+     "body": "People often assume autistic adults struggle to read social cues. But a new study tested this belief using video clips. Participants watched strangers tell personal stories and tracked moods. When the speaker was autistic, autistic viewers were more accurate. This suggests communication breaks down from both sides, not one. The 'double empathy problem' explains why misunderstandings happen. So empathy is not missing, just expressed differently between groups.",
+     "aha": "Misunderstandings between autistic and non-autistic people are a two-way street, not a one-sided deficit.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-autistic-people-who-worry-they-cant-read-a-room-may-be-selling-their-own-empathy-short/",
+     "published": "2026-12-01T14:00:44.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "8df4568b1171",
+     "topic": "Tech",
+     "emoji": "💻",
+     "headline": "Is traditional coding becoming as obsolete as the Linotype machine?",
+     "body": "A ten-year-old boy sketched a game idea on school paper. He and his father fed the description into an AI tool. The AI instantly built a playable version of his game. Many professional developers now use AI agents to write code. These agents debug and add features with minimal human supervision. So deep knowledge of specific programming languages may become rare. This shift changes programming from writing code to directing AI teams.",
+     "aha": "The skill of the future is not writing code, but knowing how to instruct AI agents to build it.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+     "published": "2026-12-01T11:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "144d751fb6b7",
+     "topic": "Wow",
+     "emoji": "🌌",
+     "headline": "How did a star explode 850 years ago but survive?",
+     "body": "Astronomers found a strange cloud of gas in our galaxy. It comes from a star explosion seen 850 years ago. The star did not fully die, leaving a zombie star. The gas forms chains of knots like pearls on a string. Each knot is huge, ten times wider than Neptune's orbit. This object solves a mystery recorded in ancient history books. It proves some stars can explode yet still remain alive.",
+     "aha": "Ancient historical records from Japan, China, and Arabia helped modern telescopes identify a specific cosmic event.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+     "published": "2026-12-01T13:26:31.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "352a2a63eb2a",
+    "topic": "Ethics",
+    "emoji": "⛪",
+    "title": "Why does AI research sound like medieval theology?",
+    "body": "AI researchers often speak about superintelligence like religious monks. They promise digital immortality and a kind of transcendence. This language makes engineering sound like a religious movement. It raises questions about whether we are building tools or gods.",
+    "dig": [
+     {
+      "q": "What is the singularity in AI terms?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20singularity%20in%20AI%20terms%3F"
+     },
+     {
+      "q": "How do AI evangelists define consciousness?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20evangelists%20define%20consciousness%3F"
+     },
+     {
+      "q": "Why do critics call AI theology?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20critics%20call%20AI%20theology%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/"
+   }
+  },
+  {
    "at": "2026-12-01T10:20:42.078Z",
    "stories": [
     {
@@ -669,95 +757,7 @@
     "url": "https://trost.co/venndetta/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-11-30T03:02:39.596Z",
-   "stories": [
-    {
-     "id": "ab3cc514ca13",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "Why is a drone maker betting big on ships?",
-     "body": "Sagar Defence builds drones and robots for the Indian military. But it now wants to build autonomous ships in Andhra Pradesh. So it is raising huge money to start this new shipyard. Its sales grew fast, but almost all come from the government. The government takes over nine months to pay its bills. This leaves the company with very little cash to run daily. The IPO is a risky bet on future growth and better payments.",
-     "aha": "High profits can hide a cash trap if your only customer pays slowly.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/sagar-defence-wants-to-take-its-unmanned",
-     "published": "2026-11-27T02:36:44.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "cb24373c9817",
-     "topic": "Business",
-     "emoji": "📱",
-     "headline": "How did Apple win while phone sales crashed?",
-     "body": "India’s total phone sales dropped by 23% last quarter. But Apple made its highest-ever revenue in the same time. This happened because cheap phones became too expensive to make. So buyers shifted to pricier models to avoid bad quality. Apple sells only premium phones, so it captured these new buyers. The average phone price jumped by 26% due to chip costs. Apple’s strategy works now, but it may fail if prices rise too much.",
-     "aha": "When the whole market shrinks, selling only to the rich can still grow your business.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/how-is-apple-winning-in-a-shrinking-smartphone-market/",
-     "published": "2026-11-30T01:30:57.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "b80c607cfb59",
-     "topic": "Science",
-     "emoji": "🧬",
-     "headline": "Why does your DNA break 100,000 times a day?",
-     "body": "Your DNA is a working document, not a locked safe. So it gets damaged constantly by daily cell activities. Scientists say some cells face 100,000 damage events daily. If left alone, this damage would cause cancer or death. But your cells have native repair teams that fix it fast. These repair systems evolved at the same time as DNA. Without this constant repair, life could not have survived for billions of years.",
-     "aha": "Your body is not a static blueprint; it is a construction site under constant repair.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-     "published": "2026-11-23T15:27:11.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "1308f742546a",
-     "topic": "Geopolitics",
-     "emoji": "🌎",
-     "headline": "Is Latin America really rejecting China’s investments?",
-     "body": "Latin American leaders recently paused some Chinese projects and raised tariffs. This looks like a strong victory for US pressure against China. But trade data shows business ties with China are still growing. So the visible political moves do not match the actual money flow. Many countries are balancing US security needs with Chinese trade benefits. The 'orange wave' is more about optics than real economic shifts. This means US influence is weaker than the headlines suggest.",
-     "aha": "Political posturing against a rival does not always stop the actual trade from flowing.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
-     "published": "2026-11-27T11:00:22.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "e96a2bd9c406",
-     "topic": "History",
-     "emoji": "🍈",
-     "headline": "Did ancient Chinese melons taste like modern sweets?",
-     "body": "Scientists found 1,000-year-old melon seeds in a Chinese site. They analyzed the DNA to understand what these fruits were like. The results show these ancient melons were not sweet at all. So they likely tasted quite different from today’s dessert melons. The seeds also suggest melons may have started in South Asia. This challenges the old belief that melons came from Africa. It shows how human taste preferences shaped which crops survived.",
-     "aha": "The food you love today might have been a bitter or bland vegetable a millennium ago.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-     "published": "2026-11-30T01:02:24.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "f277c05e9590",
-    "topic": "Money",
-    "emoji": "📉",
-    "title": "Why do copper prices swing with investor mood?",
-    "body": "Copper prices jumped after hitting an 11-month low. This happened because tech stocks recovered and investors felt safer. Copper is needed for AI data centers and power cables. So its price moves with tech hype, not just real demand.",
-    "dig": [
-     {
-      "q": "How do copper prices affect wire makers?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20copper%20prices%20affect%20wire%20makers%3F"
-     },
-     {
-      "q": "Why did copper hit a record high?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20copper%20hit%20a%20record%20high%3F"
-     },
-     {
-      "q": "What role does AI play in copper demand?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20role%20does%20AI%20play%20in%20copper%20demand%3F"
-     }
-    ],
-    "source": "The Daily Brief (Zerodha)",
-    "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-15"
-   }
   }
  ],
- "updated": "2026-12-01T10:20:42.078Z"
+ "updated": "2026-12-01T16:20:51.564Z"
 }
