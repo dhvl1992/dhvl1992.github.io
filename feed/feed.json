@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-01T05:14:37.112Z",
+   "stories": [
+    {
+     "id": "b7af56359b05",
+     "topic": "Business",
+     "emoji": "🥤",
+     "headline": "Why is Coke's biggest Indian partner losing its fizz?",
+     "body": "Coca-Cola is selling part of its biggest Indian bottler to the public. But this bottler makes very little profit on each drink it sells. Coca-Cola sets the prices and takes a large share of the money. So half of the bottler's factories sit empty and unused for long periods. Plus, a rival company is selling similar drinks at much lower prices. This squeezes the bottler's earnings from both sides at once. Investors now worry if thin margins can survive this tough market.",
+     "aha": "Owning the brand is profitable, but the physical factories often lose money because the brand owner controls the pricing.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/is-cokes-largest-indian-bottler-losing",
+     "published": "2026-12-01T02:14:00.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "e88aa16179e1",
+     "topic": "Mind",
+     "emoji": "🌱",
+     "headline": "Is being single actually better for your personal growth?",
+     "body": "Many single people wait for a partner before trying new things. But research shows seeing singlehood as freedom helps people grow. This mindset leads to more new hobbies and less anxiety. Surprisingly, most of these new experiences happen with friends, not alone. So the idea of a lonely solo quest is actually a myth. People feel more satisfied when they use their time to explore. This proves you do not need a relationship to feel fulfilled.",
+     "aha": "You'd think solo growth means doing everything alone, but the study found most new experiences were social.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
+     "published": "2026-11-30T19:00:44.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "2db78fcc5a03",
+     "topic": "Tech",
+     "emoji": "🔐",
+     "headline": "Is AI really breaking our digital security codes right now?",
+     "body": "Anthropic found a theoretical way to break future security codes. But running this attack would take longer than the universe's age. So it is not a practical threat to your data today. Cryptographers confirmed the math works but the time is impossible. This means current security systems remain safe for now. The discovery is more of a warning than an emergency. It shows we should keep updating our digital defenses anyway.",
+     "aha": "A scary-sounding AI threat can be useless if the time required to use it exceeds the age of the universe.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-11-30T23:55:57.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "947a7b2e6929",
+     "topic": "Economics",
+     "emoji": "🌍",
+     "headline": "Why did the world's biggest climate meeting fail to agree?",
+     "body": "Ninety-three thousand people gathered for the largest climate summit ever. But countries could not agree on the main final document. Some nations refused to accept language about leaving fossil fuels. So the draft was changed to remove those specific commitments. This was the first time since 2009 a summit ended without a deal. The failure shows how hard it is to get everyone to agree. The structure of the conference may be part of the problem.",
+     "aha": "The biggest meeting in history failed because one group refused to accept a specific phrase about energy sources.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/why-did-cop31-fail/",
+     "published": "2026-12-01T01:30:11.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "f9dae32f42f3",
+     "topic": "AI",
+     "emoji": "🧪",
+     "headline": "Can AI run a chemistry lab without human help?",
+     "body": "Scientists usually guess a hypothesis and then test it slowly. A new AI team did this whole process in just one month. The AI picked the experiments and used robots to run them. Humans still helped, but the AI drove the main decisions. This speed could help find better batteries or new drugs faster. The lab was built specifically for the AI to operate it. This shows the gap between human and AI science is closing.",
+     "aha": "The lab was not just automated; it was designed with the AI as the primary user, not the human.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+     "published": "2026-11-30T17:00:00.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "6b85eabd3d11",
+    "topic": "Tech",
+    "emoji": "🕵️",
+    "title": "Why did experts hide a major crypto breakthrough?",
+    "body": "Anthropic presented a cryptanalysis breakthrough at a secret MIT workshop. The event was invitation-only and held behind closed doors. Experts debated whether to disclose the findings publicly or keep them secret. This raises questions about how to handle dangerous theoretical discoveries.",
+    "dig": [
+     {
+      "q": "What is the Lattice Frontier Workshop?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Lattice%20Frontier%20Workshop%3F"
+     },
+     {
+      "q": "Why did NIST attend the secret meeting?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20NIST%20attend%20the%20secret%20meeting%3F"
+     },
+     {
+      "q": "How does responsible disclosure work in crypto?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20responsible%20disclosure%20work%20in%20crypto%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
+   },
+   "try": {
+    "id": "d1cbbfcce621",
+    "name": "The Daily Brief (Zerodha)",
+    "emoji": "📰",
+    "what": "It is a podcast and video series that explains Indian market stories. You can listen to it on Spotify, Apple Podcasts, or watch on YouTube.",
+    "why": "It simplifies complex financial news so you understand the 'why' and 'how' behind market moves.",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-01T00:57:27.991Z",
    "stories": [
     {
@@ -627,95 +724,7 @@
     "source": "The Conversation",
     "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646"
    }
-  },
-  {
-   "at": "2026-11-29T19:55:25.290Z",
-   "stories": [
-    {
-     "id": "160fcf0a7d8f",
-     "topic": "History",
-     "emoji": "📜",
-     "headline": "Gen Z protests force education minister's resignation",
-     "body": "Gen Z students protested in July, demanding the minister quit after student suicides. The suicides followed a leaked exam paper and cancelled medical training test. Millions joined peaceful protests across India, leading to the minister's resignation. Later protests flared when a voter list deletion scandal surfaced. The incident showed India’s long tradition of non‑violent protest. Gandhi’s movements set the pattern for peaceful change. The protests echo Gandhi’s legacy of mass, peaceful action.",
-     "aha": "You’d think modern India’s protests are new, but they echo Gandhi’s century‑old non‑violent tactics.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/from-gandhi-to-gen-z-a-century-of-protest/",
-     "published": "2026-11-27T14:37:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "8a4f588b43de",
-     "topic": "History",
-     "emoji": "⚔️",
-     "headline": "Union veterans fought for recognition after Civil War",
-     "body": "After the war, many Union soldiers felt ignored by society. Employers often refused to hire wounded veterans, offering little support. Veterans protested, staging mock battles to remind towns of war’s cost. They demanded better benefits and recognition for their sacrifices. The Grand Army of the Republic formed to lobby for veterans’ rights. Some veterans wanted Jefferson Davis executed for treason. Yet Davis was released and became a Lost Cause symbol.",
-     "aha": "So what? Veterans’ anger shows that even heroes can feel forgotten after war.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/union-veterans-and-the-bitter-aftermath-of-the-civil-war/",
-     "published": "2026-11-24T14:34:41.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "ed7d5a599c7f",
-     "topic": "Geopolitics",
-     "emoji": "🇮🇱",
-     "headline": "Netanyahu and Eisenkot halt unity government talks",
-     "body": "Netanyahu and Eisenkot met to bridge differences after Israel’s election. They discussed a rotating premiership and a national unity government. But serious gaps remained, so no further meetings were scheduled. Eisenkot will now negotiate with his own bloc to form a government. Netanyahu offered to be alternate prime minister initially. The talks ended without a new coalition agreement. Israel’s political deadlock continues with no clear leader.",
-     "aha": "Hidden link: a rotating premiership could keep both leaders in power, but it stalled negotiations.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-29T14:47:03.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "fa13264356db",
-     "topic": "Business",
-     "emoji": "🚍",
-     "headline": "Translink ends 25% off peak fares after 09:30",
-     "body": "Translink will no longer offer a 25% discount after 09:30. The change is due to financial pressures on the transport system. Passengers will pay full fare during off‑peak hours. The decision affects commuters across the region.",
-     "aha": "Daily life impact: commuters must budget more for early‑morning travel.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-29T06:50:21.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "696306cad3c8",
-     "topic": "Wow",
-     "emoji": "🕳️",
-     "headline": "Black hole mergers follow simple thermodynamic law",
-     "body": "Researchers found a thermodynamic principle predicts black hole merger outcomes. Black holes merge, releasing gravitational waves that ripple spacetime. Scientists usually need supercomputers to model these events. The new approach uses only two final numbers: mass and spin. The law links black hole physics to everyday thermodynamics. It offers a shortcut for predicting merger remnants. The finding may deepen understanding of gravity.",
-     "aha": "Striking detail: black holes obey a simple rule like a bell ringing down to two numbers.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-     "published": "2026-11-29T11:03:12.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "b8deb9d1c64e",
-    "topic": "Economics",
-    "emoji": "💰",
-    "title": "Why US government is buying stakes in private companies",
-    "body": "NPR interview reveals government deals to acquire private company shares. The trend shows increasing state involvement in the economy. The conversation explores motivations behind these acquisitions. It raises questions about market influence and regulation.",
-    "dig": [
-     {
-      "q": "What motivates government stake purchases?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20motivates%20government%20stake%20purchases%3F"
-     },
-     {
-      "q": "How does this affect market competition?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20market%20competition%3F"
-     },
-     {
-      "q": "What sectors are most targeted?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20sectors%20are%20most%20targeted%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
-   }
   }
  ],
- "updated": "2026-12-01T00:57:27.991Z"
+ "updated": "2026-12-01T05:14:37.112Z"
 }
