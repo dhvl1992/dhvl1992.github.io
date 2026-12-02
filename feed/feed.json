@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T02:24:25.071Z",
+   "stories": [
+    {
+     "id": "e44cd33d347d",
+     "topic": "Science",
+     "emoji": "🧊",
+     "headline": "How WWII ideas created ice stronger than concrete",
+     "body": "Ice is cheap but breaks easily when a small crack starts spreading. Scientists wanted to fix this weakness using an old wartime idea. They added tiny plant crystals to the ice to make a rigid network. But the crystals needed a special glue to stick to the frozen water. So they engineered a protein that acts as a molecular bridge. This new material, BioPykrete, bends instead of shattering under pressure. It now absorbs seventy times more energy than ordinary ice before breaking.",
+     "aha": "Old military experiments from the 1940s are now the blueprint for building materials in the Arctic.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+     "published": "2026-12-01T12:42:15.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "8361cbc5cbb0",
+     "topic": "History",
+     "emoji": "⚖️",
+     "headline": "Why Italian victims changed America’s view on lynching",
+     "body": "Most lynching victims in the US were Black, and the press ignored them. But in 1891, a mob killed eleven Italian immigrants in New Orleans. Their deaths shocked the world because Italy demanded justice for its citizens. This turned a local crime into a serious international diplomatic crisis. White Americans could no longer ignore the violence as a 'Southern folkway.' The pressure forced the US government to take the issue seriously. This event helped start the movement that eventually ended the practice.",
+     "aha": "International diplomacy, not domestic moral outrage, was the main force that stopped the practice.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/",
+     "published": "2026-11-30T14:43:44.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "bd6ddbf7d8e0",
+     "topic": "Geopolitics",
+     "emoji": "🇰🇵",
+     "headline": "Why Kim Jong Un is courting China’s favor",
+     "body": "Kim Jong Un arrived in Beijing for his first official state visit. He received a 21-gun salute and a red carpet welcome. But North Korea has recently grown closer to Russia for military support. This shift worries China, which wants its neighbor to open its economy. So Kim told Xi that China remains his most reliable friend. He promised to expand trade, technology, and agriculture cooperation. He is trying to reassure Beijing that the alliance remains strong.",
+     "aha": "The visit was a strategic signal to keep China invested while North Korea balances relations with Russia.",
+     "source": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
+     "published": "2026-12-01T22:14:16.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "2758605dbbb6",
+     "topic": "Business",
+     "emoji": "📱",
+     "headline": "Why 5G hasn’t paid off for Indian telcos",
+     "body": "Indian telecom companies spent nearly four lakh crore rupees on 5G. But users didn’t see enough value to pay higher prices. For WhatsApp and YouTube, the older 4G network already worked well. So operators raised prices slightly to try and recover their costs. This helped a bit, but revenue per user is still too low. They now hope fixed wireless access will bring in more money. This service uses 5G to provide home internet without laying cables.",
+     "aha": "The technology was ready, but consumer habits were not, creating a massive revenue gap.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/as-we-prepare-for-6g-has-5g-even-paid-off/",
+     "published": "2026-12-02T01:30:20.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "e6c67c5dc5f7",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "How patience built a trillion-dollar investment empire",
+     "body": "Warren Buffett started buying stocks at age eleven with a small sum. He learned that markets reward those who wait for the right price. His mentor taught him to buy undervalued companies with strong basics. But his partner Charlie Munger changed his strategy significantly. Munger advised buying wonderful businesses at fair prices instead. This shift led to iconic investments in companies like Apple. The result was a corporate empire worth over one trillion dollars.",
+     "aha": "The biggest change in his career came from a partner who told him to stop looking for cheap bargains.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+     "published": "2026-12-01T23:22:32.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "d66ebf83aa05",
+    "topic": "Science",
+    "emoji": "🧬",
+    "title": "Why scientists cannot agree on what life is",
+    "body": "Lab-made cells can grow and divide but are not considered alive. Biologists asked experts to define life and got sixty-eight different answers. NASA defines it differently than philosophers or biologists do. The more we learn, the harder it is to draw the line.",
+    "dig": [
+     {
+      "q": "What is the minimum for life?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20minimum%20for%20life%3F"
+     },
+     {
+      "q": "Why is NASA’s definition limited?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20NASA%E2%80%99s%20definition%20limited%3F"
+     },
+     {
+      "q": "Are SpudCells actually alive?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20SpudCells%20actually%20alive%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/science-tech/68-ways-to-define-life/"
+   }
+  },
+  {
    "at": "2026-12-01T16:20:51.564Z",
    "stories": [
     {
@@ -660,104 +748,7 @@
     "url": "https://archive95.net/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-11-30T04:02:43.269Z",
-   "stories": [
-    {
-     "id": "6a66f01d55bb",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why do poor countries beg to stay poor?",
-     "body": "Nepal and Bangladesh were set to lose their least developed country status. But both nations asked the UN for three extra years instead. This label sounds bad, yet it brings special trade benefits. So they chose to keep the disadvantage for financial safety. The UN agreed to their unusual request for more time. This shows that economic labels can be strategic tools. It matters because status changes affect global trade deals.",
-     "aha": "You'd think countries want to drop poor labels, but they keep them to save money.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/how-is-spicejet-surviving-why-7-eleven-failed-and-more/",
-     "published": "2026-11-28T01:30:15.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "ae053a3f86fa",
-     "topic": "Money",
-     "emoji": "⚖️",
-     "headline": "Can fake gold fool even official purity tests?",
-     "body": "Gold lovers trust hallmarks to prove their jewelry is pure. But a metal called rhenium can hide inside gold pieces. Its density is so close that standard tests miss it completely. So fake gold passes certification while losing real value. Jewelers face huge losses when old gold exchanges fail. This trick works because rhenium does not mix evenly. It matters because your trusted brand may not protect you.",
-     "aha": "Official hallmarks are not enough protection if the metal hides from basic tests.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/the-bisleri-crackdown-fake-hallmarked-gold-and-more/",
-     "published": "2026-11-29T01:30:30.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "09cea78ee5bc",
-     "topic": "Health",
-     "emoji": "🌙",
-     "headline": "Do night owls retire early due to poor health?",
-     "body": "People have natural preferences for when they feel most alert. Researchers tracked thousands of people over twelve long years. They found night owls had a much higher risk of disability. So their body clocks may hurt their long-term health. This link held true for both men and women. The study suggests sleep timing affects future work ability. It matters because your sleep schedule shapes your career.",
-     "aha": "Your natural sleep time might predict your ability to work in old age.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
-     "published": "2026-11-30T02:54:32.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "85d050654355",
-     "topic": "Society",
-     "emoji": "🎓",
-     "headline": "Why do rich graduates earn more with same degrees?",
-     "body": "Students from poor backgrounds often earn less than rich peers. This gap starts small but grows over ten years. Even with identical degrees, the pay difference remains wide. So social connections and class rules likely play a role. Rich students seem to understand unwritten workplace rules better. This advantage persists even in the most prestigious jobs. It matters because a degree alone does not ensure equality.",
-     "aha": "A degree opens the door, but social capital decides how far you go.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-30T00:02:13.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "ee86de2a480b",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Do different psychedelics leave different marks on brains?",
-     "body": "Scientists often group all psychedelic drugs together as one type. But new brain scans show they actually work differently. Each drug affects specific brain networks in unique ways. So LSD, psilocybin, and 2C-B leave distinct traces. These differences remain visible even a week later. This means one drug may not fit all mental health needs. It matters because treatment should match the specific brain effect.",
-     "aha": "One-size-fits-all psychedelic therapy might be wrong because each drug targets different brain areas.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-     "published": "2026-11-29T09:13:43.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "be6f259f60bf",
-    "topic": "Science",
-    "emoji": "🌀",
-    "title": "Is searching for ultimate reality a mistake?",
-    "body": "A famous physicist calls simulation theory a stupid idea. He argues physics and philosophy point to the same place. Giving up on foundations might reveal a deeper truth. It is worth digging into how we define reality itself.",
-    "dig": [
-     {
-      "q": "What is Carlo Rovelli's main argument?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20Carlo%20Rovelli's%20main%20argument%3F"
-     },
-     {
-      "q": "How does Buddhist philosophy relate to physics?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Buddhist%20philosophy%20relate%20to%20physics%3F"
-     },
-     {
-      "q": "Why is simulation theory considered flawed?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20simulation%20theory%20considered%20flawed%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/conversations/rovelli-simulation-theory/"
-   },
-   "try": {
-    "id": "9eeacd3912aa",
-    "name": "Venndetta",
-    "emoji": "📊",
-    "what": "It is a website with daily Venn diagram puzzles. You solve them using real-world data sets.",
-    "why": "It makes learning data visualization fun through daily challenges.",
-    "url": "https://trost.co/venndetta/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-01T16:20:51.564Z"
+ "updated": "2026-12-02T02:24:25.071Z"
 }
