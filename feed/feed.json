@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T13:14:06.810Z",
+   "stories": [
+    {
+     "id": "5bfa42b4c369",
+     "topic": "Society",
+     "emoji": "🏍️",
+     "headline": "Why does a man wear five kilos of gold?",
+     "body": "Prem Singh walks through Patna wearing heavy gold chains. But this weight is a job that never ends. So he appears at weddings to add a special sparkle. Yet the heat and the metal are physically exhausting. So he must constantly manage his public image. But the local adoration makes the pain worth it. So his life shows how fame is a performance.",
+     "aha": "You'd think wealth brings freedom, but for Singh, the gold is a heavy burden that defines his identity.",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+     "published": "2026-12-02T11:01:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "b35ab1edbb79",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "How do processed foods change young brains in two weeks?",
+     "body": "Researchers gave young adults a diet of processed foods. But after two weeks, their brains changed how they reacted to rewards. So the orbitofrontal cortex, which values food, became less active. Yet older adults in the study showed no such brain changes. So the younger brains were more sensitive to this industrial diet. But when they ate normal food, their brain activity returned. So early exposure to processed food may shape brain development.",
+     "aha": "Your brain's reward system can be chemically rewired by just two weeks of eating junk food.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+     "published": "2026-12-02T12:13:08.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "9c055f877231",
+     "topic": "Business",
+     "emoji": "💼",
+     "headline": "Why do employers value thinking skills over AI tools?",
+     "body": "Employers worry that AI tools change too fast to rely on. So they prioritize candidates who can think critically and adapt. But communication skills still top the list for new hires. Yet knowing how to use AI is seen as less crucial. So employers want people who can judge and move with tech. But this means human judgment remains the most valuable asset. So learning to think clearly matters more than learning software.",
+     "aha": "Employers don't fear your AI skills; they fear your inability to think critically when the tech changes.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+     "published": "2026-12-02T10:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "4fcad97da33b",
+     "topic": "Economics",
+     "emoji": "✨",
+     "headline": "Is income inequality actually falling when measured differently?",
+     "body": "Standard charts show the top 1% share staying flat. But most people in 1820 lived near subsistence levels. So measuring only the surplus above survival reveals a shift. Yet the top 1% share of that surplus dropped sharply. So the bottom 50% gained much more relative power. But taxes and transfers caused only a small part of this. So growth itself lifted most people above the poverty line.",
+     "aha": "The real story of inequality is not about the rich getting richer, but the poor escaping subsistence.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
+     "published": "2026-12-02T12:18:13.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "5eb5fa27a80a",
+     "topic": "Mind",
+     "emoji": "🎮",
+     "headline": "Can you play video games using only your thoughts?",
+     "body": "Yale scientists built a system to control games with brains. But old methods required ten long and tiring training sessions. So many users failed to learn the basic controls. Yet the new system uses the brain's natural patterns. So users learned much faster with less effort. But the brain also reorganized itself to support the skill. So this design makes mind-control technology much more effective.",
+     "aha": "Technology works best when it follows the brain's natural structure, rather than forcing it to adapt.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+     "published": "2026-12-02T11:57:59.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "634cddbd7a9e",
+    "topic": "Money",
+    "emoji": "💸",
+    "title": "Where does Warren Buffett's massive fortune actually go?",
+    "body": "Buffett pledged to give away most of his wealth. So his children will inherit less than one percent. But he donated over seventy billion dollars to charity. So his money now supports specific family-run foundations.",
+    "dig": [
+     {
+      "q": "What is the Giving Pledge?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Giving%20Pledge%3F"
+     },
+     {
+      "q": "Why did Buffett stop giving to Gates?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Buffett%20stop%20giving%20to%20Gates%3F"
+     },
+     {
+      "q": "How do family foundations work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20family%20foundations%20work%3F"
+     }
+    ],
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
    "at": "2026-12-02T10:03:51.058Z",
    "stories": [
     {
@@ -660,104 +748,7 @@
     "url": "https://devicedaw.github.io/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-11-30T20:28:06.841Z",
-   "stories": [
-    {
-     "id": "dc902ab0ee5a",
-     "topic": "Math",
-     "emoji": "🧠",
-     "headline": "AI solved math's hardest problem. What happens next?",
-     "body": "Mathematicians once thought the Riemann hypothesis was impossible to solve. But an AI model helped a researcher crack it recently. So experts are now feeling numb to these sudden shocks. Now companies are racing to solve even harder problems. Some worry this speed signals dangerous artificial general intelligence. Others hope it will soon help cure major diseases. The field now waits to see what comes after the top prize.",
-     "aha": "Solving the hardest math problem did not end the race; it shifted the goalpost to biology and security.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "published": "2026-11-30T18:19:07.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "37f760625fef",
-     "topic": "Tech",
-     "emoji": "📐",
-     "headline": "Is math dead because AI writes the proofs?",
-     "body": "AI recently generated a massive proof for a famous math problem. But the solution is too long for humans to check easily. So mathematicians worry about losing the deep understanding behind answers. They are now rethinking what makes their work valuable. This matters because math powers essential tech like MRI scans. The field must move from just solving to truly digesting ideas. This shift ensures math remains useful for real-world technology.",
-     "aha": "The crisis is not about finding answers, but about losing the human understanding that makes those answers useful.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-1287177/",
-     "published": "2026-11-30T18:30:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "75cd53ab9577",
-     "topic": "Mind",
-     "emoji": "🧘",
-     "headline": "Does mindfulness make manipulative coworkers more dangerous?",
-     "body": "Companies use mindfulness to help workers feel calmer and happier. But a new study found a surprising dark side. Participants who were naturally manipulative became more aware of their feelings. So they felt stronger contempt and anger toward their coworkers. This sharpened their negative traits instead of calming them down. The mindful group reported more hostile behavior at work. This shows awareness alone does not automatically make people better.",
-     "aha": "You'd think mindfulness makes everyone nicer, but for some personalities, it just sharpens their existing negative traits.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186/",
-     "published": "2026-11-30T19:30:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "5e3f8f205f78",
-     "topic": "Health",
-     "emoji": "🎨",
-     "headline": "Why doctors are now prescribing art gallery visits",
-     "body": "Doctors in Canada now prescribe time in art galleries. Patients visit to look at nature paintings by famous artists. This program combines the healing power of nature with visual art. It is the first such partnership between a gallery and a health program. Visitors use guides to practice slow looking and observation. This helps combat isolation and encourages mental engagement. The goal is to make nature healing accessible to everyone.",
-     "aha": "Art galleries are becoming medical tools, proving that looking at nature paintings can be a formal health treatment.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/when_your_doctor_prescribes_a_visit_to_an_art_gallery",
-     "published": "2026-11-24T12:04:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "3eadcaf1eff8",
-     "topic": "AI",
-     "emoji": "🕵️",
-     "headline": "AI solved a 200-year-old art mystery in 20 minutes",
-     "body": "Historians could not identify the artist of an old sketchbook. But an AI model found the answer in just twenty minutes. It linked the sketch to a forgotten French nobleman's diary. The AI searched databases that human scholars would never connect. This proves AI can solve problems outside of math and code. Historians are now both excited and frightened by this speed. The discovery shows AI can bridge unrelated historical records.",
-     "aha": "AI's ability to connect unrelated archives means historical research is changing faster than the field can adapt.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-     "published": "2026-11-30T20:09:28.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "6b85eabd3d11",
-    "topic": "Tech",
-    "emoji": "🔐",
-    "title": "Can AI crack the codes that protect the internet?",
-    "body": "Anthropic recently presented new results in theoretical cryptanalysis. These findings were shared at a private, invitation-only workshop. Security experts discussed how to handle such dangerous breakthroughs. This raises urgent questions about the future of digital safety.",
-    "dig": [
-     {
-      "q": "What is theoretical cryptanalysis?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20theoretical%20cryptanalysis%3F"
-     },
-     {
-      "q": "Why was the workshop invitation-only?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20the%20workshop%20invitation-only%3F"
-     },
-     {
-      "q": "How do we protect data now?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20protect%20data%20now%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
-   },
-   "try": {
-    "id": "145a62a39ba6",
-    "name": "Show HN: I made a tiny live replica of SFO",
-    "emoji": "✈️",
-    "what": "This is a small, live digital replica of San Francisco International Airport. It likely shows real-time data or a visual simulation of the airport.",
-    "why": "It is a fun way to watch airport activity from anywhere without traveling.",
-    "url": "https://tinysfo.com/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-02T10:03:51.058Z"
+ "updated": "2026-12-02T13:14:06.810Z"
 }
