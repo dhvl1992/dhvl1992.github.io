@@ -1,6 +1,6 @@
 # dhvl1992 — Design rules
 
-Every app in this project follows ONE look: thin gold on charcoal — quiet, premium, still easy to read.
+Every app in this project follows ONE look: iPhone-style — premium, calm, easy on the eyes, light or dark with the phone.
 The values live in [`theme.css`](theme.css). Do not invent new colors, fonts or sizes in an app.
 
 ## How an app uses it — two shared files, one line each
@@ -22,28 +22,27 @@ Offline apps (with their own service worker, like Reader) may copy the token val
 into their own CSS instead of linking — but the values must match `theme.css`.
 
 ## The rules
-**The mood:** a thin gold line on charcoal — like a watch brand or a black-card banking app. Calm comes from empty space.
-It must still be a working UI: easy to read, easy to tap.
+**The feel:** like a good iPhone app — premium because it is calm, clear and consistent, not because it is decorated.
+Easy on the eyes every day: light in the day, dark at night, **following the phone's own setting**.
 
-1. **Colors** — charcoal page with a soft top-light gradient (`--page`), warm ivory text `#ece7dd` (not pure white),
-   grey secondary text `#958f85`. **One accent only: soft gold `#c9a96e`**, for the single main action and the signature line.
-   Positive numbers may use `--good`, problems `--warn` — nothing else gets color. **Always dark** — pages declare `color-scheme: dark`.
-2. **Font** — Montserrat (thin geometric sans), self-hosted at `/fonts/montserrat.woff`.
-   - **CAPS + wide letter spacing** only for titles, section labels, buttons, tabs (`--track` .24em, `--track-sm` .18em). The spacing is what reads "premium".
-   - **Body text stays normal case, weight 400**, 16px, line height 1.65 — thin caps are a mood, not something to read paragraphs in.
-   - Page title 20px weight 300 caps; labels/buttons 11px weight 500 caps.
-3. **The gold line** — is both decoration and the input field. A title has a 32px gold line under it (`.title`).
-   An input is just a line you write on (`.input`): no box, a gold hairline that brightens on focus.
-4. **Space** — 8-point scale: 8 / 16 / 24 / 32 / 48 / 72. Most of the screen is empty on purpose. When unsure, add more space.
-5. **Shape** — fine, nearly square edges (2–3px). No pills, no heavy shadows. Separate things with a hairline (`--line`, gold at 16%) or space.
-6. **Buttons** — hairline frame, caps. The main button is gold outline + gold text (`.btn-primary`), never a big gold block.
+1. **Colors** — iOS system palette. Light: grey page `#f2f2f7`, white cards, text `#1c1c1e` (soft, not pure black), grey `#6e6e73`.
+   Dark: black page, `#1c1c1e` cards, text `#f2f2f7`. **One accent only: iOS blue** (`#007aff` / `#0a84ff` dark).
+   Green (`--good`) only for positive numbers, red (`--warn`) only for problems. Pages declare `color-scheme: light dark`.
+2. **Font** — the phone's own font (`--font`): San Francisco on iPhone, Roboto on Android. Nothing to download.
+   - Large page title 34px bold (`.title`). Section titles 22px bold. Body 17px regular. Secondary 15px. Labels 13px.
+   - Hierarchy comes from **weight and size**, not color or capitals. Use CAPS only for small grouped-list labels (`.label`).
+3. **Grouped lists** — content sits in white rounded cards on the grey page (iOS "inset grouped"). Rows are split by a thin hairline (`--line`), not boxes.
+4. **Space** — 8-point scale: 8 / 16 / 24 / 32 / 48 / 72. 20px side margins on phones.
+5. **Shape** — soft rounded corners: cards 16px, buttons 12px, fields 10px, switches 9px. Shadows almost invisible (none in dark mode).
+6. **Controls** — buttons are filled and 50px tall (`.btn-primary` blue, `.btn` grey with blue text). Switches are the iOS segmented control (`.seg`).
+   Fields are soft grey fills (`.input`). Every tap target is at least 44px.
 7. **Few things per screen.** One title, one short line of help, then the content.
-8. **Icons** — no tile of their own (the card is the frame), quiet grey shapes, at most one gold shape. Drawn as inline SVG.
-9. **Every app loads `/topbar.js`.** The bar is the way home — no separate "← All apps" link.
+8. **Icons** — soft rounded tile, dark shapes, at most one blue shape. Drawn as inline SVG.
+9. **Every app loads `/topbar.js`.** The frosted top bar is the way home — no separate "← All apps" link.
 10. **One app, not many.** Apps link `/manifest.json` (the hub's). No app has its own manifest, so the phone installs only "dhvl1992".
 11. **No third-party scripts or fonts** (no CDNs, ads, analytics). All apps share this website, so any script could read your MyBrain login.
-    Copy libraries and fonts into the repo instead (like `mybrain/vendor/`, `/fonts/`).
-12. **Offline apps** (with a caching service worker) must also cache `/theme.css`, `/topbar.js`, `/apps.js` and `/fonts/montserrat.woff`.
+    Copy libraries into the repo instead (like `mybrain/vendor/`).
+12. **Offline apps** (with a caching service worker) must also cache `/theme.css`, `/topbar.js` and `/apps.js`.
 
 ## Adding a new app
 1. Make its own repo **with a lowercase name** (web addresses are case-sensitive: `Reelscribe` ≠ `reelscribe`), turn on GitHub Pages (Settings → Pages → `main` / root).
