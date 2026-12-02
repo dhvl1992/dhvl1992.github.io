@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T21:47:53.207Z",
+   "stories": [
+    {
+     "id": "1f9d98a39a04",
+     "topic": "Math",
+     "emoji": "⚖️",
+     "headline": "Why fair sharing is mathematically impossible sometimes",
+     "body": "Scientists wanted a rule where no one feels jealous of their share. They called this rule EFX, meaning envy is gone if one item is removed. For years, experts could not prove this fair split always exists. So they searched for a case where this rule completely breaks down. They finally found a specific counterexample that proves it is false. This shows that perfect fairness is not always possible in the real world. The result matters because it changes how we design sharing systems.",
+     "aha": "You'd think fairness is just about equal shares, but math proves some splits are inherently unfair no matter how you cut them.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+     "published": "2026-12-02T14:55:39.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "3b4576a656f5",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "How AI watches deadly brain cancer cells move",
+     "body": "Brain cancer cells hide in healthy tissue, making them hard to remove. Surgeons cannot see these tiny invaders moving in real time. So researchers built a tool called GlioTrace using AI and microscopes. It tracks thousands of individual cells over days in living tissue. The AI noticed cells changed shape and movement patterns unexpectedly. Some cells moved along blood vessels, while others spread widely. This helps doctors understand why cancer returns after surgery.",
+     "aha": "Watching cells move in real time reveals that cancer is not a static mass but a dynamic, shifting swarm.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+     "published": "2026-12-02T12:25:20.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "511b3d4b367a",
+     "topic": "Mind",
+     "emoji": "🗣️",
+     "headline": "Why online gossip might actually help your stress",
+     "body": "The author used to judge people for sharing celebrity rumors online. But moving abroad changed her view on social media gossip. She realized these stories help people process life’s big stresses. So gossip acts like a safe way to talk about difficult feelings. It connects strangers through shared cultural moments and emotions. This shift shows that judgment is not always the right response. Understanding this helps us be kinder to online communities.",
+     "aha": "Gossip is not just idle chatter; it is a social tool that helps people manage stress and feel connected.",
+     "source": "Psyche",
+     "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
+     "published": "2026-12-02T11:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "7500d758a3bb",
+     "topic": "Health",
+     "emoji": "📉",
+     "headline": "Why American midlife memory is declining while others improve",
+     "body": "Most countries see better memory in younger middle-aged generations. But the United States shows a worrying decline in this skill. Researchers compared data from sixteen different countries worldwide. They found education and wealth usually boost memory performance. However, poor health and depression can cancel out these gains. So Americans may have less money or worse physical health. This explains why their memory scores are falling behind others.",
+     "aha": "Better education does not guarantee better memory if financial stress and poor physical health undermine the brain's function.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/",
+     "published": "2026-12-02T19:00:21.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "c78b8d69bd14",
+     "topic": "Science",
+     "emoji": "⚛️",
+     "headline": "The bitter rivalry that proved atoms actually exist",
+     "body": "In the 1800s, scientists doubted that atoms were real things. Some called atomism mere philosophy instead of true physics. Ernst Mach argued atoms were just useful math tools. Ludwig Boltzmann fought back, insisting atoms were physical reality. They debated fiercely in lectures and scientific journals. Their rivalry pushed the field to demand better evidence. This conflict eventually led to the proof of atomic structure.",
+     "aha": "The biggest scientific breakthroughs often come from bitter arguments between brilliant minds who refuse to agree.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/books/the-great-atom-debate/",
+     "published": "2026-12-02T15:30:00.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "9cd95de545e5",
+    "topic": "AI",
+    "emoji": "🤖",
+    "title": "Why we should stop calling LLMs 'AI'",
+    "body": "The author argues that 'AI' is a marketing term for LLMs. He believes the technology is often overstated by companies. The document lists specific technical objections to the hype. It is worth reading to understand the real limits of the tech.",
+    "dig": [
+     {
+      "q": "What is a Large Language Model?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20Large%20Language%20Model%3F"
+     },
+     {
+      "q": "How is LLM different from AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20LLM%20different%20from%20AI%3F"
+     },
+     {
+      "q": "Why do companies use the term AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20companies%20use%20the%20term%20AI%3F"
+     }
+    ],
+    "source": "Hacker News",
+    "url": "https://eugenrochko.com/robots"
+   },
+   "try": {
+    "id": "f545f0439ed5",
+    "name": "Gully Cricket",
+    "emoji": "🏏",
+    "what": "It is a website or app called Gully Cricket. The title suggests it is related to playing or tracking cricket.",
+    "why": "It sounds like a fun, casual way to engage with the sport of cricket.",
+    "url": "https://varun.ca/gully-cricket/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-02T13:14:06.810Z",
    "stories": [
     {
@@ -651,104 +748,7 @@
     "url": "https://github.com/petabyt/clanker-rkqemu",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-01T00:57:27.991Z",
-   "stories": [
-    {
-     "id": "ebf7c38b1984",
-     "topic": "Science",
-     "emoji": "👂",
-     "headline": "How the inner ear really hears low sounds",
-     "body": "Scientists thought the ear worked like a piano keyboard. But new tests showed low sounds vibrate many spots at once. So the old theory of hearing is likely incomplete. This means current hearing aids might miss key details. Future implants could copy these complex vibration patterns. That change would make artificial hearing feel much richer. The discovery helps us understand how brains decode sound.",
-     "aha": "You'd think hearing is simple location mapping, but low sounds trigger a whole network of vibrations simultaneously.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-     "published": "2026-11-30T12:34:53.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "b59f535d2996",
-     "topic": "Society",
-     "emoji": "🤝",
-     "headline": "Why relationships are the real secret to happiness",
-     "body": "Top experts studied happiness for six hundred collective years. They found that people, not money, drive life satisfaction. But happiness is a daily process, not a permanent state. So even happy people face hard times and sadness. Yet having just one reliable friend changes everything. More connections compound that feeling of well-being. Deliberate choices matter more than ideal life circumstances.",
-     "aha": "Happiness is not a destination you reach, but a daily practice built on reliable human connections.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-     "published": "2026-11-30T12:25:06.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "1e1be0b6fe0d",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How a gaming chip company became an AI giant",
-     "body": "Nvidia started by making graphics chips for video games. But its powerful processors found uses in many fields. Then ChatGPT launched, creating massive demand for computing power. So data centers rushed to buy Nvidia's specific chips. This pushed the company past Apple and Microsoft in value. It briefly became the world's first five-trillion-dollar firm. Now personal scandals have caused its stock to slip.",
-     "aha": "A company built for gaming graphics unexpectedly became the backbone of the entire artificial intelligence revolution.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T00:04:39.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "66740861c05c",
-     "topic": "Wow",
-     "emoji": "🐛",
-     "headline": "A deep-sea worm hides a microscopic dragon ball",
-     "body": "A strange worm lives where no sunlight ever reaches. It survives without oxygen by hosting helpful bacteria. Scientists found a special cell structure for these bugs. This organelle acts like a tiny dragon ball. It feeds the worm energy from chemical reactions. This discovery proves animals can evolve such tools. It opens new doors for studying deep-sea life.",
-     "aha": "Animals can evolve specialized internal structures just to house bacteria that provide them with food.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-     "published": "2026-11-30T02:03:01.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "963a21ada03a",
-     "topic": "Communication & Persuasion",
-     "emoji": "📱",
-     "headline": "Why viral social media campaigns can still lose elections",
-     "body": "Spain's left dominated housing debates on most social apps. But the right won more views on TikTok videos. So the right's immigration message felt more urgent. Voters cared more about border issues than housing. The left failed to connect its message to feelings. This shows that reach does not equal persuasion power. Elections are won by framing, not just posting volume.",
-     "aha": "Dominating a social media topic is useless if your message does not match the voters' deepest fears.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
-     "published": "2026-11-30T16:15:55.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "6b85eabd3d11",
-    "topic": "Tech",
-    "emoji": "🔐",
-    "title": "Can AI crack all our secret codes?",
-    "body": "Anthropic researchers claimed a major cryptanalysis breakthrough. They presented it at a secret MIT workshop. Experts worry it could break current encryption methods. This raises urgent questions about digital security.",
-    "dig": [
-     {
-      "q": "What is theoretical cryptanalysis?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20theoretical%20cryptanalysis%3F"
-     },
-     {
-      "q": "How does post-quantum encryption work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20post-quantum%20encryption%20work%3F"
-     },
-     {
-      "q": "Why was this meeting secret?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20this%20meeting%20secret%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
-   },
-   "try": {
-    "id": "ac3ef0d3ef17",
-    "name": "Device",
-    "emoji": "🎹",
-    "what": "It is a free, open-source digital audio workstation. You can create music on Mac, Windows, or Linux.",
-    "why": "It offers professional music tools without any cost.",
-    "url": "https://devicedaw.github.io/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-02T13:14:06.810Z"
+ "updated": "2026-12-02T21:47:53.207Z"
 }
