@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T10:03:51.058Z",
+   "stories": [
+    {
+     "id": "6dab9361670c",
+     "topic": "Business",
+     "emoji": "💻",
+     "headline": "Why Zoho stopped training students in basic software?",
+     "body": "Zoho founder Sridhar Vembu announced a major change to their school. They stopped admitting new students for standard software development training. Vembu said job prospects in that field have become very poor. So, the school is now focusing on medical instruments and robotics. This shift happens because AI is automating many traditional coding tasks. Previously, the school trained thousands of future Zoho employees. Now, they prioritize skills that AI cannot easily replace.",
+     "aha": "You'd think tech companies always want more coders, but Zoho is betting on hardware and specialized skills instead.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/",
+     "published": "2026-12-02T09:30:47.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "ba6cb078866a",
+     "topic": "Health",
+     "emoji": "💊",
+     "headline": "How does Viagra help stop cancer from spreading?",
+     "body": "Cancer cells need cholesterol to travel and invade new body parts. Researchers found that Viagra blocks a specific enzyme in the body. This blockage increases a molecule called cGMP inside the cells. That molecule interferes with how cancer cells transport cholesterol. Without enough cholesterol, the cancer cells struggle to spread. The study suggests pairing Viagra with statins might help more. This reveals a hidden link between blood flow and cancer.",
+     "aha": "A drug known for blood flow is now being studied for its ability to starve cancer cells of essential fuel.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+     "published": "2026-12-01T10:21:03.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "9e07fd1323fb",
+     "topic": "Mind",
+     "emoji": "🖐️",
+     "headline": "Does finger length really predict sexual orientation?",
+     "body": "Scientists compare index and ring finger lengths to study hormones. Higher testosterone in the womb often makes ring fingers longer. New research found this pattern works for both men and women. People with male-typical ratios reported stronger attraction to women. However, this only appeared when measuring attraction separately. Using a single straight-to-gay scale made the data look confusing. The study shows that how you ask the question changes the result.",
+     "aha": "The link between fingers and attraction is real, but it only shows up if you measure attractions to men and women separately.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/finger-length-ratios-link-to-sexual-attraction-in-the-same-way-for-men-and-women-when-attraction-is-measured-separately/",
+     "published": "2026-12-01T13:00:39.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "8683cbd1078c",
+     "topic": "Society",
+     "emoji": "🧥",
+     "headline": "Did the Soviet Union actually have a fashion industry?",
+     "body": "Early Soviet leaders viewed fashion as a bourgeois, capitalist affectation. But in the 1930s, they opened official fashion houses in Moscow. Designers were required to use inexpensive, locally available materials. They took trips to villages to study traditional folk art styles. Factories often prioritized quantity over quality to meet state quotas. This meant the beautiful designs rarely reached the general public. The system tried to create a distinct, patriotic Soviet aesthetic.",
+     "aha": "Soviet fashion was a state-controlled experiment that valued ideological purity and quantity over individual creativity and quality.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/",
+     "published": "2026-12-01T14:41:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "8d245eb4321a",
+     "topic": "Science",
+     "emoji": "🥤",
+     "headline": "Can artificial sweeteners damage your DNA in the gut?",
+     "body": "Sucralose, found in many diet drinks, is very sweet but calorie-free. Researchers found it breaks down into a chemical called sucralose-6-acetate. This new chemical can damage human DNA in laboratory tests. It also weakens the protective lining of the intestines. Trace amounts of this chemical are already in the sweetener. This challenges the idea that sucralose passes through unchanged. The findings raise new questions about long-term safety.",
+     "aha": "The sweetener itself contains a trace chemical that can damage DNA, even before your body processes it.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+     "published": "2026-12-02T09:25:36.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "231cede8d1c0",
+    "topic": "Economics",
+    "emoji": "🧬",
+    "title": "Is social mobility just genetic inheritance in disguise?",
+    "body": "A new paper tests if parents pass status via genes, not environment. It challenges the idea that social mobility is truly possible. The research looks at differences across time and place. It questions how much of success is actually inherited biologically.",
+    "dig": [
+     {
+      "q": "Is social mobility purely genetic?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20social%20mobility%20purely%20genetic%3F"
+     },
+     {
+      "q": "How do genes influence social status?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20genes%20influence%20social%20status%3F"
+     },
+     {
+      "q": "Can environment override genetic inheritance?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20environment%20override%20genetic%20inheritance%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status"
+   },
+   "try": {
+    "id": "97f68c364cc5",
+    "name": "Learn Japanese kanji by understanding their parts",
+    "emoji": "📝",
+    "what": "This tool helps you learn Japanese kanji characters. It focuses on understanding the individual parts of each character.",
+    "why": "Breaking characters down into parts makes them easier to remember than rote memorization.",
+    "url": "https://p.migdal.pl/kanly/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-02T04:52:25.248Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "url": "https://tinysfo.com/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-11-30T08:46:51.182Z",
-   "stories": [
-    {
-     "id": "cd6f082cff7a",
-     "topic": "Business",
-     "emoji": "🚆",
-     "headline": "Why did Indian Railways drop Tatkal on new trains?",
-     "body": "Passengers often complain about high last-minute ticket prices during holidays. But running passenger trains actually loses money every single year. So the government uses profit from moving goods to cover these losses. Now, new premium sleeper trains have no separate last-minute quota. This seems odd because last-minute tickets usually bring in extra cash. However, past attempts at dynamic pricing faced strong public backlash. So they chose stable general quotas to avoid angering regular travelers.",
-     "aha": "You'd think premium trains would charge more, but they avoided it to stop public outrage.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/indian-railways-abandoning-tatkal/",
-     "published": "2026-11-24T01:30:58.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "36fd2de527ad",
-     "topic": "Money",
-     "emoji": "📉",
-     "headline": "How do investor moods drive copper prices up and down?",
-     "body": "Copper prices recently jumped after hitting an eleven-month low. This happened because investors felt safer about spending on AI tech. But earlier, prices fell when doubts about AI spending grew strong. So the metal’s value moves with market feelings, not just need. Indian wire makers suffer because they buy copper at peak prices. They pass costs to customers later, which squeezes their profits. Thus, a simple mood shift can hurt local businesses significantly.",
-     "aha": "Copper prices move with investor confidence in AI, not just actual industrial demand.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-15",
-     "published": "2026-11-28T05:00:13.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "ab5e1d380a43",
-     "topic": "AI",
-     "emoji": "💻",
-     "headline": "Why did a promising Indian AI coding startup shut down?",
-     "body": "Rocket, an Indian AI startup, announced it is closing down soon. It had raised money and claimed high revenue from users. But investors canceled funding after the CEO got seriously ill. So the company ran out of cash within just months. Reports also said financial checks found discrepancies in their numbers. The startup disputed these claims, saying the process was incomplete. Ultimately, health issues and funding trouble forced the shutdown.",
-     "aha": "Even with big user numbers, a startup can fail if its financial story doesn't add up.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-     "published": "2026-11-29T15:36:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "b642ccb0d12b",
-     "topic": "Health",
-     "emoji": "🧠",
-     "headline": "Is memory loss really the first sign of Alzheimer's?",
-     "body": "People usually think memory loss is the first sign of Alzheimer's. But new research suggests something else happens much earlier. Animals with the disease struggled to adapt to changing rules. This happened months before they showed any memory problems. So the brain loses flexibility to learn new things first. Doctors might check this ability to catch the disease sooner. This could help patients get treatment before memory fades completely.",
-     "aha": "Adaptability to change may fail long before you forget names or appointments.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-     "published": "2026-11-29T13:17:14.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "48e6eb0f71e2",
-     "topic": "Wow",
-     "emoji": "🧱",
-     "headline": "Can you send a message through a brick wall?",
-     "body": "Radio waves get blocked by thick walls and tunnels. But gravity passes through solid materials without any trouble. Researchers moved a heavy elevator weight to create binary signals. A sensitive device on the other side detected these tiny shifts. They successfully decoded the word 'Gravity' through the wall. This method cannot be blocked by ordinary physical barriers. So it offers a new, unblockable way to communicate securely.",
-     "aha": "Gravity is the only force that can send data through a wall without losing signal.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-     "published": "2026-11-25T02:29:38.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "b8deb9d1c64e",
-    "topic": "Economics",
-    "emoji": "🏛️",
-    "title": "Why is the US government buying private companies?",
-    "body": "The US government is increasingly buying stakes in private firms. This shift changes how public money interacts with markets. Experts debate if this helps or hurts economic freedom. It raises questions about the government's role in business.",
-    "dig": [
-     {
-      "q": "Which US companies got government stakes?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Which%20US%20companies%20got%20government%20stakes%3F"
-     },
-     {
-      "q": "Does this reduce private sector risk?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20this%20reduce%20private%20sector%20risk%3F"
-     },
-     {
-      "q": "How does this affect stock prices?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20stock%20prices%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies"
-   }
   }
  ],
- "updated": "2026-12-02T04:52:25.248Z"
+ "updated": "2026-12-02T10:03:51.058Z"
 }
