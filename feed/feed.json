@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-03T17:28:05.799Z",
+   "stories": [
+    {
+     "id": "35bf93817db4",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why did a fast-growing brand lose money on every sale?",
+     "body": "Underneat sold shapewear and hit eighty crore rupees in revenue. But it spent almost ninety-eight paise on every rupee it earned. So its profit was tiny, just one point seven percent. Marketing ate forty percent of its total operating revenue. The company covered its costs with heavy advertising spend. This left very little money left over for actual profit. It shows that high sales do not always mean healthy business.",
+     "aha": "You'd think big revenue means success, but heavy marketing costs can leave a company barely profitable.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
+     "published": "2026-12-03T15:06:21.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "79ba6ee54a20",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "How did AI fears crash Bitcoin prices to a low?",
+     "body": "Bitcoin prices dropped to a two-year low recently. The NSA warned that AI might break current encryption systems. So major tech companies supported moving to new security standards. This fear made investors sell their digital assets quickly. Old encryption methods like RSA are now considered at risk. People moved old Bitcoin wallets to safer addresses out of fear. The crash shows how security doubts can shake digital money markets.",
+     "aha": "Bitcoin crashes can be driven by fear of future technology rather than current economic problems.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+     "published": "2026-12-03T15:16:24.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "3aa799c8f886",
+     "topic": "Tech",
+     "emoji": "⚡",
+     "headline": "How can new wires beat copper in tiny chips?",
+     "body": "Copper wires inside chips get worse as they shrink smaller. Electrons hit the wire walls and lose speed in thin copper. So engineers needed a material that works better when tiny. They found quantum materials called topological semimetals. These materials carry current along their outer surfaces. This keeps electrons from hitting the wire walls inside. So the wires actually get faster as they get thinner.",
+     "aha": "Making wires smaller usually slows them down, but new materials reverse this rule.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+     "published": "2026-12-02T17:05:18.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "6bfd669f0ebf",
+     "topic": "Mind",
+     "emoji": "🐒",
+     "headline": "Do chimps feel guilt when stealing snacks from friends?",
+     "body": "Chimps steal food from other primates in the wild. But they steal less often from their close friends. This suggests they have social expectations of each other. They seem to care about maintaining these friendships. This behavior hints at early moral principles in primates.",
+     "aha": "Human-like friendship and moral expectations may have evolved from primate social habits.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
+     "published": "2026-12-03T15:00:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "76943f161097",
+     "topic": "AI",
+     "emoji": "🔓",
+     "headline": "Can AI crack encryption systems used for quantum computers?",
+     "body": "Anthropic’s AI found a way to break certain encryption. These systems are designed for future quantum computers. They are not widely used on the internet today. So the immediate threat to current security is low.",
+     "aha": "AI risks are often about future technologies, not the systems you use daily right now.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+     "published": "2026-12-03T17:01:14.000Z",
+     "readSec": 20
+    }
+   ],
+   "rabbit": {
+    "id": "66a88a0664f9",
+    "topic": "AI",
+    "emoji": "🔄",
+    "title": "Is AI already improving itself without human help?",
+    "body": "Recursive self-improvement means an AI makes itself smarter. This old idea is causing worry among leaders now. Experts debate if current AI can actually do this. It is worth digging into to separate hype from reality.",
+    "dig": [
+     {
+      "q": "What is recursive self-improvement in AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20recursive%20self-improvement%20in%20AI%3F"
+     },
+     {
+      "q": "Can current AI models self-improve?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20current%20AI%20models%20self-improve%3F"
+     },
+     {
+      "q": "Why are leaders worried about this?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20leaders%20worried%20about%20this%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   }
+  },
+  {
    "at": "2026-12-03T14:28:14.196Z",
    "stories": [
     {
@@ -669,95 +757,7 @@
     "url": "https://gomodel.enterpilot.io/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-02T02:24:25.071Z",
-   "stories": [
-    {
-     "id": "e44cd33d347d",
-     "topic": "Science",
-     "emoji": "🧊",
-     "headline": "How WWII ideas created ice stronger than concrete",
-     "body": "Ice is cheap but breaks easily when a small crack starts spreading. Scientists wanted to fix this weakness using an old wartime idea. They added tiny plant crystals to the ice to make a rigid network. But the crystals needed a special glue to stick to the frozen water. So they engineered a protein that acts as a molecular bridge. This new material, BioPykrete, bends instead of shattering under pressure. It now absorbs seventy times more energy than ordinary ice before breaking.",
-     "aha": "Old military experiments from the 1940s are now the blueprint for building materials in the Arctic.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-     "published": "2026-12-01T12:42:15.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "8361cbc5cbb0",
-     "topic": "History",
-     "emoji": "⚖️",
-     "headline": "Why Italian victims changed America’s view on lynching",
-     "body": "Most lynching victims in the US were Black, and the press ignored them. But in 1891, a mob killed eleven Italian immigrants in New Orleans. Their deaths shocked the world because Italy demanded justice for its citizens. This turned a local crime into a serious international diplomatic crisis. White Americans could no longer ignore the violence as a 'Southern folkway.' The pressure forced the US government to take the issue seriously. This event helped start the movement that eventually ended the practice.",
-     "aha": "International diplomacy, not domestic moral outrage, was the main force that stopped the practice.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/",
-     "published": "2026-11-30T14:43:44.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "bd6ddbf7d8e0",
-     "topic": "Geopolitics",
-     "emoji": "🇰🇵",
-     "headline": "Why Kim Jong Un is courting China’s favor",
-     "body": "Kim Jong Un arrived in Beijing for his first official state visit. He received a 21-gun salute and a red carpet welcome. But North Korea has recently grown closer to Russia for military support. This shift worries China, which wants its neighbor to open its economy. So Kim told Xi that China remains his most reliable friend. He promised to expand trade, technology, and agriculture cooperation. He is trying to reassure Beijing that the alliance remains strong.",
-     "aha": "The visit was a strategic signal to keep China invested while North Korea balances relations with Russia.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
-     "published": "2026-12-01T22:14:16.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "2758605dbbb6",
-     "topic": "Business",
-     "emoji": "📱",
-     "headline": "Why 5G hasn’t paid off for Indian telcos",
-     "body": "Indian telecom companies spent nearly four lakh crore rupees on 5G. But users didn’t see enough value to pay higher prices. For WhatsApp and YouTube, the older 4G network already worked well. So operators raised prices slightly to try and recover their costs. This helped a bit, but revenue per user is still too low. They now hope fixed wireless access will bring in more money. This service uses 5G to provide home internet without laying cables.",
-     "aha": "The technology was ready, but consumer habits were not, creating a massive revenue gap.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/as-we-prepare-for-6g-has-5g-even-paid-off/",
-     "published": "2026-12-02T01:30:20.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "e6c67c5dc5f7",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "How patience built a trillion-dollar investment empire",
-     "body": "Warren Buffett started buying stocks at age eleven with a small sum. He learned that markets reward those who wait for the right price. His mentor taught him to buy undervalued companies with strong basics. But his partner Charlie Munger changed his strategy significantly. Munger advised buying wonderful businesses at fair prices instead. This shift led to iconic investments in companies like Apple. The result was a corporate empire worth over one trillion dollars.",
-     "aha": "The biggest change in his career came from a partner who told him to stop looking for cheap bargains.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
-     "published": "2026-12-01T23:22:32.000Z",
-     "readSec": 30
-    }
-   ],
-   "rabbit": {
-    "id": "d66ebf83aa05",
-    "topic": "Science",
-    "emoji": "🧬",
-    "title": "Why scientists cannot agree on what life is",
-    "body": "Lab-made cells can grow and divide but are not considered alive. Biologists asked experts to define life and got sixty-eight different answers. NASA defines it differently than philosophers or biologists do. The more we learn, the harder it is to draw the line.",
-    "dig": [
-     {
-      "q": "What is the minimum for life?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20minimum%20for%20life%3F"
-     },
-     {
-      "q": "Why is NASA’s definition limited?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20NASA%E2%80%99s%20definition%20limited%3F"
-     },
-     {
-      "q": "Are SpudCells actually alive?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20SpudCells%20actually%20alive%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/science-tech/68-ways-to-define-life/"
-   }
   }
  ],
- "updated": "2026-12-03T14:28:14.196Z"
+ "updated": "2026-12-03T17:28:05.799Z"
 }
