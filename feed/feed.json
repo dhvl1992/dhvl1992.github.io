@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-03T03:18:56.673Z",
+   "stories": [
+    {
+     "id": "8c862a6e3f91",
+     "topic": "Business",
+     "emoji": "⚖️",
+     "headline": "How a century-old family business split into legal chaos?",
+     "body": "TVS started as a small bus service in 1911 in Madurai. It grew into a giant empire with cars and financial services. The founding family wanted to divide assets among four branches. But valuing a century-old business proved incredibly difficult and slow. So the process dragged on for years before any settlement. Then a dispute erupted within one specific family branch. Now public shareholders face uncertainty over future control.",
+     "aha": "Family wealth division is not just about money; it is a complex legal puzzle that can destabilize public companies for years.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/whats-going-on-with-the-tvs-group/",
+     "published": "2026-12-03T01:30:32.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "166aca1b8c8d",
+     "topic": "Communication & Persuasion",
+     "emoji": "🗣️",
+     "headline": "Why does quick knowledge make us bad at deep conversations?",
+     "body": "We often know facts without truly understanding their context. Philosophers call this shallow, disconnected 'Google-knowing' in our brains. But dressing up this trivia as deep expertise is dangerous. So people act cocksure about things they barely grasp. This arrogance blocks real learning and honest discussion. Conversations fail when both sides only know headlines. We stop debating ideas and start performing facts instead.",
+     "aha": "The problem isn't knowing less, but mistaking surface-level trivia for genuine understanding, which kills meaningful dialogue.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/",
+     "published": "2026-12-02T14:00:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "7100b6f8d43c",
+     "topic": "Wow",
+     "emoji": "🦷",
+     "headline": "Did a ten-foot vampire camel with fangs roam North America?",
+     "body": "Camels originated in North America millions of years ago. Researchers found fossils of a giant, fang-toothed creature. They named it Vampyrocamelus, meaning 'vampire camel' in Latin. But it did not actually suck blood from animals. Instead, this ten-foot-tall beast likely ate plants. Its huge teeth were probably for defense or display. The discovery came from old, unlabeled museum storage.",
+     "aha": "Evolution often creates dramatic features like fangs for purposes entirely different from what their scary names suggest.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+     "published": "2026-12-02T20:26:09.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "c85406de8083",
+     "topic": "History",
+     "emoji": "🏫",
+     "headline": "Why do American schools look like factories or churches?",
+     "body": "Early American schools were often small, one-room buildings. They looked like churches because of religious influence. But cities grew fast, creating crowded, diverse populations. So the one-room model stopped working for everyone. The factory became the new architectural inspiration. Schools started looking like workplaces with strict routines. Buildings reflected the institutions society needed most then.",
+     "aha": "School architecture is not neutral; it physically encodes the economic and social values of the era that built it.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/why-american-schools-always-look-like-something-else/",
+     "published": "2026-12-02T14:55:00.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "395836db4040",
+     "topic": "Communication & Persuasion",
+     "emoji": "🧩",
+     "headline": "Do made-up words actually change how we see the world?",
+     "body": "Friends often invent private names for shared experiences. Scientists call these shared labels 'conceptual pacts'. Researchers wondered if these pacts change perception. They tested pairs naming abstract, unnamed shapes. Then they separated the partners for later tests. The shared names bled into later descriptions. So private language reshaped how each person saw.",
+     "aha": "Inventing a shared word is not just a joke; it actively rewires how you perceive similar things in the future.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287/",
+     "published": "2026-12-02T21:00:00.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "577b790482ff",
+    "topic": "Mind",
+    "emoji": "💔",
+    "title": "Why do minor quirks trigger sudden dating repulsion?",
+    "body": "Sudden turn-offs often reflect your own personality traits. Research links 'the ick' to perfectionism and narcissism. Your dating goals also shape how you react. Understanding this helps you manage expectations better.",
+    "dig": [
+     {
+      "q": "Does perfectionism predict relationship failure?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20perfectionism%20predict%20relationship%20failure%3F"
+     },
+     {
+      "q": "How does narcissism affect first dates?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20narcissism%20affect%20first%20dates%3F"
+     },
+     {
+      "q": "Can we train away 'the ick'?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20train%20away%20'the%20ick'%3F"
+     }
+    ],
+    "source": "PsyPost",
+    "url": "https://www.psypost.org/psychology-says-people-who-get-the-ick-over-minor-quirks-often-share-one-trait/"
+   },
+   "try": {
+    "id": "c1c392de5438",
+    "name": "Open-source guitar practice studio",
+    "emoji": "🎸",
+    "what": "It is an open-source tool for guitar practice. It includes stem extraction and NAM rigs.",
+    "why": "It offers advanced audio tools for musicians to practice freely.",
+    "url": "https://guitarist.tools",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-02T21:47:53.207Z",
    "stories": [
     {
@@ -651,104 +748,7 @@
     "url": "https://fat16.asciitweezers.com/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-01T05:14:37.112Z",
-   "stories": [
-    {
-     "id": "b7af56359b05",
-     "topic": "Business",
-     "emoji": "🥤",
-     "headline": "Why is Coke's biggest Indian partner losing its fizz?",
-     "body": "Coca-Cola is selling part of its biggest Indian bottler to the public. But this bottler makes very little profit on each drink it sells. Coca-Cola sets the prices and takes a large share of the money. So half of the bottler's factories sit empty and unused for long periods. Plus, a rival company is selling similar drinks at much lower prices. This squeezes the bottler's earnings from both sides at once. Investors now worry if thin margins can survive this tough market.",
-     "aha": "Owning the brand is profitable, but the physical factories often lose money because the brand owner controls the pricing.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/is-cokes-largest-indian-bottler-losing",
-     "published": "2026-12-01T02:14:00.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "e88aa16179e1",
-     "topic": "Mind",
-     "emoji": "🌱",
-     "headline": "Is being single actually better for your personal growth?",
-     "body": "Many single people wait for a partner before trying new things. But research shows seeing singlehood as freedom helps people grow. This mindset leads to more new hobbies and less anxiety. Surprisingly, most of these new experiences happen with friends, not alone. So the idea of a lonely solo quest is actually a myth. People feel more satisfied when they use their time to explore. This proves you do not need a relationship to feel fulfilled.",
-     "aha": "You'd think solo growth means doing everything alone, but the study found most new experiences were social.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-being-single-isnt-putting-your-life-on-hold-viewing-it-as-room-to-grow-tracks-with-less-fear-of-staying-single/",
-     "published": "2026-11-30T19:00:44.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "2db78fcc5a03",
-     "topic": "Tech",
-     "emoji": "🔐",
-     "headline": "Is AI really breaking our digital security codes right now?",
-     "body": "Anthropic found a theoretical way to break future security codes. But running this attack would take longer than the universe's age. So it is not a practical threat to your data today. Cryptographers confirmed the math works but the time is impossible. This means current security systems remain safe for now. The discovery is more of a warning than an emergency. It shows we should keep updating our digital defenses anyway.",
-     "aha": "A scary-sounding AI threat can be useless if the time required to use it exceeds the age of the universe.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-11-30T23:55:57.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "947a7b2e6929",
-     "topic": "Economics",
-     "emoji": "🌍",
-     "headline": "Why did the world's biggest climate meeting fail to agree?",
-     "body": "Ninety-three thousand people gathered for the largest climate summit ever. But countries could not agree on the main final document. Some nations refused to accept language about leaving fossil fuels. So the draft was changed to remove those specific commitments. This was the first time since 2009 a summit ended without a deal. The failure shows how hard it is to get everyone to agree. The structure of the conference may be part of the problem.",
-     "aha": "The biggest meeting in history failed because one group refused to accept a specific phrase about energy sources.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/why-did-cop31-fail/",
-     "published": "2026-12-01T01:30:11.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "f9dae32f42f3",
-     "topic": "AI",
-     "emoji": "🧪",
-     "headline": "Can AI run a chemistry lab without human help?",
-     "body": "Scientists usually guess a hypothesis and then test it slowly. A new AI team did this whole process in just one month. The AI picked the experiments and used robots to run them. Humans still helped, but the AI drove the main decisions. This speed could help find better batteries or new drugs faster. The lab was built specifically for the AI to operate it. This shows the gap between human and AI science is closing.",
-     "aha": "The lab was not just automated; it was designed with the AI as the primary user, not the human.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-     "published": "2026-11-30T17:00:00.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "6b85eabd3d11",
-    "topic": "Tech",
-    "emoji": "🕵️",
-    "title": "Why did experts hide a major crypto breakthrough?",
-    "body": "Anthropic presented a cryptanalysis breakthrough at a secret MIT workshop. The event was invitation-only and held behind closed doors. Experts debated whether to disclose the findings publicly or keep them secret. This raises questions about how to handle dangerous theoretical discoveries.",
-    "dig": [
-     {
-      "q": "What is the Lattice Frontier Workshop?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Lattice%20Frontier%20Workshop%3F"
-     },
-     {
-      "q": "Why did NIST attend the secret meeting?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20NIST%20attend%20the%20secret%20meeting%3F"
-     },
-     {
-      "q": "How does responsible disclosure work in crypto?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20responsible%20disclosure%20work%20in%20crypto%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked"
-   },
-   "try": {
-    "id": "d1cbbfcce621",
-    "name": "The Daily Brief (Zerodha)",
-    "emoji": "📰",
-    "what": "It is a podcast and video series that explains Indian market stories. You can listen to it on Spotify, Apple Podcasts, or watch on YouTube.",
-    "why": "It simplifies complex financial news so you understand the 'why' and 'how' behind market moves.",
-    "url": "https://github.com/petabyt/clanker-rkqemu",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-02T21:47:53.207Z"
+ "updated": "2026-12-03T03:18:56.673Z"
 }
