@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-03T14:28:14.196Z",
+   "stories": [
+    {
+     "id": "d34106b09ab5",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why is Instagram banning unlabeled realistic AI content?",
+     "body": "Meta noticed users mistaking AI images for real photos, causing confusion. So they expanded labeling rules to cover photorealistic pictures. But creators must now self‑label any realistic AI image to stay in recommendations. If Instagram spots undisclosed AI, it warns the creator and cuts reach. So repeated violations can block the creator’s profile from recommendations. Yet stylized cartoons or minor edits are exempt, keeping creative freedom. Thus the policy aims to protect viewers while still allowing harmless art.",
+     "aha": "Labeling forces creators to be transparent, turning hidden AI tricks into a trust signal for audiences.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "published": "2026-12-02T16:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "65b0781c5b5c",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "How could holiday spending break records this year?",
+     "body": "Thanksgiving shoppers queued early, showing strong buying intent. So total sales surged, pushing the season’s spending higher than before. But retailers reported record‑high basket sizes, adding to the totals. Thus the holiday period is on track to set a new spending record.",
+     "aha": "Higher spending isn’t just about more shoppers; it’s about each shopper buying more each visit.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+     "published": "2026-11-30T09:38:09.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "957ea9742b8b",
+     "topic": "Ethics",
+     "emoji": "👑",
+     "headline": "How did Hatshepsut become a king in disguise?",
+     "body": "Ancient Egypt required a male figure on the throne, limiting women’s rule. So Hatshepsut adopted king’s regalia to legitimize her power. But sculptors later reshaped her statues with a false beard, erasing her femininity. So her successors could claim she was a male pharaoh, easing acceptance. Yet after her death, Thutmose III destroyed her kingly images, trying to rewrite history. So centuries passed with her erased from records, hidden like a lost chapter. Thus her story shows how gender norms can rewrite even stone monuments.",
+     "aha": "You’d think a queen would be remembered as she ruled, but centuries of male bias erased her identity.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+     "published": "2026-12-03T11:00:00.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "915fe2f836ba",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why did MasterChow’s revenue surge yet miss its growth target?",
+     "body": "MasterChow launched new ready‑to‑eat meals, sparking strong consumer demand. So fiscal revenue jumped 74% to 43.6 crore rupees. But the company had promised nearly three‑fold growth, aiming for 72 crore. So despite the rise, it fell short of its ambitious forecast. Because expenses rose faster than income, the net loss widened. So the brand’s offline expansion added costs faster than sales could cover. Thus the growth was real, but the target was overly optimistic, limiting success.",
+     "aha": "Rapid sales growth can still disappoint when expectations outpace realistic market capacity.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/masterchow-revenue-grows-74-in-fy26-misses-3x-growth-projection/",
+     "published": "2026-12-03T12:30:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "7d023beab768",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How effective are daily social‑media caps for mental health?",
+     "body": "Researchers asked students to limit Instagram and TikTok use to set minutes daily. So participants received reminders to stay within those caps. But most ignored the limits, exceeding the allowed time each day. So the study found caps were hard to stick to in real life. Because few stayed within limits, overall well‑being scores barely changed. So strict time caps alone didn’t boost mood or reduce anxiety. Thus simple limits may not improve mental health without deeper habit changes.",
+     "aha": "A timer won’t fix stress; sustainable habit redesign is needed for real well‑being gains.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/",
+     "published": "2026-12-03T14:00:06.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "81a2b6aae003",
+    "topic": "Ethics",
+    "emoji": "⚖️",
+    "title": "Why must AI governance be built into every workflow?",
+    "body": "MIT Tech Review says AI rules work best when invisible, like good design. So companies should embed governance as structural bedrock, not add‑on scaffolding. But many firms still bolt on checks, creating friction and gaps. Thus studying financial services shows embedded AI oversight can keep pace with scale.",
+    "dig": [
+     {
+      "q": "How can firms embed AI checks without extra cost?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20firms%20embed%20AI%20checks%20without%20extra%20cost%3F"
+     },
+     {
+      "q": "What industries lead in invisible AI governance?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20industries%20lead%20in%20invisible%20AI%20governance%3F"
+     },
+     {
+      "q": "Can small businesses adopt the same embedded approach?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20small%20businesses%20adopt%20the%20same%20embedded%20approach%3F"
+     }
+    ],
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+   },
+   "try": {
+    "id": "543075ef48d2",
+    "name": "Draftmux",
+    "emoji": "✍️",
+    "what": "A GUI editor lets you refine text written by coding agents. You can select parts, ask for rewrites, and preview formatted output.",
+    "why": "It makes polishing AI‑generated messages fast and visual, saving time on manual edits.",
+    "url": "https://draftmux.raine.dev/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-03T09:20:01.507Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/science-tech/68-ways-to-define-life/"
    }
-  },
-  {
-   "at": "2026-12-01T16:20:51.564Z",
-   "stories": [
-    {
-     "id": "5037e1622cc7",
-     "topic": "AI",
-     "emoji": "🎅",
-     "headline": "Why parents pay more for a human Santa than AI?",
-     "body": "A mom in Iowa sells live phone calls with real Santas. But new competitors now offer cheaper calls from AI Santas. So she worries kids will talk to a soulless chatbot. This makes children question if Santa is even real. She started her business because mall Santas scared children. Now she faces a choice between cost and human warmth. The value of a human touch is becoming a premium price.",
-     "aha": "You'd think AI wins on cost, but parents may pay extra for the emotional safety of a real human.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-     "published": "2026-12-01T11:30:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "bb88e6699f47",
-     "topic": "Economics",
-     "emoji": "🏢",
-     "headline": "Why do startups gain more from remote work than giants?",
-     "body": "Researchers studied how remote work changes company productivity. They found startups benefit more than large established firms. This happens because startups can scale their labor markets faster. So new companies grow more efficiently with flexible work. The result shows remote work helps young businesses expand.",
-     "aha": "Remote work is not just a perk; it is a growth engine specifically for young, scaling companies.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
-     "published": "2026-12-01T08:16:23.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "0a315266a6ce",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Can autistic people read emotions better than neurotypical peers?",
-     "body": "People often assume autistic adults struggle to read social cues. But a new study tested this belief using video clips. Participants watched strangers tell personal stories and tracked moods. When the speaker was autistic, autistic viewers were more accurate. This suggests communication breaks down from both sides, not one. The 'double empathy problem' explains why misunderstandings happen. So empathy is not missing, just expressed differently between groups.",
-     "aha": "Misunderstandings between autistic and non-autistic people are a two-way street, not a one-sided deficit.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-autistic-people-who-worry-they-cant-read-a-room-may-be-selling-their-own-empathy-short/",
-     "published": "2026-12-01T14:00:44.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "8df4568b1171",
-     "topic": "Tech",
-     "emoji": "💻",
-     "headline": "Is traditional coding becoming as obsolete as the Linotype machine?",
-     "body": "A ten-year-old boy sketched a game idea on school paper. He and his father fed the description into an AI tool. The AI instantly built a playable version of his game. Many professional developers now use AI agents to write code. These agents debug and add features with minimal human supervision. So deep knowledge of specific programming languages may become rare. This shift changes programming from writing code to directing AI teams.",
-     "aha": "The skill of the future is not writing code, but knowing how to instruct AI agents to build it.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-     "published": "2026-12-01T11:00:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "144d751fb6b7",
-     "topic": "Wow",
-     "emoji": "🌌",
-     "headline": "How did a star explode 850 years ago but survive?",
-     "body": "Astronomers found a strange cloud of gas in our galaxy. It comes from a star explosion seen 850 years ago. The star did not fully die, leaving a zombie star. The gas forms chains of knots like pearls on a string. Each knot is huge, ten times wider than Neptune's orbit. This object solves a mystery recorded in ancient history books. It proves some stars can explode yet still remain alive.",
-     "aha": "Ancient historical records from Japan, China, and Arabia helped modern telescopes identify a specific cosmic event.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-     "published": "2026-12-01T13:26:31.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "352a2a63eb2a",
-    "topic": "Ethics",
-    "emoji": "⛪",
-    "title": "Why does AI research sound like medieval theology?",
-    "body": "AI researchers often speak about superintelligence like religious monks. They promise digital immortality and a kind of transcendence. This language makes engineering sound like a religious movement. It raises questions about whether we are building tools or gods.",
-    "dig": [
-     {
-      "q": "What is the singularity in AI terms?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20singularity%20in%20AI%20terms%3F"
-     },
-     {
-      "q": "How do AI evangelists define consciousness?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20evangelists%20define%20consciousness%3F"
-     },
-     {
-      "q": "Why do critics call AI theology?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20critics%20call%20AI%20theology%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/"
-   }
   }
  ],
- "updated": "2026-12-03T09:20:01.507Z"
+ "updated": "2026-12-03T14:28:14.196Z"
 }
