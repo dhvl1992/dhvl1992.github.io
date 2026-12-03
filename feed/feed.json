@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-03T09:20:01.507Z",
+   "stories": [
+    {
+     "id": "8596c421b9ec",
+     "topic": "Business",
+     "emoji": "⚛️",
+     "headline": "How Indian startup aims to build solar power on Earth?",
+     "body": "Anubal Fusion wants to replicate the Sun's energy process on Earth. But building the necessary high-energy lasers is extremely difficult. So they raised 25 crore rupees from investors to fund research. This money supports a partnership with TIFR in Hyderabad. They also plan to manufacture laser chips locally in India. The goal is to create clean energy within the next decade. This step helps India reduce reliance on imported laser tech.",
+     "aha": "You'd think fusion is purely scientific, but the real bottleneck is manufacturing the lasers needed to trigger it.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/",
+     "published": "2026-12-03T08:06:02.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "d098d1c0b0be",
+     "topic": "Math",
+     "emoji": "🎨",
+     "headline": "Why do gluons come in eight types, not nine?",
+     "body": "Quarks carry color charges that must always cancel out to zero. You might expect nine possible color-anticolor pairs to exist. But the universe forbids one specific colorless combination. This missing state leaves only eight allowed gluon varieties. These eight particles mediate the strong nuclear force. They hold protons and neutrons together inside atoms. This mathematical rule defines the stability of all matter.",
+     "aha": "The number eight is not arbitrary; it is a strict mathematical requirement for color neutrality in nature.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/starts-with-a-bang/why-8-types-gluon/",
+     "published": "2026-12-03T07:00:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "1386aadd75d8",
+     "topic": "AI",
+     "emoji": "🗣️",
+     "headline": "Can AI speak before you finish your sentence?",
+     "body": "Google's new Gemini 4 voice model responds three times faster. It can now analyze live camera feeds in real time. This allows it to alert users about changing surroundings. Blind users are already testing this proactive video feature. The system identifies objects as they enter the frame. It also translates speech with faster, more accuracy. This tech is coming to Google's upcoming smart glasses.",
+     "aha": "The shift is from reactive chatbots to proactive assistants that act without being explicitly asked.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "published": "2026-12-02T19:01:43.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "1f073de37ac9",
+     "topic": "Society",
+     "emoji": "❤️",
+     "headline": "Does showing love to others make you happier?",
+     "body": "Researchers tracked over 200,000 people across 22 countries. They measured 66 different factors for human flourishing. Most factors predicted well-being a year later. But showing love or care stood out strongly. This outward focus differed from self-centered traits. It suggests helping others boosts your own well-being. This aligns with ancient wisdom about self-transcendence.",
+     "aha": "Personal happiness is not just about your own security, but actively caring for others' well-being.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
+     "published": "2026-12-02T16:58:00.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "1eccd50726d7",
+     "topic": "Health",
+     "emoji": "😴",
+     "headline": "Is low vitamin D stealing your sleep at night?",
+     "body": "Researchers studied 460 adults to link vitamin D and sleep. They found higher vitamin D levels meant longer sleep. People with deficiency spent more time awake at night. The study did not prove direct cause and effect. However, poor sleep raises risks for serious diseases. Low vitamin D is common in older adults. More research is needed to confirm if supplements help.",
+     "aha": "While not proven, the link suggests checking vitamin D levels might be a simple sleep aid for seniors.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+     "published": "2026-12-03T00:43:46.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "955c63ea9d12",
+    "topic": "Tech",
+    "emoji": "🧠",
+    "title": "Can computer chips learn and remember like brains?",
+    "body": "Brains process and store information in the same neurons. Current computers keep memory and processing separate. New oxide materials can mimic this biological structure. This could create AI hardware that uses far less energy.",
+    "dig": [
+     {
+      "q": "How do oxide interfaces store data?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20oxide%20interfaces%20store%20data%3F"
+     },
+     {
+      "q": "What is neuroplasticity in computing?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20neuroplasticity%20in%20computing%3F"
+     },
+     {
+      "q": "Why is brain-inspired computing efficient?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20brain-inspired%20computing%20efficient%3F"
+     }
+    ],
+    "source": "ScienceDaily Mind & Brain",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
+   },
+   "try": {
+    "id": "53745395562b",
+    "name": "Pryzmera",
+    "emoji": "📄",
+    "what": "It is a fast PDF viewer. It renders documents fully on the GPU.",
+    "why": "It likely offers smoother scrolling and faster loading for large PDF files.",
+    "url": "https://pryzmera.com/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-03T03:18:56.673Z",
    "stories": [
     {
@@ -651,104 +748,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/"
    }
-  },
-  {
-   "at": "2026-12-01T10:20:42.078Z",
-   "stories": [
-    {
-     "id": "1ad91181e9ba",
-     "topic": "Science",
-     "emoji": "🦴",
-     "headline": "Why did our brains grow if selection didn't push it?",
-     "body": "Scientists long believed natural selection drove our big brains and small jaws. But new skull studies show this steady push might be a myth. So researchers tested fossil data against different evolutionary math models. They found neutral drift explains the changes better than strong selection. This means our traits evolved slowly through random, constrained shifts. The result challenges the textbook story of constant human improvement. It suggests our biology is more accidental than perfectly designed.",
-     "aha": "Our physical traits may be less about survival advantages and more about slow, random evolutionary drift.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-     "published": "2026-12-01T01:32:12.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "ed7669a97ff7",
-     "topic": "Business",
-     "emoji": "🇮🇳",
-     "headline": "How India's government became the main AI investor here?",
-     "body": "Private investors in India refused to fund a new AI model startup. So the government stepped in with a massive $27 million package. Most of this money is actually free computer power, not cash. The startup gets access to thousands of powerful chips for a year. This approach differs from Silicon Valley, where rich VCs lead funding. It shows the state can build tech ecosystems without private risk. This model might help other countries develop their own AI tools.",
-     "aha": "Government support can fill gaps where private investors are too cautious to take risks.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-     "published": "2026-12-01T08:30:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "dd63664c9977",
-     "topic": "Money",
-     "emoji": "🏦",
-     "headline": "Why are banks slow to return stolen money to victims?",
-     "body": "Cyber fraud victims in India often wait months for their money back. Banks freeze funds quickly but release them very slowly after orders. So the Supreme Court ordered banks to act within 48 hours. Banks can only delay if they write down specific valid reasons. This rule aims to stop unnecessary bureaucratic delays for victims. It also pushes banks to improve how they track suspicious transactions. The change could help people recover stolen funds much faster.",
-     "aha": "Legal speed limits can force institutions to prioritize human victims over internal procedures.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/sc-asks-banks-to-release-frozen-cyber-fraud-funds-in-48-hours/",
-     "published": "2026-12-01T09:17:40.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "8d814feff632",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Is schizophrenia really just a broken brain?",
-     "body": "Psychiatry has long searched for biological roots of schizophrenia. But new history suggests we must also study social worlds. So researchers argue biology alone cannot explain the condition. This view challenges the idea that only genes matter here. It implies our environment shapes mental health deeply. The shift asks us to look beyond the skull. This broader lens may lead to better, more humane care.",
-     "aha": "Mental health conditions are not just internal glitches but also responses to social environments.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
-     "published": "2026-11-30T11:00:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "adacf68a836b",
-     "topic": "Ethics",
-     "emoji": "🔬",
-     "headline": "Can minds exist outside of physical matter entirely?",
-     "body": "A biologist claims minds can exist beyond the physical world. He created cell clusters that swim and repair themselves alone. These experiments suggest life patterns can form without standard brains. So he argues causality can happen through non-physical patterns. This idea sparked fierce debate among his scientific colleagues. He admits his theory might be wrong or controversial. It challenges our basic understanding of what a mind is.",
-     "aha": "If minds can emerge from simple cell patterns, our definition of consciousness may need rewriting.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "published": "2026-11-30T15:14:15.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "c13efe06418a",
-    "topic": "Tech",
-    "emoji": "🔐",
-    "title": "Could AI break the math behind online security?",
-    "body": "Rumors say AI labs found a way to factor large numbers fast. This could break RSA encryption used by banks and governments. The math behind current security relies on this being hard. If true, our digital privacy could be at serious risk.",
-    "dig": [
-     {
-      "q": "How does RSA encryption actually work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20RSA%20encryption%20actually%20work%3F"
-     },
-     {
-      "q": "What is quantum computing's role here?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20quantum%20computing's%20role%20here%3F"
-     },
-     {
-      "q": "Can we replace current encryption methods?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20replace%20current%20encryption%20methods%3F"
-     }
-    ],
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-   },
-   "try": {
-    "id": "0c2fbc39541d",
-    "name": "Understanding FAT16",
-    "emoji": "💾",
-    "what": "It is an interactive explainer for the old FAT16 file system. You can see how computers organize files on storage drives. It shows the hidden mechanics behind how data is saved.",
-    "why": "It makes invisible computer processes visible and easy to understand.",
-    "url": "https://fat16.asciitweezers.com/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-03T03:18:56.673Z"
+ "updated": "2026-12-03T09:20:01.507Z"
 }
