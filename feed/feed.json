@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-04T08:18:07.879Z",
+   "stories": [
+    {
+     "id": "2c79a99e5097",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "Why might an overlooked protein matter for Alzheimer’s?",
+     "body": "Researchers found more meprin‑beta protein in Alzheimer brains, sparking a puzzle. But the protein’s active form rose only in later disease stages, not early ones. So they compared brain tissue across Braak stages, a grading of disease progression. But they also saw higher messenger RNA, the gene’s instruction copy, in middle and advanced stages. So the active enzyme may join beta‑amyloid processes, a hallmark of Alzheimer’s. But unlike the well‑studied BACE1, meprin‑beta has been ignored until now. Thus this hidden player could become a new target for future treatments.",
+     "aha": "The protein’s rise appears only after damage starts, suggesting it may amplify rather than cause Alzheimer’s.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+     "published": "2026-12-04T07:07:52.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "d7a1f39dbbe0",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "How can a beginner’s mind boost AI creativity?",
+     "body": "Scientists taught AI models to forget some data, creating a knowledge blind spot. But the usual “unlearning” made the models refuse to answer or gibberish. So they used controlled forgetting, mimicking “catastrophic forgetting,” to drop specific topics. But the stripped‑down models then generated ideas no expert system would produce. So an AI mentor refined those raw ideas into usable solutions. But the approach proved that less knowledge can spark novel thinking. Thus beginner’s mind may help AI break out of data‑driven rut.",
+     "aha": "Less data forced the AI to improvise, showing that constraints can unleash unexpected innovation.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
+     "published": "2026-12-03T22:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "436042d15670",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "Why did Bitcoin tumble after AI encryption warnings?",
+     "body": "Bitcoin fell over 10% as tech giants urged faster encryption upgrades. But the warning linked AI and quantum computers to potential crypto‑wallet hacks. So the Trump administration set a voluntary timeline with six firms for AI safety standards. But the alert also boosted shares of cybersecurity firms and AI lab Anthropic. So investors shifted to companies promising stronger defenses. But officials said the threat isn’t immediate, calming public panic. Thus fear of AI‑enabled cracking briefly shook confidence in digital gold.",
+     "aha": "The dip reflects market sensitivity to security scares, not actual thefts, highlighting crypto’s vulnerability to perception.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T07:59:34.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "8a75a1e1860b",
+     "topic": "Tech",
+     "emoji": "🔐",
+     "headline": "How urgent is the NSA’s push for quantum‑safe crypto?",
+     "body": "The NSA told agencies to speed up moving to post‑quantum cryptography. But the advisory gave no clear reason beyond vague AI‑related discoveries. So it echoed a December deadline already set by the White House. But the statement targets only federal and large‑scale operators, not everyday users. So most people can ignore it, though headlines cause widespread worry. But experts warn quantum computers could soon break current encryption. Thus the push signals looming risk, even if details remain hidden.",
+     "aha": "The warning mainly affects national systems, yet it fuels public anxiety about everyday online safety.",
+     "source": "Ars Technica Tech",
+     "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+     "published": "2026-12-03T19:28:02.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "dd9ae9171b43",
+     "topic": "Mind",
+     "emoji": "🦍",
+     "headline": "How did two gorillas build a living ladder?",
+     "body": "Two sister gorillas faced an electric fence blocking tasty leaves. But one stood on a rock and steadied herself as a platform. So the other climbed onto her back, reached up, and grabbed the branch. But they repeated the role‑swap in several incidents without training. So their teamwork turned a barrier into a simple snack source. But researchers recorded the behavior over three years, confirming it’s not a fluke. Thus the duo shows spontaneous cooperation can solve complex problems.",
+     "aha": "Their untrained partnership mirrors human teamwork, proving intelligence can emerge without instruction.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+     "published": "2026-12-04T04:21:49.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "194c6dc47b76",
+    "topic": "Tech",
+    "emoji": "🔓",
+    "title": "What if everything sent online for 25 years becomes readable?",
+    "body": "The NSA’s push to drop old encryption could expose past internet traffic. But even perfect migration won’t protect data encrypted with now‑weak keys. So decades‑old messages might be decrypted, revealing private histories. But the scale of potential exposure is unimaginable, sparking global concern.",
+    "dig": [
+     {
+      "q": "How could old emails be decrypted?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20could%20old%20emails%20be%20decrypted%3F"
+     },
+     {
+      "q": "What data is most at risk?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20data%20is%20most%20at%20risk%3F"
+     },
+     {
+      "q": "Can new standards protect future communications?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20new%20standards%20protect%20future%20communications%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
+   },
+   "try": {
+    "id": "bd0e74f0ccd4",
+    "name": "HyScribe",
+    "emoji": "🛠️",
+    "what": "A Rust‑based drop‑in replacement for WordPress’s PHP runtime. It serves an existing site from the same database without migration.",
+    "why": "It lets you test a memory‑safe WordPress alternative without losing data.",
+    "url": "https://github.com/hyscaler/HyScribe",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-04T01:17:13.174Z",
    "stories": [
     {
@@ -651,104 +748,7 @@
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
    }
-  },
-  {
-   "at": "2026-12-02T10:03:51.058Z",
-   "stories": [
-    {
-     "id": "6dab9361670c",
-     "topic": "Business",
-     "emoji": "💻",
-     "headline": "Why Zoho stopped training students in basic software?",
-     "body": "Zoho founder Sridhar Vembu announced a major change to their school. They stopped admitting new students for standard software development training. Vembu said job prospects in that field have become very poor. So, the school is now focusing on medical instruments and robotics. This shift happens because AI is automating many traditional coding tasks. Previously, the school trained thousands of future Zoho employees. Now, they prioritize skills that AI cannot easily replace.",
-     "aha": "You'd think tech companies always want more coders, but Zoho is betting on hardware and specialized skills instead.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/",
-     "published": "2026-12-02T09:30:47.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "ba6cb078866a",
-     "topic": "Health",
-     "emoji": "💊",
-     "headline": "How does Viagra help stop cancer from spreading?",
-     "body": "Cancer cells need cholesterol to travel and invade new body parts. Researchers found that Viagra blocks a specific enzyme in the body. This blockage increases a molecule called cGMP inside the cells. That molecule interferes with how cancer cells transport cholesterol. Without enough cholesterol, the cancer cells struggle to spread. The study suggests pairing Viagra with statins might help more. This reveals a hidden link between blood flow and cancer.",
-     "aha": "A drug known for blood flow is now being studied for its ability to starve cancer cells of essential fuel.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
-     "published": "2026-12-01T10:21:03.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "9e07fd1323fb",
-     "topic": "Mind",
-     "emoji": "🖐️",
-     "headline": "Does finger length really predict sexual orientation?",
-     "body": "Scientists compare index and ring finger lengths to study hormones. Higher testosterone in the womb often makes ring fingers longer. New research found this pattern works for both men and women. People with male-typical ratios reported stronger attraction to women. However, this only appeared when measuring attraction separately. Using a single straight-to-gay scale made the data look confusing. The study shows that how you ask the question changes the result.",
-     "aha": "The link between fingers and attraction is real, but it only shows up if you measure attractions to men and women separately.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/finger-length-ratios-link-to-sexual-attraction-in-the-same-way-for-men-and-women-when-attraction-is-measured-separately/",
-     "published": "2026-12-01T13:00:39.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "8683cbd1078c",
-     "topic": "Society",
-     "emoji": "🧥",
-     "headline": "Did the Soviet Union actually have a fashion industry?",
-     "body": "Early Soviet leaders viewed fashion as a bourgeois, capitalist affectation. But in the 1930s, they opened official fashion houses in Moscow. Designers were required to use inexpensive, locally available materials. They took trips to villages to study traditional folk art styles. Factories often prioritized quantity over quality to meet state quotas. This meant the beautiful designs rarely reached the general public. The system tried to create a distinct, patriotic Soviet aesthetic.",
-     "aha": "Soviet fashion was a state-controlled experiment that valued ideological purity and quantity over individual creativity and quality.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/",
-     "published": "2026-12-01T14:41:49.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "8d245eb4321a",
-     "topic": "Science",
-     "emoji": "🥤",
-     "headline": "Can artificial sweeteners damage your DNA in the gut?",
-     "body": "Sucralose, found in many diet drinks, is very sweet but calorie-free. Researchers found it breaks down into a chemical called sucralose-6-acetate. This new chemical can damage human DNA in laboratory tests. It also weakens the protective lining of the intestines. Trace amounts of this chemical are already in the sweetener. This challenges the idea that sucralose passes through unchanged. The findings raise new questions about long-term safety.",
-     "aha": "The sweetener itself contains a trace chemical that can damage DNA, even before your body processes it.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-     "published": "2026-12-02T09:25:36.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "231cede8d1c0",
-    "topic": "Economics",
-    "emoji": "🧬",
-    "title": "Is social mobility just genetic inheritance in disguise?",
-    "body": "A new paper tests if parents pass status via genes, not environment. It challenges the idea that social mobility is truly possible. The research looks at differences across time and place. It questions how much of success is actually inherited biologically.",
-    "dig": [
-     {
-      "q": "Is social mobility purely genetic?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20social%20mobility%20purely%20genetic%3F"
-     },
-     {
-      "q": "How do genes influence social status?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20genes%20influence%20social%20status%3F"
-     },
-     {
-      "q": "Can environment override genetic inheritance?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20environment%20override%20genetic%20inheritance%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status"
-   },
-   "try": {
-    "id": "97f68c364cc5",
-    "name": "Learn Japanese kanji by understanding their parts",
-    "emoji": "📝",
-    "what": "This tool helps you learn Japanese kanji characters. It focuses on understanding the individual parts of each character.",
-    "why": "Breaking characters down into parts makes them easier to remember than rote memorization.",
-    "url": "https://p.migdal.pl/kanly/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-04T01:17:13.174Z"
+ "updated": "2026-12-04T08:18:07.879Z"
 }
