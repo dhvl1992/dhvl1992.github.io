@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-04T16:16:53.398Z",
+   "stories": [
+    {
+     "id": "3d981f9ee046",
+     "topic": "Economics",
+     "emoji": "🎲",
+     "headline": "Why do sports bettors think they are winning?",
+     "body": "Sports betting feels like a skill, unlike pulling a slot machine lever. But most bettors actually lose money on every single dollar they wager. So researchers asked people how much profit they thought they made. More than a third claimed they were making a profit overall. This big gap shows people confuse luck with real ability. The feeling of control makes the losses feel less real to them. Understanding this bias helps explain why gambling addiction is so hard to break.",
+     "aha": "You'd think betting on sports is safer than lotteries, but the false sense of skill makes it more dangerous.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+     "published": "2026-12-04T12:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "80008eb96174",
+     "topic": "Business",
+     "emoji": "🏦",
+     "headline": "Why is Flipkart giving its lending license to PhonePe?",
+     "body": "Flipkart asked the RBI to move its lending license to PhonePe. Both companies are owned by Walmart, so this move makes sense. PhonePe wants to lend money directly without relying on partners. This direct lending could boost revenue before its planned public listing. The license allows PhonePe to use its huge payments network for credit. It also helps PhonePe look more attractive to investors in the stock market. This deal shows how big tech groups share licenses to grow faster.",
+     "aha": "A lending license is not just for banks; it is a key asset for any app wanting to sell credit.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+     "published": "2026-12-04T15:24:51.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "ae5eaff0c134",
+     "topic": "Wow",
+     "emoji": "❄️",
+     "headline": "How do tiny flies stay active in freezing snow?",
+     "body": "Most insects hide or sleep when winter brings freezing temperatures. But snow flies actually run happily on top of the ice. Scientists sequenced their DNA to find out how they survive this. They found genes similar to those in Antarctic fish and arctic mammals. These genes help the flies resist damage from extreme cold. This mix of survival tools lets them stay active while others die. It shows nature finds many different ways to beat the winter chill.",
+     "aha": "Snow flies do not just tolerate cold; they actively prefer it, using genes borrowed from distant relatives.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+     "published": "2026-12-04T15:16:26.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "6145b4b37751",
+     "topic": "Science",
+     "emoji": "🦠",
+     "headline": "Can your gut bacteria identify you in a crowd?",
+     "body": "Your gut bacteria create a unique signature, almost like a fingerprint. Scientists tested stool samples from nearly five hundred different people. They tried to match each sample back to the right person. The results showed the bacteria almost always matched the correct owner. This means your internal microbes are very distinct from others. It suggests gut health is deeply personal and individualized. This finding could change how doctors diagnose digestive problems in the future.",
+     "aha": "Your gut microbes are so unique that they could serve as a biological ID card for medical tests.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-04T15:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "68fd40664e8c",
+     "topic": "Society",
+     "emoji": "👴",
+     "headline": "Why did his father resist changing his own life?",
+     "body": "The author's father loved quoting a poem about changing your life. But he refused to accept that advice for his own aging body. This contradiction creates a painful gap between words and actions. He clung to old habits even as his strength slowly faded. The author watches this struggle with a mix of love and worry. It highlights how hard it is to accept physical limits as we age. The story reminds us that advice is easy to give but hard to take.",
+     "aha": "Quoting wisdom about change does not mean you are ready to make that change yourself.",
+     "source": "Psyche",
+     "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+     "published": "2026-12-03T11:00:00.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "194c6dc47b76",
+    "topic": "Tech",
+    "emoji": "🔓",
+    "title": "What if old internet messages became readable?",
+    "body": "New AI tools might break old encryption codes used for years. This could expose private messages sent over the last two decades. Experts say we must switch to stronger security codes immediately. It is worth digging into how this changes digital privacy forever.",
+    "dig": [
+     {
+      "q": "How does AI break encryption codes?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20break%20encryption%20codes%3F"
+     },
+     {
+      "q": "What is post-quantum cryptography?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
+     },
+     {
+      "q": "Can old emails be hacked now?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20old%20emails%20be%20hacked%20now%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
+   },
+   "try": {
+    "id": "50964223f352",
+    "name": "Dungeon! Monte Carlo Simulator",
+    "emoji": "🎲",
+    "what": "It is a computer program that plays the board game Dungeon! thousands of times. You can test different house rules to see which game classes win equally.",
+    "why": "It uses math to find fair rules for a board game, making it fun for strategy lovers.",
+    "url": "https://github.com/someben/dungeon-bang",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-04T08:18:07.879Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "url": "https://varun.ca/gully-cricket/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-02T13:14:06.810Z",
-   "stories": [
-    {
-     "id": "5bfa42b4c369",
-     "topic": "Society",
-     "emoji": "🏍️",
-     "headline": "Why does a man wear five kilos of gold?",
-     "body": "Prem Singh walks through Patna wearing heavy gold chains. But this weight is a job that never ends. So he appears at weddings to add a special sparkle. Yet the heat and the metal are physically exhausting. So he must constantly manage his public image. But the local adoration makes the pain worth it. So his life shows how fame is a performance.",
-     "aha": "You'd think wealth brings freedom, but for Singh, the gold is a heavy burden that defines his identity.",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-     "published": "2026-12-02T11:01:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "b35ab1edbb79",
-     "topic": "Health",
-     "emoji": "🧠",
-     "headline": "How do processed foods change young brains in two weeks?",
-     "body": "Researchers gave young adults a diet of processed foods. But after two weeks, their brains changed how they reacted to rewards. So the orbitofrontal cortex, which values food, became less active. Yet older adults in the study showed no such brain changes. So the younger brains were more sensitive to this industrial diet. But when they ate normal food, their brain activity returned. So early exposure to processed food may shape brain development.",
-     "aha": "Your brain's reward system can be chemically rewired by just two weeks of eating junk food.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-     "published": "2026-12-02T12:13:08.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "9c055f877231",
-     "topic": "Business",
-     "emoji": "💼",
-     "headline": "Why do employers value thinking skills over AI tools?",
-     "body": "Employers worry that AI tools change too fast to rely on. So they prioritize candidates who can think critically and adapt. But communication skills still top the list for new hires. Yet knowing how to use AI is seen as less crucial. So employers want people who can judge and move with tech. But this means human judgment remains the most valuable asset. So learning to think clearly matters more than learning software.",
-     "aha": "Employers don't fear your AI skills; they fear your inability to think critically when the tech changes.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-     "published": "2026-12-02T10:00:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "4fcad97da33b",
-     "topic": "Economics",
-     "emoji": "✨",
-     "headline": "Is income inequality actually falling when measured differently?",
-     "body": "Standard charts show the top 1% share staying flat. But most people in 1820 lived near subsistence levels. So measuring only the surplus above survival reveals a shift. Yet the top 1% share of that surplus dropped sharply. So the bottom 50% gained much more relative power. But taxes and transfers caused only a small part of this. So growth itself lifted most people above the poverty line.",
-     "aha": "The real story of inequality is not about the rich getting richer, but the poor escaping subsistence.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
-     "published": "2026-12-02T12:18:13.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "5eb5fa27a80a",
-     "topic": "Mind",
-     "emoji": "🎮",
-     "headline": "Can you play video games using only your thoughts?",
-     "body": "Yale scientists built a system to control games with brains. But old methods required ten long and tiring training sessions. So many users failed to learn the basic controls. Yet the new system uses the brain's natural patterns. So users learned much faster with less effort. But the brain also reorganized itself to support the skill. So this design makes mind-control technology much more effective.",
-     "aha": "Technology works best when it follows the brain's natural structure, rather than forcing it to adapt.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-     "published": "2026-12-02T11:57:59.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "634cddbd7a9e",
-    "topic": "Money",
-    "emoji": "💸",
-    "title": "Where does Warren Buffett's massive fortune actually go?",
-    "body": "Buffett pledged to give away most of his wealth. So his children will inherit less than one percent. But he donated over seventy billion dollars to charity. So his money now supports specific family-run foundations.",
-    "dig": [
-     {
-      "q": "What is the Giving Pledge?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Giving%20Pledge%3F"
-     },
-     {
-      "q": "Why did Buffett stop giving to Gates?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Buffett%20stop%20giving%20to%20Gates%3F"
-     },
-     {
-      "q": "How do family foundations work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20family%20foundations%20work%3F"
-     }
-    ],
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
-   }
   }
  ],
- "updated": "2026-12-04T08:18:07.879Z"
+ "updated": "2026-12-04T16:16:53.398Z"
 }
