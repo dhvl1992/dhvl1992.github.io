@@ -28,6 +28,10 @@
       reel:  `<path d="M13 20.5 Q13 17 16 18.7 L28 25.7 Q31 27.5 28 29.3 L16 36.3 Q13 38 13 34.5 Z" fill="${K}"/>
               <rect x="34" y="19" width="17" height="5" rx="2.5" fill="${A}"/><rect x="34" y="27" width="17" height="5" rx="2.5" fill="${K}"/>
               <rect x="34" y="35" width="11" height="5" rx="2.5" fill="${K}"/><rect x="13" y="43" width="38" height="5" rx="2.5" fill="${K}"/>`,
+      // pentagon of five dots, one blue
+      game:  `<path d="M32 12 L51 26 L44 49 L20 49 L13 26 Z" fill="none" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="32" cy="12" r="5" fill="${K}"/><circle cx="51" cy="26" r="5" fill="${A}"/><circle cx="44" cy="49" r="5" fill="${K}"/>
+              <circle cx="20" cy="49" r="5" fill="${K}"/><circle cx="13" cy="26" r="5" fill="${K}"/>`,
     },
     apps: [
       { name: "MyBrain",        desc: "To-do + notes",        icon: "brain", url: "/mybrain/" },
@@ -35,6 +39,7 @@
       { name: "Quiet Reader",   desc: "Markdown book reader", icon: "book",  url: "/reader/" },
       { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/" },
       { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/" }, // repo name has a capital R; web addresses are case-sensitive
+      { name: "Game Time",      desc: "Calm, clever games",   icon: "game",  url: "/games/" },
     ],
   };
   // Which app is this page? (longest matching address wins)
