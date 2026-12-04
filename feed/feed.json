@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-04T01:17:13.174Z",
+   "stories": [
+    {
+     "id": "51b02bf79b0b",
+     "topic": "History",
+     "emoji": "🪦",
+     "headline": "How 39 ancestors returned home after 80 years in a museum?",
+     "body": "Naga ancestors sat in an Oxford museum for nearly eighty years. But colonial officials had taken them from India decades earlier. So an anthropologist contacted the museum to start a conversation. The museum agreed to remove all human remains from display. Then Naga leaders traveled to Oxford to formally petition for return. Finally, the museum handed the remains back to the tribes. This return ended a long journey of healing and dignity.",
+     "aha": "Museum displays are not just storage; they are active sites of colonial violence that require active restitution to heal.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+     "published": "2026-12-03T21:01:54.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "2ccbe1a33a38",
+     "topic": "Health",
+     "emoji": "🍄",
+     "headline": "Does psilocybin cure depression without the psychedelic trip?",
+     "body": "Scientists wondered if the trip itself causes psilocybin's mood boost. But they found blocking the hallucination receptor did not stop the benefit. So the drug likely works through a different brain switch. This means the chemical effect matters more than the visual experience. The study suggests therapy could work without intense hallucinations. This opens a path for safer, faster depression treatments. The key is the brain chemistry, not the strange visuals.",
+     "aha": "You'd think the psychedelic experience is essential for healing, but the chemical action alone may be enough to lift depression.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
+     "published": "2026-12-04T01:00:51.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "89dc43c4befd",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Is AI secretly improving itself without human help?",
+     "body": "A tech idea called recursive self-improvement has sparked global worry. It suggests AI could rewrite its own code to get smarter. But experts say current models do not actually do this. The hype often confuses human programming with autonomous growth. So the real risk is not a robot uprising. Instead, it is about how humans build these systems. Understanding the hype helps us judge AI's true limits.",
+     "aha": "The fear of self-improving AI is mostly a misunderstanding of how current software is built and controlled by humans.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-03T16:01:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "91357d3317b1",
+     "topic": "Geopolitics",
+     "emoji": "💻",
+     "headline": "Why did Nvidia's boss admit chips were smuggled to China?",
+     "body": "Nvidia's CEO faced angry senators about missing AI chips. He admitted some computers with their chips reached China illegally. But he blamed customers, not his own company. Lawmakers also grilled him about his personal life. He denied sharing secrets with a suspected spy. This hearing revealed deep tension between tech and security. It shows how personal scandals can impact national policy.",
+     "aha": "Personal scandals can become national security issues when they involve tech leaders with access to sensitive hardware.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T23:02:31.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "be08143454c2",
+     "topic": "Math",
+     "emoji": "⚔️",
+     "headline": "How math explains Alexander the Great's siege of Tyre?",
+     "body": "Mathematicians modeled Alexander's siege of the island city Tyre. They treated civilians as a resource pool for both armies. But taking too many resources from locals backfired on the army. So the winning side had to balance demand with support. The model showed that greed could weaken a strong army. This explains why patience and fairness won the siege. It proves that math can decode ancient military strategy.",
+     "aha": "Taking more resources immediately does not always make an army stronger; it can destroy the local support needed to win.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
+     "published": "2026-12-04T00:30:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "e1ab376e98d4",
+    "topic": "Science",
+    "emoji": "🔭",
+    "title": "Why is the universe so quiet about aliens?",
+    "body": "Fermi asked why we have not found any alien life yet. Scientists now look for chemical signs in distant planet air. They hope to find traces of industry like CFCs. New telescopes may soon tell us if life is common.",
+    "dig": [
+     {
+      "q": "What are biosignatures in exoplanet atmospheres?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20biosignatures%20in%20exoplanet%20atmospheres%3F"
+     },
+     {
+      "q": "How does the Habitable Worlds Observatory work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20Habitable%20Worlds%20Observatory%20work%3F"
+     },
+     {
+      "q": "Why did the Navy UFO video turn out to be a balloon?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%20Navy%20UFO%20video%20turn%20out%20to%20be%20a%20balloon%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/"
+   }
+  },
+  {
    "at": "2026-12-03T17:28:05.799Z",
    "stories": [
     {
@@ -660,104 +748,7 @@
     "url": "https://p.migdal.pl/kanly/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-02T04:52:25.248Z",
-   "stories": [
-    {
-     "id": "0d06bcb9efbb",
-     "topic": "Communication & Persuasion",
-     "emoji": "📉",
-     "headline": "Why do online chats turn negative over time?",
-     "body": "Online groups often become hostile as conversations get longer. But new research suggests algorithms are not the main cause. Users want to stand out, so they seek unique angles. Positive comments are common, making them hard to distinguish. So people use negativity to break the norm and grab attention. Negative words are also more varied than positive ones. This simple drive for uniqueness explains the rising toxicity.",
-     "aha": "It is not just bad bots; our need to be unique makes negativity the easiest way to stand out.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/why-social-media-conversations-always-seem-to-turn-negative/",
-     "published": "2026-12-01T19:00:35.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "7ab7c6ea60ea",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How thoughts about worry hurt sexual satisfaction?",
-     "body": "Anxiety often lowers sexual satisfaction for many women. But the real problem is how they view their own thoughts. Believing worries are dangerous creates a cycle of distress. This belief makes people constantly monitor their own minds. So they fixate on negative signals in their bodies. This hyper-focus disrupts the natural flow of intimacy. Changing these beliefs can help reduce the emotional burden.",
-     "aha": "The issue is not the worry itself, but the belief that the worry is a threat to be controlled.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/how-thinking-about-your-thoughts-influences-sexual-satisfaction/",
-     "published": "2026-12-01T17:00:47.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "5a6d3676b4c6",
-     "topic": "Geopolitics",
-     "emoji": "🏛️",
-     "headline": "Did Nvidia's CEO leak secrets to a spy?",
-     "body": "Nvidia's CEO Jensen Huang faced tough questions from Congress. He admitted to an affair with a suspected Chinese spy. But he claims he never gave her any sensitive data. He also said he did not know she was a spy. So lawmakers questioned if his company leaked restricted chips. Huang apologized for his personal mistakes hurting his family. His company insists it followed all export control laws.",
-     "aha": "Personal scandal can become a national security issue when it involves companies with powerful technology.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T04:40:45.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "bdc74c629d5d",
-     "topic": "Business",
-     "emoji": "💸",
-     "headline": "What made Warren Buffett one of the richest?",
-     "body": "Warren Buffett died at age ninety-six recently. He built a massive fortune over decades. His career focused on smart investing and business. This made him one of the wealthiest people alive.",
-     "aha": "His legacy shows that long-term patience can build more wealth than quick, risky bets.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T01:10:22.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "5e53e110c596",
-     "topic": "Tech",
-     "emoji": "🔒",
-     "headline": "Did AI really break internet encryption?",
-     "body": "Rumors claimed an AI model broke secure encryption. This sent the tech world into a panic. But Anthropic released research to clarify the situation. The AI actually found a gap in future systems. So current internet security remains safe for now. The discovery helps scientists strengthen post-quantum defenses. This shows AI can find flaws before hackers do.",
-     "aha": "The scary rumor was wrong, but the real finding helps us prepare for future quantum computer attacks.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-     "published": "2026-12-01T21:07:43.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "352a2a63eb2a",
-    "topic": "Ethics",
-    "emoji": "⛪",
-    "title": "Why does AI talk sound like religion?",
-    "body": "Many AI researchers speak of intelligence like theology. They promise digital immortality and transcendence. This language feels more like faith than engineering. It raises questions about what we truly want from machines.",
-    "dig": [
-     {
-      "q": "Is AGI a religious movement?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20AGI%20a%20religious%20movement%3F"
-     },
-     {
-      "q": "Why do tech leaders use spiritual language?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20tech%20leaders%20use%20spiritual%20language%3F"
-     },
-     {
-      "q": "What is the singularity in AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20singularity%20in%20AI%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/"
-   },
-   "try": {
-    "id": "591383b94a73",
-    "name": "None",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a title or text for a tool to describe.",
-    "why": "I cannot generate a recommendation without a specific tool to analyze.",
-    "url": "https://gomodel.enterpilot.io/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-03T17:28:05.799Z"
+ "updated": "2026-12-04T01:17:13.174Z"
 }
