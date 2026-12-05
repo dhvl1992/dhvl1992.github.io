@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T19:51:01.406Z",
+   "stories": [
+    {
+     "id": "7e08959c46be",
+     "topic": "Society",
+     "emoji": "👵",
+     "headline": "Why older adults fear ending chats more than starting them",
+     "body": "Most people think awkwardness stops them from talking to strangers. But for older adults, the real fear is getting stuck. So they worry about how to safely end a conversation. Researchers gave volunteers badges to chat during normal errands. Everyone found the brief chats surprisingly pleasant and easy. Yet women felt safer chatting only in open, trusted places. This shows freedom to leave matters more than social skills.",
+     "aha": "You'd think confidence to start is key, but the ability to exit safely drives who actually chats.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-people-who-chat-with-strangers-after-retirement-tend-to-do-it-for-a-different-reason-than-people-still-in-their-50s/",
+     "published": "2026-12-05T19:00:58.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "7270c4d97a8e",
+     "topic": "Mind",
+     "emoji": "📓",
+     "headline": "Why start a 'tiny awesome things' journal before you need it",
+     "body": "A psychologist suggests writing down small positive moments daily. But the advice is to start before life gets hard. So you build a habit when you are already happy. This makes it easier to recall good times later.",
+     "aha": "Building positive habits during calm times creates a mental buffer for future stress.",
+     "source": "Psyche",
+     "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
+     "published": "2026-12-02T11:01:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "37f4fb655184",
+     "topic": "Health",
+     "emoji": "🦵",
+     "headline": "How simple knee braces beat high-tech arthritis treatments",
+     "body": "Knee arthritis causes pain that makes walking difficult daily. Doctors often prescribe pills that can hurt your stomach. So researchers analyzed nearly 10,000 patients to find better options. They compared twelve treatments, including laser therapy and braces. Surprisingly, simple knee braces performed better than advanced tech. Water-based therapy and exercise also ranked very high. This proves accessible, non-medical methods can be the most effective.",
+     "aha": "High-tech medical solutions are not always superior; simple mechanical support often outperforms complex interventions.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+     "published": "2026-12-05T17:50:11.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "81df4b47cf7a",
+     "topic": "Business",
+     "emoji": "💊",
+     "headline": "Can AI really replace the slow drug development process",
+     "body": "AI companies claim they will cure diseases within a decade. But new drugs usually take seven years of human testing. So skipping those steps with algorithms seems impossible right now. Tech firms also lack experience in manufacturing and sales. Pfizer uses AI for paperwork and safety reports today. This shows AI helps with data, not yet with cures. The industry is changing, but the old rules still apply.",
+     "aha": "AI is currently a tool for efficiency in pharma, not a magic bullet for rapid cures.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+     "published": "2026-12-04T10:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "c9360c9b0305",
+     "topic": "Wow",
+     "emoji": "🔐",
+     "headline": "How CT scans cracked a 400-year-old shipwreck lock",
+     "body": "A brass lock from a 1583 shipwreck stayed shut for centuries. Scientists wanted to know its code without breaking it. So they used high-resolution CT scans to see inside. The scans revealed how the internal notches aligned. They identified the four-letter combination as ANCE. This non-invasive method preserved the historic artifact perfectly. It proves modern tech can solve ancient mysteries gently.",
+     "aha": "Medical imaging technology, usually for bones, can now decode historical mechanisms without physical damage.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+     "published": "2026-12-05T16:49:51.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "53e2d6cba1ef",
+    "topic": "Society",
+    "emoji": "🎭",
+    "title": "How 'surreal' lost its radical meaning over a century",
+    "body": "Surrealism started as a movement that challenged society. But today, the word often just means weird. This shift drained its original political power. It is worth digging into how language changes meaning.",
+    "dig": [
+     {
+      "q": "Who defined the original Surrealist manifesto?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20defined%20the%20original%20Surrealist%20manifesto%3F"
+     },
+     {
+      "q": "How did pop culture dilute the term?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20pop%20culture%20dilute%20the%20term%3F"
+     },
+     {
+      "q": "What was the political goal of Surrealism?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20was%20the%20political%20goal%20of%20Surrealism%3F"
+     }
+    ],
+    "source": "Psyche",
+    "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential"
+   },
+   "try": {
+    "id": "f2762619c897",
+    "name": "Scene.p10node",
+    "emoji": "🎥",
+    "what": "It is a handbook for camera angles and shots. It explains film techniques used in storytelling.",
+    "why": "It helps you understand how visual choices create emotion in films.",
+    "url": "https://scene.p10node.org/en",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-05T16:30:51.238Z",
    "stories": [
     {
@@ -648,95 +745,7 @@
     "url": "https://github.com/hyscaler/HyScribe",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-04T01:17:13.174Z",
-   "stories": [
-    {
-     "id": "51b02bf79b0b",
-     "topic": "History",
-     "emoji": "🪦",
-     "headline": "How 39 ancestors returned home after 80 years in a museum?",
-     "body": "Naga ancestors sat in an Oxford museum for nearly eighty years. But colonial officials had taken them from India decades earlier. So an anthropologist contacted the museum to start a conversation. The museum agreed to remove all human remains from display. Then Naga leaders traveled to Oxford to formally petition for return. Finally, the museum handed the remains back to the tribes. This return ended a long journey of healing and dignity.",
-     "aha": "Museum displays are not just storage; they are active sites of colonial violence that require active restitution to heal.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
-     "published": "2026-12-03T21:01:54.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "2ccbe1a33a38",
-     "topic": "Health",
-     "emoji": "🍄",
-     "headline": "Does psilocybin cure depression without the psychedelic trip?",
-     "body": "Scientists wondered if the trip itself causes psilocybin's mood boost. But they found blocking the hallucination receptor did not stop the benefit. So the drug likely works through a different brain switch. This means the chemical effect matters more than the visual experience. The study suggests therapy could work without intense hallucinations. This opens a path for safer, faster depression treatments. The key is the brain chemistry, not the strange visuals.",
-     "aha": "You'd think the psychedelic experience is essential for healing, but the chemical action alone may be enough to lift depression.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
-     "published": "2026-12-04T01:00:51.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "89dc43c4befd",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Is AI secretly improving itself without human help?",
-     "body": "A tech idea called recursive self-improvement has sparked global worry. It suggests AI could rewrite its own code to get smarter. But experts say current models do not actually do this. The hype often confuses human programming with autonomous growth. So the real risk is not a robot uprising. Instead, it is about how humans build these systems. Understanding the hype helps us judge AI's true limits.",
-     "aha": "The fear of self-improving AI is mostly a misunderstanding of how current software is built and controlled by humans.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-03T16:01:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "91357d3317b1",
-     "topic": "Geopolitics",
-     "emoji": "💻",
-     "headline": "Why did Nvidia's boss admit chips were smuggled to China?",
-     "body": "Nvidia's CEO faced angry senators about missing AI chips. He admitted some computers with their chips reached China illegally. But he blamed customers, not his own company. Lawmakers also grilled him about his personal life. He denied sharing secrets with a suspected spy. This hearing revealed deep tension between tech and security. It shows how personal scandals can impact national policy.",
-     "aha": "Personal scandals can become national security issues when they involve tech leaders with access to sensitive hardware.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T23:02:31.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "be08143454c2",
-     "topic": "Math",
-     "emoji": "⚔️",
-     "headline": "How math explains Alexander the Great's siege of Tyre?",
-     "body": "Mathematicians modeled Alexander's siege of the island city Tyre. They treated civilians as a resource pool for both armies. But taking too many resources from locals backfired on the army. So the winning side had to balance demand with support. The model showed that greed could weaken a strong army. This explains why patience and fairness won the siege. It proves that math can decode ancient military strategy.",
-     "aha": "Taking more resources immediately does not always make an army stronger; it can destroy the local support needed to win.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
-     "published": "2026-12-04T00:30:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "e1ab376e98d4",
-    "topic": "Science",
-    "emoji": "🔭",
-    "title": "Why is the universe so quiet about aliens?",
-    "body": "Fermi asked why we have not found any alien life yet. Scientists now look for chemical signs in distant planet air. They hope to find traces of industry like CFCs. New telescopes may soon tell us if life is common.",
-    "dig": [
-     {
-      "q": "What are biosignatures in exoplanet atmospheres?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20biosignatures%20in%20exoplanet%20atmospheres%3F"
-     },
-     {
-      "q": "How does the Habitable Worlds Observatory work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20Habitable%20Worlds%20Observatory%20work%3F"
-     },
-     {
-      "q": "Why did the Navy UFO video turn out to be a balloon?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%20Navy%20UFO%20video%20turn%20out%20to%20be%20a%20balloon%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/"
-   }
   }
  ],
- "updated": "2026-12-05T16:30:51.238Z"
+ "updated": "2026-12-05T19:51:01.406Z"
 }
