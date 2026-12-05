@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T08:08:56.661Z",
+   "stories": [
+    {
+     "id": "ad252dd07844",
+     "topic": "Business",
+     "emoji": "🛢️",
+     "headline": "Why oil giants can't agree on 2027 limits",
+     "body": "OPEC+ delayed its decision on 2027 oil limits until June. They cap output to stop prices from crashing too low. But caps also stop countries from selling all their oil. Iraq argues the new assessment underestimates its pumping capacity. So tensions rise as Gulf war disrupts current supplies. The group must balance price stability with member profits. This delay shows how hard it is to manage global energy.",
+     "aha": "Oil caps are not just about supply; they are a political tool that can force members to quit the group.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-16",
+     "published": "2026-12-05T05:01:04.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "2e300c5d0ca6",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Does your brain actually build your muscles?",
+     "body": "Athletes train hard, but fitness may start in the brain. A small brain region called VMH controls energy balance. Exercise triggers a huge surge of activity in this area. But the brain stays active for an hour after you stop. So it coordinates muscle fibers to build endurance. Without this brain signal, the body cannot get stronger. This proves that mental activity is part of physical training.",
+     "aha": "You’d think muscles do the work, but the brain is the engine that makes endurance possible.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+     "published": "2026-12-04T03:19:50.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "6321bf4050c2",
+     "topic": "Wow",
+     "emoji": "🐟",
+     "headline": "Fish alive when cars first appeared are still swimming",
+     "body": "Blue suckers in Montana rivers are surprisingly old. Some fish were alive when automobiles first appeared. Scientists used earstones and nuclear test dates to age them. They can live up to 130 years, not just 40. But young fish are missing from the population today. Dams likely block their natural paths for breeding. This discovery shows how long these fish can survive.",
+     "aha": "Old age is not the problem; the real threat is that new generations are failing to join the population.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+     "published": "2026-12-04T17:53:21.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "66bf8b4bdc37",
+     "topic": "Society",
+     "emoji": "💬",
+     "headline": "Why introverts feel loneliness more sharply than extroverts",
+     "body": "People assume outgoing folks need friends more than quiet ones. But a 2023 study found the opposite is true. Introverts get a bigger happiness boost from close friends. So when those bonds are missing, they suffer more. Extraverts are not as affected by social disconnection. This challenges the idea that introverts are self-sufficient. Social connection matters deeply for everyone, especially the quiet.",
+     "aha": "Introverts are not immune to loneliness; they actually experience the pain of disconnection more intensely than extroverts do.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
+     "published": "2026-12-04T23:00:54.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "1b819ce6dafb",
+     "topic": "Tech",
+     "emoji": "🤖",
+     "headline": "Amazon's AI agents now edit your office documents",
+     "body": "Amazon launched new office apps with built-in AI agents. These agents can make edits and leave comments automatically. They track project progress and highlight new relevant news. Users can see exactly where the AI is working. This is different from just chatting with a bot. The apps are cheap, costing just three dollars a month. Amazon hopes this will finally beat Microsoft and Google.",
+     "aha": "The shift is from asking AI for help to letting it take direct action on your files without constant supervision.",
+     "source": "Ars Technica Tech",
+     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "published": "2026-11-30T20:13:36.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "f702d3add15f",
+    "topic": "Economics",
+    "emoji": "📉",
+    "title": "Can prediction markets act like cheap insurance?",
+    "body": "Kalshi sells contracts that act like microinsurance for small firms. A rice brand used it to hedge against new tariffs. They pay a small fee for a potential large payout. It is simpler than traditional bank hedges for small businesses.",
+    "dig": [
+     {
+      "q": "How do prediction markets work for risk?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20prediction%20markets%20work%20for%20risk%3F"
+     },
+     {
+      "q": "What is a parametric insurance policy?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20parametric%20insurance%20policy%3F"
+     },
+     {
+      "q": "Why do small firms avoid futures?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20small%20firms%20avoid%20futures%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi"
+   },
+   "try": {
+    "id": "15fa3d75467c",
+    "name": "N/A",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a link or name to generate a card.",
+    "why": "I cannot describe features without source text.",
+    "url": "https://github.com/giovantenne/nixorium",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-05T05:19:58.408Z",
    "stories": [
     {
@@ -639,104 +736,7 @@
     "source": "New Scientist",
     "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
    }
-  },
-  {
-   "at": "2026-12-03T14:28:14.196Z",
-   "stories": [
-    {
-     "id": "d34106b09ab5",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why is Instagram banning unlabeled realistic AI content?",
-     "body": "Meta noticed users mistaking AI images for real photos, causing confusion. So they expanded labeling rules to cover photorealistic pictures. But creators must now self‑label any realistic AI image to stay in recommendations. If Instagram spots undisclosed AI, it warns the creator and cuts reach. So repeated violations can block the creator’s profile from recommendations. Yet stylized cartoons or minor edits are exempt, keeping creative freedom. Thus the policy aims to protect viewers while still allowing harmless art.",
-     "aha": "Labeling forces creators to be transparent, turning hidden AI tricks into a trust signal for audiences.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-     "published": "2026-12-02T16:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "65b0781c5b5c",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "How could holiday spending break records this year?",
-     "body": "Thanksgiving shoppers queued early, showing strong buying intent. So total sales surged, pushing the season’s spending higher than before. But retailers reported record‑high basket sizes, adding to the totals. Thus the holiday period is on track to set a new spending record.",
-     "aha": "Higher spending isn’t just about more shoppers; it’s about each shopper buying more each visit.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
-     "published": "2026-11-30T09:38:09.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "957ea9742b8b",
-     "topic": "Ethics",
-     "emoji": "👑",
-     "headline": "How did Hatshepsut become a king in disguise?",
-     "body": "Ancient Egypt required a male figure on the throne, limiting women’s rule. So Hatshepsut adopted king’s regalia to legitimize her power. But sculptors later reshaped her statues with a false beard, erasing her femininity. So her successors could claim she was a male pharaoh, easing acceptance. Yet after her death, Thutmose III destroyed her kingly images, trying to rewrite history. So centuries passed with her erased from records, hidden like a lost chapter. Thus her story shows how gender norms can rewrite even stone monuments.",
-     "aha": "You’d think a queen would be remembered as she ruled, but centuries of male bias erased her identity.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-     "published": "2026-12-03T11:00:00.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "915fe2f836ba",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why did MasterChow’s revenue surge yet miss its growth target?",
-     "body": "MasterChow launched new ready‑to‑eat meals, sparking strong consumer demand. So fiscal revenue jumped 74% to 43.6 crore rupees. But the company had promised nearly three‑fold growth, aiming for 72 crore. So despite the rise, it fell short of its ambitious forecast. Because expenses rose faster than income, the net loss widened. So the brand’s offline expansion added costs faster than sales could cover. Thus the growth was real, but the target was overly optimistic, limiting success.",
-     "aha": "Rapid sales growth can still disappoint when expectations outpace realistic market capacity.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/masterchow-revenue-grows-74-in-fy26-misses-3x-growth-projection/",
-     "published": "2026-12-03T12:30:49.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "7d023beab768",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How effective are daily social‑media caps for mental health?",
-     "body": "Researchers asked students to limit Instagram and TikTok use to set minutes daily. So participants received reminders to stay within those caps. But most ignored the limits, exceeding the allowed time each day. So the study found caps were hard to stick to in real life. Because few stayed within limits, overall well‑being scores barely changed. So strict time caps alone didn’t boost mood or reduce anxiety. Thus simple limits may not improve mental health without deeper habit changes.",
-     "aha": "A timer won’t fix stress; sustainable habit redesign is needed for real well‑being gains.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/",
-     "published": "2026-12-03T14:00:06.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "81a2b6aae003",
-    "topic": "Ethics",
-    "emoji": "⚖️",
-    "title": "Why must AI governance be built into every workflow?",
-    "body": "MIT Tech Review says AI rules work best when invisible, like good design. So companies should embed governance as structural bedrock, not add‑on scaffolding. But many firms still bolt on checks, creating friction and gaps. Thus studying financial services shows embedded AI oversight can keep pace with scale.",
-    "dig": [
-     {
-      "q": "How can firms embed AI checks without extra cost?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20firms%20embed%20AI%20checks%20without%20extra%20cost%3F"
-     },
-     {
-      "q": "What industries lead in invisible AI governance?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20industries%20lead%20in%20invisible%20AI%20governance%3F"
-     },
-     {
-      "q": "Can small businesses adopt the same embedded approach?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20small%20businesses%20adopt%20the%20same%20embedded%20approach%3F"
-     }
-    ],
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-   },
-   "try": {
-    "id": "543075ef48d2",
-    "name": "Draftmux",
-    "emoji": "✍️",
-    "what": "A GUI editor lets you refine text written by coding agents. You can select parts, ask for rewrites, and preview formatted output.",
-    "why": "It makes polishing AI‑generated messages fast and visual, saving time on manual edits.",
-    "url": "https://draftmux.raine.dev/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-05T05:19:58.408Z"
+ "updated": "2026-12-05T08:08:56.661Z"
 }
