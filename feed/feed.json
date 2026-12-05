@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T22:27:24.838Z",
+   "stories": [
+    {
+     "id": "bf105b925c06",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "Why do living brain cells now compute like chips?",
+     "body": "Scientists usually grow brain cells flat in shallow plastic dishes. But Princeton researchers wanted a deeper, three-dimensional living network. So they built a flexible mesh of tiny metal wires. This scaffold let thousands of neurons grow around the electronics. The embedded wires could then stimulate and monitor the cells precisely. The system learned to spot different patterns of electrical pulses. It matters because mixing biology with chips may boost future AI.",
+     "aha": "You'd think brain cells are too messy for computers, but embedding wires inside them created a precise learning tool.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+     "published": "2026-12-01T00:06:49.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "c76e7222a16b",
+     "topic": "Money",
+     "emoji": "📄",
+     "headline": "How new tax rules calm nervous foreign investors?",
+     "body": "A Supreme Court ruling made foreign investors worry about Indian exits. The court said a simple residency certificate was not enough proof. So the government released new rules to clarify the process. These rules list exactly which documents investors must submit now. This clarity helps startups predict how much tax they will pay. Industry groups say this consistency encourages more global capital. It matters because predictable taxes make long-term investment safer.",
+     "aha": "Clear tax rules are not just paperwork; they act as a safety net that keeps global money flowing into startups.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/",
+     "published": "2026-12-05T14:39:51.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "457939fa3caa",
+     "topic": "Mind",
+     "emoji": "🚴",
+     "headline": "Why does a twenty-minute bike ride boost memory?",
+     "body": "Doctors know exercise helps the brain, but the exact link was vague. Previous studies only used indirect blood-flow imaging to guess. So researchers used patients with implanted brain electrodes instead. They recorded electrical signals before and after a short bike ride. The ride triggered a burst of high-frequency brain waves called ripples. These ripples originated in the hippocampus, the memory center. It matters because this proves a single workout directly rewires memory networks.",
+     "aha": "A quick bike ride is not just cardio; it sends a direct electrical signal to your memory center.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+     "published": "2026-12-03T10:22:30.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "c3694c15e4a4",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "Why are 170 Indian startups almost billion-dollar companies?",
+     "body": "India has 133 unicorns, but 170 more are close behind. These soonicorns hold a combined valuation of over $68 billion. Investors are now more careful after past governance failures. So they focus on sectors like AI and quick commerce. These areas need patient capital for long development times. Seven new startups crossed the billion-dollar mark this year. It matters because this pipeline shows the ecosystem is still growing.",
+     "aha": "Investor caution has not stopped growth; it has just shifted focus to sectors that need long-term patience.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/",
+     "published": "2026-12-05T13:15:33.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "69744876a807",
+     "topic": "Society",
+     "emoji": "📱",
+     "headline": "Why do we secretly enjoy online public shaming?",
+     "body": "People think online shaming just serves justice and fairness. But a new study found a more self-serving reason. Researchers surveyed a thousand adults in South Korea. They found active shamers felt pleasure at others' misfortune. They also used moral arguments to boost their own image. This mix of schadenfreude and grandstanding drives participation. It matters because our desire for social status fuels digital harassment.",
+     "aha": "You'd think we shame others to protect society, but the study shows it often feeds our own ego and pleasure.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-believing-in-online-shaming-isnt-just-about-justice-it-goes-along-with-a-much-more-self-serving-payoff/",
+     "published": "2026-12-05T21:00:52.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "d969f7c39115",
+    "topic": "Tech",
+    "emoji": "🔐",
+    "title": "Why did AI firms find old crypto flaws?",
+    "body": "OpenAI and Anthropic found weaknesses in current internet math. These flaws have always existed in the underlying systems. They are not an immediate threat to the public. But bad actors may already be storing encrypted data.",
+    "dig": [
+     {
+      "q": "What is post-quantum cryptography?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
+     },
+     {
+      "q": "Why store encrypted data now?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20store%20encrypted%20data%20now%3F"
+     },
+     {
+      "q": "When will migration finish?",
+      "url": "https://en.wikipedia.org/w/index.php?search=When%20will%20migration%20finish%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   }
+  },
+  {
    "at": "2026-12-05T19:51:01.406Z",
    "stories": [
     {
@@ -648,104 +736,7 @@
     "url": "https://github.com/someben/dungeon-bang",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-04T08:18:07.879Z",
-   "stories": [
-    {
-     "id": "2c79a99e5097",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "Why might an overlooked protein matter for Alzheimer’s?",
-     "body": "Researchers found more meprin‑beta protein in Alzheimer brains, sparking a puzzle. But the protein’s active form rose only in later disease stages, not early ones. So they compared brain tissue across Braak stages, a grading of disease progression. But they also saw higher messenger RNA, the gene’s instruction copy, in middle and advanced stages. So the active enzyme may join beta‑amyloid processes, a hallmark of Alzheimer’s. But unlike the well‑studied BACE1, meprin‑beta has been ignored until now. Thus this hidden player could become a new target for future treatments.",
-     "aha": "The protein’s rise appears only after damage starts, suggesting it may amplify rather than cause Alzheimer’s.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
-     "published": "2026-12-04T07:07:52.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "d7a1f39dbbe0",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "How can a beginner’s mind boost AI creativity?",
-     "body": "Scientists taught AI models to forget some data, creating a knowledge blind spot. But the usual “unlearning” made the models refuse to answer or gibberish. So they used controlled forgetting, mimicking “catastrophic forgetting,” to drop specific topics. But the stripped‑down models then generated ideas no expert system would produce. So an AI mentor refined those raw ideas into usable solutions. But the approach proved that less knowledge can spark novel thinking. Thus beginner’s mind may help AI break out of data‑driven rut.",
-     "aha": "Less data forced the AI to improvise, showing that constraints can unleash unexpected innovation.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
-     "published": "2026-12-03T22:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "436042d15670",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "Why did Bitcoin tumble after AI encryption warnings?",
-     "body": "Bitcoin fell over 10% as tech giants urged faster encryption upgrades. But the warning linked AI and quantum computers to potential crypto‑wallet hacks. So the Trump administration set a voluntary timeline with six firms for AI safety standards. But the alert also boosted shares of cybersecurity firms and AI lab Anthropic. So investors shifted to companies promising stronger defenses. But officials said the threat isn’t immediate, calming public panic. Thus fear of AI‑enabled cracking briefly shook confidence in digital gold.",
-     "aha": "The dip reflects market sensitivity to security scares, not actual thefts, highlighting crypto’s vulnerability to perception.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T07:59:34.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "8a75a1e1860b",
-     "topic": "Tech",
-     "emoji": "🔐",
-     "headline": "How urgent is the NSA’s push for quantum‑safe crypto?",
-     "body": "The NSA told agencies to speed up moving to post‑quantum cryptography. But the advisory gave no clear reason beyond vague AI‑related discoveries. So it echoed a December deadline already set by the White House. But the statement targets only federal and large‑scale operators, not everyday users. So most people can ignore it, though headlines cause widespread worry. But experts warn quantum computers could soon break current encryption. Thus the push signals looming risk, even if details remain hidden.",
-     "aha": "The warning mainly affects national systems, yet it fuels public anxiety about everyday online safety.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-     "published": "2026-12-03T19:28:02.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "dd9ae9171b43",
-     "topic": "Mind",
-     "emoji": "🦍",
-     "headline": "How did two gorillas build a living ladder?",
-     "body": "Two sister gorillas faced an electric fence blocking tasty leaves. But one stood on a rock and steadied herself as a platform. So the other climbed onto her back, reached up, and grabbed the branch. But they repeated the role‑swap in several incidents without training. So their teamwork turned a barrier into a simple snack source. But researchers recorded the behavior over three years, confirming it’s not a fluke. Thus the duo shows spontaneous cooperation can solve complex problems.",
-     "aha": "Their untrained partnership mirrors human teamwork, proving intelligence can emerge without instruction.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-     "published": "2026-12-04T04:21:49.000Z",
-     "readSec": 30
-    }
-   ],
-   "rabbit": {
-    "id": "194c6dc47b76",
-    "topic": "Tech",
-    "emoji": "🔓",
-    "title": "What if everything sent online for 25 years becomes readable?",
-    "body": "The NSA’s push to drop old encryption could expose past internet traffic. But even perfect migration won’t protect data encrypted with now‑weak keys. So decades‑old messages might be decrypted, revealing private histories. But the scale of potential exposure is unimaginable, sparking global concern.",
-    "dig": [
-     {
-      "q": "How could old emails be decrypted?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20could%20old%20emails%20be%20decrypted%3F"
-     },
-     {
-      "q": "What data is most at risk?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20data%20is%20most%20at%20risk%3F"
-     },
-     {
-      "q": "Can new standards protect future communications?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20new%20standards%20protect%20future%20communications%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
-   },
-   "try": {
-    "id": "bd0e74f0ccd4",
-    "name": "HyScribe",
-    "emoji": "🛠️",
-    "what": "A Rust‑based drop‑in replacement for WordPress’s PHP runtime. It serves an existing site from the same database without migration.",
-    "why": "It lets you test a memory‑safe WordPress alternative without losing data.",
-    "url": "https://github.com/hyscaler/HyScribe",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-05T19:51:01.406Z"
+ "updated": "2026-12-05T22:27:24.838Z"
 }
