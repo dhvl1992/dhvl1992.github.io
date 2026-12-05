@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T16:30:51.238Z",
+   "stories": [
+    {
+     "id": "a0daaa8b0a63",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How a seizure erased a journalist's sense of self",
+     "body": "A journalist felt his identity vanish during a sudden seizure at eighteen. Neurons misfired, creating an electrical firestorm that silenced his inner thoughts. He lost his name and memory, leaving only pure present awareness. The mental chatter that usually loops quietly stopped like a hushed theatre. Doctors found no lasting damage, but the experience felt like an eternity. He woke up with his old worries, yet could finally notice them. This brief loss showed him a hidden layer of consciousness we rarely see.",
+     "aha": "You'd think a seizure is pure chaos, but it revealed a silent, clear state of being.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+     "published": "2026-12-04T11:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "1b320ad277fd",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "Can prediction markets act like insurance for small shops?",
+     "body": "Kalshi sells event contracts that small business owners use to hedge risks. The company calls this offering a form of microinsurance for daily operations. About five hundred businesses have used these contracts to protect their income. They bet on things like weather, prices, or power outages happening. If the bad event occurs, the contract pays out to cover losses. This turns a gambling platform into a safety net for uncertain times. It matters because it offers cheap protection where traditional insurance is hard.",
+     "aha": "A betting platform is quietly becoming a financial shield for small businesses facing unpredictable risks.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
+     "published": "2026-12-05T05:25:27.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "a45c285a3bb9",
+     "topic": "Ethics",
+     "emoji": "🤝",
+     "headline": "Why resilience is not just about bouncing back alone",
+     "body": "Society often tells people to be resilient when they are struggling or ill. But resilience is not a superpower that one person can build alone. It depends on relationships, routines, and access to healthcare and money. A care worker with no savings had to pretend she was coping fine. Her ability to keep working was shaped by financial insecurity, not strength. When we demand individual resilience, we ignore the social support needed. This pressure to look okay can become a heavy burden on its own.",
+     "aha": "Resilience is not a personal trait but a result of social conditions and support systems.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+     "published": "2026-12-04T12:48:00.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "1d888f7803c6",
+     "topic": "Communication & Persuasion",
+     "emoji": "🏷️",
+     "headline": "Why 'artificial intelligence' beat 'machine intelligence' in the 1950s",
+     "body": "John McCarthy needed a name for his new research field in 1955. He chose 'artificial intelligence' to distinguish it from existing cybernetics. Other terms like 'machine intelligence' were also popular among researchers. The name 'AI' helped separate logical reasoning from analog feedback systems. Over decades, professional societies and journals adopted the shorter term. Even when new terms appear, the original name has stuck firmly. The history shows how naming choices shape how a field is perceived.",
+     "aha": "The name 'AI' was chosen to sound distinct from older machine studies, not because it was more accurate.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/",
+     "published": "2026-12-05T13:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "314713267e25",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "Why a Gen Z food startup lost money while expanding fast",
+     "body": "Alienkind, a sci-fi themed restaurant chain, reported a large loss in its first year. The startup spent twelve crore rupees to open thirteen outlets across three cities. Expanding into new cities required building teams and base kitchens everywhere. This made the business very capital-intensive, draining cash quickly. The CEO believes expenses will drop as the brand scales up. The company targets one hundred stores by the year 2028. The loss highlights the high cost of rapid physical expansion in food.",
+     "aha": "Rapid expansion in the restaurant business can create losses even if the concept is popular.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/",
+     "published": "2026-12-05T14:59:15.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "69ec08b71f9d",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Did the Big Bang happen before or after cosmic inflation?",
+    "body": "Many diagrams show the Big Bang before inflation, causing confusion. Modern science says inflation actually happened first, setting the stage. This early period determined the structure of the universe we see. Understanding this sequence is key to knowing where we came from.",
+    "dig": [
+     {
+      "q": "What is cosmic inflation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20cosmic%20inflation%3F"
+     },
+     {
+      "q": "Why do diagrams get the order wrong?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20diagrams%20get%20the%20order%20wrong%3F"
+     },
+     {
+      "q": "How does general relativity explain this?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20general%20relativity%20explain%20this%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/"
+   }
+  },
+  {
    "at": "2026-12-05T08:08:56.661Z",
    "stories": [
     {
@@ -648,95 +736,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/"
    }
-  },
-  {
-   "at": "2026-12-03T17:28:05.799Z",
-   "stories": [
-    {
-     "id": "35bf93817db4",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why did a fast-growing brand lose money on every sale?",
-     "body": "Underneat sold shapewear and hit eighty crore rupees in revenue. But it spent almost ninety-eight paise on every rupee it earned. So its profit was tiny, just one point seven percent. Marketing ate forty percent of its total operating revenue. The company covered its costs with heavy advertising spend. This left very little money left over for actual profit. It shows that high sales do not always mean healthy business.",
-     "aha": "You'd think big revenue means success, but heavy marketing costs can leave a company barely profitable.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
-     "published": "2026-12-03T15:06:21.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "79ba6ee54a20",
-     "topic": "Money",
-     "emoji": "📉",
-     "headline": "How did AI fears crash Bitcoin prices to a low?",
-     "body": "Bitcoin prices dropped to a two-year low recently. The NSA warned that AI might break current encryption systems. So major tech companies supported moving to new security standards. This fear made investors sell their digital assets quickly. Old encryption methods like RSA are now considered at risk. People moved old Bitcoin wallets to safer addresses out of fear. The crash shows how security doubts can shake digital money markets.",
-     "aha": "Bitcoin crashes can be driven by fear of future technology rather than current economic problems.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-     "published": "2026-12-03T15:16:24.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "3aa799c8f886",
-     "topic": "Tech",
-     "emoji": "⚡",
-     "headline": "How can new wires beat copper in tiny chips?",
-     "body": "Copper wires inside chips get worse as they shrink smaller. Electrons hit the wire walls and lose speed in thin copper. So engineers needed a material that works better when tiny. They found quantum materials called topological semimetals. These materials carry current along their outer surfaces. This keeps electrons from hitting the wire walls inside. So the wires actually get faster as they get thinner.",
-     "aha": "Making wires smaller usually slows them down, but new materials reverse this rule.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-     "published": "2026-12-02T17:05:18.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "6bfd669f0ebf",
-     "topic": "Mind",
-     "emoji": "🐒",
-     "headline": "Do chimps feel guilt when stealing snacks from friends?",
-     "body": "Chimps steal food from other primates in the wild. But they steal less often from their close friends. This suggests they have social expectations of each other. They seem to care about maintaining these friendships. This behavior hints at early moral principles in primates.",
-     "aha": "Human-like friendship and moral expectations may have evolved from primate social habits.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
-     "published": "2026-12-03T15:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "76943f161097",
-     "topic": "AI",
-     "emoji": "🔓",
-     "headline": "Can AI crack encryption systems used for quantum computers?",
-     "body": "Anthropic’s AI found a way to break certain encryption. These systems are designed for future quantum computers. They are not widely used on the internet today. So the immediate threat to current security is low.",
-     "aha": "AI risks are often about future technologies, not the systems you use daily right now.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
-     "published": "2026-12-03T17:01:14.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "66a88a0664f9",
-    "topic": "AI",
-    "emoji": "🔄",
-    "title": "Is AI already improving itself without human help?",
-    "body": "Recursive self-improvement means an AI makes itself smarter. This old idea is causing worry among leaders now. Experts debate if current AI can actually do this. It is worth digging into to separate hype from reality.",
-    "dig": [
-     {
-      "q": "What is recursive self-improvement in AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20recursive%20self-improvement%20in%20AI%3F"
-     },
-     {
-      "q": "Can current AI models self-improve?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20current%20AI%20models%20self-improve%3F"
-     },
-     {
-      "q": "Why are leaders worried about this?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20leaders%20worried%20about%20this%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   }
   }
  ],
- "updated": "2026-12-05T08:08:56.661Z"
+ "updated": "2026-12-05T16:30:51.238Z"
 }
