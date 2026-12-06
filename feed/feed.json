@@ -1,6 +1,82 @@
 {
  "runs": [
   {
+   "at": "2026-12-06T22:28:36.327Z",
+   "stories": [
+    {
+     "id": "6c8d8f380d5e",
+     "topic": "Science",
+     "emoji": "🧬",
+     "headline": "How one protein glitch fuels twenty percent of cancers",
+     "body": "Scientists noticed a specific gene error appears in many different cancer types. They found this error lets a protein called CTCF touch DNA more easily. This extra access makes the DNA fold into a strange, harmful shape. That new shape turns on genes that help tumors grow and spread. However, when researchers removed CTCF in mice, the bad effects stopped. This suggests fixing CTCF could treat several cancers with one method. The discovery offers a shared target for many difficult diseases.",
+     "aha": "You'd think each cancer needs a unique cure, but a single protein switch might explain them all.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+     "published": "2026-12-06T12:31:54.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "e260b17f8708",
+     "topic": "Geopolitics",
+     "emoji": "🌍",
+     "headline": "Why the Falklands dispute tests US-UK friendship",
+     "body": "The Falklands Islands are claimed by both the UK and Argentina. Argentina recently asked the US to take its side in court. But the US has stayed formally neutral for many decades. Trump hinted he might not help the UK if Argentina attacks. In 1982, the US secretly supported the UK during the war. This change shows the alliance depends on current political priorities. The islands now act as a thermometer for Western relations.",
+     "aha": "The islands are not just a border fight; they measure how much the US values its oldest ally.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180",
+     "published": "2026-12-04T13:36:07.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "c11c42befccb",
+     "topic": "Business",
+     "emoji": "💼",
+     "headline": "Why top Indian startup founders are suddenly leaving",
+     "body": "Many famous Indian startup CEOs stepped down from their top jobs. Some left to start new companies or retire from business. Others faced pressure from investors or difficult board meetings. Global tech giants also saw major leadership changes this year. One Nvidia CEO resigned briefly over a personal scandal. These exits show that scaling a company is not the end. New leaders must now handle profits and changing market needs.",
+     "aha": "Leaving a successful company is often a strategic move, not a failure, to pursue new goals.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+     "published": "2026-12-06T02:30:06.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "eff467f01cb9",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Can twenty minutes of exercise fix your memory",
+     "body": "Sleep loss makes it hard to remember new things clearly. Scientists tested if a short workout could help tired brains. Participants stayed awake for thirty hours before the test. One group cycled for twenty minutes while others napped. Both active groups remembered images much better than the rest. Exercise worked by making the brain use energy more efficiently. This offers a quick fix for people who cannot nap.",
+     "aha": "You do not need to sleep to protect your memory; moving your body works just as well.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+     "published": "2026-12-06T04:19:35.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "5fec689d9782",
+    "topic": "Science",
+    "emoji": "⏱️",
+    "title": "Do brain cells predict the future or count the past",
+    "body": "Scientists think neurons predict when the next event will happen. But new research suggests they might just be counting time. Mice watched patterns to test how their brains track rhythm. This changes how we understand learning and attention.",
+    "dig": [
+     {
+      "q": "How do neurons track time intervals?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20neurons%20track%20time%20intervals%3F"
+     },
+     {
+      "q": "What is predictive processing in brains?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20predictive%20processing%20in%20brains%3F"
+     },
+     {
+      "q": "Why does neural activity ramp up?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20does%20neural%20activity%20ramp%20up%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/"
+   }
+  },
+  {
    "at": "2026-12-06T19:51:07.817Z",
    "stories": [
     {
@@ -618,95 +694,7 @@
     "url": "https://github.com/giovantenne/nixorium",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-05T05:19:58.408Z",
-   "stories": [
-    {
-     "id": "a6c4983de6ef",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why did Apple sell fewer phones yet earn more?",
-     "body": "Smartphone sales in India dropped sharply this quarter. But Apple reported its highest revenue ever in the country. This seems impossible because Apple actually sold fewer units. So, how did they make more money with less volume? The answer lies in selling premium, expensive models. Consumers chose higher-end devices over cheaper options. This shows brand strength can beat market size.",
-     "aha": "You'd think fewer sales means less profit, but high prices can reverse that logic entirely.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/tvs-group-drama-the-tata-steel-apl-apollo-deal-more/",
-     "published": "2026-12-05T01:30:47.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "0c48bd372385",
-     "topic": "Mind",
-     "emoji": "🎻",
-     "headline": "Why does neutral music sound scary to Western ears?",
-     "body": "Researchers tested how people react to different music styles. They played neutral tunes from three distinct traditions. Participants watched scary scenes before hearing the clips. But Western listeners rated Middle Eastern music as scarier. This happened even though experts called the music neutral. So, a hidden cultural bias shaped their perception. It reveals how deep-seated stereotypes influence our senses.",
-     "aha": "Bias isn't just about opinions; it can literally change what your ears hear.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/study-finds-middle-eastern-music-more-likely-to-sound-scary-to-westerners-than-other-music-traditions-291459",
-     "published": "2026-12-03T19:15:21.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "3e4a23c2e54b",
-     "topic": "History",
-     "emoji": "📜",
-     "headline": "A lost memoir reveals the human cost of Hiroshima.",
-     "body": "A survivor wrote his story in English in 1947. But the document sat hidden in a Yale library. It was only rediscovered by a journalist's grandson recently. So, why was it missing from public memory? The author helped victims but stayed relatively unknown. His words now offer a raw, personal view of the blast. This reminds us that history is often found in lost files.",
-     "aha": "Official records often miss the quiet heroes who saved lives in the chaos.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-     "published": "2026-12-03T22:19:34.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "7f7270e81a05",
-     "topic": "Communication & Persuasion",
-     "emoji": "🔍",
-     "headline": "How to spot fake news without reading the whole article.",
-     "body": "Reading a source's 'About' page often misses hidden biases. So, researchers suggest a method called lateral reading. This means opening a new tab to search the source. You check what other independent sites say about it. If no one else verifies the source, be suspicious. This quick check saves time and improves accuracy. It turns a passive reader into an active detective.",
-     "aha": "The most reliable truth check isn't in the article, but in the search results about it.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/",
-     "published": "2026-12-04T14:32:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "6f6e8224cf31",
-     "topic": "Health",
-     "emoji": "🍵",
-     "headline": "Does matcha really make you sharper or just sleepier?",
-     "body": "People drink matcha hoping for better focus and alertness. But a new study looked at older adults. They took daily matcha capsules for a full year. So, did their general memory or thinking improve? No, their general cognitive skills stayed the same. However, they slept better and read faces accurately. This suggests the benefit is social, not intellectual.",
-     "aha": "You'd think a brain boost means sharper logic, but it might just mean better social cues.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
-     "published": "2026-12-05T00:00:02.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "194c6dc47b76",
-    "topic": "Tech",
-    "emoji": "🔓",
-    "title": "What if all past internet traffic becomes readable?",
-    "body": "New computing power might break old encryption keys. This could expose data sent over twenty-five years. Privacy experts warn this is a massive risk. We need to move to stronger security codes now.",
-    "dig": [
-     {
-      "q": "How does quantum computing break encryption?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20quantum%20computing%20break%20encryption%3F"
-     },
-     {
-      "q": "What is 'migrate off P256'?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20'migrate%20off%20P256'%3F"
-     },
-     {
-      "q": "Can old data be decrypted today?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20old%20data%20be%20decrypted%20today%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
-   }
   }
  ],
- "updated": "2026-12-06T19:51:07.817Z"
+ "updated": "2026-12-06T22:28:36.327Z"
 }
