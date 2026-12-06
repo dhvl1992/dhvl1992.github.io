@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-06T07:54:08.338Z",
+   "stories": [
+    {
+     "id": "d509424b377b",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "How India’s hot AI startup vanished in five months?",
+     "body": "Rocket promised to build apps using simple text prompts for users. But investors found strange numbers hiding in its financial books. So the big funding deal fell through completely and suddenly. Cash ran out fast, forcing the team to stop operations. Now a big accounting firm is buying their staff and tools. This shows hype can hide shaky business foundations for a while. It matters because growth alone does not guarantee survival.",
+     "aha": "You'd think big investor backing ensures safety, but hidden financial gaps can kill a startup in months.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
+     "published": "2026-12-06T05:30:08.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "c3d298e2f1f6",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "Can a tiny chip learn like a human brain?",
+     "body": "Current computers use huge energy to process and store data. But brains link memory and thinking in one single place. So researchers built a chip using special oxide materials. These materials change their electrical resistance when current flows. This allows the chip to adjust its own connections like nerves. It learns by changing structure, not just running code. This could make future AI much more energy efficient.",
+     "aha": "We assume computers must process and store separately, but brain-like chips merge them to save energy.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+     "published": "2026-12-01T12:25:47.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "ba443dbf3058",
+     "topic": "Economics",
+     "emoji": "⚖️",
+     "headline": "Do judges rule differently when they own the stock?",
+     "body": "A study looked at judges who owned stock in court cases. They often forgot to step away from those specific cases. So their rulings seemed more favorable to the company they owned. Investors noticed this bias and saw their stock prices jump. Then a new rule made judges reveal their financial holdings. After that change, judges started stepping away much more often. This proves that hiding money interests creates unfair legal outcomes.",
+     "aha": "You'd think judges are immune to money, but hidden stock ownership can subtly skew legal decisions.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
+     "published": "2026-12-06T05:24:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "05348c9c64b0",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "Why half of UK adults keep multiple bank accounts?",
+     "body": "Many people use one account for all their daily money. But others split their finances into several separate accounts. So they can keep fixed bills away from variable spending. This separation makes it easier to see where money goes. It also helps protect savings from accidental daily spending. Experts suggest three to five accounts is the sweet spot. This simple system reduces stress and prevents financial messiness.",
+     "aha": "You'd think one account is simpler, but separating funds actually makes budgeting much less stressful.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-06T00:57:49.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "5725fe693c70",
+     "topic": "Mind",
+     "emoji": "🌿",
+     "headline": "Does one ayahuasca dose weaken scary memories in rats?",
+     "body": "Rats were given a small dose of ayahuasca brew. They then recalled a frightening memory shortly afterward. The drug changed the connections between their nerve cells. This made the scary memory feel weaker and less intense. The effect happened quickly without growing new brain cells. This suggests the brew remodels existing brain circuits directly. It offers a new path for treating PTSD in humans.",
+     "aha": "You'd think memory changes need new brain growth, but this brew just rewires existing connections.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/single-low-dose-of-ayahuasca-weakens-recalled-fear-memories-and-increases-synaptic-connections-in-rats/",
+     "published": "2026-12-05T17:00:55.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "d969f7c39115",
+    "topic": "Tech",
+    "emoji": "🔐",
+    "title": "Are AI companies breaking internet security codes?",
+    "body": "OpenAI and Anthropic found weak spots in current cryptography. These flaws exist in the basic math of internet security. They told the US government to speed up new standards. Bad actors might already be saving data for later decryption.",
+    "dig": [
+     {
+      "q": "What is post-quantum cryptography?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
+     },
+     {
+      "q": "How do AI models find math flaws?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20find%20math%20flaws%3F"
+     },
+     {
+      "q": "Is current internet encryption safe today?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20current%20internet%20encryption%20safe%20today%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   }
+  },
+  {
    "at": "2026-12-05T22:27:24.838Z",
    "stories": [
     {
@@ -639,104 +727,7 @@
     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-04T16:16:53.398Z",
-   "stories": [
-    {
-     "id": "3d981f9ee046",
-     "topic": "Economics",
-     "emoji": "🎲",
-     "headline": "Why do sports bettors think they are winning?",
-     "body": "Sports betting feels like a skill, unlike pulling a slot machine lever. But most bettors actually lose money on every single dollar they wager. So researchers asked people how much profit they thought they made. More than a third claimed they were making a profit overall. This big gap shows people confuse luck with real ability. The feeling of control makes the losses feel less real to them. Understanding this bias helps explain why gambling addiction is so hard to break.",
-     "aha": "You'd think betting on sports is safer than lotteries, but the false sense of skill makes it more dangerous.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-     "published": "2026-12-04T12:00:00.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "80008eb96174",
-     "topic": "Business",
-     "emoji": "🏦",
-     "headline": "Why is Flipkart giving its lending license to PhonePe?",
-     "body": "Flipkart asked the RBI to move its lending license to PhonePe. Both companies are owned by Walmart, so this move makes sense. PhonePe wants to lend money directly without relying on partners. This direct lending could boost revenue before its planned public listing. The license allows PhonePe to use its huge payments network for credit. It also helps PhonePe look more attractive to investors in the stock market. This deal shows how big tech groups share licenses to grow faster.",
-     "aha": "A lending license is not just for banks; it is a key asset for any app wanting to sell credit.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
-     "published": "2026-12-04T15:24:51.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "ae5eaff0c134",
-     "topic": "Wow",
-     "emoji": "❄️",
-     "headline": "How do tiny flies stay active in freezing snow?",
-     "body": "Most insects hide or sleep when winter brings freezing temperatures. But snow flies actually run happily on top of the ice. Scientists sequenced their DNA to find out how they survive this. They found genes similar to those in Antarctic fish and arctic mammals. These genes help the flies resist damage from extreme cold. This mix of survival tools lets them stay active while others die. It shows nature finds many different ways to beat the winter chill.",
-     "aha": "Snow flies do not just tolerate cold; they actively prefer it, using genes borrowed from distant relatives.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-     "published": "2026-12-04T15:16:26.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "6145b4b37751",
-     "topic": "Science",
-     "emoji": "🦠",
-     "headline": "Can your gut bacteria identify you in a crowd?",
-     "body": "Your gut bacteria create a unique signature, almost like a fingerprint. Scientists tested stool samples from nearly five hundred different people. They tried to match each sample back to the right person. The results showed the bacteria almost always matched the correct owner. This means your internal microbes are very distinct from others. It suggests gut health is deeply personal and individualized. This finding could change how doctors diagnose digestive problems in the future.",
-     "aha": "Your gut microbes are so unique that they could serve as a biological ID card for medical tests.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-04T15:00:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "68fd40664e8c",
-     "topic": "Society",
-     "emoji": "👴",
-     "headline": "Why did his father resist changing his own life?",
-     "body": "The author's father loved quoting a poem about changing your life. But he refused to accept that advice for his own aging body. This contradiction creates a painful gap between words and actions. He clung to old habits even as his strength slowly faded. The author watches this struggle with a mix of love and worry. It highlights how hard it is to accept physical limits as we age. The story reminds us that advice is easy to give but hard to take.",
-     "aha": "Quoting wisdom about change does not mean you are ready to make that change yourself.",
-     "source": "Psyche",
-     "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
-     "published": "2026-12-03T11:00:00.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "194c6dc47b76",
-    "topic": "Tech",
-    "emoji": "🔓",
-    "title": "What if old internet messages became readable?",
-    "body": "New AI tools might break old encryption codes used for years. This could expose private messages sent over the last two decades. Experts say we must switch to stronger security codes immediately. It is worth digging into how this changes digital privacy forever.",
-    "dig": [
-     {
-      "q": "How does AI break encryption codes?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20break%20encryption%20codes%3F"
-     },
-     {
-      "q": "What is post-quantum cryptography?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
-     },
-     {
-      "q": "Can old emails be hacked now?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20old%20emails%20be%20hacked%20now%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
-   },
-   "try": {
-    "id": "50964223f352",
-    "name": "Dungeon! Monte Carlo Simulator",
-    "emoji": "🎲",
-    "what": "It is a computer program that plays the board game Dungeon! thousands of times. You can test different house rules to see which game classes win equally.",
-    "why": "It uses math to find fair rules for a board game, making it fun for strategy lovers.",
-    "url": "https://github.com/someben/dungeon-bang",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-05T22:27:24.838Z"
+ "updated": "2026-12-06T07:54:08.338Z"
 }
