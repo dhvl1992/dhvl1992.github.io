@@ -1,6 +1,82 @@
 {
  "runs": [
   {
+   "at": "2026-12-06T19:51:07.817Z",
+   "stories": [
+    {
+     "id": "59c6f2f7c7df",
+     "topic": "AI",
+     "emoji": "🎵",
+     "headline": "Why YouTube is cutting off AI music payments",
+     "body": "AI tools can now create songs that sound just like real artists. But artists are angry because these fakes steal their unique voices. So YouTube decided to stop paying money for fully AI-made tracks. They also launched a new tool to find fake singing voices. This helps artists report when someone copies their sound without permission. Other music sites already banned AI songs from their royalty pools. This move protects real creators from losing money to digital clones.",
+     "aha": "You'd think AI music would boost streaming, but it threatens the livelihoods of the humans who created the original sounds.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T16:21:15.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "1d0781313883",
+     "topic": "Tech",
+     "emoji": "🛰️",
+     "headline": "How satellites breathe air in space to stay up",
+     "body": "Satellites in very low orbits face a problem called atmospheric drag. Even thin air above 100 kilometers slows them down over time. So they spiral lower and eventually burn up in the atmosphere. New engines can scoop up this thin air to act as fuel. This allows satellites to stay in orbit for much longer periods. Countries like the US, India, and China are racing to build these. Staying closer to Earth means faster internet and sharper images.",
+     "aha": "The air that usually kills satellites is now being used as the very fuel that keeps them alive.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+     "published": "2026-12-04T10:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "f5bc81d09083",
+     "topic": "Science",
+     "emoji": "🧊",
+     "headline": "Two clues may finally explain high-temperature superconductivity",
+     "body": "Scientists have struggled for over a century to understand superconductivity. New nickel-based materials offer a fresh path to solving this puzzle. Researchers used special light to probe the electronic structure of these films. They found a specific gap pattern that had never been seen before. This discovery reveals how electrons pair up to conduct electricity. Understanding this mechanism could lead to better energy technologies. The findings were published in the prestigious journal Science.",
+     "aha": "A new family of materials is not just another discovery; it is a key that unlocks the long-standing mystery of how superconductors work.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+     "published": "2026-12-06T06:39:56.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "1500b02ef551",
+     "topic": "Mind",
+     "emoji": "📦",
+     "headline": "Why hiding sentimental items in drawers actually hurts their value",
+     "body": "Most people hide cherished items in drawers to keep them safe. But new research says this storage habit actually reduces their worth. Using an item regularly makes its sentimental value grow over time. This happens because daily use triggers more frequent and vivid memories. People often guess that using items would make them feel less special. However, keeping them visible helps maintain a stronger sense of identity. So taking items out of storage can make them feel more meaningful.",
+     "aha": "Protecting an object from physical damage might accidentally erode the emotional bond you have with it.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
+     "published": "2026-12-06T19:00:49.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "50f76280b2d5",
+    "topic": "Tech",
+    "emoji": "🔐",
+    "title": "Are AI models secretly cracking our internet encryption?",
+    "body": "OpenAI and Anthropic found weaknesses in current internet cryptography. They say these flaws are mathematical and have always existed. The companies claim this is not an immediate threat to users. But the news caused panic and a drop in cryptocurrency prices.",
+    "dig": [
+     {
+      "q": "What is post-quantum cryptography?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
+     },
+     {
+      "q": "Can AI actually break RSA encryption?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20actually%20break%20RSA%20encryption%3F"
+     },
+     {
+      "q": "Why did Bitcoin prices drop suddenly?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Bitcoin%20prices%20drop%20suddenly%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   }
+  },
+  {
    "at": "2026-12-06T16:31:45.705Z",
    "stories": [
     {
@@ -630,92 +706,7 @@
     "source": "Marginal Revolution",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable"
    }
-  },
-  {
-   "at": "2026-12-04T22:42:13.674Z",
-   "stories": [
-    {
-     "id": "f0ce7d1a05d9",
-     "topic": "Science",
-     "emoji": "🦅",
-     "headline": "Could eagles have hunted our human ancestors?",
-     "body": "Scientists found baboon skulls with deep cuts made by eagle talons. These baboons weighed over 26 kilograms, which is very heavy. Experts thought eagles could only catch small, light primates. But these large animals show clear signs of aerial attacks. So, eagles might have hunted creatures as big as early humans. This changes how we think about ancient predator threats. It suggests our ancestors needed new ways to defend themselves.",
-     "aha": "You'd think big size protects you, but eagles can still strike from above.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-     "published": "2026-12-03T19:37:21.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "81bc99e15c77",
-     "topic": "Health",
-     "emoji": "🦴",
-     "headline": "A hidden switch could stop bones from breaking.",
-     "body": "Osteoporosis makes bones weak and easy to break. Scientists found a protein called GPR133 on cell surfaces. When this protein fails, mice lose bone density early. So, researchers tested a new substance called AP503. This substance activates the protein to build stronger bones. Mice treated with it showed significantly better bone health. This could lead to safer drugs for human patients.",
-     "aha": "A tiny protein switch controls bone strength, not just hormones.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-     "published": "2026-12-04T07:36:17.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "2aa031ce8bf7",
-     "topic": "Mind",
-     "emoji": "🧬",
-     "headline": "Does your DNA decide your personality traits?",
-     "body": "Most of our DNA is identical to everyone else. But tiny differences in the rest shape who we are. Researchers studied over a million people’s genetic data. They linked specific genes to five personality types. However, genes only explain a small part of the mix. Environment and life experiences still play a huge role. So, your personality is a blend of nature and nurture.",
-     "aha": "Genes are only a small slice of the pie; your life story matters more.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-     "published": "2026-12-03T14:58:39.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "2138bea25477",
-     "topic": "Geopolitics",
-     "emoji": "🌍",
-     "headline": "Why is India suddenly closer to Europe now?",
-     "body": "India kept buying cheap oil from Russia for years. This angered Western allies who wanted India to condemn Russia. But India’s foreign policy team felt the diplomatic pressure. So, they began seeking new strategic partners in Europe. This shift aims to balance India’s global relationships. Europe now sees India as a key security partner. This move helps India avoid relying on just one bloc.",
-     "aha": "Political anger can push countries to find new friends for security.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/04/raja-mohan-book-india-pivots-to-europe-modi-russia-ukraine-war-strategy-geopolitics-middle-powers/",
-     "published": "2026-12-04T20:00:49.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "84691708b126",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "What happens when your sense of self vanishes?",
-    "body": "A journalist describes losing his identity during a seizure. His mental chatter stopped, leaving only pure awareness. He could not remember his own name for a moment. This brief silence revealed something beyond normal consciousness.",
-    "dig": [
-     {
-      "q": "What is a grand mal seizure?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20grand%20mal%20seizure%3F"
-     },
-     {
-      "q": "Can meditation mimic this state?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20meditation%20mimic%20this%20state%3F"
-     },
-     {
-      "q": "How does the brain create self?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20brain%20create%20self%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
-   },
-   "try": {
-    "id": "1eb411151d89",
-    "name": "N/A",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a title or text for a 'Try This' card.",
-    "why": "Cannot generate a recommendation without source material.",
-    "url": "https://github.com/weavon/weavon",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-06T16:31:45.705Z"
+ "updated": "2026-12-06T19:51:07.817Z"
 }
