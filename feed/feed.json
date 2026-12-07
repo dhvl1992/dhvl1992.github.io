@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-07T08:41:03.674Z",
+   "stories": [
+    {
+     "id": "65538ff8549e",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why tax cuts failed to create enough jobs?",
+     "body": "The government slashed corporate taxes to boost business growth. They hoped companies would hire more workers for better pay. But total job numbers rose without changing sector distribution. Most workers still farm, while manufacturing stayed small. Wage growth did not match the government's optimistic hopes. The strategy ignored where people actually find employment. So the big tax break did not fix the job market.",
+     "aha": "Cutting corporate tax does not automatically shift workers from farming to factories or raise wages.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
+     "published": "2026-12-07T01:30:31.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "ed2d73e737cc",
+     "topic": "Health",
+     "emoji": "🩺",
+     "headline": "How a hidden hormone surge causes high blood pressure?",
+     "body": "Many people have high blood pressure from a hidden hormone issue. Doctors miss it because tests happen when hormones are low. New wearable devices track hormone levels during sleep at home. This reveals surges that standard clinic visits completely miss. Finding this specific cause allows doctors to offer targeted surgery. Patients can potentially cure the condition instead of just managing it. So simple monitoring tools might unlock a major medical breakthrough.",
+     "aha": "High blood pressure is often treated as a lifestyle issue, but a hidden hormone surge might be the curable cause.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+     "published": "2026-12-05T23:50:41.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "f58567d17ed4",
+     "topic": "History",
+     "emoji": "⏳",
+     "headline": "Which ancient ideas were surprisingly late to appear?",
+     "body": "Ancient Babylonians could predict eclipses decades before they happened. Indian doctors performed cataract surgery thousands of years ago. Eratosthenes measured Earth's size with surprising accuracy in 600 BC. Yet double-entry bookkeeping appeared much later in history. This simple accounting method took centuries to develop. So some complex ideas arrived long after basic science. It shows progress is not always a straight line forward.",
+     "aha": "Advanced science can exist for millennia while basic financial tools like bookkeeping take far longer to invent.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+     "published": "2026-12-07T06:11:37.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "467543f27799",
+     "topic": "AI",
+     "emoji": "🔍",
+     "headline": "Why should AI companies publish their training compute numbers?",
+     "body": "AI leaders promise transparency but hide key training metrics. Publishing compute usage would show how models actually grow. This data distinguishes raw power from smart algorithm design. Companies already have these numbers and can share them now. Hiding them prevents the public from judging real progress. So one simple metric could clarify the AI race's pace. It turns vague promises into measurable, verifiable facts for everyone.",
+     "aha": "Knowing how much computing power trains an AI model reveals whether progress comes from brute force or smarter design.",
+     "source": "Our World in Data",
+     "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+     "published": "2026-12-07T00:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "de9e873ad996",
+     "topic": "AI",
+     "emoji": "📱",
+     "headline": "Will Apple build a special store for AI agents?",
+     "body": "Apple is turning Siri into a helpful AI assistant. It may create a new App Store section for AI agents. This allows third-party services to plug into Siri directly. But critics call this a legacy software approach. They want AI to act proactively, not just respond. The current design still relies on old app grids. So Apple risks staying behind the AI innovation curve.",
+     "aha": "Adding AI agents to the old App Store structure might feel modern, but it could limit how proactive the technology becomes.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "published": "2026-12-06T19:11:59.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "e077269d390a",
+    "topic": "Tech",
+    "emoji": "🕵️",
+    "title": "Why did the NSA freeze AI cryptography research?",
+    "body": "Major AI companies stopped cryptography research on NSA orders. The agency considers new security clearance rules for this work. This move links national security directly to AI development. It raises questions about who controls critical AI code.",
+    "dig": [
+     {
+      "q": "What specific cryptography work was frozen?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20cryptography%20work%20was%20frozen%3F"
+     },
+     {
+      "q": "How do security clearances affect AI startups?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20security%20clearances%20affect%20AI%20startups%3F"
+     },
+     {
+      "q": "Why does the NSA monitor AI research?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20does%20the%20NSA%20monitor%20AI%20research%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2"
+   }
+  },
+  {
    "at": "2026-12-06T22:28:36.327Z",
    "stories": [
     {
@@ -597,104 +685,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/"
    }
-  },
-  {
-   "at": "2026-12-05T08:08:56.661Z",
-   "stories": [
-    {
-     "id": "ad252dd07844",
-     "topic": "Business",
-     "emoji": "🛢️",
-     "headline": "Why oil giants can't agree on 2027 limits",
-     "body": "OPEC+ delayed its decision on 2027 oil limits until June. They cap output to stop prices from crashing too low. But caps also stop countries from selling all their oil. Iraq argues the new assessment underestimates its pumping capacity. So tensions rise as Gulf war disrupts current supplies. The group must balance price stability with member profits. This delay shows how hard it is to manage global energy.",
-     "aha": "Oil caps are not just about supply; they are a political tool that can force members to quit the group.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-16",
-     "published": "2026-12-05T05:01:04.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "2e300c5d0ca6",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Does your brain actually build your muscles?",
-     "body": "Athletes train hard, but fitness may start in the brain. A small brain region called VMH controls energy balance. Exercise triggers a huge surge of activity in this area. But the brain stays active for an hour after you stop. So it coordinates muscle fibers to build endurance. Without this brain signal, the body cannot get stronger. This proves that mental activity is part of physical training.",
-     "aha": "You’d think muscles do the work, but the brain is the engine that makes endurance possible.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-     "published": "2026-12-04T03:19:50.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "6321bf4050c2",
-     "topic": "Wow",
-     "emoji": "🐟",
-     "headline": "Fish alive when cars first appeared are still swimming",
-     "body": "Blue suckers in Montana rivers are surprisingly old. Some fish were alive when automobiles first appeared. Scientists used earstones and nuclear test dates to age them. They can live up to 130 years, not just 40. But young fish are missing from the population today. Dams likely block their natural paths for breeding. This discovery shows how long these fish can survive.",
-     "aha": "Old age is not the problem; the real threat is that new generations are failing to join the population.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-     "published": "2026-12-04T17:53:21.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "66bf8b4bdc37",
-     "topic": "Society",
-     "emoji": "💬",
-     "headline": "Why introverts feel loneliness more sharply than extroverts",
-     "body": "People assume outgoing folks need friends more than quiet ones. But a 2023 study found the opposite is true. Introverts get a bigger happiness boost from close friends. So when those bonds are missing, they suffer more. Extraverts are not as affected by social disconnection. This challenges the idea that introverts are self-sufficient. Social connection matters deeply for everyone, especially the quiet.",
-     "aha": "Introverts are not immune to loneliness; they actually experience the pain of disconnection more intensely than extroverts do.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
-     "published": "2026-12-04T23:00:54.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "1b819ce6dafb",
-     "topic": "Tech",
-     "emoji": "🤖",
-     "headline": "Amazon's AI agents now edit your office documents",
-     "body": "Amazon launched new office apps with built-in AI agents. These agents can make edits and leave comments automatically. They track project progress and highlight new relevant news. Users can see exactly where the AI is working. This is different from just chatting with a bot. The apps are cheap, costing just three dollars a month. Amazon hopes this will finally beat Microsoft and Google.",
-     "aha": "The shift is from asking AI for help to letting it take direct action on your files without constant supervision.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-     "published": "2026-11-30T20:13:36.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "f702d3add15f",
-    "topic": "Economics",
-    "emoji": "📉",
-    "title": "Can prediction markets act like cheap insurance?",
-    "body": "Kalshi sells contracts that act like microinsurance for small firms. A rice brand used it to hedge against new tariffs. They pay a small fee for a potential large payout. It is simpler than traditional bank hedges for small businesses.",
-    "dig": [
-     {
-      "q": "How do prediction markets work for risk?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20prediction%20markets%20work%20for%20risk%3F"
-     },
-     {
-      "q": "What is a parametric insurance policy?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20parametric%20insurance%20policy%3F"
-     },
-     {
-      "q": "Why do small firms avoid futures?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20small%20firms%20avoid%20futures%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi"
-   },
-   "try": {
-    "id": "15fa3d75467c",
-    "name": "N/A",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a link or name to generate a card.",
-    "why": "I cannot describe features without source text.",
-    "url": "https://github.com/giovantenne/nixorium",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-06T22:28:36.327Z"
+ "updated": "2026-12-07T08:41:03.674Z"
 }
