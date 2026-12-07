@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-07T20:57:44.383Z",
+   "stories": [
+    {
+     "id": "641159d57404",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why did Licious lose more money while selling more meat?",
+     "body": "Licious sold much more meat last year, but its losses grew by twenty-eight percent. Revenue jumped to over eleven hundred crores, yet expenses rose even faster to fourteen hundred. So the company spent more on raw materials and staff than it earned from sales. This gap between high sales and higher costs pushed the net loss to nearly two hundred eighty crores. The business remains a unicorn, but its money management is still struggling to balance the books. Investors are watching closely to see if growth can finally turn into profit. It shows that selling more does not always mean making more money.",
+     "aha": "You'd think huge sales growth fixes a business, but here the rising costs outpaced the revenue, deepening the hole.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/",
+     "published": "2026-12-07T14:41:01.000Z",
+     "readSec": 40
+    },
+    {
+     "id": "2636872a05cd",
+     "topic": "Economics",
+     "emoji": "🌍",
+     "headline": "Who actually wins when a giant gas field is found?",
+     "body": "A new movie shows three powers fighting over a huge gas field near Antarctica. But an economist watching the film felt unimpressed by their aggressive power play. He argues that letting the lowest-cost producer control the field is the smartest move. This approach would lower prices for everyone who buys the gas. So the real winners are not the governments fighting, but the ordinary consumers. The story highlights how competition can benefit people more than political control. It matters because it flips the usual idea of who benefits from resources.",
+     "aha": "You'd think nations fight for resources to gain power, but letting the cheapest producer win actually helps everyday buyers.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+     "published": "2026-12-07T12:17:17.000Z",
+     "readSec": 36
+    },
+    {
+     "id": "e93ccd55da38",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How do strict parents change the way they talk to kids?",
+     "body": "Parents often read stories to young children, guessing what the characters might feel. But new research shows that strict parents use fewer words about thoughts and feelings. This happens specifically when the child in the picture is from a different ethnic group. So the parent's belief in strict obedience changes their casual storytelling language. Children learn to read other minds by hearing these guesses about inner feelings. Missing these words might make it harder for kids to understand different people. It matters because everyday talk shapes how children see the world around them.",
+     "aha": "You'd think political views stay separate from bedtime stories, but strict beliefs quietly remove empathy words from the narrative.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/",
+     "published": "2026-12-07T19:00:05.000Z",
+     "readSec": 37
+    },
+    {
+     "id": "5602d9aa88f9",
+     "topic": "Society",
+     "emoji": "🏺",
+     "headline": "When did humans start keeping souvenirs to remember their lives?",
+     "body": "We collect keepsakes today to help us remember our own life stories. But new research suggests this habit is much older than we thought. Ancient humans may have been gathering memory-laden items for five hundred thousand years. So the urge to hold onto physical objects is deeply rooted in our history. These items helped early people form memories and share their experiences. It shows that collecting things is not just a modern trend. It matters because it links our daily habits to ancient human behavior.",
+     "aha": "You'd think souvenir collecting is a modern luxury, but it is a survival tool for memory that lasted half a million years.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-07T18:00:00.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "704283a02e0f",
+     "topic": "Tech",
+     "emoji": "💎",
+     "headline": "How can stretching a diamond control its quantum light?",
+     "body": "Tiny imperfections inside diamonds, called color centers, are key for quantum tech. Scientists found that stretching or compressing the crystal changes these defects. When stretched too far, the atoms inside the defect shift their shape. This shift changes the color and intensity of the light the defect emits. So the light itself acts like a built-in ruler for measuring pressure. Researchers can use this to build sensors that detect physical changes. It matters because it creates a new way to measure the invisible world.",
+     "aha": "You'd think diamonds are rigid, but their internal flaws can be tuned like dials to measure pressure through light.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+     "published": "2026-12-07T09:43:30.000Z",
+     "readSec": 34
+    }
+   ],
+   "rabbit": {
+    "id": "fff6ba13a427",
+    "topic": "Science",
+    "emoji": "🧠",
+    "title": "Are you actually a random brain in the dark?",
+    "body": "The universe may eventually reach a state of total darkness and silence. But probability says random quantum events could still pop into existence. These events might create a brain with your exact memories and thoughts. So it is statistically more likely you are that random brain than a real person.",
+    "dig": [
+     {
+      "q": "What is heat death of the universe?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20heat%20death%20of%20the%20universe%3F"
+     },
+     {
+      "q": "How do quantum fluctuations create matter?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20quantum%20fluctuations%20create%20matter%3F"
+     },
+     {
+      "q": "Why is the Boltzmann brain a problem?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20the%20Boltzmann%20brain%20a%20problem%3F"
+     }
+    ],
+    "source": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
+   },
+   "try": {
+    "id": "6152526d225f",
+    "name": "German Enigma Machine Walkthrough",
+    "emoji": "🔐",
+    "what": "It is a webpage that explains how the German Enigma code machine worked. You can set up a working model to send coded messages to friends.",
+    "why": "It turns a complex historical cipher into a hands-on puzzle you can solve yourself.",
+    "url": "https://raemond.com/enigma/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-07T08:41:03.674Z",
    "stories": [
     {
@@ -500,192 +597,7 @@
     "source": "The Verge AI",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
    }
-  },
-  {
-   "at": "2026-12-05T19:51:01.406Z",
-   "stories": [
-    {
-     "id": "7e08959c46be",
-     "topic": "Society",
-     "emoji": "👵",
-     "headline": "Why older adults fear ending chats more than starting them",
-     "body": "Most people think awkwardness stops them from talking to strangers. But for older adults, the real fear is getting stuck. So they worry about how to safely end a conversation. Researchers gave volunteers badges to chat during normal errands. Everyone found the brief chats surprisingly pleasant and easy. Yet women felt safer chatting only in open, trusted places. This shows freedom to leave matters more than social skills.",
-     "aha": "You'd think confidence to start is key, but the ability to exit safely drives who actually chats.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-people-who-chat-with-strangers-after-retirement-tend-to-do-it-for-a-different-reason-than-people-still-in-their-50s/",
-     "published": "2026-12-05T19:00:58.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "7270c4d97a8e",
-     "topic": "Mind",
-     "emoji": "📓",
-     "headline": "Why start a 'tiny awesome things' journal before you need it",
-     "body": "A psychologist suggests writing down small positive moments daily. But the advice is to start before life gets hard. So you build a habit when you are already happy. This makes it easier to recall good times later.",
-     "aha": "Building positive habits during calm times creates a mental buffer for future stress.",
-     "source": "Psyche",
-     "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
-     "published": "2026-12-02T11:01:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "37f4fb655184",
-     "topic": "Health",
-     "emoji": "🦵",
-     "headline": "How simple knee braces beat high-tech arthritis treatments",
-     "body": "Knee arthritis causes pain that makes walking difficult daily. Doctors often prescribe pills that can hurt your stomach. So researchers analyzed nearly 10,000 patients to find better options. They compared twelve treatments, including laser therapy and braces. Surprisingly, simple knee braces performed better than advanced tech. Water-based therapy and exercise also ranked very high. This proves accessible, non-medical methods can be the most effective.",
-     "aha": "High-tech medical solutions are not always superior; simple mechanical support often outperforms complex interventions.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-     "published": "2026-12-05T17:50:11.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "81df4b47cf7a",
-     "topic": "Business",
-     "emoji": "💊",
-     "headline": "Can AI really replace the slow drug development process",
-     "body": "AI companies claim they will cure diseases within a decade. But new drugs usually take seven years of human testing. So skipping those steps with algorithms seems impossible right now. Tech firms also lack experience in manufacturing and sales. Pfizer uses AI for paperwork and safety reports today. This shows AI helps with data, not yet with cures. The industry is changing, but the old rules still apply.",
-     "aha": "AI is currently a tool for efficiency in pharma, not a magic bullet for rapid cures.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-     "published": "2026-12-04T10:00:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "c9360c9b0305",
-     "topic": "Wow",
-     "emoji": "🔐",
-     "headline": "How CT scans cracked a 400-year-old shipwreck lock",
-     "body": "A brass lock from a 1583 shipwreck stayed shut for centuries. Scientists wanted to know its code without breaking it. So they used high-resolution CT scans to see inside. The scans revealed how the internal notches aligned. They identified the four-letter combination as ANCE. This non-invasive method preserved the historic artifact perfectly. It proves modern tech can solve ancient mysteries gently.",
-     "aha": "Medical imaging technology, usually for bones, can now decode historical mechanisms without physical damage.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-     "published": "2026-12-05T16:49:51.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "53e2d6cba1ef",
-    "topic": "Society",
-    "emoji": "🎭",
-    "title": "How 'surreal' lost its radical meaning over a century",
-    "body": "Surrealism started as a movement that challenged society. But today, the word often just means weird. This shift drained its original political power. It is worth digging into how language changes meaning.",
-    "dig": [
-     {
-      "q": "Who defined the original Surrealist manifesto?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20defined%20the%20original%20Surrealist%20manifesto%3F"
-     },
-     {
-      "q": "How did pop culture dilute the term?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20pop%20culture%20dilute%20the%20term%3F"
-     },
-     {
-      "q": "What was the political goal of Surrealism?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20was%20the%20political%20goal%20of%20Surrealism%3F"
-     }
-    ],
-    "source": "Psyche",
-    "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential"
-   },
-   "try": {
-    "id": "f2762619c897",
-    "name": "Scene.p10node",
-    "emoji": "🎥",
-    "what": "It is a handbook for camera angles and shots. It explains film techniques used in storytelling.",
-    "why": "It helps you understand how visual choices create emotion in films.",
-    "url": "https://scene.p10node.org/en",
-    "source": "Show HN"
-   }
-  },
-  {
-   "at": "2026-12-05T16:30:51.238Z",
-   "stories": [
-    {
-     "id": "a0daaa8b0a63",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How a seizure erased a journalist's sense of self",
-     "body": "A journalist felt his identity vanish during a sudden seizure at eighteen. Neurons misfired, creating an electrical firestorm that silenced his inner thoughts. He lost his name and memory, leaving only pure present awareness. The mental chatter that usually loops quietly stopped like a hushed theatre. Doctors found no lasting damage, but the experience felt like an eternity. He woke up with his old worries, yet could finally notice them. This brief loss showed him a hidden layer of consciousness we rarely see.",
-     "aha": "You'd think a seizure is pure chaos, but it revealed a silent, clear state of being.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-     "published": "2026-12-04T11:00:00.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "1b320ad277fd",
-     "topic": "Money",
-     "emoji": "📉",
-     "headline": "Can prediction markets act like insurance for small shops?",
-     "body": "Kalshi sells event contracts that small business owners use to hedge risks. The company calls this offering a form of microinsurance for daily operations. About five hundred businesses have used these contracts to protect their income. They bet on things like weather, prices, or power outages happening. If the bad event occurs, the contract pays out to cover losses. This turns a gambling platform into a safety net for uncertain times. It matters because it offers cheap protection where traditional insurance is hard.",
-     "aha": "A betting platform is quietly becoming a financial shield for small businesses facing unpredictable risks.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
-     "published": "2026-12-05T05:25:27.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "a45c285a3bb9",
-     "topic": "Ethics",
-     "emoji": "🤝",
-     "headline": "Why resilience is not just about bouncing back alone",
-     "body": "Society often tells people to be resilient when they are struggling or ill. But resilience is not a superpower that one person can build alone. It depends on relationships, routines, and access to healthcare and money. A care worker with no savings had to pretend she was coping fine. Her ability to keep working was shaped by financial insecurity, not strength. When we demand individual resilience, we ignore the social support needed. This pressure to look okay can become a heavy burden on its own.",
-     "aha": "Resilience is not a personal trait but a result of social conditions and support systems.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
-     "published": "2026-12-04T12:48:00.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "1d888f7803c6",
-     "topic": "Communication & Persuasion",
-     "emoji": "🏷️",
-     "headline": "Why 'artificial intelligence' beat 'machine intelligence' in the 1950s",
-     "body": "John McCarthy needed a name for his new research field in 1955. He chose 'artificial intelligence' to distinguish it from existing cybernetics. Other terms like 'machine intelligence' were also popular among researchers. The name 'AI' helped separate logical reasoning from analog feedback systems. Over decades, professional societies and journals adopted the shorter term. Even when new terms appear, the original name has stuck firmly. The history shows how naming choices shape how a field is perceived.",
-     "aha": "The name 'AI' was chosen to sound distinct from older machine studies, not because it was more accurate.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/",
-     "published": "2026-12-05T13:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "314713267e25",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "Why a Gen Z food startup lost money while expanding fast",
-     "body": "Alienkind, a sci-fi themed restaurant chain, reported a large loss in its first year. The startup spent twelve crore rupees to open thirteen outlets across three cities. Expanding into new cities required building teams and base kitchens everywhere. This made the business very capital-intensive, draining cash quickly. The CEO believes expenses will drop as the brand scales up. The company targets one hundred stores by the year 2028. The loss highlights the high cost of rapid physical expansion in food.",
-     "aha": "Rapid expansion in the restaurant business can create losses even if the concept is popular.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/",
-     "published": "2026-12-05T14:59:15.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "69ec08b71f9d",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Did the Big Bang happen before or after cosmic inflation?",
-    "body": "Many diagrams show the Big Bang before inflation, causing confusion. Modern science says inflation actually happened first, setting the stage. This early period determined the structure of the universe we see. Understanding this sequence is key to knowing where we came from.",
-    "dig": [
-     {
-      "q": "What is cosmic inflation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20cosmic%20inflation%3F"
-     },
-     {
-      "q": "Why do diagrams get the order wrong?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20diagrams%20get%20the%20order%20wrong%3F"
-     },
-     {
-      "q": "How does general relativity explain this?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20general%20relativity%20explain%20this%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/"
-   }
   }
  ],
- "updated": "2026-12-07T08:41:03.674Z"
+ "updated": "2026-12-07T20:57:44.383Z"
 }
