@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T01:12:45.101Z",
+   "stories": [
+    {
+     "id": "3c2cb36f9e2f",
+     "topic": "Mind",
+     "emoji": "👃",
+     "headline": "Does male sweat make women spread gossip about rivals?",
+     "body": "Women often compete for partners using gossip instead of direct fights. But a chemical in male sweat might change how they see rivals. So researchers tested if smelling androstadienone alters social behavior. The compound is a testosterone derivative found in sweat and blood. It can activate brain areas linked to social thinking and mood. Thus, women exposed to it viewed rivals as more flirtatious. This suggests scent can trigger protective instincts against romantic threats.",
+     "aha": "You'd think scent only attracts mates, but it can also trigger defensive aggression against rivals.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
+     "published": "2026-12-07T23:00:09.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "fc4afd85aacd",
+     "topic": "Communication & Persuasion",
+     "emoji": "🧠",
+     "headline": "How gaslighting tricks your brain into doubting reality",
+     "body": "Gaslighting makes victims doubt their own memories and perceptions. Old Freudian theories explain this poorly and lack scientific proof. So a new neuroscience approach looks at brain mechanisms instead. This shift helps understand how reality sense gets distorted. It also hints at ways to recover that lost sense of truth. Understanding the brain process offers a path to recovery. This moves the topic from vague psychology to measurable science.",
+     "aha": "Gaslighting is not just emotional manipulation; it is a specific neurological disruption of reality testing.",
+     "source": "Psyche",
+     "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+     "published": "2026-12-07T11:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "fee0fb9bfb3d",
+     "topic": "Ethics",
+     "emoji": "🧬",
+     "headline": "Should embryo research limits extend beyond fourteen days?",
+     "body": "Most countries ban embryo research after just fourteen days. But a UK ethics body thinks this limit is too short. So they recommend extending the allowed time to thirty days. This change would allow scientists to study early development longer. It raises new questions about the moral status of embryos. The council believes the current rule hinders important medical progress. This debate highlights the tension between scientific discovery and ethics.",
+     "aha": "Extending the limit is not just about science; it is a test of how we define human life.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-08T00:01:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "e6672626ef88",
+     "topic": "Wow",
+     "emoji": "🪐",
+     "headline": "Why do twin planets have such different chemical makeup?",
+     "body": "Uranus and Neptune look like twins with similar sizes and colors. But new data shows Neptune has much more oxygen inside. So scientists think they formed from different materials. They likely came from different parts of the early solar system. This means their similarities are just a strange coincidence. The planets are actually cousins with very different histories. This changes how we understand how giant planets form.",
+     "aha": "Looking alike on the outside does not mean two planets share the same origin story.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+     "published": "2026-12-07T09:28:44.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "2eb82b198612",
+     "topic": "Science",
+     "emoji": "🍄",
+     "headline": "Can a natural antibiotic disarm deadly fungi without killing them?",
+     "body": "Deadly fungi like Candida albicans invade tissue using thread-like hyphae. But a natural antibiotic called gladiolin can stop this aggression. So the fungus switches back to a harmless rounded yeast form. It does this by forcing the fungus to use up sugar fast. Without enough sugar, the invasive threads cannot grow or maintain. This disarms the fungus instead of trying to kill it outright. This offers a safer way to treat stubborn fungal infections.",
+     "aha": "Sometimes the best way to fight an infection is not to kill the enemy, but to make it harmless.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+     "published": "2026-12-07T09:35:53.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "fff6ba13a427",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Are you actually a random brain in the void?",
+    "body": "The universe might eventually reach a state of total heat death. But random quantum fluctuations could create complex things in the dark. So there is a chance a full brain with your memories pops into existence. Some models suggest this is more likely than living in a normal universe.",
+    "dig": [
+     {
+      "q": "What is heat death of the universe?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20heat%20death%20of%20the%20universe%3F"
+     },
+     {
+      "q": "How do Boltzmann brains work physically?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20Boltzmann%20brains%20work%20physically%3F"
+     },
+     {
+      "q": "Is this idea taken seriously by physicists?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20this%20idea%20taken%20seriously%20by%20physicists%3F"
+     }
+    ],
+    "source": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
+   },
+   "try": {
+    "id": "ec5b1af28519",
+    "name": "Savings Map",
+    "emoji": "🗺️",
+    "what": "It is a map showing where your savings can last a lifetime. You can see which countries allow you to live without working.",
+    "why": "It helps you visualize how far your money can go around the world.",
+    "url": "https://wheretoretire.app",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-07T20:57:44.383Z",
    "stories": [
     {
@@ -509,95 +606,7 @@
     "source": "The Verge AI",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
    }
-  },
-  {
-   "at": "2026-12-05T22:27:24.838Z",
-   "stories": [
-    {
-     "id": "bf105b925c06",
-     "topic": "AI",
-     "emoji": "🧠",
-     "headline": "Why do living brain cells now compute like chips?",
-     "body": "Scientists usually grow brain cells flat in shallow plastic dishes. But Princeton researchers wanted a deeper, three-dimensional living network. So they built a flexible mesh of tiny metal wires. This scaffold let thousands of neurons grow around the electronics. The embedded wires could then stimulate and monitor the cells precisely. The system learned to spot different patterns of electrical pulses. It matters because mixing biology with chips may boost future AI.",
-     "aha": "You'd think brain cells are too messy for computers, but embedding wires inside them created a precise learning tool.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-     "published": "2026-12-01T00:06:49.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "c76e7222a16b",
-     "topic": "Money",
-     "emoji": "📄",
-     "headline": "How new tax rules calm nervous foreign investors?",
-     "body": "A Supreme Court ruling made foreign investors worry about Indian exits. The court said a simple residency certificate was not enough proof. So the government released new rules to clarify the process. These rules list exactly which documents investors must submit now. This clarity helps startups predict how much tax they will pay. Industry groups say this consistency encourages more global capital. It matters because predictable taxes make long-term investment safer.",
-     "aha": "Clear tax rules are not just paperwork; they act as a safety net that keeps global money flowing into startups.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/",
-     "published": "2026-12-05T14:39:51.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "457939fa3caa",
-     "topic": "Mind",
-     "emoji": "🚴",
-     "headline": "Why does a twenty-minute bike ride boost memory?",
-     "body": "Doctors know exercise helps the brain, but the exact link was vague. Previous studies only used indirect blood-flow imaging to guess. So researchers used patients with implanted brain electrodes instead. They recorded electrical signals before and after a short bike ride. The ride triggered a burst of high-frequency brain waves called ripples. These ripples originated in the hippocampus, the memory center. It matters because this proves a single workout directly rewires memory networks.",
-     "aha": "A quick bike ride is not just cardio; it sends a direct electrical signal to your memory center.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-     "published": "2026-12-03T10:22:30.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "c3694c15e4a4",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "Why are 170 Indian startups almost billion-dollar companies?",
-     "body": "India has 133 unicorns, but 170 more are close behind. These soonicorns hold a combined valuation of over $68 billion. Investors are now more careful after past governance failures. So they focus on sectors like AI and quick commerce. These areas need patient capital for long development times. Seven new startups crossed the billion-dollar mark this year. It matters because this pipeline shows the ecosystem is still growing.",
-     "aha": "Investor caution has not stopped growth; it has just shifted focus to sectors that need long-term patience.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/",
-     "published": "2026-12-05T13:15:33.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "69744876a807",
-     "topic": "Society",
-     "emoji": "📱",
-     "headline": "Why do we secretly enjoy online public shaming?",
-     "body": "People think online shaming just serves justice and fairness. But a new study found a more self-serving reason. Researchers surveyed a thousand adults in South Korea. They found active shamers felt pleasure at others' misfortune. They also used moral arguments to boost their own image. This mix of schadenfreude and grandstanding drives participation. It matters because our desire for social status fuels digital harassment.",
-     "aha": "You'd think we shame others to protect society, but the study shows it often feeds our own ego and pleasure.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-believing-in-online-shaming-isnt-just-about-justice-it-goes-along-with-a-much-more-self-serving-payoff/",
-     "published": "2026-12-05T21:00:52.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "d969f7c39115",
-    "topic": "Tech",
-    "emoji": "🔐",
-    "title": "Why did AI firms find old crypto flaws?",
-    "body": "OpenAI and Anthropic found weaknesses in current internet math. These flaws have always existed in the underlying systems. They are not an immediate threat to the public. But bad actors may already be storing encrypted data.",
-    "dig": [
-     {
-      "q": "What is post-quantum cryptography?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
-     },
-     {
-      "q": "Why store encrypted data now?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20store%20encrypted%20data%20now%3F"
-     },
-     {
-      "q": "When will migration finish?",
-      "url": "https://en.wikipedia.org/w/index.php?search=When%20will%20migration%20finish%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-   }
   }
  ],
- "updated": "2026-12-07T20:57:44.383Z"
+ "updated": "2026-12-08T01:12:45.101Z"
 }
