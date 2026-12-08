@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T11:04:19.678Z",
+   "stories": [
+    {
+     "id": "147add211a79",
+     "topic": "Geopolitics",
+     "emoji": "🌏",
+     "headline": "Why is India signing so many trade deals at once?",
+     "body": "India’s leader is visiting four different countries in one single week. He aims to sign major trade agreements with Canada and the EU. But a deal with the US remains uncertain due to political mood swings. So this trip marks a huge shift from India's past cautious ways. The country now wants to trade freely with many global partners. This strategy follows several other deals signed in recent years. It shows India is actively reshaping its global economic role.",
+     "aha": "India is no longer waiting for one big partner; it is building a web of smaller, safer deals.",
+     "source": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/",
+     "published": "2026-12-08T10:03:47.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "44d7ef1f3fb4",
+     "topic": "Health",
+     "emoji": "🩸",
+     "headline": "Is perfect blood sugar control actually bad for your mood?",
+     "body": "Doctors often tell diabetics to keep blood sugar perfectly steady. But new research suggests this constant effort can feel like a burden. So researchers tracked daily moods alongside glucose readings for two weeks. They found that days with natural sugar swings led to better well-being. This means strict control might restrict people from enjoying daily life. The study highlights that quality of life matters as much as numbers. It suggests flexibility in management could be healthier for the mind.",
+     "aha": "You’d think lower variability is always better, but some natural fluctuation may protect your mental health.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+     "published": "2026-12-07T08:48:28.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "d5347d9ee7ec",
+     "topic": "Business",
+     "emoji": "🧋",
+     "headline": "How did a bubble tea startup give investors a 6.3x return?",
+     "body": "An early investor sold part of its stake in Boba Bhai. The startup serves Korean street food and bubble tea in India. It grew from a few shops to over 120 locations quickly. So the investor earned a 6.3 times return on its initial money. This sale helped pay back the fund’s first group of backers. The company now plans to open more stores and new brands. It shows early bets on fast-growing food chains can pay off.",
+     "aha": "Early investors can cash out before a company becomes huge, securing profits while the business keeps growing.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/warmup-ventures-partially-exits-boba-bhai-with-6-3x-return/",
+     "published": "2026-12-08T10:01:58.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "7c6e87c8ffeb",
+     "topic": "Tech",
+     "emoji": "🔐",
+     "headline": "Why did AI encryption news cause such a public panic?",
+     "body": "AI researchers found a way to crack advanced encryption methods. But the math required a quantum computer no one has built. So the actual threat was far away and not immediate. Yet rumors spread quickly online that systems were already broken. Government agencies later clarified that there was no urgent danger. However, the confusion made it hard for the public to trust. This event exposed a major gap in how tech news is shared.",
+     "aha": "The real danger wasn't the AI breaking code, but the industry's failure to explain the risk clearly.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "published": "2026-12-07T18:28:21.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "899d90b52bd1",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "What do daydreams reveal about the boundary between sleep and wake?",
+     "body": "Old ideas say dreams and waking life are completely different. But new research on mind wandering challenges this clear divide. So scientists are looking closer at how our minds drift. This suggests the line between sleeping and waking is blurrier than we think.",
+     "aha": "Daydreaming might be a bridge between conscious thought and sleep, not just a distraction.",
+     "source": "Psyche",
+     "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+     "published": "2026-12-08T11:00:00.000Z",
+     "readSec": 20
+    }
+   ],
+   "rabbit": {
+    "id": "d1feb5da2b0d",
+    "topic": "Economics",
+    "emoji": "📜",
+    "title": "Was capitalism really invented in Europe?",
+    "body": "Many people believe capitalism started in 13th-century Italy. But historians argue this view ignores the rest of the world. The story has been used to claim Europe is uniquely special. Digging deeper reveals a much more global and complex history.",
+    "dig": [
+     {
+      "q": "Where did early global trade actually start?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Where%20did%20early%20global%20trade%20actually%20start%3F"
+     },
+     {
+      "q": "How did non-European economies develop capitalism?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20non-European%20economies%20develop%20capitalism%3F"
+     },
+     {
+      "q": "Why do textbooks focus only on Europe?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20textbooks%20focus%20only%20on%20Europe%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
+   },
+   "try": {
+    "id": "ed02a57252c8",
+    "name": "N/A",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a title or text for a 'Try This' card.",
+    "why": "Cannot generate a recommendation without a specific tool or website name.",
+    "url": "https://postbirdapp.com/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-08T04:35:03.798Z",
    "stories": [
     {
@@ -615,95 +712,7 @@
     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-06T07:54:08.338Z",
-   "stories": [
-    {
-     "id": "d509424b377b",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "How India’s hot AI startup vanished in five months?",
-     "body": "Rocket promised to build apps using simple text prompts for users. But investors found strange numbers hiding in its financial books. So the big funding deal fell through completely and suddenly. Cash ran out fast, forcing the team to stop operations. Now a big accounting firm is buying their staff and tools. This shows hype can hide shaky business foundations for a while. It matters because growth alone does not guarantee survival.",
-     "aha": "You'd think big investor backing ensures safety, but hidden financial gaps can kill a startup in months.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
-     "published": "2026-12-06T05:30:08.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "c3d298e2f1f6",
-     "topic": "AI",
-     "emoji": "🧠",
-     "headline": "Can a tiny chip learn like a human brain?",
-     "body": "Current computers use huge energy to process and store data. But brains link memory and thinking in one single place. So researchers built a chip using special oxide materials. These materials change their electrical resistance when current flows. This allows the chip to adjust its own connections like nerves. It learns by changing structure, not just running code. This could make future AI much more energy efficient.",
-     "aha": "We assume computers must process and store separately, but brain-like chips merge them to save energy.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-     "published": "2026-12-01T12:25:47.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "ba443dbf3058",
-     "topic": "Economics",
-     "emoji": "⚖️",
-     "headline": "Do judges rule differently when they own the stock?",
-     "body": "A study looked at judges who owned stock in court cases. They often forgot to step away from those specific cases. So their rulings seemed more favorable to the company they owned. Investors noticed this bias and saw their stock prices jump. Then a new rule made judges reveal their financial holdings. After that change, judges started stepping away much more often. This proves that hiding money interests creates unfair legal outcomes.",
-     "aha": "You'd think judges are immune to money, but hidden stock ownership can subtly skew legal decisions.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
-     "published": "2026-12-06T05:24:49.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "05348c9c64b0",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "Why half of UK adults keep multiple bank accounts?",
-     "body": "Many people use one account for all their daily money. But others split their finances into several separate accounts. So they can keep fixed bills away from variable spending. This separation makes it easier to see where money goes. It also helps protect savings from accidental daily spending. Experts suggest three to five accounts is the sweet spot. This simple system reduces stress and prevents financial messiness.",
-     "aha": "You'd think one account is simpler, but separating funds actually makes budgeting much less stressful.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T00:57:49.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "5725fe693c70",
-     "topic": "Mind",
-     "emoji": "🌿",
-     "headline": "Does one ayahuasca dose weaken scary memories in rats?",
-     "body": "Rats were given a small dose of ayahuasca brew. They then recalled a frightening memory shortly afterward. The drug changed the connections between their nerve cells. This made the scary memory feel weaker and less intense. The effect happened quickly without growing new brain cells. This suggests the brew remodels existing brain circuits directly. It offers a new path for treating PTSD in humans.",
-     "aha": "You'd think memory changes need new brain growth, but this brew just rewires existing connections.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/single-low-dose-of-ayahuasca-weakens-recalled-fear-memories-and-increases-synaptic-connections-in-rats/",
-     "published": "2026-12-05T17:00:55.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "d969f7c39115",
-    "topic": "Tech",
-    "emoji": "🔐",
-    "title": "Are AI companies breaking internet security codes?",
-    "body": "OpenAI and Anthropic found weak spots in current cryptography. These flaws exist in the basic math of internet security. They told the US government to speed up new standards. Bad actors might already be saving data for later decryption.",
-    "dig": [
-     {
-      "q": "What is post-quantum cryptography?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20post-quantum%20cryptography%3F"
-     },
-     {
-      "q": "How do AI models find math flaws?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20find%20math%20flaws%3F"
-     },
-     {
-      "q": "Is current internet encryption safe today?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20current%20internet%20encryption%20safe%20today%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-   }
   }
  ],
- "updated": "2026-12-08T04:35:03.798Z"
+ "updated": "2026-12-08T11:04:19.678Z"
 }
