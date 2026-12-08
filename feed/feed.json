@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T23:03:02.968Z",
+   "stories": [
+    {
+     "id": "71a3de1dd46a",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "Why did InCred shrink its IPO size?",
+     "body": "InCred wanted to raise huge money for its loan business. But it cut the fresh issue size by forty percent. So anchor investors got shares at the highest price. Big funds like BlackRock bought a large stake. The company now seeks a one-billion-dollar valuation. This lower target makes the listing safer for buyers. It shows even big startups must adjust to market moods.",
+     "aha": "Cutting the deal size was a strategic move to ensure the IPO succeeds rather than failing due to high expectations.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
+     "published": "2026-12-08T15:49:28.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "84d0c9f5901e",
+     "topic": "Business",
+     "emoji": "🏭",
+     "headline": "How AI finds factories by past work?",
+     "body": "Finding a factory to make a specific custom part is hard. Most platforms only check if a factory has the right machines. But CBCatalyst used AI to look at actual past work. It trained models on hundreds of thousands of global parts. Now it matches buyers to makers based on real experience. Xometry bought this startup to grow its India network. This proves knowing what a factory has made beats its certificates.",
+     "aha": "In manufacturing, a factory's actual track record is a better predictor of success than its official certifications.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
+     "published": "2026-12-08T15:22:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "00dc5edc3734",
+     "topic": "Communication & Persuasion",
+     "emoji": "🧠",
+     "headline": "Why humanities help you spot fake news",
+     "body": "The internet floods us with unverified stories and spin. Many people accept viral posts as absolute truth. But humanities teach us to question sources deeply. Students learn to check where claims actually come from. This helps separate facts from emotional manipulation. It builds the skill to see multiple perspectives clearly. So studying history or literature makes you a smarter reader.",
+     "aha": "Critical thinking is not just about logic; it is about understanding the context and motives behind every piece of information.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/",
+     "published": "2026-12-08T14:47:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "82211844451b",
+     "topic": "Mind",
+     "emoji": "🛏️",
+     "headline": "Is cuddling really the key to happy couples?",
+     "body": "Many people believe sleeping close means a happy relationship. But research shows this link is actually very weak. Couples who live together just use their big beds. So distance in bed is often just about space. A simpler habit matters much more for happiness. Going to bed at the same time helps partners. This means routine syncs relationships better than physical closeness.",
+     "aha": "You'd think physical intimacy defines bed-time happiness, but shared sleep schedules are the stronger predictor of relationship quality.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-cuddling-tight-at-bedtime-wasnt-strongly-linked-to-happier-relationships-a-much-simpler-nightly-habit-was/",
+     "published": "2026-12-08T21:00:38.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "080771e096e3",
+     "topic": "History",
+     "emoji": "🚀",
+     "headline": "Why Argentina's Nazi scientist project failed",
+     "body": "Argentina hired German scientists to build a jet fighter. They also claimed to have mastered nuclear power. But the country lacked the industry to make planes. So the jet project failed to become a real factory. The nuclear lead was later exposed as a fraud. This showed that talent alone cannot build technology. You need a strong network of skilled workers to succeed.",
+     "aha": "Technology does not succeed just because you hire brilliant individuals; it requires a whole ecosystem of supporting skills and infrastructure.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/when-argentina-recruited-nazi-scientists/",
+     "published": "2026-12-07T14:51:34.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "17b30959217e",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Is the planet-brown dwarf line real?",
+    "body": "Astronomers used mass to separate planets from brown dwarfs. But new data shows this clean line does not exist. This challenges how we classify giant space objects. It forces scientists to rethink basic astrophysics rules.",
+    "dig": [
+     {
+      "q": "How do we define a planet now?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20define%20a%20planet%20now%3F"
+     },
+     {
+      "q": "What is deuterium burning exactly?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20deuterium%20burning%20exactly%3F"
+     },
+     {
+      "q": "Why did Gaia data change this?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Gaia%20data%20change%20this%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/"
+   },
+   "try": {
+    "id": "a08ea0e6b5b2",
+    "name": "Not Provided",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide the name or text for the Try This section.",
+    "why": "Cannot generate a description without source material.",
+    "url": "https://defyallchallenges.com/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-08T19:41:36.363Z",
    "stories": [
     {
@@ -669,83 +766,7 @@
     "source": "Marginal Revolution",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2"
    }
-  },
-  {
-   "at": "2026-12-06T22:28:36.327Z",
-   "stories": [
-    {
-     "id": "6c8d8f380d5e",
-     "topic": "Science",
-     "emoji": "🧬",
-     "headline": "How one protein glitch fuels twenty percent of cancers",
-     "body": "Scientists noticed a specific gene error appears in many different cancer types. They found this error lets a protein called CTCF touch DNA more easily. This extra access makes the DNA fold into a strange, harmful shape. That new shape turns on genes that help tumors grow and spread. However, when researchers removed CTCF in mice, the bad effects stopped. This suggests fixing CTCF could treat several cancers with one method. The discovery offers a shared target for many difficult diseases.",
-     "aha": "You'd think each cancer needs a unique cure, but a single protein switch might explain them all.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-     "published": "2026-12-06T12:31:54.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "e260b17f8708",
-     "topic": "Geopolitics",
-     "emoji": "🌍",
-     "headline": "Why the Falklands dispute tests US-UK friendship",
-     "body": "The Falklands Islands are claimed by both the UK and Argentina. Argentina recently asked the US to take its side in court. But the US has stayed formally neutral for many decades. Trump hinted he might not help the UK if Argentina attacks. In 1982, the US secretly supported the UK during the war. This change shows the alliance depends on current political priorities. The islands now act as a thermometer for Western relations.",
-     "aha": "The islands are not just a border fight; they measure how much the US values its oldest ally.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180",
-     "published": "2026-12-04T13:36:07.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "c11c42befccb",
-     "topic": "Business",
-     "emoji": "💼",
-     "headline": "Why top Indian startup founders are suddenly leaving",
-     "body": "Many famous Indian startup CEOs stepped down from their top jobs. Some left to start new companies or retire from business. Others faced pressure from investors or difficult board meetings. Global tech giants also saw major leadership changes this year. One Nvidia CEO resigned briefly over a personal scandal. These exits show that scaling a company is not the end. New leaders must now handle profits and changing market needs.",
-     "aha": "Leaving a successful company is often a strategic move, not a failure, to pursue new goals.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
-     "published": "2026-12-06T02:30:06.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "eff467f01cb9",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Can twenty minutes of exercise fix your memory",
-     "body": "Sleep loss makes it hard to remember new things clearly. Scientists tested if a short workout could help tired brains. Participants stayed awake for thirty hours before the test. One group cycled for twenty minutes while others napped. Both active groups remembered images much better than the rest. Exercise worked by making the brain use energy more efficiently. This offers a quick fix for people who cannot nap.",
-     "aha": "You do not need to sleep to protect your memory; moving your body works just as well.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-     "published": "2026-12-06T04:19:35.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "5fec689d9782",
-    "topic": "Science",
-    "emoji": "⏱️",
-    "title": "Do brain cells predict the future or count the past",
-    "body": "Scientists think neurons predict when the next event will happen. But new research suggests they might just be counting time. Mice watched patterns to test how their brains track rhythm. This changes how we understand learning and attention.",
-    "dig": [
-     {
-      "q": "How do neurons track time intervals?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20neurons%20track%20time%20intervals%3F"
-     },
-     {
-      "q": "What is predictive processing in brains?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20predictive%20processing%20in%20brains%3F"
-     },
-     {
-      "q": "Why does neural activity ramp up?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20does%20neural%20activity%20ramp%20up%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/"
-   }
   }
  ],
- "updated": "2026-12-08T19:41:36.363Z"
+ "updated": "2026-12-08T23:03:02.968Z"
 }
