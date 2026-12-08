@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T15:31:21.878Z",
+   "stories": [
+    {
+     "id": "29fd8c6a9506",
+     "topic": "Business",
+     "emoji": "🍔",
+     "headline": "Is food delivery growth just a temporary sugar rush?",
+     "body": "Zomato's CFO called recent industry growth a subsidy-fuelled sugar rush. He argued that cheap orders cannot be profitable for delivery apps. So competitors are using the wrong model to solve affordability issues. New players like Ownly charge restaurants zero commission to attract them. But they now add distance fees to cover their own delivery costs. Goyal expects this intense price war to fade away soon. He believes profits will rise once the competitive pressure eases.",
+     "aha": "You'd think cheap food delivery is a win for everyone, but the CFO says it is a race to the bottom.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/eternal-cfo-calls-food-delivery-growth-a-subsidy-fuelled-sugar-rush/",
+     "published": "2026-12-08T13:48:30.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "420945271c6e",
+     "topic": "Economics",
+     "emoji": "💊",
+     "headline": "Why do we have cures but no rare disease drugs?",
+     "body": "Scientists find disease-causing genes almost every single day now. But the number of new drugs approved has barely changed. Pharma companies only make drugs that can sell for billions. So treatments for small patient groups are often ignored completely. Neil Kumar built a company to fund these overlooked cures. His first drug saved children who usually died by age three. This model could double rare disease approvals within ten years.",
+     "aha": "The barrier to curing rare diseases is not a lack of science, but a lack of money.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
+     "published": "2026-12-08T14:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "ab9ae5118231",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Does your brain secretly choose which memories to keep?",
+     "body": "A small brain region called the amygdala acts as a memory filter. It decides which daily experiences become lasting long-term memories. Scientists used to think it only handled fear and strong emotions. But new research shows it tags many ordinary moments too. Special neurons react more strongly to images you will remember. This helps us recall things like where we parked our car. Understanding this filter could help treat memory disorders in people.",
+     "aha": "Your brain is not a recording device; it actively edits your life story in real time.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+     "published": "2026-12-08T13:25:08.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "105e2c2c6267",
+     "topic": "History",
+     "emoji": "🌍",
+     "headline": "Was capitalism really invented in Europe five hundred years ago?",
+     "body": "Many people believe capitalism was born in 13th-century Europe. This view made Western economic dominance seem like a natural right. But history shows economic power is shifting to Asia now. Europe and the US are losing their central position in the world. Asian countries are catching up in growth and new technologies. Old stories about European uniqueness are hard to believe anymore. We need a new history to explain this strange new world.",
+     "aha": "Believing capitalism is a timeless European invention makes it harder to understand why Asian economies are rising.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+     "published": "2026-12-08T11:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "4ecd930c2b03",
+     "topic": "Wow",
+     "emoji": "🌀",
+     "headline": "Are you actually a random brain floating in the void?",
+     "body": "The universe will eventually run out of usable energy and go dark. But quantum physics says random fluctuations can happen in that darkness. Wait long enough, and a complete human brain might pop into existence. This brain would have your exact memories and thoughts for a moment. Then it would vanish instantly into the empty void again. Some models say this is more likely than being a real person. This idea challenges everything we think we know about reality.",
+     "aha": "The most likely explanation for your consciousness might be a statistical accident in an empty universe.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+     "published": "2026-12-07T15:30:54.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "f4ee630f3147",
+    "topic": "Mind",
+    "emoji": "💖",
+    "title": "Why do high-achievers still feel like imposters inside?",
+    "body": "Even successful people often feel unworthy of their own success. Research shows two types of high self-esteem exist in people. One type is defensive and leads to poor relationships with others. The other type is kind and creates the best connections in life.",
+    "dig": [
+     {
+      "q": "How to spot defensive high self-esteem",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20to%20spot%20defensive%20high%20self-esteem"
+     },
+     {
+      "q": "Exercises to build secure attachment",
+      "url": "https://en.wikipedia.org/w/index.php?search=Exercises%20to%20build%20secure%20attachment"
+     },
+     {
+      "q": "Difference between self-esteem and self-worth",
+      "url": "https://en.wikipedia.org/w/index.php?search=Difference%20between%20self-esteem%20and%20self-worth"
+     }
+    ],
+    "source": "Greater Good (Berkeley)",
+    "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment"
+   },
+   "try": {
+    "id": "45e799bc6945",
+    "name": "BridgeBio",
+    "emoji": "🧬",
+    "what": "A company that develops medicines for genetic diseases. It runs each drug program as its own focused company.",
+    "why": "It shows how a new business model can unlock cures that big pharma ignores.",
+    "url": "https://github.com/gfire-sigs/gvx",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-08T11:04:19.678Z",
    "stories": [
     {
@@ -627,92 +724,7 @@
     "source": "TechCrunch AI",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
    }
-  },
-  {
-   "at": "2026-12-06T16:31:45.705Z",
-   "stories": [
-    {
-     "id": "bfa68004a1bf",
-     "topic": "Science",
-     "emoji": "🌌",
-     "headline": "Could dark energy be hiding in known physics?",
-     "body": "Physicists have struggled for thirty years to explain why the universe expands faster. They blamed a mysterious force called dark energy, which remains completely undetected. New researchers suggest the answer might already exist in standard particle physics. They point to quantum chromodynamics, the force holding atomic nuclei together. This force creates subtle structures in empty space that shift as the universe grows. Their calculations show this shift matches the observed speed of cosmic expansion. This means no new particles are needed to solve this massive cosmic mystery.",
-     "aha": "You might expect a new force, but the glue holding atoms together might be pushing galaxies apart.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-     "published": "2026-12-06T07:34:35.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "de992f696a8a",
-     "topic": "Math",
-     "emoji": "🔮",
-     "headline": "Why does Riemann herald a world of magic?",
-     "body": "Mathematician Jacob Tsimerman says Riemann predicted a future that looks like magic. He describes this era as a singularity where science becomes unrecognizable. This shift is driven by deep mathematical insights from the past. The implications extend far beyond simple number theory or equations. Tsimerman views this as a herald for entirely new types of science. This perspective changes how we understand the trajectory of human knowledge.",
-     "aha": "Math is not just a tool for calculation; it can predict the shape of future reality.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means",
-     "published": "2026-12-06T12:11:48.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "d33bea50fcf2",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why are Indian startups rushing to public markets?",
-     "body": "Indian startups raised record money in 2025, setting the stage for a huge 2026. Regulatory changes made filing for public listings much simpler and faster. Retail investors flooded in, with demat accounts crossing twenty crore marks. However, the mood is shifting from hype to careful, fundamental analysis. Investors now demand real profits and low cash burn before buying shares. Big names like OYO and Razorpay are preparing to raise massive sums. This recalibration ensures only strong, sustainable businesses will succeed in the market.",
-     "aha": "The market is no longer rewarding hype; it is now strictly rewarding profitable, sustainable business models.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-     "published": "2026-12-06T15:34:54.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "e186c4d9e05b",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How does the shape of your breath shape your thoughts?",
-     "body": "Scientists found that your brain mirrors the unique shape of every single breath. It is not just the speed, but the depth and timing that matter. These variations in breathing directly influence neural activity in memory areas. Previous studies only looked at breathing rates, missing these finer details. The brain’s electrical patterns rise and fall exactly like your airflow. This link explains why controlled breathing can calm anxiety or improve focus. Understanding this connection could lead to better ways to manage mental health.",
-     "aha": "Your breathing pattern is not just a biological rhythm; it is a direct input to your brain's activity.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-     "published": "2026-12-04T16:48:15.000Z",
-     "readSec": 33
-    }
-   ],
-   "rabbit": {
-    "id": "27467a6b00c5",
-    "topic": "Health",
-    "emoji": "🧬",
-    "title": "Do many cancers share one hidden weakness?",
-    "body": "Researchers found a shared mechanism in twenty percent of human cancers. Mutations in the BAF complex let a protein called CTCF reorganize DNA. This restructuring changes gene activity in ways that promote tumor growth. Removing CTCF in animal models reversed these harmful effects, offering hope.",
-    "dig": [
-     {
-      "q": "How does CTCF reorganize DNA structure?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20CTCF%20reorganize%20DNA%20structure%3F"
-     },
-     {
-      "q": "Which specific cancers involve BAF mutations?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Which%20specific%20cancers%20involve%20BAF%20mutations%3F"
-     },
-     {
-      "q": "Can CTCF be targeted in drug trials?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20CTCF%20be%20targeted%20in%20drug%20trials%3F"
-     }
-    ],
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
-   },
-   "try": {
-    "id": "e83a65f135a9",
-    "name": "Marginal Revolution",
-    "emoji": "📝",
-    "what": "It is a blog featuring commentary on economics, math, and science. It often highlights deep insights from experts like Fields Medalists.",
-    "why": "It offers a fresh perspective on how abstract math can predict real-world scientific shifts.",
-    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-08T11:04:19.678Z"
+ "updated": "2026-12-08T15:31:21.878Z"
 }
