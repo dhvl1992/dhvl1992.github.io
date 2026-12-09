@@ -1,6 +1,82 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T22:42:19.404Z",
+   "stories": [
+    {
+     "id": "7f3eb9825bdb",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why did investors sell Paytm shares worth nearly ₹2,000 Cr?",
+     "body": "Elevation Capital sold Paytm shares worth nearly ₹2,000 Cr recently. But they had invested in the company back in 2007. So the stock price had risen by over 60% in six months. This surge happened because Paytm reported strong financial profits. Also, regulators approved its wallet business and merchant discounts. Big funds like Morgan Stanley bought the shares from them. This move shows smart investors cash out when value peaks.",
+     "aha": "You'd think holding a stake forever is best, but selling into a surge locks in massive gains.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
+     "published": "2026-12-09T21:11:22.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "b46f06980957",
+     "topic": "AI",
+     "emoji": "🧸",
+     "headline": "Do AI plush toys help children learn language better?",
+     "body": "Harvard scholar Ying Xu studied how AI toys affect play. But critics worry these toys might be naughty or unnecessary. So Neufeld explored the research using a comics format. The study looked at how kids interact with chatbot stuffed animals. It aims to understand if these tools encourage language use. The work is currently undergoing peer review for publication. This matters because it changes how we view educational tech.",
+     "aha": "A comic strip can explain complex academic research more clearly than a traditional paper.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
+     "published": "2026-12-09T13:13:14.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "d46a7ba25526",
+     "topic": "Mind",
+     "emoji": "🪞",
+     "headline": "Why do successful people still feel like total imposters?",
+     "body": "Some accomplished people feel unworthy of their own success. But psychologist Marisa Franco found this is a common trap. So she studied the science behind true self-worth. She realized relationship skills alone were not enough for her. Research shows two types of high self-esteem exist in people. One type is defensive and blames others for problems. The other type is kind, empathic, and takes accountability.",
+     "aha": "True confidence isn't just feeling good about yourself; it's also seeing value in everyone else.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+     "published": "2026-12-07T16:18:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "89d4ec53a88a",
+     "topic": "Society",
+     "emoji": "🏜️",
+     "headline": "Why was the Empty Quarter green but empty of people?",
+     "body": "The Rub’ al Khali is the world's largest sand desert. But archaeologists once believed it was lush and watery. So they assumed early humans lived and settled there. However, a 2023 expedition found lakes and wildlife evidence. Yet, they found absolutely no signs of human presence. This mystery suggests early humans needed more than just water. It challenges our understanding of how early societies flourished.",
+     "aha": "Water alone didn't guarantee human settlement; other unknown factors were likely critical for survival.",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+     "published": "2026-12-09T11:01:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "d5c7f2cc8908",
+    "topic": "Math",
+    "emoji": "⚛️",
+    "title": "How did AI help solve a 25-year math puzzle?",
+    "body": "Physicists use approximations to understand quantum field theories. But no one had built the exact mathematical theory yet. So AI models helped construct the missing Yang-Mills field. This validates decades of physics thinking on quantum fields.",
+    "dig": [
+     {
+      "q": "What is the Yang-Mills field?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Yang-Mills%20field%3F"
+     },
+     {
+      "q": "How do AI models check math?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20check%20math%3F"
+     },
+     {
+      "q": "Why is quantum field theory hard?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20quantum%20field%20theory%20hard%3F"
+     }
+    ],
+    "source": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+   }
+  },
+  {
    "at": "2026-12-09T11:46:09.397Z",
    "stories": [
     {
@@ -669,104 +745,7 @@
     "url": "https://helsinki.catjam.fi/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-08T01:12:45.101Z",
-   "stories": [
-    {
-     "id": "3c2cb36f9e2f",
-     "topic": "Mind",
-     "emoji": "👃",
-     "headline": "Does male sweat make women spread gossip about rivals?",
-     "body": "Women often compete for partners using gossip instead of direct fights. But a chemical in male sweat might change how they see rivals. So researchers tested if smelling androstadienone alters social behavior. The compound is a testosterone derivative found in sweat and blood. It can activate brain areas linked to social thinking and mood. Thus, women exposed to it viewed rivals as more flirtatious. This suggests scent can trigger protective instincts against romantic threats.",
-     "aha": "You'd think scent only attracts mates, but it can also trigger defensive aggression against rivals.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
-     "published": "2026-12-07T23:00:09.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "fc4afd85aacd",
-     "topic": "Communication & Persuasion",
-     "emoji": "🧠",
-     "headline": "How gaslighting tricks your brain into doubting reality",
-     "body": "Gaslighting makes victims doubt their own memories and perceptions. Old Freudian theories explain this poorly and lack scientific proof. So a new neuroscience approach looks at brain mechanisms instead. This shift helps understand how reality sense gets distorted. It also hints at ways to recover that lost sense of truth. Understanding the brain process offers a path to recovery. This moves the topic from vague psychology to measurable science.",
-     "aha": "Gaslighting is not just emotional manipulation; it is a specific neurological disruption of reality testing.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-     "published": "2026-12-07T11:00:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "fee0fb9bfb3d",
-     "topic": "Ethics",
-     "emoji": "🧬",
-     "headline": "Should embryo research limits extend beyond fourteen days?",
-     "body": "Most countries ban embryo research after just fourteen days. But a UK ethics body thinks this limit is too short. So they recommend extending the allowed time to thirty days. This change would allow scientists to study early development longer. It raises new questions about the moral status of embryos. The council believes the current rule hinders important medical progress. This debate highlights the tension between scientific discovery and ethics.",
-     "aha": "Extending the limit is not just about science; it is a test of how we define human life.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-08T00:01:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "e6672626ef88",
-     "topic": "Wow",
-     "emoji": "🪐",
-     "headline": "Why do twin planets have such different chemical makeup?",
-     "body": "Uranus and Neptune look like twins with similar sizes and colors. But new data shows Neptune has much more oxygen inside. So scientists think they formed from different materials. They likely came from different parts of the early solar system. This means their similarities are just a strange coincidence. The planets are actually cousins with very different histories. This changes how we understand how giant planets form.",
-     "aha": "Looking alike on the outside does not mean two planets share the same origin story.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-     "published": "2026-12-07T09:28:44.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "2eb82b198612",
-     "topic": "Science",
-     "emoji": "🍄",
-     "headline": "Can a natural antibiotic disarm deadly fungi without killing them?",
-     "body": "Deadly fungi like Candida albicans invade tissue using thread-like hyphae. But a natural antibiotic called gladiolin can stop this aggression. So the fungus switches back to a harmless rounded yeast form. It does this by forcing the fungus to use up sugar fast. Without enough sugar, the invasive threads cannot grow or maintain. This disarms the fungus instead of trying to kill it outright. This offers a safer way to treat stubborn fungal infections.",
-     "aha": "Sometimes the best way to fight an infection is not to kill the enemy, but to make it harmless.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-     "published": "2026-12-07T09:35:53.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "fff6ba13a427",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Are you actually a random brain in the void?",
-    "body": "The universe might eventually reach a state of total heat death. But random quantum fluctuations could create complex things in the dark. So there is a chance a full brain with your memories pops into existence. Some models suggest this is more likely than living in a normal universe.",
-    "dig": [
-     {
-      "q": "What is heat death of the universe?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20heat%20death%20of%20the%20universe%3F"
-     },
-     {
-      "q": "How do Boltzmann brains work physically?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20Boltzmann%20brains%20work%20physically%3F"
-     },
-     {
-      "q": "Is this idea taken seriously by physicists?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20this%20idea%20taken%20seriously%20by%20physicists%3F"
-     }
-    ],
-    "source": "Quanta Magazine",
-    "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
-   },
-   "try": {
-    "id": "ec5b1af28519",
-    "name": "Savings Map",
-    "emoji": "🗺️",
-    "what": "It is a map showing where your savings can last a lifetime. You can see which countries allow you to live without working.",
-    "why": "It helps you visualize how far your money can go around the world.",
-    "url": "https://wheretoretire.app",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-09T11:46:09.397Z"
+ "updated": "2026-12-09T22:42:19.404Z"
 }
