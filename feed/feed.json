@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T01:26:08.190Z",
+   "stories": [
+    {
+     "id": "a828fe881e21",
+     "topic": "Science",
+     "emoji": "🧊",
+     "headline": "How freezing ice helps find alien life on Enceladus",
+     "body": "Enceladus hides a salty ocean under thick ice. But powerful jets shoot water vapor into space. Cassini caught these tiny ice grains for study. As droplets freeze, salts separate into distinct pockets. This process concentrates organic molecules naturally. Future spacecraft can detect these boosted signals. Nature does the sorting work for us.",
+     "aha": "You'd think finding life requires drilling deep, but freezing actually concentrates the clues for us to see.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+     "published": "2026-12-08T13:42:23.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "2700365c3901",
+     "topic": "Mind",
+     "emoji": "📱",
+     "headline": "Why Monday nights feel harder to sleep than Friday",
+     "body": "Many blame weak willpower for late Monday nights. But biology clashes with early work alarms. Weekend habits create a 'social jetlag' effect. By Wednesday, sleep debt forces you to crash. More self-control actually leads to more delay. Phones steal time by keeping minds alert. The body, not the mind, drives this pattern.",
+     "aha": "Having more willpower doesn't help you sleep earlier; it just lets you stay up longer.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-explains-why-putting-off-sleep-hits-many-people-hardest-on-monday-and-tuesday-nights-and-it-isnt-a-lack-of-self-control/",
+     "published": "2026-12-09T01:00:42.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "d80b4df27801",
+     "topic": "Business",
+     "emoji": "🍱",
+     "headline": "How a lunchbox brand is becoming a kids empire",
+     "body": "Basil started with one stainless steel lunchbox. They raised 60 crore rupees for expansion. Now they target school bags and play items. Offline stores contribute only 10 percent of sales. They aim for 200 crore rupees next year. International markets are just beginning to grow. The brand wants to own the whole child's day.",
+     "aha": "Starting with a single product is a strategy to eventually sell everything a child uses.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+     "published": "2026-12-09T00:30:54.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "76c79e51c95b",
+     "topic": "Economics",
+     "emoji": "📉",
+     "headline": "Why a shrinking population might actually be good news",
+     "body": "Economists warn that fewer people hurts growth. But the White House celebrates this trend. They view lower population as a win. This contradicts standard economic models of prosperity. The debate highlights conflicting views on future needs. Policy choices depend on which risk you fear. The definition of success is changing fast.",
+     "aha": "What economists call a crisis, the government frames as a victory, revealing a hidden policy divide.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+     "published": "2026-12-08T10:00:00.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "ff99adc36b4a",
+     "topic": "Wow",
+     "emoji": "🏜️",
+     "headline": "How sand grain size reveals ancient wind speeds",
+     "body": "Scientists found sand grains act like wind gauges. Bigger grains need stronger winds to move. Dunes record the speed of past breezes. This works on Earth and Mars alike. Ancient sandstone preserves these wind speed clues. We can now read Mars' ancient weather. Tiny grains hold the planet's atmospheric history.",
+     "aha": "You don't need a weather station to know ancient wind speeds; just measure the sand.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+     "published": "2026-12-08T12:49:00.000Z",
+     "readSec": 22
+    }
+   ],
+   "rabbit": {
+    "id": "17b30959217e",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Is the line between planets and stars real?",
+    "body": "Astronomers used mass to separate planets and stars. New Gaia data shows no clean break exists. Deuterium burning does not mark a clear boundary. The old rule for classifying objects is failing.",
+    "dig": [
+     {
+      "q": "What defines a brown dwarf now?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20defines%20a%20brown%20dwarf%20now%3F"
+     },
+     {
+      "q": "How does Gaia measure planet mass?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Gaia%20measure%20planet%20mass%3F"
+     },
+     {
+      "q": "Why did the 13 Jupiter limit fail?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%2013%20Jupiter%20limit%20fail%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/"
+   }
+  },
+  {
    "at": "2026-12-08T23:03:02.968Z",
    "stories": [
     {
@@ -678,95 +766,7 @@
     "url": "https://raemond.com/enigma/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-07T08:41:03.674Z",
-   "stories": [
-    {
-     "id": "65538ff8549e",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why tax cuts failed to create enough jobs?",
-     "body": "The government slashed corporate taxes to boost business growth. They hoped companies would hire more workers for better pay. But total job numbers rose without changing sector distribution. Most workers still farm, while manufacturing stayed small. Wage growth did not match the government's optimistic hopes. The strategy ignored where people actually find employment. So the big tax break did not fix the job market.",
-     "aha": "Cutting corporate tax does not automatically shift workers from farming to factories or raise wages.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
-     "published": "2026-12-07T01:30:31.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "ed2d73e737cc",
-     "topic": "Health",
-     "emoji": "🩺",
-     "headline": "How a hidden hormone surge causes high blood pressure?",
-     "body": "Many people have high blood pressure from a hidden hormone issue. Doctors miss it because tests happen when hormones are low. New wearable devices track hormone levels during sleep at home. This reveals surges that standard clinic visits completely miss. Finding this specific cause allows doctors to offer targeted surgery. Patients can potentially cure the condition instead of just managing it. So simple monitoring tools might unlock a major medical breakthrough.",
-     "aha": "High blood pressure is often treated as a lifestyle issue, but a hidden hormone surge might be the curable cause.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-     "published": "2026-12-05T23:50:41.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "f58567d17ed4",
-     "topic": "History",
-     "emoji": "⏳",
-     "headline": "Which ancient ideas were surprisingly late to appear?",
-     "body": "Ancient Babylonians could predict eclipses decades before they happened. Indian doctors performed cataract surgery thousands of years ago. Eratosthenes measured Earth's size with surprising accuracy in 600 BC. Yet double-entry bookkeeping appeared much later in history. This simple accounting method took centuries to develop. So some complex ideas arrived long after basic science. It shows progress is not always a straight line forward.",
-     "aha": "Advanced science can exist for millennia while basic financial tools like bookkeeping take far longer to invent.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
-     "published": "2026-12-07T06:11:37.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "467543f27799",
-     "topic": "AI",
-     "emoji": "🔍",
-     "headline": "Why should AI companies publish their training compute numbers?",
-     "body": "AI leaders promise transparency but hide key training metrics. Publishing compute usage would show how models actually grow. This data distinguishes raw power from smart algorithm design. Companies already have these numbers and can share them now. Hiding them prevents the public from judging real progress. So one simple metric could clarify the AI race's pace. It turns vague promises into measurable, verifiable facts for everyone.",
-     "aha": "Knowing how much computing power trains an AI model reveals whether progress comes from brute force or smarter design.",
-     "source": "Our World in Data",
-     "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-     "published": "2026-12-07T00:00:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "de9e873ad996",
-     "topic": "AI",
-     "emoji": "📱",
-     "headline": "Will Apple build a special store for AI agents?",
-     "body": "Apple is turning Siri into a helpful AI assistant. It may create a new App Store section for AI agents. This allows third-party services to plug into Siri directly. But critics call this a legacy software approach. They want AI to act proactively, not just respond. The current design still relies on old app grids. So Apple risks staying behind the AI innovation curve.",
-     "aha": "Adding AI agents to the old App Store structure might feel modern, but it could limit how proactive the technology becomes.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-     "published": "2026-12-06T19:11:59.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "e077269d390a",
-    "topic": "Tech",
-    "emoji": "🕵️",
-    "title": "Why did the NSA freeze AI cryptography research?",
-    "body": "Major AI companies stopped cryptography research on NSA orders. The agency considers new security clearance rules for this work. This move links national security directly to AI development. It raises questions about who controls critical AI code.",
-    "dig": [
-     {
-      "q": "What specific cryptography work was frozen?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20cryptography%20work%20was%20frozen%3F"
-     },
-     {
-      "q": "How do security clearances affect AI startups?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20security%20clearances%20affect%20AI%20startups%3F"
-     },
-     {
-      "q": "Why does the NSA monitor AI research?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20does%20the%20NSA%20monitor%20AI%20research%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2"
-   }
   }
  ],
- "updated": "2026-12-08T23:03:02.968Z"
+ "updated": "2026-12-09T01:26:08.190Z"
 }
