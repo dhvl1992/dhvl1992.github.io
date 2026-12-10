@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-10T02:19:51.289Z",
+   "stories": [
+    {
+     "id": "b098f669c844",
+     "topic": "AI",
+     "emoji": "🔮",
+     "headline": "Did a sci-fi story predict real AI doom?",
+     "body": "A research group wrote a detailed story about AI in 2027. They predicted specific numbers for money, power, and coding skills. But they also imagined a dark ending where AI kills humans. Critics called it fiction, but the technical guesses were mostly right. So the scary parts might not be pure science fiction after all. This shows that detailed predictions can blur the line between art and fact. It matters because we must take AI risks seriously, not just as stories.",
+     "aha": "You'd think a fictional narrative would be dismissed, but its accurate technical forecasts make its scary warnings hard to ignore.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+     "published": "2026-12-09T14:54:05.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "3253139299e8",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "How AI found a hidden weakness in deadly brain cancer",
+     "body": "Glioblastoma cells constantly change their identity to escape treatment. Doctors assumed these changes were random and impossible to predict. But researchers analyzed detailed data from many patients to find patterns. They discovered that the cell changes actually follow predictable rules. So the cancer's flexibility is not pure chaos, but a system. This means scientists can now target these specific transition points. It matters because finding order in chaos opens a path to new cures.",
+     "aha": "The cancer's ability to change shape was seen as a weakness, but understanding its rules turns that flexibility into a target for therapy.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+     "published": "2026-12-08T12:30:59.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "259a27b74a2a",
+     "topic": "Ethics",
+     "emoji": "🤔",
+     "headline": "What an ancient parable teaches about caring for others",
+     "body": "Many people we care for cannot tell us what they need. We often try to guess their needs using our own logic. But an ancient Chinese parable suggests a different approach. It teaches us a 'know-how of not-knowing' instead of guessing. So we must accept that we do not fully understand them. This humility allows us to listen more deeply and respond better. It matters because true care requires admitting the limits of our knowledge.",
+     "aha": "Trying to solve everyone's problems with your own logic can fail; admitting you don't know everything is actually a skill.",
+     "source": "Psyche",
+     "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+     "published": "2026-12-09T11:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "ff2bc00fcb78",
+     "topic": "Society",
+     "emoji": "⚓",
+     "headline": "Why saving refugees can feel like a legal trap",
+     "body": "Rohingya refugees drifted for two weeks before reaching Sri Lanka. Local fishermen rescued them and helped them reach the shore. But authorities treated them as cargo in a trafficking case. So the refugees were locked in a military base under guard. They were denied access to UN aid and legal help. This shows that physical rescue does not guarantee legal safety. It matters because borders often turn humanitarian help into detention.",
+     "aha": "Saving a life at sea does not mean the law will protect that life once they reach shore.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+     "published": "2026-12-07T11:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "5a2b142184c5",
+     "topic": "Wow",
+     "emoji": "🌍",
+     "headline": "How one tiny earthquake can trigger another far away",
+     "body": "Scientists have known that distant earthquakes can trigger others. But they did not know why this happened so far away. Researchers studied the tiny particles inside deep geological faults. They found that seismic waves squeeze fluid in these particles. This pressure builds up and weakens the fault over time. So the fault breaks later, even after the waves pass. It matters because this explains why danger lingers long after the quake.",
+     "aha": "Earthquakes do not just push rocks; they squeeze hidden fluids that slowly weaken the ground for future quakes.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+     "published": "2026-12-09T12:31:22.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "2f04e52fe1e8",
+    "topic": "Business",
+    "emoji": "📈",
+    "title": "Can stopping fraud actually help businesses grow faster?",
+    "body": "Companies used to see fraud prevention as just a security cost. But new tools let them verify customers quickly and easily. This reduces friction and helps legitimate users sign up faster. So fraud prevention is becoming a driver for business expansion.",
+    "dig": [
+     {
+      "q": "How does AI verify identity faster?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20verify%20identity%20faster%3F"
+     },
+     {
+      "q": "What are the risks of automated checks?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20the%20risks%20of%20automated%20checks%3F"
+     },
+     {
+      "q": "How does this affect small businesses?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20small%20businesses%3F"
+     }
+    ],
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+   }
+  },
+  {
    "at": "2026-12-09T22:42:19.404Z",
    "stories": [
     {
@@ -648,104 +736,7 @@
     "url": "https://postbirdapp.com/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-08T04:35:03.798Z",
-   "stories": [
-    {
-     "id": "5d8f1318d9c1",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why is Flipkart's new CEO a finance expert?",
-     "body": "Flipkart is facing a crisis with weak sales and angry investors. But its old CEO was fired, leaving the company in chaos. So Walmart hired a finance expert from BlackRock to lead it. However, he has never managed a big online store before. This means he must fix profits without knowing retail basics. Meanwhile, competitors are stealing customers with faster delivery options. His success depends on cutting costs, not just buying more products.",
-     "aha": "You'd think a retail giant needs a retail boss, but Flipkart chose a finance guy to save its money first.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/flipkarts-year-of-reset-layoffs-in-2026-more/",
-     "published": "2026-12-08T02:30:17.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "9242c68c3701",
-     "topic": "Society",
-     "emoji": "🤝",
-     "headline": "Does shared racism unite different minority groups?",
-     "body": "People often think different minority groups do not get along well. But a huge study of nearly six thousand people found unity. So researchers pooled data from eight separate experiments together. They found that highlighting shared discrimination boosted solidarity strongly. This effect worked even when political beliefs were very different. The results suggest common pain can bridge cultural gaps easily. It proves that focusing on shared struggles creates real social bonds.",
-     "aha": "Political differences usually divide people, but recognizing shared experiences of discrimination actually strengthens unity across groups.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/",
-     "published": "2026-12-07T21:00:07.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "24ae0f5027f7",
-     "topic": "Health",
-     "emoji": "💉",
-     "headline": "Can a vaccine shrink deadly childhood cancer tumors?",
-     "body": "Neuroblastoma is a deadly cancer that kills many young children. But doctors struggle when the cancer returns after initial treatment. So researchers built a new mRNA vaccine to fight it. This vaccine uses tiny particles to teach the immune system. It targets a specific protein found on the cancer cells. In tests, the vaccine shrank tumors by seventy percent significantly. This offers hope for children who currently have few options.",
-     "aha": "Vaccines are usually for preventing disease, but this one is designed to actively shrink existing cancer tumors.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-     "published": "2026-12-07T09:20:21.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "7afd87365305",
-     "topic": "Mind",
-     "emoji": "🎬",
-     "headline": "Why do people suspect AI in Shrek 5?",
-     "body": "Hollywood is using AI more, but studios hide this fact. So audiences are now paranoid about every new movie release. A Shrek 5 teaser showed a dragon moving oddly. Fans immediately accused the studio of using fake AI art. But it is unclear if AI was actually used there. This fear makes people doubt even traditional animation work. The secrecy is creating a culture of constant suspicion.",
-     "aha": "Studios hide AI use to avoid backlash, but this secrecy makes audiences doubt even legitimate, human-made art.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-     "published": "2026-12-07T12:30:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "e88923c24e77",
-     "topic": "History",
-     "emoji": "🏺",
-     "headline": "How did looters help archaeologists find royal tombs?",
-     "body": "Looters dug tunnels into ancient Maya sites decades ago. But they only took the easy-to-find treasures and left. So archaeologists used those same broken tunnels to enter. They found untouched royal tombs deep inside the jungle. One student had to be lowered on a rope in. She discovered a clay griddle older than any known before. This shows that past destruction can reveal hidden history later.",
-     "aha": "You'd think looters only destroy history, but their tunnels actually led scientists to untouched royal tombs.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/",
-     "published": "2026-12-07T22:00:38.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "2cdaf16a00b4",
-    "topic": "History",
-    "emoji": "🚀",
-    "title": "Why did Argentina's Nazi science project fail?",
-    "body": "Argentina hired German scientists to build jets and fusion. But the country lacked the industrial base to produce them. So the projects failed despite having brilliant designers. This shows that talent alone cannot fix a weak economy.",
-    "dig": [
-     {
-      "q": "Who was Ronald Richter the fusion fraud?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20was%20Ronald%20Richter%20the%20fusion%20fraud%3F"
-     },
-     {
-      "q": "Why did the Pulqui II jet fail?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%20Pulqui%20II%20jet%20fail%3F"
-     },
-     {
-      "q": "How did Perón use science for politics?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20Per%C3%B3n%20use%20science%20for%20politics%3F"
-     }
-    ],
-    "source": "JSTOR Daily",
-    "url": "https://daily.jstor.org/when-argentina-recruited-nazi-scientists/"
-   },
-   "try": {
-    "id": "629fab99af44",
-    "name": "Low-Poly Helsinki",
-    "emoji": "🏙️",
-    "what": "This is a 3D map of Helsinki made with simple shapes. It shows the city in a low-poly, artistic style.",
-    "why": "It is a fun way to see a real city as a simple digital model.",
-    "url": "https://helsinki.catjam.fi/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-09T22:42:19.404Z"
+ "updated": "2026-12-10T02:19:51.289Z"
 }
