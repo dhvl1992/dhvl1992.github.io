@@ -23,6 +23,10 @@
 
   function start() {
     try { build(); } catch (e) { console.warn("topbar failed — app keeps working", e); }
+    // Slow particles behind the page (/particles.js) — every app gets them through the bar
+    if (!window.__particles && !window.__noParticles) {
+      const p = document.createElement("script"); p.src = "/particles.js"; p.async = true; document.head.appendChild(p);
+    }
   }
   // apps.js holds the app list; load it if this page hasn't
   if (window.HUB) start();

@@ -27,7 +27,7 @@
   .today-head{display:flex; align-items:baseline; justify-content:space-between; margin-bottom:var(--s1)}
   .today-head h2{font-size:var(--fs-lg); font-weight:500; margin:0; letter-spacing:-.01em}
   .today-head .sub{margin:0}
-  .today-list{background:var(--surface); border-radius:var(--r-card); box-shadow:var(--shadow); padding:var(--s1); max-height:340px; overflow-y:auto}
+  .today-list{background:var(--sheen), var(--surface); border-radius:var(--r-card); box-shadow:var(--shadow); padding:var(--s1); max-height:340px; overflow-y:auto}
   .trow{display:flex; align-items:center; gap:12px; padding:12px var(--s2); border-radius:var(--r-ctl); text-decoration:none; color:var(--ink)}
   a.trow:hover{background:var(--soft)}
   .trow .dot{width:10px; height:10px; border-radius:50%; flex:none; background:var(--soft); box-shadow:inset 0 0 0 2px var(--muted)}
@@ -50,7 +50,7 @@
   #feed::-webkit-scrollbar{display:none}
   .slide{height:100%; scroll-snap-align:start; scroll-snap-stop:always; padding-bottom:var(--s2)}
   .story{height:100%; display:flex; flex-direction:column; overflow-y:auto; overscroll-behavior:auto; scrollbar-width:none;
-         background:var(--surface); border-radius:var(--r-card); padding:var(--s3); box-shadow:var(--shadow)}
+         background:var(--sheen), var(--surface); border-radius:var(--r-card); padding:var(--s3); box-shadow:var(--shadow)}
   .story .src{align-self:flex-start; margin-bottom:var(--s2)}
   /* Text size is set per card by fitText(): short stories get bigger text to fill the window */
   .story{--fit:1}
@@ -118,8 +118,14 @@
   /* ---------- Grouped lists + section titles (DESIGN.md) ---------- */
   .sec-head h2, .today-head h2, .feed-head h2{font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:-.01em}
   /* Stage layer: each app card glows softly in its own hue */
-  a.app{background:linear-gradient(160deg, hsl(var(--ah) 38% 22%), hsl(var(--ah) 30% 16%)); box-shadow:0 0 0 1px hsl(var(--ah) 60% 70% / .16)}
-  a.app:hover{box-shadow:0 0 0 1px hsl(var(--ah) 80% 74% / .4)}
+  a.app{background:linear-gradient(160deg, hsl(var(--ah) 38% 23%), hsl(var(--ah) 30% 15%));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.09), 0 0 0 1px hsl(var(--ah) 60% 70% / .16), 0 16px 30px -16px rgba(0,0,0,.7), 0 2px 6px -2px rgba(0,0,0,.35);
+    transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .3s; transform-style:preserve-3d; will-change:transform}
+  a.app:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px hsl(var(--ah) 80% 74% / .4), 0 24px 40px -18px rgba(0,0,0,.8), 0 0 30px -10px hsl(var(--ah) 90% 60% / .35)}
+  a.app.tilting{transition:transform .08s linear, box-shadow .3s}
+  a.app:active{transform:perspective(700px) translateY(1px) scale(.98)}
+  a.app .ico{filter:drop-shadow(0 6px 10px rgba(0,0,0,.35)); transform:translateZ(18px)}
   a.app .desc{color:hsl(var(--ah) 20% 78%)}
   .story h3{font-family:var(--serif); font-weight:600}
   .aha{box-shadow:inset 3px 0 0 var(--accent)}
@@ -179,6 +185,17 @@ document.getElementById("grid").innerHTML = HUB.apps.map(a => `
     <div class="name">${a.name}</div>
     <div class="desc">${a.desc}</div>
   </a>`).join("");
+
+// ---- A nudge of 3D: app cards lean gently toward the mouse (computers only) ----
+if (matchMedia("(hover: hover) and (pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("a.app").forEach((el) => {
+    el.addEventListener("pointermove", (e) => {
+      const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      el.classList.add("tilting"); el.style.setProperty("--ry", (x * 10).toFixed(2) + "deg"); el.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
+    });
+    el.addEventListener("pointerleave", () => { el.classList.remove("tilting"); el.style.setProperty("--ry", "0deg"); el.style.setProperty("--rx", "0deg"); });
+  });
+}
 
 // ---- Today: due + overdue tasks from MyBrain ----
 // Same website as MyBrain (dhvl1992.github.io), so the MyBrain login saved in this browser works here too.
