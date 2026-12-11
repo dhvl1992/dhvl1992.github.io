@@ -15,7 +15,16 @@ Pick a new app's hue far from the others.
   For them to show, the deep field is painted on `<html>` and `<body>` stays transparent — don't give `body` a background.
   An app can opt out with `window.__noParticles = true` before `/topbar.js`.
 - Cards are lit from above (`--sheen`) with a soft shadow underneath (`--shadow`); `--lift` for something raised further.
-  Primary buttons glow softly in the hue; fields look gently pressed in. Home-page app cards lean toward the mouse.
+  Primary buttons glow softly in the hue; fields look gently pressed in.
+
+**Colour shifts.** Like the reader's scenes, the colour moves: every tap moves the page to a new hue from the series
+`218 265 176 338 28 148 196 300 8 122 240 46` (done in `/particles.js`, faded smoothly through a registered `--h`).
+Readability never changes: the field is always deep (12% light) and text is always warm white `#f7f3ea`.
+Full-screen modes (topbar:off) keep their own colours. Opt out per app with `window.__noHueShift = true`.
+
+**Hub = Scenes.** The home page shows one thing at a time, full screen, snapping as you scroll:
+Today → one scene per app (big floating icon, name in Literata, Open button, "Up next") → Curiosity Feed.
+Arriving in a scene moves the page to that scene's hue; a dot rail on the right jumps between scenes.
 
 ## How an app uses it — two shared files, one line each
 ```html
