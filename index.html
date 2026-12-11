@@ -11,191 +11,228 @@
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="/theme.css">
 <style>
-  .grid{display:grid; grid-template-columns:1fr 1fr; gap:var(--s2)}
-  a.app{display:block; background:var(--surface); border-radius:var(--r-card); padding:var(--s3) var(--s2) var(--s2);
-        box-shadow:var(--shadow); text-decoration:none}
-  a.app:active{transform:scale(.98)}
-  .ico{width:52px; height:52px; display:block}
-  .name{margin-top:var(--s2)}
-  .desc{font-size:var(--fs-sm); color:var(--muted); margin-top:2px}
-  .wrap{padding-top:var(--s3)}
-  .sec-head{margin:0 0 var(--s2)}
-  .sec-head h2{font-size:var(--fs-lg); font-weight:500; margin:0; letter-spacing:-.01em}
+  /* =========================================================
+     Hub — "Scenes": one thing at a time, like Quiet Reader.
+     The page snaps from scene to scene (Today → each app → Curiosity Feed).
+     Each scene has its own hue; the whole page flows to it as you arrive.
+     ========================================================= */
+  html{scroll-snap-type:y mandatory; scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  .scene{position:relative; height:100vh; height:100dvh; scroll-snap-align:start; scroll-snap-stop:always;
+         display:flex; align-items:center; justify-content:center;
+         padding:calc(var(--topbar-h, 64px) + 12px) max(6vw, 22px) 56px}
+  .sc-in{width:100%; max-width:1000px}
+  .kicker{font-size:var(--fs-sm); color:var(--accent); font-weight:600; margin:0 0 10px; letter-spacing:.01em}
 
-  /* ---------- Today (MyBrain tasks) ---------- */
-  .today{margin-top:var(--s4)}
-  .today-head{display:flex; align-items:baseline; justify-content:space-between; margin-bottom:var(--s1)}
-  .today-head h2{font-size:var(--fs-lg); font-weight:500; margin:0; letter-spacing:-.01em}
-  .today-head .sub{margin:0}
-  .today-list{background:var(--sheen), var(--surface); border-radius:var(--r-card); box-shadow:var(--shadow); padding:var(--s1); max-height:340px; overflow-y:auto}
-  .trow{display:flex; align-items:center; gap:12px; padding:12px var(--s2); border-radius:var(--r-ctl); text-decoration:none; color:var(--ink)}
-  a.trow:hover{background:var(--soft)}
-  .trow .dot{width:10px; height:10px; border-radius:50%; flex:none; background:var(--soft); box-shadow:inset 0 0 0 2px var(--muted)}
-  .trow .dot.p1{background:var(--ink); box-shadow:none}
+  /* "Up next" hint at the foot of each scene (like the reader's next line) */
+  .nexthint{position:absolute; left:50%; bottom:max(18px, env(safe-area-inset-bottom)); transform:translateX(-50%);
+            display:flex; align-items:center; gap:8px; border:0; background:none; color:var(--muted); cursor:pointer;
+            font-size:var(--fs-sm); padding:10px 14px; border-radius:var(--r-pill); white-space:nowrap}
+  .nexthint b{color:var(--ink); font-weight:600}
+  .nexthint i{font-style:normal; display:inline-block; animation:bob 2.4s ease-in-out infinite}
+  .nexthint:hover{background:var(--soft)}
+  @keyframes bob{50%{transform:translateY(4px)}}
+
+  /* ---------- Scene 1: Today ---------- */
+  .home .sc-in{max-width:640px}
+  .hello{font-family:var(--serif); font-weight:600; font-size:clamp(40px, 8vw, 72px); line-height:1.02; letter-spacing:-.02em; margin:0 0 var(--s3);
+         text-shadow:0 4px 30px hsl(var(--h) 80% 60% / .3)}
+  .today-card{background:var(--sheen), var(--surface); border-radius:var(--r-card); box-shadow:var(--shadow); overflow:hidden}
+  .today-head{display:flex; align-items:baseline; justify-content:space-between; padding:14px var(--s2) 6px}
+  .today-head h2{font-family:var(--serif); font-size:20px; font-weight:600; margin:0}
+  .today-head .sub{margin:0; font-size:var(--fs-sm)}
+  .today-list{max-height:min(46dvh, 420px); overflow-y:auto; overscroll-behavior:contain}
+  .trow{display:flex; align-items:center; gap:12px; padding:12px var(--s2); text-decoration:none; color:var(--ink); box-shadow:inset 0 -1px 0 var(--line)}
+  .trow:last-child{box-shadow:none}
+  a.trow:hover, a.trow:active{background:var(--soft)}
+  .trow .dot{width:20px; height:20px; border-radius:50%; flex:none; box-shadow:inset 0 0 0 1.5px var(--faint)}
+  .trow .dot.p1{box-shadow:inset 0 0 0 1.5px var(--accent)}
   .trow .t{flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
   .trow .d{font-size:var(--fs-sm); color:var(--muted); flex:none}
   .trow .d.late{color:var(--warn)}
-  .tgroup{font-size:var(--fs-sm); color:var(--muted); padding:var(--s1) var(--s2) 4px}
+  .tgroup{font-size:var(--fs-xs); text-transform:uppercase; letter-spacing:.02em; color:var(--muted); padding:var(--s2) var(--s2) 6px}
   .tmsg{padding:var(--s2); color:var(--muted); font-size:15px}
   .tmsg a{color:var(--accent); text-decoration:none}
   .skel-row{height:48px; background:var(--soft); opacity:.6}
 
-  /* ---------- Curiosity Feed ---------- */
-  .feed-head{display:flex; align-items:baseline; justify-content:space-between; margin:var(--s5) 0 var(--s1)}
-  .feed-head h2{font-size:var(--fs-lg); font-weight:500; margin:0; letter-spacing:-.01em}
-  /* Reels-style window: fixed height, one story per screen, snaps into place */
-  .feed-box{position:relative}
-  #feed{height:min(700px, calc(100dvh - 150px)); overflow-y:auto; scroll-snap-type:y mandatory; overscroll-behavior:contain;
-        scrollbar-width:none; border-radius:var(--r-card)}
+  /* ---------- App scenes: one app fills the screen ---------- */
+  .app-in{display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap:clamp(32px, 6vw, 88px)}
+  .stagebox{position:relative; width:clamp(150px, 26vw, 260px); aspect-ratio:1; perspective:800px}
+  .stagebox::before{content:""; position:absolute; inset:-30%; border-radius:50%;
+                    background:radial-gradient(circle, hsl(var(--sh) 90% 60% / .38), transparent 62%); filter:blur(8px)}
+  .stagebox::after{content:""; position:absolute; left:14%; right:14%; bottom:-14%; height:12%; border-radius:50%;
+                   background:radial-gradient(closest-side, rgba(0,0,0,.55), transparent); animation:shadow 6s ease-in-out infinite}
+  .bigico{position:relative; width:100%; height:100%; display:block; border-radius:24%;
+          box-shadow:inset 0 2px 0 rgba(255,255,255,.12), 0 30px 60px -24px rgba(0,0,0,.8), 0 0 0 1px hsl(var(--sh) 80% 75% / .25);
+          animation:float 6s ease-in-out infinite; transform-style:preserve-3d}
+  .bigico svg{width:100%; height:100%; display:block; border-radius:24%}
+  @keyframes float{0%,100%{transform:translateY(0) rotateX(6deg) rotateY(-8deg)} 50%{transform:translateY(-14px) rotateX(-4deg) rotateY(8deg)}}
+  @keyframes shadow{0%,100%{transform:scaleX(1); opacity:1} 50%{transform:scaleX(.82); opacity:.6}}
+  .aname{font-family:var(--serif); font-weight:600; font-size:clamp(44px, 8.5vw, 104px); line-height:1; letter-spacing:-.025em; margin:0 0 14px;
+         text-shadow:0 4px 34px hsl(var(--h) 80% 60% / .35)}
+  .adesc{font-size:clamp(18px, 2vw, 22px); color:var(--muted); margin:0 0 var(--s4); max-width:30ch}
+  .open{min-width:200px}
+  .idx{font-variant-numeric:tabular-nums}
+
+  /* arriving in a scene: content rises in gently */
+  .scene .sc-in{opacity:.25; transform:translateY(26px) scale(.98); transition:opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1)}
+  .scene.here .sc-in{opacity:1; transform:none}
+
+  /* ---------- Curiosity Feed scene ---------- */
+  .feedsc{align-items:stretch; padding-bottom:16px}
+  .feedsc .sc-in{max-width:760px; display:flex; flex-direction:column; min-height:0; height:100%}
+  .feed-head{display:flex; align-items:baseline; justify-content:space-between; gap:var(--s2); margin:6px 0 4px}
+  .feed-head h2{font-family:var(--serif); font-size:clamp(28px, 4vw, 40px); font-weight:600; margin:0; letter-spacing:-.015em}
+  .feed-head .sub{margin:0}
+  .feed-nav{display:flex; align-items:center; justify-content:flex-end; gap:var(--s1); margin:6px 0 10px}
+  .feed-nav .count{font-size:var(--fs-sm); color:var(--muted); margin-right:auto}
+  .feed-nav button{width:40px; height:40px; border:0; border-radius:var(--r-pill); background:var(--soft); color:var(--accent); cursor:pointer; font-size:18px; line-height:1}
+  .feed-nav button:disabled{opacity:.35; cursor:default}
+  .feed-nav .refresh{width:auto; padding:6px 12px; font-size:var(--fs-sm); font-weight:500; white-space:nowrap}
+  .refresh-msg{margin:0 0 var(--s1); font-size:var(--fs-sm)}
+  .refresh-msg.hidden{display:none}
+  .feed-box{position:relative; flex:1; min-height:0}
+  #feed{height:100%; overflow-y:auto; scroll-snap-type:y mandatory; overscroll-behavior-y:auto; scrollbar-width:none; border-radius:var(--r-card)}
   #feed::-webkit-scrollbar{display:none}
-  .slide{height:100%; scroll-snap-align:start; scroll-snap-stop:always; padding-bottom:var(--s2)}
+  .slide{height:100%; scroll-snap-align:start; scroll-snap-stop:always; padding-bottom:var(--s1)}
   .story{height:100%; display:flex; flex-direction:column; overflow-y:auto; overscroll-behavior:auto; scrollbar-width:none;
-         background:var(--sheen), var(--surface); border-radius:var(--r-card); padding:var(--s3); box-shadow:var(--shadow)}
+         background:var(--sheen), var(--surface); border-radius:var(--r-card); padding:var(--s3); box-shadow:var(--shadow); --fit:1}
+  .story::-webkit-scrollbar{display:none}
   .story .src{align-self:flex-start; margin-bottom:var(--s2)}
-  /* Text size is set per card by fitText(): short stories get bigger text to fill the window */
-  .story{--fit:1}
-  .story h3{font-size:calc(20px * var(--fit))}
+  .story h3{font-family:var(--serif); font-weight:600; font-size:calc(21px * var(--fit)); line-height:1.3; margin:var(--s2) 0 var(--s1); letter-spacing:-.01em}
   .story p, .story .aha{font-size:calc(17px * var(--fit))}
+  .story p{margin:0 0 10px} .story p:last-of-type{margin-bottom:0}
+  .story-top{display:flex; align-items:center; gap:var(--s1); font-size:var(--fs-sm); color:var(--muted); flex-wrap:wrap}
+  .story-top .topic{white-space:nowrap}
+  .topic{display:inline-flex; align-items:center; gap:6px; background:var(--soft); color:var(--ink); border-radius:var(--r-pill); padding:4px 12px}
+  .topic .em{font-size:16px; line-height:1}
+  .new{background:var(--accent); color:var(--on-accent); border-radius:var(--r-pill); padding:2px 10px; font-size:12px; font-weight:600}
+  .read{margin-left:auto; text-align:right}
+  .aha{margin-top:var(--s2); background:var(--soft); border-radius:var(--r-ctl); padding:var(--s2); box-shadow:inset 3px 0 0 var(--accent)}
+  .aha b{display:block; font-weight:600; font-size:var(--fs-sm); margin-bottom:4px}
+  .src{display:inline-flex; align-items:center; gap:4px; margin-top:var(--s2); font-size:var(--fs-sm); color:var(--muted); text-decoration:none}
+  .src:hover{color:var(--ink)}
   .next{margin-top:auto; display:flex; align-items:center; gap:var(--s1); width:100%; border:0; background:var(--soft); border-radius:var(--r-ctl);
         padding:12px var(--s2); cursor:pointer; text-align:left; font-size:var(--fs-sm); color:var(--muted)}
   .next b{font-weight:400; color:var(--ink); flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
   .next.done{cursor:default; justify-content:center}
   .story.tight .next{display:none}
-  .rabbit .next{background:var(--surface)}
-  .when{font-size:var(--fs-sm); color:var(--muted)}
-  .feed-nav .refresh{width:auto; height:40px; border:0; border-radius:var(--r-pill); background:var(--soft); color:var(--text); font:inherit; font-size:var(--fs-sm); padding:6px 12px; cursor:pointer; white-space:nowrap}
-  .feed-nav .refresh:disabled{opacity:.5; cursor:default}
-  .refresh-msg{margin:0 0 var(--s1); font-size:var(--fs-sm)}
-  .refresh-msg.hidden{display:none}
-  .feed-nav{display:flex; align-items:center; justify-content:flex-end; gap:var(--s1); margin:0 0 var(--s1)}
-  .feed-nav .count{font-size:var(--fs-sm); color:var(--muted); margin-right:auto}
-  .feed-nav button{width:40px; height:40px; border:0; border-radius:var(--r-pill); background:var(--soft); cursor:pointer; font-size:18px; line-height:1}
-  .feed-nav button:disabled{opacity:.35; cursor:default}
-  .story::-webkit-scrollbar{display:none}
-  /* Wide screens: apps left, feed right; the page fits the screen and only the feed scrolls */
-  @media (min-width: 1000px){
-    .wrap{max-width:1180px; height:calc(100dvh - var(--topbar-h, 64px)); padding-bottom:var(--s3); display:flex; flex-direction:column}
-    .layout{flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:var(--s5)}
-    .col-feed{display:flex; flex-direction:column; min-height:0}
-    .col-apps{display:flex; flex-direction:column; min-height:0}
-    .today{flex:1; min-height:0; display:flex; flex-direction:column}
-    .today-list{max-height:none; flex:0 1 auto; min-height:0}
-    .col-feed .feed-head{margin-top:0}
-    .feed-box{flex:1; min-height:0}
-    #feed{height:100%}
-  }
-  /* Phones: almost full screen like Reels, slightly tighter text so a story fits one screen */
-  @media (max-width: 600px){
-    #feed{height:calc(100dvh - 72px); max-height:780px} /* the shared bar hides while you scroll the feed */
-    .story{padding:20px}
-    .story h3{font-size:calc(18px * var(--fit)); margin:12px 0 6px}
-    .story p{font-size:calc(16px * var(--fit)); line-height:1.45; margin-bottom:8px}
-    .aha{margin-top:12px; padding:12px var(--s2); font-size:calc(16px * var(--fit)); line-height:1.45}
-    .next{padding:10px 14px}
-  }
-  .story-top{display:flex; align-items:center; gap:var(--s1); font-size:var(--fs-sm); color:var(--muted); flex-wrap:wrap}
-  .story-top .topic{white-space:nowrap}
-  .topic{display:inline-flex; align-items:center; gap:6px; background:var(--soft); color:var(--ink); border-radius:var(--r-pill); padding:4px 12px}
-  .topic .em{font-size:16px; line-height:1}
-  .new{background:var(--accent); color:var(--on-accent); border-radius:var(--r-pill); padding:2px 10px; font-size:12px}
-  .read{margin-left:auto; text-align:right}
-  .story h3{font-weight:500; line-height:1.3; margin:var(--s2) 0 var(--s1); letter-spacing:-.01em}
-  .story p{margin:0 0 10px} .story p:last-of-type{margin-bottom:0}
-  .aha{margin-top:var(--s2); background:var(--soft); border-radius:var(--r-ctl); padding:var(--s2)}
-  .aha b{display:block; font-weight:500; font-size:var(--fs-sm); margin-bottom:4px}
-  .src{display:inline-flex; align-items:center; gap:4px; margin-top:var(--s2); font-size:var(--fs-sm); color:var(--muted); text-decoration:none}
-  .src:hover{color:var(--ink)}
-  .rabbit{background:var(--soft); box-shadow:none}
-  .rabbit .topic{background:var(--surface)}
+  .rabbit{background:var(--soft); box-shadow:inset 0 0 0 1px var(--edge)}
+  .rabbit .topic, .rabbit .next{background:var(--surface)}
   .trythis .why{margin-top:var(--s2); font-weight:600}
-  .trythis .go{display:block; margin-top:var(--s3); padding:12px 16px; border-radius:var(--r-pill); background:var(--accent); color:var(--on-accent);
+  .trythis .go{display:block; margin-top:var(--s3); padding:15px 16px; border-radius:var(--r-ctl); background:var(--accent); color:var(--on-accent);
     text-align:center; text-decoration:none; font-weight:600}
   .dig{display:flex; flex-direction:column; gap:var(--s1); margin-top:var(--s2)}
-  .dig a{display:flex; justify-content:space-between; gap:var(--s1); background:var(--surface); border-radius:var(--r-ctl); padding:12px var(--s2);
-         text-decoration:none; font-size:15px}
+  .dig a{display:flex; justify-content:space-between; gap:var(--s1); background:var(--surface); border-radius:var(--r-ctl); padding:12px var(--s2); text-decoration:none; font-size:15px}
   .dig a span{color:var(--muted)}
   .skel{height:100%; border-radius:var(--r-card); background:var(--surface); box-shadow:var(--shadow); opacity:.6}
-  /* ---------- Grouped lists + section titles (DESIGN.md) ---------- */
-  .sec-head h2, .today-head h2, .feed-head h2{font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:-.01em}
-  /* Stage layer: each app card glows softly in its own hue */
-  a.app{background:linear-gradient(160deg, hsl(var(--ah) 38% 23%), hsl(var(--ah) 30% 15%));
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.09), 0 0 0 1px hsl(var(--ah) 60% 70% / .16), 0 16px 30px -16px rgba(0,0,0,.7), 0 2px 6px -2px rgba(0,0,0,.35);
-    transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);
-    transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .3s; transform-style:preserve-3d; will-change:transform}
-  a.app:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px hsl(var(--ah) 80% 74% / .4), 0 24px 40px -18px rgba(0,0,0,.8), 0 0 30px -10px hsl(var(--ah) 90% 60% / .35)}
-  a.app.tilting{transition:transform .08s linear, box-shadow .3s}
-  a.app:active{transform:perspective(700px) translateY(1px) scale(.98)}
-  a.app .ico{filter:drop-shadow(0 6px 10px rgba(0,0,0,.35)); transform:translateZ(18px)}
-  a.app .desc{color:hsl(var(--ah) 20% 78%)}
-  .story h3{font-family:var(--serif); font-weight:600}
-  .aha{box-shadow:inset 3px 0 0 var(--accent)}
-  .grid{gap:12px}
-  a.app{padding:var(--s2); transition:transform .15s}
-  .ico{width:48px; height:48px}
-  .name{margin-top:12px; font-weight:600}
-  .desc{font-size:var(--fs-xs); line-height:1.35}
-  .today-list{padding:0}
-  .trow{border-radius:0; padding:12px var(--s2); box-shadow:inset 0 -.5px 0 var(--line)}
-  .trow:last-child{box-shadow:none}
-  a.trow:active{background:var(--soft)}
-  .trow .dot{width:20px; height:20px; background:none; box-shadow:inset 0 0 0 1.5px var(--faint)}
-  .trow .dot.p1{background:none; box-shadow:inset 0 0 0 1.5px var(--accent)}
-  .tgroup{font-size:var(--fs-xs); text-transform:uppercase; letter-spacing:.02em; padding:var(--s2) var(--s2) 6px}
-  .story h3{letter-spacing:-.01em}
-  .aha b{font-weight:600}
-  .new{font-weight:600}
-  .feed-nav .refresh{color:var(--accent); font-weight:500}
-  .feed-nav button{color:var(--accent)}
-  .trythis .go{border-radius:var(--r-ctl); padding:15px 16px}
+
+  /* ---------- Scene rail: one dot per scene, tap to jump ---------- */
+  #rail{position:fixed; right:max(12px, env(safe-area-inset-right)); top:50%; transform:translateY(-50%); z-index:5;
+        display:flex; flex-direction:column; gap:6px; padding:8px 4px}
+  #rail a{position:relative; display:flex; align-items:center; justify-content:flex-end; width:28px; height:22px; text-decoration:none}
+  #rail a i{width:7px; height:7px; border-radius:50%; background:var(--faint); transition:all .35s ease}
+  #rail a.on i{width:9px; height:22px; border-radius:6px; background:var(--accent); box-shadow:0 0 12px hsl(var(--h) 90% 70% / .6)}
+  #rail a span{position:absolute; right:34px; white-space:nowrap; font-size:var(--fs-xs); font-weight:600; color:var(--ink);
+               background:var(--surface); box-shadow:var(--shadow); padding:4px 10px; border-radius:var(--r-pill); opacity:0; transform:translateX(6px);
+               transition:opacity .2s, transform .2s; pointer-events:none}
+  #rail a:hover span, #rail a:focus-visible span{opacity:1; transform:none}
+
+  /* ---------- Phones ---------- */
+  @media (max-width: 700px){
+    .scene{padding:calc(var(--topbar-h, 64px) + 8px) 22px 64px}
+    .app-in{grid-template-columns:minmax(0,1fr); justify-items:center; text-align:center; gap:28px}
+    .stagebox{width:min(46vw, 200px)}
+    .adesc{margin-left:auto; margin-right:auto}
+    .open{width:100%; max-width:320px}
+    .feedsc{padding:calc(var(--topbar-h, 64px) + 4px) 14px 10px}
+    .story{padding:20px}
+    .story h3{font-size:calc(19px * var(--fit)); margin:12px 0 6px}
+    .story p{font-size:calc(16px * var(--fit)); line-height:1.45; margin-bottom:8px}
+    .aha{margin-top:12px; padding:12px var(--s2); font-size:calc(16px * var(--fit)); line-height:1.45}
+    #rail{right:4px; gap:2px}
+    #rail a{width:18px; height:16px}
+    #rail a i{width:5px; height:5px}
+    #rail a.on i{width:6px; height:16px}
+  }
+  @media (prefers-reduced-motion: reduce){ .bigico, .stagebox::after, .nexthint i{animation:none} }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main id="scenes">
+  <!-- Scene 1: Today (due-today + overdue tasks from MyBrain, using your MyBrain login on this same site) -->
+  <section class="scene home here" id="todayScene" data-hue="230" data-label="Today">
+    <div class="sc-in">
+      <p class="kicker" id="dateLine"></p>
+      <h1 class="hello" id="hello">Hello</h1>
+      <div class="today-card">
+        <div class="today-head"><h2>Today</h2><span class="sub" id="todayCount"></span></div>
+        <div id="todayList" class="today-list"><div class="trow skel-row"></div></div>
+      </div>
+    </div>
+    <button class="nexthint" data-go="1">Your apps <i>↓</i></button>
+  </section>
 
- <div class="layout">
- <section class="col-apps">
-  <div class="sec-head"><h2>Apps</h2></div>
-  <div class="grid" id="grid"></div>
+  <!-- Scenes 2…: one per app, built from /apps.js -->
+  <div id="appScenes" style="display:contents"></div>
 
-  <!-- Today: due-today + overdue tasks from MyBrain (uses your MyBrain login on this same site) -->
-  <div class="today">
-    <div class="today-head"><h2>Today</h2><span class="sub" id="todayCount"></span></div>
-    <div id="todayList" class="today-list"><div class="trow skel-row"></div></div>
-  </div>
- </section>
-
- <section class="col-feed">
-  <!-- Curiosity Feed: built 4× a day by .github/workflows/feed.yml into /feed/feed.json -->
-  <div class="feed-head"><h2>Curiosity Feed</h2><span class="sub" id="feedWhen" style="margin:0"></span></div>
-  <p class="sub">Five fresh stories at a time. Tap ↻ for more. Tap a source to read the full article.</p>
-  <p class="note refresh-msg hidden" id="refreshMsg"></p>
-  <div class="feed-nav"><span class="count" id="feedCount"></span><button id="feedRefresh" class="refresh" disabled>↻</button>
-    <button id="feedUp" aria-label="Previous story">↑</button><button id="feedDown" aria-label="Next story">↓</button></div>
-  <div class="feed-box"><div id="feed"><div class="slide"><div class="skel"></div></div></div></div>
- </section>
- </div>
-</div>
+  <!-- Last scene: Curiosity Feed, built 4× a day by .github/workflows/feed.yml into /feed/feed.json -->
+  <section class="scene feedsc" id="feedScene" data-hue="40" data-label="Curiosity Feed">
+    <div class="sc-in">
+      <div class="feed-head"><h2>Curiosity Feed</h2><span class="sub" id="feedWhen"></span></div>
+      <p class="note refresh-msg hidden" id="refreshMsg"></p>
+      <div class="feed-nav"><span class="count" id="feedCount"></span><button id="feedRefresh" class="refresh" disabled>↻</button>
+        <button id="feedUp" aria-label="Previous story">↑</button><button id="feedDown" aria-label="Next story">↓</button></div>
+      <div class="feed-box"><div id="feed"><div class="slide"><div class="skel"></div></div></div></div>
+    </div>
+  </section>
+</main>
+<nav id="rail" aria-label="Scenes"></nav>
 
 <script src="/apps.js"></script>
 <script>
-// App list + icons come from /apps.js (shared with the top bar)
-document.getElementById("grid").innerHTML = HUB.apps.map(a => `
-  <a class="app" href="${a.url}" style="--ah:${a.hue}">
-    ${HUB.tile(a.icon, "ico", a.hue)}
-    <div class="name">${a.name}</div>
-    <div class="desc">${a.desc}</div>
-  </a>`).join("");
+// ---- Scenes: Today → one scene per app → Curiosity Feed ----
+const appsN = HUB.apps.length, two = (n) => String(n).padStart(2, "0");
+document.getElementById("appScenes").innerHTML = HUB.apps.map((a, i) => {
+  const nx = HUB.apps[i + 1];
+  return `
+  <section class="scene appsc" data-hue="${a.hue}" data-label="${a.name}" style="--sh:${a.hue}">
+    <div class="sc-in app-in">
+      <a class="stagebox" href="${a.url}" aria-hidden="true" tabindex="-1"><span class="bigico">${HUB.tile(a.icon, "", a.hue)}</span></a>
+      <div>
+        <p class="kicker idx">${two(i + 1)} / ${two(appsN)}</p>
+        <h2 class="aname">${a.name}</h2>
+        <p class="adesc">${a.desc}</p>
+        <a class="btn btn-primary open" href="${a.url}">Open ${a.name} →</a>
+      </div>
+    </div>
+    <button class="nexthint" data-go="${i + 2}">${nx ? `Up next <b>${nx.name}</b>` : `Then <b>Curiosity Feed</b>`} <i>↓</i></button>
+  </section>`;
+}).join("");
 
-// ---- A nudge of 3D: app cards lean gently toward the mouse (computers only) ----
-if (matchMedia("(hover: hover) and (pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  document.querySelectorAll("a.app").forEach((el) => {
-    el.addEventListener("pointermove", (e) => {
-      const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      el.classList.add("tilting"); el.style.setProperty("--ry", (x * 10).toFixed(2) + "deg"); el.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
-    });
-    el.addEventListener("pointerleave", () => { el.classList.remove("tilting"); el.style.setProperty("--ry", "0deg"); el.style.setProperty("--rx", "0deg"); });
-  });
-}
+const scenes = [...document.querySelectorAll(".scene")];
+const rail = document.getElementById("rail");
+rail.innerHTML = scenes.map((s, i) => `<a href="#" data-go="${i}" aria-label="${s.dataset.label}"><span>${s.dataset.label}</span><i></i></a>`).join("");
+function sceneIndex() { return Math.max(0, Math.min(scenes.length - 1, Math.round(window.scrollY / window.innerHeight))); }
+function goScene(i) { i = Math.max(0, Math.min(scenes.length - 1, i)); scenes[i].scrollIntoView({ behavior: "smooth", block: "start" }); }
+document.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"); if (g) { e.preventDefault(); goScene(+g.dataset.go); } });
+
+// Arriving in a scene: the whole page flows to that scene's hue, the content rises in, the rail follows
+let hereI = -1;
+const sceneObs = new IntersectionObserver((entries) => entries.forEach((en) => {
+  if (!en.isIntersecting) return;
+  const i = scenes.indexOf(en.target);
+  if (i === hereI) return; hereI = i;
+  scenes.forEach((s, k) => s.classList.toggle("here", k === i));
+  rail.querySelectorAll("a").forEach((a, k) => a.classList.toggle("on", k === i));
+  document.documentElement.style.setProperty("--h", en.target.dataset.hue);
+}), { threshold: .55 });
+scenes.forEach((s) => sceneObs.observe(s));
+
+// Greeting + date
+const hr = new Date().getHours();
+document.getElementById("hello").textContent = hr < 5 ? "Good night" : hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening";
+document.getElementById("dateLine").textContent = new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long" });
 
 // ---- Today: due + overdue tasks from MyBrain ----
 // Same website as MyBrain (dhvl1992.github.io), so the MyBrain login saved in this browser works here too.
@@ -239,8 +276,8 @@ async function loadToday() {
   }
 }
 
-// Logo tapped on the home page → also scroll the feed back to its first story
-document.addEventListener("topbar:home", () => document.getElementById("feed")?.scrollTo({ top: 0, behavior: "smooth" }));
+// Logo tapped on the home page → back to the first scene, feed back to its first story
+document.addEventListener("topbar:home", () => { document.getElementById("feed")?.scrollTo({ top: 0 }); goScene(0); });
 
 // ---- Curiosity Feed ----
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -362,11 +399,15 @@ feedBox.addEventListener("scroll", () => requestAnimationFrame(updateCount), { p
 feedBox.addEventListener("click", e => { if (e.target.closest("[data-next]")) document.getElementById("feedDown").click(); });
 document.getElementById("feedUp").onclick = () => feedBox.scrollBy({ top: -feedBox.clientHeight, behavior: "smooth" });
 document.getElementById("feedDown").onclick = () => feedBox.scrollBy({ top: feedBox.clientHeight, behavior: "smooth" });
-// Keyboard ↑ ↓ (desktop) move one story
+// Keyboard ↑ ↓ : inside the feed scene they move one story (until the first story), elsewhere one scene
 document.addEventListener("keydown", e => {
-  if (!["ArrowDown", "ArrowUp"].includes(e.key) || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+  if (!["ArrowDown", "ArrowUp", "PageDown", "PageUp"].includes(e.key) || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
   e.preventDefault();
-  document.getElementById(e.key === "ArrowDown" ? "feedDown" : "feedUp").click();
+  const down = e.key === "ArrowDown" || e.key === "PageDown", i = sceneIndex();
+  if (scenes[i].id === "feedScene" && !(!down && current() === 0)) {
+    document.getElementById(down ? "feedDown" : "feedUp").click(); return;
+  }
+  goScene(i + (down ? 1 : -1));
 });
 // ---------- ↻ Refresh button ----------
 // GitHub's own timer is unreliable, so the button asks GitHub to run the feed job (.github/workflows/feed.yml).
