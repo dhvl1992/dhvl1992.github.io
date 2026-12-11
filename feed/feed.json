@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T00:32:09.134Z",
+   "stories": [
+    {
+     "id": "33e15be3f18c",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Why brain stimulation works better when timed right",
+     "body": "Doctors use electrical pulses to treat depression and epilepsy. But the same pulse often causes wildly different reactions. This inconsistency makes treatments hard to predict reliably. Researchers checked what the brain was doing just before the pulse. They found whole-brain patterns predicted the response best. Timing the pulse to specific brain states cut errors by 24%. So, watching the brain's mood helps make therapy work better.",
+     "aha": "You'd think the pulse strength matters most, but the brain's immediate mood before the zap is the real key.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+     "published": "2026-12-10T12:34:34.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "5d93c3fbfd5a",
+     "topic": "Tech",
+     "emoji": "🕵️",
+     "headline": "How a cloud storage leak sent file names to LinkedIn",
+     "body": "Backblaze stores files for many businesses and individuals. A user found a hidden tracker on their file page. It secretly sent file names to LinkedIn every time clicked. The company said it was an accident, not a hack. They had made a similar mistake with Facebook in 2021. The tracker was removed from the website this week. So, even big tech can accidentally leak your private data.",
+     "aha": "You'd think only hackers steal data, but simple coding mistakes can leak your file names to ad networks.",
+     "source": "Ars Technica Tech",
+     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+     "published": "2026-12-09T19:24:38.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "beff07f62723",
+     "topic": "Ethics",
+     "emoji": "📱",
+     "headline": "Why India paused its strict phone-link rule for apps",
+     "body": "India planned to link WhatsApp accounts to active SIM cards. This would have stopped fraudsters using stolen numbers. But it would also lock out many regular users. People in rural areas might not understand the new rule. The government feared causing panic among legitimate users. So, they switched to a gentler, step-by-step approach. Now, apps must only warn users about unlinked accounts.",
+     "aha": "Strict rules to stop fraud can accidentally hurt honest people, so governments sometimes choose warnings over bans.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
+     "published": "2026-12-10T21:38:15.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "606cdb0b3ed7",
+     "topic": "Health",
+     "emoji": "🍬",
+     "headline": "Do processed snacks make young children more anxious?",
+     "body": "Many preschoolers eat lots of ultra-processed packaged foods. Researchers tracked 2,000 children from age three to five. They checked how much junk food the kids ate. Then they tested the children's behavior and emotions. Kids eating more processed food showed more anxiety. They also displayed more aggression and hyperactivity. So, early diet might shape a child's emotional health.",
+     "aha": "You'd think only exercise affects behavior, but what a toddler eats at age three can predict their mood at five.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+     "published": "2026-12-10T12:43:24.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "d192ce32bf75",
+     "topic": "Mind",
+     "emoji": "✨",
+     "headline": "How awe breaks the circle of your daily thoughts",
+     "body": "Our minds usually loop through the same worries and thoughts. This creates a small, trapped circle of daily reality. The sublime is a jolt that breaks this circle open. It happens when you feel awe or deep wonder. Looking at the night sky can trigger this feeling. This sensation changes your brain in a unique way. So, seeking awe helps you see beyond your usual concerns.",
+     "aha": "Boredom isn't just empty time; it is a trapped mind waiting for a moment of awe to expand.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/series/conversations/robert-greene-sublime/",
+     "published": "2026-12-10T14:00:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "b080ff911781",
+    "topic": "Science",
+    "emoji": "🐉",
+    "title": "Can we kill cancer by feeding it too much sugar?",
+    "body": "Cancer cells eat sugar to grow very fast. Scientists made a drug that forces them to eat more. The drug also blocks their ability to use fat energy. This double stress kills the cancer cells in mice.",
+    "dig": [
+     {
+      "q": "How does the two-headed dragon drug work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20two-headed%20dragon%20drug%20work%3F"
+     },
+     {
+      "q": "Does this work on all cancer types?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20this%20work%20on%20all%20cancer%20types%3F"
+     },
+     {
+      "q": "Can healthy cells survive this sugar overload?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20healthy%20cells%20survive%20this%20sugar%20overload%3F"
+     }
+    ],
+    "source": "ScienceDaily Health",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+   }
+  },
+  {
    "at": "2026-12-10T12:46:43.605Z",
    "stories": [
     {
@@ -533,201 +621,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/"
    }
-  },
-  {
-   "at": "2026-12-08T23:03:02.968Z",
-   "stories": [
-    {
-     "id": "71a3de1dd46a",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "Why did InCred shrink its IPO size?",
-     "body": "InCred wanted to raise huge money for its loan business. But it cut the fresh issue size by forty percent. So anchor investors got shares at the highest price. Big funds like BlackRock bought a large stake. The company now seeks a one-billion-dollar valuation. This lower target makes the listing safer for buyers. It shows even big startups must adjust to market moods.",
-     "aha": "Cutting the deal size was a strategic move to ensure the IPO succeeds rather than failing due to high expectations.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
-     "published": "2026-12-08T15:49:28.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "84d0c9f5901e",
-     "topic": "Business",
-     "emoji": "🏭",
-     "headline": "How AI finds factories by past work?",
-     "body": "Finding a factory to make a specific custom part is hard. Most platforms only check if a factory has the right machines. But CBCatalyst used AI to look at actual past work. It trained models on hundreds of thousands of global parts. Now it matches buyers to makers based on real experience. Xometry bought this startup to grow its India network. This proves knowing what a factory has made beats its certificates.",
-     "aha": "In manufacturing, a factory's actual track record is a better predictor of success than its official certifications.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
-     "published": "2026-12-08T15:22:49.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "00dc5edc3734",
-     "topic": "Communication & Persuasion",
-     "emoji": "🧠",
-     "headline": "Why humanities help you spot fake news",
-     "body": "The internet floods us with unverified stories and spin. Many people accept viral posts as absolute truth. But humanities teach us to question sources deeply. Students learn to check where claims actually come from. This helps separate facts from emotional manipulation. It builds the skill to see multiple perspectives clearly. So studying history or literature makes you a smarter reader.",
-     "aha": "Critical thinking is not just about logic; it is about understanding the context and motives behind every piece of information.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/",
-     "published": "2026-12-08T14:47:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "82211844451b",
-     "topic": "Mind",
-     "emoji": "🛏️",
-     "headline": "Is cuddling really the key to happy couples?",
-     "body": "Many people believe sleeping close means a happy relationship. But research shows this link is actually very weak. Couples who live together just use their big beds. So distance in bed is often just about space. A simpler habit matters much more for happiness. Going to bed at the same time helps partners. This means routine syncs relationships better than physical closeness.",
-     "aha": "You'd think physical intimacy defines bed-time happiness, but shared sleep schedules are the stronger predictor of relationship quality.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-cuddling-tight-at-bedtime-wasnt-strongly-linked-to-happier-relationships-a-much-simpler-nightly-habit-was/",
-     "published": "2026-12-08T21:00:38.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "080771e096e3",
-     "topic": "History",
-     "emoji": "🚀",
-     "headline": "Why Argentina's Nazi scientist project failed",
-     "body": "Argentina hired German scientists to build a jet fighter. They also claimed to have mastered nuclear power. But the country lacked the industry to make planes. So the jet project failed to become a real factory. The nuclear lead was later exposed as a fraud. This showed that talent alone cannot build technology. You need a strong network of skilled workers to succeed.",
-     "aha": "Technology does not succeed just because you hire brilliant individuals; it requires a whole ecosystem of supporting skills and infrastructure.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/when-argentina-recruited-nazi-scientists/",
-     "published": "2026-12-07T14:51:34.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "17b30959217e",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Is the planet-brown dwarf line real?",
-    "body": "Astronomers used mass to separate planets from brown dwarfs. But new data shows this clean line does not exist. This challenges how we classify giant space objects. It forces scientists to rethink basic astrophysics rules.",
-    "dig": [
-     {
-      "q": "How do we define a planet now?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20define%20a%20planet%20now%3F"
-     },
-     {
-      "q": "What is deuterium burning exactly?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20deuterium%20burning%20exactly%3F"
-     },
-     {
-      "q": "Why did Gaia data change this?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Gaia%20data%20change%20this%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/"
-   },
-   "try": {
-    "id": "a08ea0e6b5b2",
-    "name": "Not Provided",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide the name or text for the Try This section.",
-    "why": "Cannot generate a description without source material.",
-    "url": "https://defyallchallenges.com/",
-    "source": "Show HN"
-   }
-  },
-  {
-   "at": "2026-12-08T19:41:36.363Z",
-   "stories": [
-    {
-     "id": "b91e538aec9c",
-     "topic": "Money",
-     "emoji": "🎧",
-     "headline": "How AI podcasts know your schedule before you do",
-     "body": "We used to fear phones secretly listening to our private conversations. Now, AI podcasts actively ask for access to your calendar and inbox. They build a daily audio briefing with cafe picks and travel plans. Spotify, Amazon, and Google are all racing to build these tools. But this convenience requires sharing deep personal data with companies. Brands can then target ads at exact moments you need them. We gain ease, but lose control over how much we reveal.",
-     "aha": "The trade-off is no longer just data, but the timing of your personal needs.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/life-lessons-from-buffett-personalised-podcasts-and-more/",
-     "published": "2026-12-06T01:30:02.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "88d5387b9160",
-     "topic": "AI",
-     "emoji": "📚",
-     "headline": "Why a coding legend scolded a friend for using AI",
-     "body": "Donald Knuth, a famous computer scientist, gave his annual Christmas lecture. He shared a private letter scolding a friend for using AI code. The friend had sent AI-generated code to Knuth for debugging. Knuth felt the friend wasted time on 'obvious fakery' instead of real math. Yet, Knuth later admitted he was delighted by the AI models. He showed the audience funny mistakes, or 'hallucinations,' made by chatbots. His journey shows even top experts find AI both frustrating and fun.",
-     "aha": "Even the world’s best coders see AI as a clumsy apprentice, not a master.",
-     "source": "Hacker News",
-     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-     "published": "2026-12-08T14:48:53.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "88ab10f4b453",
-     "topic": "Mind",
-     "emoji": "💑",
-     "headline": "Do couples who look alike really last longer together?",
-     "body": "We often assume couples who look alike are destined to last. A new study used AI to measure face similarity in 1,822 pairs. They compared these measurements against how long the relationships lasted. The results showed no link between looking alike and staying together. Even married couples looked no more similar than unmarried partners. Our brains process faces quickly, creating a false sense of connection. So, physical resemblance is just a visual trick, not a predictor.",
-     "aha": "You’d think matching faces signal a deep bond, but data says it’s just a visual coincidence.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/celebrity-couples-who-look-alike-arent-more-likely-to-last-scientists-found-married-stars-looked-no-more-similar-to-their-partners-than-unmarried-ones/",
-     "published": "2026-12-08T19:00:37.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "0b9a30db3104",
-     "topic": "Health",
-     "emoji": "🛑",
-     "headline": "Scientists found the body’s hidden off switch for inflammation",
-     "body": "Inflammation helps heal injuries, but it can damage healthy tissues if it stays. Researchers at UCL found tiny fat molecules act as natural brakes. These molecules stop immune cells from causing too much damage. They tested a drug that blocks the enzyme breaking down these brakes. Volunteers received a mild infection to trigger a controlled reaction. The drug worked whether given before or after the inflammation started. This offers a way to calm inflammation without stopping the immune system.",
-     "aha": "The body already has a brake pedal; we just needed to find the key.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-     "published": "2026-12-08T11:16:57.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "aba798d2b850",
-     "topic": "Tech",
-     "emoji": "🗺️",
-     "headline": "How Pokémon Go creators built a real-world AI map",
-     "body": "Current AI models often 'hallucinate' or guess where objects are. Niantic created Vega, a model that maps the real world accurately. It turns simple camera footage into a detailed 3D neural map. This allows robots to know exactly where things are located. It is 25 times faster than traditional laser scanning methods. Users can even search for objects like 'fire extinguisher' by text. This makes it easier for machines to navigate complex physical spaces.",
-     "aha": "The game that made you walk around parks now helps robots walk through factories.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-     "published": "2026-12-08T17:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "bccc84997d05",
-    "topic": "Science",
-    "emoji": "❄️",
-    "title": "How freezing ice grains might reveal alien life on Enceladus",
-    "body": "Saturn’s moon Enceladus has a hidden ocean of liquid water. Jets shoot ice particles from this ocean into space. Scientists found that freezing separates salts inside these grains. This process could concentrate signs of life, making them easier to spot.",
-    "dig": [
-     {
-      "q": "What specific salts indicate life?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20salts%20indicate%20life%3F"
-     },
-     {
-      "q": "How did Cassini analyze these grains?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20Cassini%20analyze%20these%20grains%3F"
-     },
-     {
-      "q": "Why is Enceladus a top target?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20Enceladus%20a%20top%20target%3F"
-     }
-    ],
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
-   },
-   "try": {
-    "id": "432818d23bce",
-    "name": "N/A",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input text. Please provide a title or description for the 'Try This' section.",
-    "why": "Cannot generate a recommendation without a specific tool or service name.",
-    "url": "https://superspl.at/scene/5a0f9818",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-10T12:46:43.605Z"
+ "updated": "2026-12-11T00:32:09.134Z"
 }
