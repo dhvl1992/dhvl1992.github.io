@@ -1,7 +1,13 @@
 # dhvl1992 — Design rules
 
-Every app in this project follows ONE look: iPhone-style — premium, calm, easy on the eyes, light or dark with the phone.
+Every app in this project follows ONE look: **Stage** — a deep colour field, warm white text, soft glass cards and one bright accent.
+Clean, breathable, soothing to the eyes, day and night. It began as the Quiet Reader's reading stage.
 The values live in [`theme.css`](theme.css). Do not invent new colors, fonts or sizes in an app.
+
+**Each app has its own colour.** Every colour in `theme.css` is made from one number, the hue `--h` (0–360).
+An app's hue is set in `apps.js` (`hue:`) and on its own `<html lang="en" style="--h:…">` (so the first paint is right).
+Current hues: hub 230 · MyBrain 265 · Investing 196 · Expenses 28 · Quiet Reader 218 · PDF to JPG 338 · ReelScribe 300 · Game Time 148.
+Pick a new app's hue far from the others.
 
 ## How an app uses it — two shared files, one line each
 ```html
@@ -18,26 +24,27 @@ Start every new app from [`_template/index.html`](_template/index.html).
 Then use the tokens (`var(--bg)`, `var(--accent)` …) and the ready classes:
 `.wrap` `.title` `.sub` `.label` `.card` `.btn` `.btn-primary` `.seg` `.input` `.back` `.note` `.muted`.
 
-Offline apps (with their own service worker, like Reader) may copy the token values
-into their own CSS instead of linking — but the values must match `theme.css`.
+Offline apps (with their own service worker, like Reader and MyBrain) may copy the token formulas
+into their own CSS instead of linking — but they must match `theme.css`, and also define the names the top bar reads
+(`--ink`, `--surface`, `--soft`, `--line`, `--edge`, `--bar`, `--accent`, `--on-accent`).
 
 ## The rules
-**The feel:** like a good iPhone app — premium because it is calm, clear and consistent, not because it is decorated.
-Easy on the eyes every day: light in the day, dark at night, **following the phone's own setting**.
+**The feel:** a quiet stage — premium because it is calm, clear and consistent, not because it is decorated.
+Always the deep look (no light mode): the page is a dark field of the app's hue with a soft glow at the top.
 
-1. **Colors** — iOS system palette. Light: grey page `#f2f2f7`, white cards, text `#1c1c1e` (soft, not pure black), grey `#6e6e73`.
-   Dark: black page, `#1c1c1e` cards, text `#f2f2f7`. **One accent only: iOS blue** (`#007aff` / `#0a84ff` dark).
-   Green (`--good`) only for positive numbers, red (`--warn`) only for problems. Pages declare `color-scheme: light dark`.
-2. **Font** — the phone's own font (`--font`): San Francisco on iPhone, Roboto on Android. Nothing to download.
-   - Large page title 34px bold (`.title`). Section titles 22px bold. Body 17px regular. Secondary 15px. Labels 13px.
+1. **Colors** — page `hsl(h 42% 12%)`, cards `hsl(h 30% 18%)` with a thin glass edge, warm white text `#f7f3ea`, muted text tinted by the hue.
+   **One accent only: a bright version of the app's hue** (`--accent`, text on it is dark: `--on-accent`). Never white text on the accent.
+   Green (`--good`) only for positive numbers, soft red (`--warn`) only for problems. Pages declare `color-scheme: dark`.
+2. **Font** — the phone's own font (`--font`) for everything you tap and scan. **Literata** (`--serif`, hosted in `/fonts/`) for big page titles and long reading.
+   - Large page title 34px Literata 600 (`.title`). Section titles 22px bold. Body 17px regular. Secondary 15px. Labels 13px.
    - Hierarchy comes from **weight and size**, not color or capitals. Use CAPS only for small grouped-list labels (`.label`).
-3. **Grouped lists** — content sits in white rounded cards on the grey page (iOS "inset grouped"). Rows are split by a thin hairline (`--line`), not boxes.
+3. **Grouped lists** — content sits in rounded glass cards on the deep page. Rows are split by a thin hairline (`--line`), not boxes.
 4. **Space** — 8-point scale: 8 / 16 / 24 / 32 / 48 / 72. 20px side margins on phones.
-5. **Shape** — soft rounded corners: cards 16px, buttons 12px, fields 10px, switches 9px. Shadows almost invisible (none in dark mode).
-6. **Controls** — buttons are filled and 50px tall (`.btn-primary` blue, `.btn` grey with blue text). Switches are the iOS segmented control (`.seg`).
-   Fields are soft grey fills (`.input`). Every tap target is at least 44px.
+5. **Shape** — soft rounded corners: cards 18px, buttons 12px, fields 10px, switches 10px. No drop shadows; a 1px glass edge (`--edge`) instead.
+6. **Controls** — buttons are filled and 50px tall (`.btn-primary` bright accent with dark text, `.btn` soft fill with accent text). Switches are the segmented control (`.seg`).
+   Fields are soft fills with a glass edge (`.input`). Every tap target is at least 44px.
 7. **Few things per screen.** One title, one short line of help, then the content.
-8. **Icons** — soft rounded tile, dark shapes, at most one blue shape. Drawn as inline SVG.
+8. **Icons** — soft rounded tile in the app's hue, warm-white shapes, at most one accent shape. Drawn as inline SVG (`HUB.tile(icon, cls, hue)`).
 9. **Every app loads `/topbar.js`.** The frosted top bar is the way home — no separate "← All apps" link.
 10. **One app, not many.** Apps link `/manifest.json` (the hub's). No app has its own manifest, so the phone installs only "dhvl1992".
 11. **No third-party scripts or fonts** (no CDNs, ads, analytics). All apps share this website, so any script could read your MyBrain login.
@@ -47,4 +54,4 @@ Easy on the eyes every day: light in the day, dark at night, **following the pho
 ## Adding a new app
 1. Make its own repo **with a lowercase name** (web addresses are case-sensitive: `Reelscribe` ≠ `reelscribe`), turn on GitHub Pages (Settings → Pages → `main` / root).
 2. Copy `_template/index.html` from this repo as its starting page (theme, manifest and top bar already linked).
-3. Add one line to `HUB.apps` in this repo's `apps.js` (+ an icon in `HUB.icons`). It then shows on the home page AND in the top bar.
+3. Add one line to `HUB.apps` in this repo's `apps.js` (+ an icon in `HUB.icons`) **with its own `hue`**, and put the same hue on the app's `<html style="--h:…">`. It then shows on the home page AND in the top bar.
