@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T07:46:49.519Z",
+   "stories": [
+    {
+     "id": "f9d95606b220",
+     "topic": "Business",
+     "emoji": "💸",
+     "headline": "Why does a hit fan maker still lose money?",
+     "body": "Atomberg sells famous fans but has never made a full-year profit. Fans bring in most sales, but new products eat up that cash. Kitchen appliances and an idle motor plant create ongoing heavy losses. A recent small profit came only from a one-time bonus waiver. The company is raising money through a large public stock offer. Most cash goes to investors, leaving less for growth and debt. The IPO buys time, but it does not fix the core problem.",
+     "aha": "A company can have a best-selling product yet still bleed money if new ventures drain its cash.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/can-atomberg-earn-money-beyond-its",
+     "published": "2026-12-11T02:20:32.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "2beb31d7113e",
+     "topic": "Economics",
+     "emoji": "📈",
+     "headline": "Why do prices stay high when gas gets cheaper?",
+     "body": "Gasoline prices recently dropped, giving drivers some financial relief. But the overall cost of living is still climbing steadily. The Labor Department report confirms inflation remains high at 3.7%. This means daily essentials are getting more expensive despite cheaper fuel.",
+     "aha": "Cheaper gas does not stop inflation because other daily costs keep rising independently.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+     "published": "2026-12-10T13:40:28.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "5b428f1293ae",
+     "topic": "Science",
+     "emoji": "🌌",
+     "headline": "Did scientists finally catch a particle of dark matter?",
+     "body": "Dark matter remains one of the universe’s most puzzling mysteries. In 2026, researchers at the LUX-ZEPLIN detector reported a breakthrough. They may have finally detected a single particle of this invisible substance. This finding could help explain how galaxies hold together.",
+     "aha": "Detecting just one particle of dark matter could unlock the secrets of the invisible universe.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-11T07:00:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "f07c085bb095",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Do personality traits change when depression gets better?",
+     "body": "Psychologists once thought personality traits stayed fixed throughout adult life. A new study tracked patients during psychiatric hospital treatment. As depression symptoms reduced, patients became less neurotic and more outgoing. This shows personality can shift rapidly during intensive psychological interventions. The findings challenge the idea that our core traits are unchangeable.",
+     "aha": "Treating mental health issues might also reshape your personality, not just your mood.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/personality-traits-shift-alongside-depression-symptoms-during-psychiatric-treatm/",
+     "published": "2026-12-10T23:00:28.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "7d02a2199b24",
+     "topic": "Science",
+     "emoji": "🪼",
+     "headline": "How do immortal jellyfish avoid death and aging?",
+     "body": "Immortal jellyfish can reverse their development when stressed or sick. They shrink back into their childhood polyp stage to restart life. Scientists found their cells transform into a type never seen before. This process, called transmorphosis, allows them to avoid aging and death. Specific genes act like switches to control this incredible cellular reset.",
+     "aha": "Immortal jellyfish do not just live long; they biologically revert to childhood to escape death.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
+     "published": "2026-12-10T21:00:00.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "311c91e7dcd3",
+    "topic": "Science",
+    "emoji": "🌍",
+    "title": "How did a dead planet become full of life?",
+    "body": "Scientists trace life's origin from simple chemical reactions on the seafloor. It took billions of years for single cells to become complex organisms. Each step in this process was incredibly unlikely and rare. Understanding this history helps us know if life is common in space.",
+    "dig": [
+     {
+      "q": "How did simple chemicals become living cells?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20simple%20chemicals%20become%20living%20cells%3F"
+     },
+     {
+      "q": "Why are complex cells so rare in the universe?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20complex%20cells%20so%20rare%20in%20the%20universe%3F"
+     },
+     {
+      "q": "What role did alkaline vents play in life?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20role%20did%20alkaline%20vents%20play%20in%20life%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/"
+   }
+  },
+  {
    "at": "2026-12-11T05:00:12.999Z",
    "stories": [
     {
@@ -632,5 +720,5 @@
    }
   }
  ],
- "updated": "2026-12-11T05:00:12.999Z"
+ "updated": "2026-12-11T07:46:49.519Z"
 }
