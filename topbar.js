@@ -52,39 +52,30 @@
 <style>
   .bar{all:initial; display:block; box-sizing:border-box; height:${BAR_H}px;
        font:400 17px/1.3 var(--font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif); letter-spacing:-.01em;
-       color:var(--ink, #1c1c1e); text-align:left;
-       background:var(--bar, rgba(242,242,247,.8)); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px);
-       box-shadow:0 .5px 0 var(--line, rgba(60,60,67,.14))}
+       color:var(--ink, #f7f3ea); text-align:left;
+       background:var(--bar, rgba(16,20,36,.72)); -webkit-backdrop-filter:saturate(160%) blur(20px); backdrop-filter:saturate(160%) blur(20px);
+       box-shadow:0 1px 0 var(--line, rgba(255,255,255,.10))}
   .in{max-width:1180px; height:100%; margin:0 auto; padding:0 20px; display:flex; align-items:center; justify-content:space-between; box-sizing:border-box}
   a{color:inherit; text-decoration:none}
   .brand{display:flex; align-items:center; gap:10px; min-width:0; font-weight:600}
   .brand svg{width:30px; height:30px; flex:none}
-  .crumb{color:var(--muted, #6e6e73); font-weight:400; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .crumb{color:var(--muted, #b8bccb); font-weight:400; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .acct{position:relative}
-  .avatar{width:34px; height:34px; border-radius:50%; border:0; background:var(--soft, rgba(118,118,128,.12)); color:var(--accent, #007aff); cursor:pointer;
+  .avatar{width:34px; height:34px; border-radius:50%; border:0; background:var(--soft, rgba(255,255,255,.08)); color:var(--accent, #9fb4ff); cursor:pointer;
           display:grid; place-items:center; font-family:inherit; font-size:14px; font-weight:600; line-height:1; padding:0}
   .avatar svg{width:18px; height:18px}
-  .avatar.on{background:var(--accent, #007aff); color:#fff}
-  .menu{position:absolute; right:0; top:46px; min-width:260px; max-width:calc(100vw - 32px); background:var(--surface, #fff); border-radius:14px;
-        box-shadow:0 0 0 .5px var(--line, rgba(60,60,67,.14)), 0 10px 40px rgba(0,0,0,.18); padding:6px 0; display:flex; flex-direction:column; box-sizing:border-box; overflow:hidden}
+  .avatar.on{background:var(--accent, #9fb4ff); color:var(--on-accent, #12141c)}
+  .menu{position:absolute; right:0; top:46px; min-width:260px; max-width:calc(100vw - 32px); background:var(--surface, #232a40); border-radius:16px;
+        box-shadow:0 0 0 1px var(--edge, rgba(255,255,255,.12)), 0 14px 40px rgba(0,0,0,.45); padding:6px 0; display:flex; flex-direction:column; box-sizing:border-box; overflow:hidden}
   .menu[hidden]{display:none}
-  .who{font-size:13px; color:var(--muted, #6e6e73); padding:8px 16px 10px; overflow-wrap:anywhere; box-shadow:inset 0 -.5px 0 var(--line, rgba(60,60,67,.14))}
+  .who{font-size:13px; color:var(--muted, #b8bccb); padding:8px 16px 10px; overflow-wrap:anywhere; box-shadow:inset 0 -1px 0 var(--line, rgba(255,255,255,.10))}
   .menu a, .menu button{display:block; text-align:left; border:0; background:none; padding:12px 16px; font:inherit; color:inherit; cursor:pointer;
-        box-shadow:inset 0 -.5px 0 var(--line, rgba(60,60,67,.14))}
+        box-shadow:inset 0 -1px 0 var(--line, rgba(255,255,255,.10))}
   .menu a:last-child, .menu button:last-child{box-shadow:none}
-  .menu a:active, .menu button:active{background:var(--soft, rgba(118,118,128,.12))}
-  .out{color:var(--warn, #d70015) !important}
+  .menu a:active, .menu button:active{background:var(--soft, rgba(255,255,255,.08))}
+  .out{color:var(--warn, #ff9b8f) !important}
   [hidden]{display:none !important}
   @media (max-width:600px){ .in{padding:0 16px} .brand svg{width:28px; height:28px} }
-  /* Dark fallbacks, for apps that keep their own colors instead of loading /theme.css */
-  @media (prefers-color-scheme: dark){
-    .bar{background:var(--bar, rgba(22,22,24,.78)); color:var(--ink, #f2f2f7); box-shadow:0 .5px 0 var(--line, rgba(84,84,88,.55))}
-    .avatar{background:var(--soft, rgba(118,118,128,.24)); color:var(--accent, #0a84ff)}
-    .menu{background:var(--surface, #1c1c1e); box-shadow:0 0 0 .5px var(--line, rgba(84,84,88,.55)), 0 10px 40px rgba(0,0,0,.5)}
-    .crumb, .who{color:var(--muted, #98989f)}
-    .who, .menu a, .menu button{box-shadow:inset 0 -.5px 0 var(--line, rgba(84,84,88,.55))}
-    .out{color:var(--warn, #ff6961) !important}
-  }
 </style>
 <div class="bar"><div class="in">
   <a class="brand" href="${esc(H.home || "/")}" id="home" aria-label="${esc(H.name)} home">
