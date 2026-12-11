@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T05:00:12.999Z",
+   "stories": [
+    {
+     "id": "de50a1e3c9bc",
+     "topic": "Business",
+     "emoji": "🏢",
+     "headline": "Why will PRISM’s IPO succeed or stumble?",
+     "body": "OYO’s parent PRISM announced a massive ₹1,507 Cr anchor round, sparking market buzz. But the fresh issue will sell only new shares, giving no existing owners a chance to cash out. So the proceeds will mainly pay down debt, not fund new growth projects. But investors wonder if the profit surge is real or just a deferred tax credit boost. So heavy reliance on overseas bookings could hurt when global travel slows. But a diversified brand portfolio may cushion the impact. Finally, competing startup IPOs may split investor money, making PRISM’s test tougher.",
+     "aha": "Debt‑paying IPOs can look safe, yet they may hide limited growth potential.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/oyos-d-street-check-in-quick-commerce-in-2026-more/",
+     "published": "2026-12-11T02:30:08.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "a6b851db5bbb",
+     "topic": "Tech",
+     "emoji": "⚙️",
+     "headline": "How does Alta turn e‑waste into rare earth magnets?",
+     "body": "Alta’s founders wanted a cleaner way to get critical minerals from trash. But traditional refining uses harsh chemicals that damage the environment. So they built a plant that uses biology to separate neodymium, praseodymium, and dysprosium powders. But the process only works at semi‑commercial scale, needing more funding to expand. So investors like Salesforce Ventures see both profit and national‑security value. But the Pentagon’s DARPA contract shows the tech could help the whole periodic table. Finally, if it scales, America could reduce dependence on foreign rare‑earth supplies.",
+     "aha": "Biology can replace chemistry in mining, turning waste into high‑tech power.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+     "published": "2026-12-10T15:15:14.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "6d28695342c3",
+     "topic": "History",
+     "emoji": "📜",
+     "headline": "Why was Bodega Bay a Russian outpost before Hollywood?",
+     "body": "In 1818 Russian explorers named the harbor Port Rumiantsev, marking early settlement. But the Russians left the area in the 1830s because trade costs rose too high. So the abandoned forts were sold in 1841, ending Russia’s Californian presence. But the town later became famous for Hitchcock’s 1963 film, reshaping its image forever.",
+     "aha": "A quiet fishing village once served imperial Russia, long before movie cameras arrived.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
+     "published": "2026-12-09T14:35:17.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "58fce21d6f7e",
+     "topic": "Communication & Persuasion",
+     "emoji": "✍️",
+     "headline": "How did Knausgård turn personal pain into bestselling books?",
+     "body": "Karl Ove Knausgård felt stuck writing only what critics expected. But he decided to write where his emotions burned, exposing raw vulnerability. So his six‑volume memoir resonated with readers craving honest stories. But this openness also freed him from external pressures, letting his voice evolve.",
+     "aha": "Writing your own truth can unlock both creative freedom and audience connection.",
+     "source": "Psyche",
+     "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+     "published": "2026-12-09T11:01:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "4f368fedcb39",
+     "topic": "Business",
+     "emoji": "⛽",
+     "headline": "How many gas stations can disappear as EVs rise?",
+     "body": "Researchers simulated removing fuel pumps while keeping a few gasoline drivers on the road. But they measured a “convenience distance” to see how far extra travel became. So they found many stations could close before drivers felt inconvenience. But the study warns that the shutdown isn’t simply reversing the EV trend; new challenges appear.",
+     "aha": "Even as EVs grow, a small network of gas stations will still be essential for remaining drivers.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+     "published": "2026-12-10T11:00:00.000Z",
+     "readSec": 24
+    }
+   ],
+   "rabbit": {
+    "id": "62badf16b724",
+    "topic": "Science",
+    "emoji": "🪐",
+    "title": "Why does a planet’s orbit sometimes hide it from Earth?",
+    "body": "Astronomers watched TOI‑2535 b fade as its transits grew shorter over years. But a neighboring planet’s gravity tilts the orbit, changing the viewing angle. So the planet’s shadow no longer lines up with Earth, making it seem to disappear. But this wobble shows how multi‑planet systems can mask worlds from our eyes.",
+    "dig": [
+     {
+      "q": "Can other hidden planets be found this way?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20other%20hidden%20planets%20be%20found%20this%20way%3F"
+     },
+     {
+      "q": "How does orbital tilt affect climate on such planets?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20orbital%20tilt%20affect%20climate%20on%20such%20planets%3F"
+     },
+     {
+      "q": "What does this mean for future exoplanet surveys?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20does%20this%20mean%20for%20future%20exoplanet%20surveys%3F"
+     }
+    ],
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+   },
+   "try": {
+    "id": "5fab57e5adfe",
+    "name": "Ultra‑wideband Explained",
+    "emoji": "📡",
+    "what": "A blog series teaching how ultra‑wideband (UWB) radio works. It shows how nanosecond pulses measure distances, like Apple’s AirTag.",
+    "why": "Understanding UWB lets you build precise indoor positioning systems without costly hardware.",
+    "url": "https://awill.co/uwb-pt1",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-11T00:32:09.134Z",
    "stories": [
     {
@@ -533,95 +630,7 @@
     "url": "https://github.com/microtun/microtun-boot",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-09T01:26:08.190Z",
-   "stories": [
-    {
-     "id": "a828fe881e21",
-     "topic": "Science",
-     "emoji": "🧊",
-     "headline": "How freezing ice helps find alien life on Enceladus",
-     "body": "Enceladus hides a salty ocean under thick ice. But powerful jets shoot water vapor into space. Cassini caught these tiny ice grains for study. As droplets freeze, salts separate into distinct pockets. This process concentrates organic molecules naturally. Future spacecraft can detect these boosted signals. Nature does the sorting work for us.",
-     "aha": "You'd think finding life requires drilling deep, but freezing actually concentrates the clues for us to see.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-     "published": "2026-12-08T13:42:23.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "2700365c3901",
-     "topic": "Mind",
-     "emoji": "📱",
-     "headline": "Why Monday nights feel harder to sleep than Friday",
-     "body": "Many blame weak willpower for late Monday nights. But biology clashes with early work alarms. Weekend habits create a 'social jetlag' effect. By Wednesday, sleep debt forces you to crash. More self-control actually leads to more delay. Phones steal time by keeping minds alert. The body, not the mind, drives this pattern.",
-     "aha": "Having more willpower doesn't help you sleep earlier; it just lets you stay up longer.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-explains-why-putting-off-sleep-hits-many-people-hardest-on-monday-and-tuesday-nights-and-it-isnt-a-lack-of-self-control/",
-     "published": "2026-12-09T01:00:42.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "d80b4df27801",
-     "topic": "Business",
-     "emoji": "🍱",
-     "headline": "How a lunchbox brand is becoming a kids empire",
-     "body": "Basil started with one stainless steel lunchbox. They raised 60 crore rupees for expansion. Now they target school bags and play items. Offline stores contribute only 10 percent of sales. They aim for 200 crore rupees next year. International markets are just beginning to grow. The brand wants to own the whole child's day.",
-     "aha": "Starting with a single product is a strategy to eventually sell everything a child uses.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
-     "published": "2026-12-09T00:30:54.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "76c79e51c95b",
-     "topic": "Economics",
-     "emoji": "📉",
-     "headline": "Why a shrinking population might actually be good news",
-     "body": "Economists warn that fewer people hurts growth. But the White House celebrates this trend. They view lower population as a win. This contradicts standard economic models of prosperity. The debate highlights conflicting views on future needs. Policy choices depend on which risk you fear. The definition of success is changing fast.",
-     "aha": "What economists call a crisis, the government frames as a victory, revealing a hidden policy divide.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-     "published": "2026-12-08T10:00:00.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "ff99adc36b4a",
-     "topic": "Wow",
-     "emoji": "🏜️",
-     "headline": "How sand grain size reveals ancient wind speeds",
-     "body": "Scientists found sand grains act like wind gauges. Bigger grains need stronger winds to move. Dunes record the speed of past breezes. This works on Earth and Mars alike. Ancient sandstone preserves these wind speed clues. We can now read Mars' ancient weather. Tiny grains hold the planet's atmospheric history.",
-     "aha": "You don't need a weather station to know ancient wind speeds; just measure the sand.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-     "published": "2026-12-08T12:49:00.000Z",
-     "readSec": 22
-    }
-   ],
-   "rabbit": {
-    "id": "17b30959217e",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Is the line between planets and stars real?",
-    "body": "Astronomers used mass to separate planets and stars. New Gaia data shows no clean break exists. Deuterium burning does not mark a clear boundary. The old rule for classifying objects is failing.",
-    "dig": [
-     {
-      "q": "What defines a brown dwarf now?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20defines%20a%20brown%20dwarf%20now%3F"
-     },
-     {
-      "q": "How does Gaia measure planet mass?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Gaia%20measure%20planet%20mass%3F"
-     },
-     {
-      "q": "Why did the 13 Jupiter limit fail?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%2013%20Jupiter%20limit%20fail%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/"
-   }
   }
  ],
- "updated": "2026-12-11T00:32:09.134Z"
+ "updated": "2026-12-11T05:00:12.999Z"
 }
