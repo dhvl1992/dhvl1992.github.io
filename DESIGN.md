@@ -9,6 +9,14 @@ An app's hue is set in `apps.js` (`hue:`) and on its own `<html lang="en" style=
 Current hues: hub 230 · MyBrain 265 · Investing 196 · Expenses 28 · Quiet Reader 218 · PDF to JPG 338 · ReelScribe 300 · Game Time 148.
 Pick a new app's hue far from the others.
 
+**Depth and particles — a nudge of 3D, not more.**
+- `/particles.js` (loaded by `/topbar.js`, so every app gets it): slow particles in three depth layers, in the app's accent colour,
+  with a little parallax on scroll / mouse. They sit behind everything, pause when hidden or in full-screen modes, and stay still for reduced motion.
+  For them to show, the deep field is painted on `<html>` and `<body>` stays transparent — don't give `body` a background.
+  An app can opt out with `window.__noParticles = true` before `/topbar.js`.
+- Cards are lit from above (`--sheen`) with a soft shadow underneath (`--shadow`); `--lift` for something raised further.
+  Primary buttons glow softly in the hue; fields look gently pressed in. Home-page app cards lean toward the mouse.
+
 ## How an app uses it — two shared files, one line each
 ```html
 <link rel="stylesheet" href="/theme.css">      <!-- in <head>: colors, font, spacing, shapes -->
