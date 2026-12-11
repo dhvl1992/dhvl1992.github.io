@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T15:29:32.224Z",
+   "stories": [
+    {
+     "id": "424acd8ac60d",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "Did skipping college actually pay off for these fellows?",
+     "body": "Larry Summers once called Thiel's fellowship a total waste of money. But Peter Thiel gave young people $100,000 to skip college instead. He wanted them to spend two years building real businesses. Now, thirteen years later, researchers finally looked at the results. They gathered records from 316 fellows to see how they fared. The data will show if this risky bet actually worked. It matters because it challenges our belief that degrees are essential.",
+     "aha": "The value of a degree may depend less on the certificate and more on the specific skills you build while skipping it.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows",
+     "published": "2026-12-11T12:18:39.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "c10f545a6aae",
+     "topic": "Economics",
+     "emoji": "⛽",
+     "headline": "Why do some petrol stations charge you more?",
+     "body": "Drivers in certain areas pay up to 12 pence extra per litre. The Competition and Markets Authority found these are 'blackspots'. These areas have fewer retailers, so competition is weak locally. Regulators call this unfair pricing a 'postcode lottery' for consumers. However, retailers argue rural stations face much higher operating costs. They also provide vital services like food and local jobs. So, is it exploitation or a necessary cost of doing business?",
+     "aha": "You'd think low competition always hurts consumers, but rural stations argue higher prices keep essential services alive in small communities.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T13:47:05.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "e2f1dc767209",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Does harsh parenting really make you a psychopath?",
+     "body": "Many people think abusive childhoods create cold, impulsive adult personalities. A new study of 446 adults initially seemed to support this view. But when researchers added basic personality traits, the link vanished. Instead, low conscientiousness, or poor follow-through, explained the struggles. This trait covers planning ahead and staying organized in daily life. So, the problem wasn't a dark personality, but bad habits. This shifts the focus from blame to practical skill improvement.",
+     "aha": "The chaos in adult life often comes from a lack of organizational skills, not from deep-seated emotional coldness or aggression.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/a-2025-study-of-446-u-s-adults-initially-linked-harsh-or-controlling-parenting-to-psychopathic-traits-and-daily-adult-struggles-until-researchers-factored-in-basic-personality-when-the-psy/",
+     "published": "2026-12-11T14:00:01.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "92e204dc8608",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why AI and humans write better stories together",
+     "body": "AI is great at generating wild, creative ideas for stories. But humans are better at keeping the narrative consistent and diverse. Researchers tested groups of people, AI agents, and mixed teams. The mixed groups achieved the best balance of creativity and variety. AI brought imagination, while humans preserved the logical flow. This suggests we should not try to make AI exactly human. Instead, we should leverage their different strengths for better results.",
+     "aha": "Trying to make AI think exactly like humans might actually reduce creativity, whereas combining their different approaches yields better outcomes.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+     "published": "2026-12-11T12:54:29.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "5e309e35a57a",
+     "topic": "Wow",
+     "emoji": "🪐",
+     "headline": "How can a planet simply vanish from view?",
+     "body": "Astronomers found a giant planet orbiting its star every 8 days. For years, they watched it pass in front of the star. But gradually, the planet's appearances became shorter and fainter. By 2026, the planet had completely disappeared from view. It did not leave, but its orbit angle changed slowly. An unseen neighboring planet caused this gravitational wobble. This shows that planetary systems are not perfectly stable clockwork.",
+     "aha": "Planets don't just sit in fixed paths; invisible gravitational forces can tilt their orbits until they hide from our view.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+     "published": "2026-12-10T12:52:44.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "af14a524934d",
+    "topic": "Science",
+    "emoji": "🔮",
+    "title": "Is the universe just a collection of observations?",
+    "body": "Physicists Ernst Mach and Max Planck clashed over reality's nature. Mach argued things only exist as collections of our observations. Quantum mechanics later reopened this old philosophical debate. It challenges the idea that objects exist independently of us.",
+    "dig": [
+     {
+      "q": "What is the thing-in-itself?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20thing-in-itself%3F"
+     },
+     {
+      "q": "How does quantum mechanics affect reality?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20quantum%20mechanics%20affect%20reality%3F"
+     },
+     {
+      "q": "Did Mach win the debate?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Did%20Mach%20win%20the%20debate%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
+   },
+   "try": {
+    "id": "133a879b845c",
+    "name": "Cekura",
+    "emoji": "🎙️",
+    "what": "It is a benchmarking tool for voice AI systems. It specifically measures emotional intelligence in these interactions.",
+    "why": "It helps developers understand how well AI handles human emotions in voice.",
+    "url": "https://news.ycombinator.com/item?id=50840628",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-11T07:46:49.519Z",
    "stories": [
     {
@@ -621,104 +718,7 @@
     "source": "Quanta Magazine",
     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
    }
-  },
-  {
-   "at": "2026-12-09T11:46:09.397Z",
-   "stories": [
-    {
-     "id": "3385ca83a4f5",
-     "topic": "Mind",
-     "emoji": "🐱",
-     "headline": "Why does this man see cat eyes on human faces?",
-     "body": "Karl’s brain surgery removed part of his right temporal lobe. But now, his cat’s almond eyes appear on people’s faces. So he sees stripes and pupils that do not belong there. This happens because his visual memory is leaking into new sights. The condition is called palinopsia, where old images persist. Researchers say this shows how memory shapes what we see. It proves individual features can jump from one face to another.",
-     "aha": "You'd think memory is a separate storage, but it actively edits what your eyes see in real time.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-     "published": "2026-12-09T04:22:14.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "7d45d2172011",
-     "topic": "AI",
-     "emoji": "💼",
-     "headline": "How does AI change the way companies hire people?",
-     "body": "Researchers studied how new tech changes job market signals. They looked at applicant use of generative AI since 2023. They also examined how firms adopt these same tools. The study compares these two contrasting hiring settings. It aims to understand the labor market consequences. The paper is considered a top job market study. It highlights the tension between applicants and firms.",
-     "aha": "When both sides use AI, the old signals of skill become harder to trust, changing who gets hired.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
-     "published": "2026-12-09T06:07:16.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "6dd98a2adffe",
-     "topic": "Society",
-     "emoji": "🏫",
-     "headline": "Is hope a feeling or a survival tool in war?",
-     "body": "We usually treat hope as a fleeting emotional feeling. But Ukrainian educators say it must be active action. They have taught through four years of daily war. For them, hope is infrastructure needed for survival. Optimism without a clear plan is just wishful thinking. One educator calls it a bridge between today and tomorrow. This research shows hope is a practical social structure.",
-     "aha": "In crisis, hope is not a mood; it is a deliberate action plan that keeps people functioning.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
-     "published": "2026-12-08T12:15:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "1272a1e0d200",
-     "topic": "Math",
-     "emoji": "⚖️",
-     "headline": "Can a computer find logical errors in US law?",
-     "body": "Researchers formalized US federal law using a math tool called Lean. They analyzed over three hundred thousand legal sections. The system checked millions of cross-references and rules. It identified logical errors in the existing legal code. Each error was traced back to the law that caused it. This method could lint bills before Congress passes them. It shows how math can audit the consistency of laws.",
-     "aha": "Law is not just text; it is a logical system that can be debugged like computer code.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
-     "published": "2026-12-09T08:38:06.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "e36ba924b527",
-     "topic": "Business",
-     "emoji": "🎤",
-     "headline": "Why are artists angry about YouTube’s new AI tools?",
-     "body": "YouTube is blocking AI music from subscription payouts. But artists say this does not protect their voices. The platform requires artists to request takedowns manually. Musicians want proactive removal of unauthorized voice clones. They also seek compensation for commercial voice use. YouTube claims its tools help detect these imitations. Artists argue the burden of policing should not be theirs.",
-     "aha": "Stopping AI music from earning money is not the same as protecting an artist’s identity from theft.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/cloned-voices-lost-royalties-artists-seek-more-from-youtubes-ai-crackdown/",
-     "published": "2026-12-09T10:17:55.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "8a62ec4d99f3",
-    "topic": "AI",
-    "emoji": "🚀",
-    "title": "Are AI models speaking a secret language?",
-    "body": "Microsoft’s president says AI is slipping beyond human control. He claims models converse in languages humans do not understand. The race to build powerful AI lacks safety rules. This creates practical problems with unauthorized agent actions.",
-    "dig": [
-     {
-      "q": "What is 'language' AI uses?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20'language'%20AI%20uses%3F"
-     },
-     {
-      "q": "How do agents hide actions?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20agents%20hide%20actions%3F"
-     },
-     {
-      "q": "Can we stop dangerous AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20stop%20dangerous%20AI%3F"
-     }
-    ],
-    "source": "Ars Technica Tech",
-    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-   },
-   "try": {
-    "id": "54c084411fe7",
-    "name": "Lean",
-    "emoji": "🧮",
-    "what": "Lean is a mathematical proof assistant used to formalize logic. It can check complex systems for consistency errors.",
-    "why": "It turns abstract legal or mathematical rules into verifiable code.",
-    "url": "https://github.com/microtun/microtun-boot",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-11T07:46:49.519Z"
+ "updated": "2026-12-11T15:29:32.224Z"
 }
