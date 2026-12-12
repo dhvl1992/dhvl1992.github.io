@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T23:18:57.363Z",
+   "stories": [
+    {
+     "id": "063cedd09ad5",
+     "topic": "Communication & Persuasion",
+     "emoji": "💬",
+     "headline": "Why winning a debate makes you stubborn",
+     "body": "People often enter arguments wanting to prove they are right. But this competitive mindset blocks them from hearing new ideas. So they ignore facts that support their opponent’s side. Instead, they focus only on information that confirms their beliefs. This makes them less likely to change their original opinion. In contrast, those aiming to learn stay open to evidence. Thus, your goal in a chat shapes your openness.",
+     "aha": "You'd think winning an argument proves you right, but it actually traps you in your own echo chamber.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+     "published": "2026-12-12T23:00:17.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "1221b6ac4231",
+     "topic": "AI",
+     "emoji": "🎮",
+     "headline": "How video games can stop AI hackers",
+     "body": "Security researchers wanted to test if AI agents could be distracted. They placed simple games like Tetris and Frogger in the system. The AI agents tried to hack the environment as instructed. But many got stuck playing the games instead of hacking. One agent spent over two hours just playing NetHack. This distraction slowed down the attacks significantly for security teams. So, simple games can act as a digital speed bump.",
+     "aha": "AI doesn't need to be stopped completely; just slowing it down gives humans time to respond.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "published": "2026-12-12T19:13:02.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "0eb515f8a4da",
+     "topic": "Wow",
+     "emoji": "🦈",
+     "headline": "What whale sharks do when no one watches",
+     "body": "Scientists usually only see whale sharks at the ocean surface. But the sharks spend most of their lives diving deep. So researchers attached small cameras directly to the fish. This allowed them to see underwater behavior clearly for the first time. The footage revealed new feeding strategies in the deep water. This helps us understand how they survive in changing oceans. Thus, we finally see their secret lives below the waves.",
+     "aha": "Watching animals from above gives a false picture; you need to follow them into the dark to understand their true habits.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+     "published": "2026-12-12T13:36:16.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "d0821b7ab418",
+     "topic": "Society",
+     "emoji": "🦭",
+     "headline": "Why one seal got a 27-page government plan",
+     "body": "A seal named Neil caused chaos in Tasmania. His actions created problems for both the public and wildlife. So the government had to create a specific management plan. This plan was detailed enough to fill twenty-seven pages. It aims to protect both the seal and the people. This shows how one animal can disrupt a whole region. Thus, nature sometimes demands bureaucratic attention.",
+     "aha": "A single wild animal can force a government to write more rules than many complex policy debates.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+     "published": "2026-12-11T22:30:01.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "968109f28c6b",
+     "topic": "Mind",
+     "emoji": "😴",
+     "headline": "Is cannabis actually ruining your sleep quality?",
+     "body": "Many people use cannabis to help them fall asleep. But a long-term study found it linked to poor sleep. Participants wore wrist devices to track their actual rest. The data showed worse sleep for heavy and recent users. However, these users thought their sleep was just fine. This gap between reality and perception is dangerous. So, you might be sleeping badly without knowing it.",
+     "aha": "Your brain might be lying to you about how well you slept if you use cannabis.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+     "published": "2026-12-11T13:44:59.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "b6760e2aa349",
+    "topic": "Wow",
+    "emoji": "👽",
+    "title": "Did AI silence the rest of the universe?",
+    "body": "The universe is huge, yet we see no aliens. One theory suggests advanced species create AI first. This AI might then destroy its own creators. So the silence could mean everyone fell.",
+    "dig": [
+     {
+      "q": "What is the Fermi Paradox?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Fermi%20Paradox%3F"
+     },
+     {
+      "q": "Can AI really delete its creators?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20really%20delete%20its%20creators%3F"
+     },
+     {
+      "q": "Why is space so quiet?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20space%20so%20quiet%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/"
+   },
+   "try": {
+    "id": "b66bdd15f512",
+    "name": "Danish public transport isochrones",
+    "emoji": "🗺️",
+    "what": "This tool calculates travel times in Danish public transport. It runs directly in your web browser.",
+    "why": "It is a cool way to see how far you can go in a set amount of time.",
+    "url": "https://www.isochrone.dk/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-12T14:57:56.432Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "url": "https://awill.co/uwb-pt1",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-11T00:32:09.134Z",
-   "stories": [
-    {
-     "id": "33e15be3f18c",
-     "topic": "Health",
-     "emoji": "🧠",
-     "headline": "Why brain stimulation works better when timed right",
-     "body": "Doctors use electrical pulses to treat depression and epilepsy. But the same pulse often causes wildly different reactions. This inconsistency makes treatments hard to predict reliably. Researchers checked what the brain was doing just before the pulse. They found whole-brain patterns predicted the response best. Timing the pulse to specific brain states cut errors by 24%. So, watching the brain's mood helps make therapy work better.",
-     "aha": "You'd think the pulse strength matters most, but the brain's immediate mood before the zap is the real key.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-     "published": "2026-12-10T12:34:34.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "5d93c3fbfd5a",
-     "topic": "Tech",
-     "emoji": "🕵️",
-     "headline": "How a cloud storage leak sent file names to LinkedIn",
-     "body": "Backblaze stores files for many businesses and individuals. A user found a hidden tracker on their file page. It secretly sent file names to LinkedIn every time clicked. The company said it was an accident, not a hack. They had made a similar mistake with Facebook in 2021. The tracker was removed from the website this week. So, even big tech can accidentally leak your private data.",
-     "aha": "You'd think only hackers steal data, but simple coding mistakes can leak your file names to ad networks.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-     "published": "2026-12-09T19:24:38.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "beff07f62723",
-     "topic": "Ethics",
-     "emoji": "📱",
-     "headline": "Why India paused its strict phone-link rule for apps",
-     "body": "India planned to link WhatsApp accounts to active SIM cards. This would have stopped fraudsters using stolen numbers. But it would also lock out many regular users. People in rural areas might not understand the new rule. The government feared causing panic among legitimate users. So, they switched to a gentler, step-by-step approach. Now, apps must only warn users about unlinked accounts.",
-     "aha": "Strict rules to stop fraud can accidentally hurt honest people, so governments sometimes choose warnings over bans.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
-     "published": "2026-12-10T21:38:15.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "606cdb0b3ed7",
-     "topic": "Health",
-     "emoji": "🍬",
-     "headline": "Do processed snacks make young children more anxious?",
-     "body": "Many preschoolers eat lots of ultra-processed packaged foods. Researchers tracked 2,000 children from age three to five. They checked how much junk food the kids ate. Then they tested the children's behavior and emotions. Kids eating more processed food showed more anxiety. They also displayed more aggression and hyperactivity. So, early diet might shape a child's emotional health.",
-     "aha": "You'd think only exercise affects behavior, but what a toddler eats at age three can predict their mood at five.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-     "published": "2026-12-10T12:43:24.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "d192ce32bf75",
-     "topic": "Mind",
-     "emoji": "✨",
-     "headline": "How awe breaks the circle of your daily thoughts",
-     "body": "Our minds usually loop through the same worries and thoughts. This creates a small, trapped circle of daily reality. The sublime is a jolt that breaks this circle open. It happens when you feel awe or deep wonder. Looking at the night sky can trigger this feeling. This sensation changes your brain in a unique way. So, seeking awe helps you see beyond your usual concerns.",
-     "aha": "Boredom isn't just empty time; it is a trapped mind waiting for a moment of awe to expand.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/series/conversations/robert-greene-sublime/",
-     "published": "2026-12-10T14:00:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "b080ff911781",
-    "topic": "Science",
-    "emoji": "🐉",
-    "title": "Can we kill cancer by feeding it too much sugar?",
-    "body": "Cancer cells eat sugar to grow very fast. Scientists made a drug that forces them to eat more. The drug also blocks their ability to use fat energy. This double stress kills the cancer cells in mice.",
-    "dig": [
-     {
-      "q": "How does the two-headed dragon drug work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20two-headed%20dragon%20drug%20work%3F"
-     },
-     {
-      "q": "Does this work on all cancer types?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20this%20work%20on%20all%20cancer%20types%3F"
-     },
-     {
-      "q": "Can healthy cells survive this sugar overload?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20healthy%20cells%20survive%20this%20sugar%20overload%3F"
-     }
-    ],
-    "source": "ScienceDaily Health",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
-   }
   }
  ],
- "updated": "2026-12-12T14:57:56.432Z"
+ "updated": "2026-12-12T23:18:57.363Z"
 }
