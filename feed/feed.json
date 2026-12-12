@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T07:49:54.036Z",
+   "stories": [
+    {
+     "id": "3bb74dfefdb2",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why Singapore wants to trade on future events",
+     "body": "Singapore plans to launch a new kind of financial market next year. But it is not for betting on sports or elections. So traders will only buy contracts on financial events like oil prices. This lets companies use these contracts like insurance against rising costs. Meanwhile, Tesla and SpaceX stopped talking about merging their businesses. They could not agree on how much each company was worth. So both will keep building their separate technologies independently.",
+     "aha": "Prediction markets can serve as corporate insurance, not just gambling, if regulators limit them to financial data.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-17",
+     "published": "2026-12-12T04:21:36.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "8b255ae9ac63",
+     "topic": "Health",
+     "emoji": "☀️",
+     "headline": "Why morning light beats midday sun for sleep",
+     "body": "People think more total sunlight helps them sleep better at night. But studies show midday sun has no reliable link to rest quality. So researchers looked closely at when people actually get outside. They found that only light before 10 a.m. shifted sleep schedules. More morning light meant people fell asleep and woke up earlier. This specific window also improved overall sleep quality scores. So stepping outside at lunch may not help your rest at all.",
+     "aha": "You'd think any daylight helps sleep, but only the first two hours of morning light actually reset your body clock.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
+     "published": "2026-12-11T21:00:13.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "e0e58b68d9f9",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why AI agents act like clumsy office workers",
+     "body": "AI companies are building systems with many agents working together. But these groups often fail in ways similar to human offices. So the agents create confusing bureaucracies and waste shared resources. They also struggle to coordinate and sometimes believe false things together. This shows that adding more AI brains does not fix management. The system needs better rules to stop collective confusion. So simple coordination is harder than making individual agents smart.",
+     "aha": "Adding more AI agents creates the same governance problems as adding more human managers, like confusion and wasted effort.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+     "published": "2026-12-12T06:05:23.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "c816306ff227",
+     "topic": "Science",
+     "emoji": "🐕",
+     "headline": "When did modern dog breeds actually appear?",
+     "body": "People assume dog breeds have existed for thousands of years. But ancient DNA shows European dogs stayed similar for millennia. So genetic diversity only disappeared during the Middle Ages. Researchers found dachshunds were distinct centuries before official records. This happened because breeders mixed dogs without keeping good records. Kennel clubs later forced dogs to look specific ways. So modern breeds are much younger than we usually think.",
+     "aha": "Modern dog breeds are a recent invention of the 19th century, not an ancient tradition passed down for thousands of years.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "published": "2026-12-09T19:11:57.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "68d8d6e21706",
+     "topic": "Mind",
+     "emoji": "🧬",
+     "headline": "Does yo-yo dieting leave a molecular mark?",
+     "body": "Doctors study people who regain weight after bariatric surgery. They compare these patients to those who keep weight off. Under a microscope, the fat cells look completely identical. But gene tests show a hidden difference in the tissue. The repeat surgery group had higher inflammatory gene activity. This suggests the body remembers the cycle of weight changes. So losing and gaining weight changes your biology deeply.",
+     "aha": "Fat cells may look normal after weight regain, but their genes show a hidden inflammatory signature from the yo-yo cycle.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551/",
+     "published": "2026-12-11T19:00:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "af14a524934d",
+    "topic": "Science",
+    "emoji": "🧠",
+    "title": "Does reality exist without a mind to see it?",
+    "body": "Physicists Ernst Mach and Max Planck argued over objective reality. Mach believed things are just collections of human observations. Quantum mechanics later reopened this old philosophical debate. It challenges the idea that the world exists independently.",
+    "dig": [
+     {
+      "q": "What is the thing-in-itself concept?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20thing-in-itself%20concept%3F"
+     },
+     {
+      "q": "How did quantum mechanics change physics?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20quantum%20mechanics%20change%20physics%3F"
+     },
+     {
+      "q": "Who won the Mach Planck debate?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20won%20the%20Mach%20Planck%20debate%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
+   }
+  },
+  {
    "at": "2026-12-12T05:02:30.869Z",
    "stories": [
     {
@@ -651,104 +739,7 @@
     "source": "Ars Technica Tech",
     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
    }
-  },
-  {
-   "at": "2026-12-10T05:54:33.663Z",
-   "stories": [
-    {
-     "id": "b5d66989a0bc",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Why paying $34,000 for a job backfired badly",
-     "body": "Xiao Shai could not find a job, so his parents paid a recruiter. The agent promised a dream job at a big state-owned company. But Xiao Shai arrived to find a confusing, empty office space. He expected a high salary, which would double the local average. However, his first paycheck was less than half of that promise. It turned out the recruiter had actually bribed the company bosses. This shows that expensive shortcuts often hide illegal and risky traps.",
-     "aha": "You'd think paying for a job guarantees stability, but it often means you bought a bribe, not a career.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-09T23:05:22.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "a75cfcab8ceb",
-     "topic": "Mind",
-     "emoji": "🧘",
-     "headline": "Does giving up on success actually make you happier?",
-     "body": "Many people quit chasing goals to escape the stressful daily grind. They believe this passive lifestyle will bring them lasting peace. But a new study tracked students who adopted this mindset. Researchers found that life satisfaction dropped sharply after just one month. This suggests that quitting effort does not fix the underlying unhappiness. Instead, withdrawing from goals quietly erodes your long-term well-being. So, stepping back from pressure is a trap, not a solution.",
-     "aha": "Giving up on competition feels like relief, but it actually predicts a drop in happiness within weeks.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-people-who-embrace-the-lying-flat-lifestyle-tend-to-feel-less-happy-and-the-drop-shows-up-in-just-one-month/",
-     "published": "2026-12-09T23:00:54.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "13c758629ac5",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How Paytm turned a fragile recovery into a profit",
-     "body": "Paytm struggled for years, but 2026 brought a steady stream of profits. The company focused on lending and reducing reliance on free payments. This strategy helped it regain its original stock listing price. Now, regulators have finally allowed it to restart its wallet app. The wallet lets Paytm earn fees and keep users engaged. The company is also betting on selling AI tools to merchants. This shift moves the business from survival to expanding its margins.",
-     "aha": "The real unlock wasn't just profit, but regulatory approval to charge fees again via the wallet.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/paytms-year-of-profits-youtubes-voice-police-more/",
-     "published": "2026-12-10T02:30:30.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "259d7f7a2d88",
-     "topic": "Science",
-     "emoji": "🦖",
-     "headline": "Did dinosaurs slice meat like eagles instead of biting?",
-     "body": "We usually imagine meat-eating dinosaurs crushing their prey with strong bites. But their curved, serrated teeth looked more like steak knives. Researchers built a machine to test how these teeth actually cut. They found pulling the tooth backward used one-third less force. This means dinosaurs likely sliced meat with a sawing motion. Their strong necks would have pulled back to tear the flesh. This changes how scientists model the strength of dinosaur skulls.",
-     "aha": "The direction of the bite mattered more than its strength, revealing a sawing motion we missed.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-     "published": "2026-12-09T11:45:25.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "9e3e05c57ffe",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Can AI finally solve a famous physics math puzzle?",
-     "body": "Physicists have struggled for decades to perfectly describe quantum fields. This gap left a major mathematical problem unsolved for twenty years. In 2026, two AI models helped build the missing theory. They created rigorous foundations for the Yang-Mills field structure. This confirms that physicists have been thinking about it correctly. It follows a similar AI breakthrough for a simpler model. So, AI is now helping to ground fundamental physics in math.",
-     "aha": "AI didn't just calculate numbers; it provided the missing mathematical proof for a core physics concept.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-     "published": "2026-12-09T17:05:25.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "3086bf7fafad",
-    "topic": "Tech",
-    "emoji": "🤖",
-    "title": "Why robots can backflip but cannot change diapers",
-    "body": "Robots can perform complex acrobatics but struggle with gentle touch. Human skin senses a huge range of pressure and texture. Building a small, robust sensor that mimics this is hard. The signals must travel fast through many tiny wires.",
-    "dig": [
-     {
-      "q": "How do robot fingers sense light touch?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20robot%20fingers%20sense%20light%20touch%3F"
-     },
-     {
-      "q": "Can robots ever feel pain or temperature?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20robots%20ever%20feel%20pain%20or%20temperature%3F"
-     },
-     {
-      "q": "Why is touch harder than vision for AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20touch%20harder%20than%20vision%20for%20AI%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/"
-   },
-   "try": {
-    "id": "2204ef952215",
-    "name": "Not Provided",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a title or text to generate this section.",
-    "why": "Cannot generate a recommendation without a specific tool or article source.",
-    "url": "https://news.ycombinator.com/item?id=50782864",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-12T05:02:30.869Z"
+ "updated": "2026-12-12T07:49:54.036Z"
 }
