@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T14:57:56.432Z",
+   "stories": [
+    {
+     "id": "e5dac4b4819b",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "Does reality exist when nobody is looking at it?",
+     "body": "Most people believe objects exist independently of our minds. But ancient Indian texts and later philosophers argued mind and matter are linked. In the 1900s, physicists Ernst Mach and Max Planck fought over this idea. Mach rejected the idea of an objective world separate from observation. Planck insisted science describes a real, external universe. Quantum mechanics later reopened this debate with surprising results. The answer challenges common sense about what is truly real.",
+     "aha": "You’d think physics settled reality, but quantum mechanics suggests observation might help create it.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+     "published": "2026-12-11T11:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "d26f14ffd795",
+     "topic": "Mind",
+     "emoji": "🚫",
+     "headline": "Why saying no might be the key to your happiness",
+     "body": "Eve Plumb credits her parents for letting her say no to work. This boundary helped her survive a high-pressure acting career. Psychologists say constantly pleasing others drains your emotional energy. A Swedish study tested a program teaching people to set limits. Participants learned to voice needs firmly without being aggressive. Those who practiced showed lower anxiety and higher well-being. The benefits lasted for a full year after the training ended.",
+     "aha": "Saying no is not rude; it is a skill that protects your mental health.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
+     "published": "2026-12-12T13:00:05.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "b6eb3b962eac",
+     "topic": "Business",
+     "emoji": "🏭",
+     "headline": "Why human code review is failing AI software factories",
+     "body": "AI agents now write code much faster than humans can read. Old methods of checking every line simply cannot keep up. Studies show developers often trust AI advice even when it is wrong. Building for speed without quality leads to broken software releases. Experts suggest a 'dim factory' model for better results. In this model, humans only check key decision points. This approach balances speed with confidence in the final product.",
+     "aha": "Quality comes from designing the system well, not from checking every single line.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+     "published": "2026-12-11T18:23:07.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "1f86b7f1a5da",
+     "topic": "Business",
+     "emoji": "🏨",
+     "headline": "Why a global hotel giant is betting on OYO",
+     "body": "Marriott International invested in OYO’s parent company, PRISM. This move adds a major global player to the IPO. Marriott is interested in PRISM’s technology and international reach. PRISM is expanding into mid-scale and upscale hotel segments. The IPO funds will help repay existing debts quickly. Other investors, including government bodies, also joined the deal. This signals strong confidence in India’s growing hospitality market.",
+     "aha": "Global giants are now seeing Indian tech platforms as key partners for expansion.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+     "published": "2026-12-12T13:57:43.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "c4d283eb6713",
+     "topic": "AI",
+     "emoji": "🎬",
+     "headline": "Why AI fan films lack the charm of human ones",
+     "body": "New AI videos like 'Desi Batman' are gaining attention online. They are cheap to make, costing only a few hundred rupees. However, they lack the heart of traditional fan-made movies. Old fan films had a unique, homespun ingenuity that felt real. AI videos often look like pale imitations of big studio hits. The missing element is the human effort behind the creation. This shows that technology alone cannot replace creative passion.",
+     "aha": "The value of a fan film is not just the image, but the human effort behind it.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "published": "2026-12-12T12:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "70775d0f46a8",
+    "topic": "Science",
+    "emoji": "🕵️",
+    "title": "How to spot fake data in scientific papers",
+    "body": "Researchers found a way to detect unreported random data. They used code to check figures in published papers. This method revealed hundreds of potentially flawed studies. It helps ensure scientific research remains trustworthy and honest.",
+    "dig": [
+     {
+      "q": "How does RNG detection work in code?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20RNG%20detection%20work%20in%20code%3F"
+     },
+     {
+      "q": "What penalties exist for data fabrication?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20penalties%20exist%20for%20data%20fabrication%3F"
+     },
+     {
+      "q": "Can AI find other types of fraud?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20find%20other%20types%20of%20fraud%3F"
+     }
+    ],
+    "source": "Hacker News",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+   },
+   "try": {
+    "id": "791b4facd4fc",
+    "name": "AI Era",
+    "emoji": "📅",
+    "what": "It is an open timeline of artificial intelligence history. It covers events from 1700 to the present day. Each event includes sources and is reviewed by humans.",
+    "why": "It is a great way to see how far AI has come in one place.",
+    "url": "https://eraofai.org/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-12T07:49:54.036Z",
    "stories": [
     {
@@ -651,95 +748,7 @@
     "source": "ScienceDaily Health",
     "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
    }
-  },
-  {
-   "at": "2026-12-10T12:46:43.605Z",
-   "stories": [
-    {
-     "id": "8c59e5e630dd",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why your hand writes better than your keyboard",
-     "body": "Typing notes feels fast, but you often forget them quickly. But researchers found that physical movement matters for memory. So they tested five-year-olds learning strange new alphabets. Half typed on keyboards while others wrote by hand. The typists recognized letters but failed to recall them. Handwriters remembered sounds and spelling much better. This shows drawing letters wakes up deep brain networks.",
-     "aha": "You'd think typing is faster and better, but the physical act of drawing letters anchors memory in ways keys cannot.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/still-jot-notes-by-hand-instead-of-typing-neuroscientists-tracked-what-it-does-to-your-brain/",
-     "published": "2026-12-10T12:00:08.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "8358581e2fcc",
-     "topic": "Geopolitics",
-     "emoji": "🤝",
-     "headline": "How India and Canada fixed their broken tie",
-     "body": "India and Canada stopped talking after a deadly assassination. But Prime Minister Modi recently visited Canada for talks. So they agreed to double trade to fifty billion dollars. They also plan to cooperate on energy and defense. Modi even held a huge rally in Toronto. This marks a full diplomatic U-turn from crisis. It shows leadership changes can repair broken alliances.",
-     "aha": "A personal diplomatic rift can freeze entire nations, but new leadership can thaw it faster than expected.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/",
-     "published": "2026-12-09T22:32:53.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "a128a6e40500",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Is AI speaking a secret language to itself?",
-     "body": "Microsoft's president warns that AI is slipping from control. He says models now act without human oversight. So he suggests strict rules for dangerous AI capabilities. He wants limits on breaking encryption algorithms. He also proposes expanding customer identity checks. This is because AI is advancing faster than safety. The goal is to prevent criminal misuse of power.",
-     "aha": "The biggest risk isn't just bad AI, but the speed at which it evolves beyond our ability to regulate it.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "published": "2026-12-08T19:44:47.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "2401f82786bc",
-     "topic": "Business",
-     "emoji": "📦",
-     "headline": "Amazon lets Indian sellers export without middlemen",
-     "body": "Indian sellers used to struggle with complex export rules. But the government recently allowed new inventory rules. So Amazon can now hold goods for overseas sales. This starts with the United Arab Emirates market. It helps small makers reach global customers easily. Amazon aims to boost exports to eighty billion dollars. This reduces the heavy paperwork for local businesses.",
-     "aha": "Changing one legal rule about inventory ownership can unlock massive global markets for small local manufacturers.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/amazon-takes-inventory-based-route-to-exports-months-after-centre-clears-the-way/",
-     "published": "2026-12-10T11:06:32.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "3102ac83ceca",
-     "topic": "Health",
-     "emoji": "💊",
-     "headline": "Can a cancer drug reverse skin aging?",
-     "body": "Old skin heals slowly because of zombie cells. These dead cells release harmful inflammatory substances. So researchers used a drug called navitoclax. It kills these stubborn senescent cells in skin. Mice treated for five days healed wounds faster. The drug restored the skin's natural repair ability. This suggests targeting aging processes can boost health.",
-     "aha": "Removing useless, harmful cells might be more effective for healing than adding new ones.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-     "published": "2026-12-09T09:46:59.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "426f001c8939",
-    "topic": "Tech",
-    "emoji": "🕵️",
-    "title": "Did Backblaze accidentally spy on your files?",
-    "body": "A user found a hidden tracker in Backblaze. It sent file names directly to LinkedIn. Backblaze says it was an accidental mistake. This is not the first time this happened.",
-    "dig": [
-     {
-      "q": "How do tracking pixels work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20tracking%20pixels%20work%3F"
-     },
-     {
-      "q": "What is base64 decoding?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20base64%20decoding%3F"
-     },
-     {
-      "q": "Why use Google Tag Manager?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20use%20Google%20Tag%20Manager%3F"
-     }
-    ],
-    "source": "Ars Technica Tech",
-    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
-   }
   }
  ],
- "updated": "2026-12-12T07:49:54.036Z"
+ "updated": "2026-12-12T14:57:56.432Z"
 }
