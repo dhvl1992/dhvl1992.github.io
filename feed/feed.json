@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T00:45:22.951Z",
+   "stories": [
+    {
+     "id": "6372549b903f",
+     "topic": "Math",
+     "emoji": "🧮",
+     "headline": "How is AI reshaping mathematical breakthroughs?",
+     "body": "Mathematicians felt overwhelmed by a flood of AI‑generated proofs. But companies like OpenAI and Anthropic quietly pushed code updates instead of press releases. So in early December, Anthropic disproved a long‑standing problem with a counterexample. Then OpenAI announced a four‑dimensional shape that shattered a classic conjecture. Soon after, Princeton received millions of lines of Lean code solving singularities. Later, an Anthropic researcher claimed AI helped prove the Riemann hypothesis and abc conjecture. All these moves show AI can produce proofs faster, though verification still lags.",
+     "aha": "AI can draft proofs at record speed, but human trust still hinges on checking the details.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+     "published": "2026-12-11T16:15:03.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "10235f027a93",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why did InCred’s IPO attract massive institutional demand?",
+     "body": "Investors saw InCred’s fresh capital as a boost for its lending business. But the IPO offered only a limited share quota for retail buyers. So institutions snapped up most shares, driving a 4.41‑times oversubscription. Meanwhile, employees nearly filled their reserved shares, showing internal confidence. The company’s profit jump and revenue growth added credibility to the offer. Thus the strong financials and growth plan convinced big investors to bid heavily. The result: a well‑subscribed IPO that fuels future loan expansion.",
+     "aha": "Strong earnings can turn a modest share pool into a bidding war among big investors.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+     "published": "2026-12-11T14:40:56.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "022f6b0c68f6",
+     "topic": "Society",
+     "emoji": "🦟",
+     "headline": "How do beer and festivals make you a mosquito magnet?",
+     "body": "Scientists wanted to know why some people get bitten more often. But they discovered that drinking beer, using cannabis, and sharing beds increase attraction. So they studied 465 festival‑goers at a Dutch music event. The data showed those habits correlated with higher bite counts than sunscreen use. Researchers linked the effect to body odor changes from alcohol and heat. Thus party habits create scents that mosquitoes find irresistible. The finding suggests simple lifestyle tweaks can reduce bite risk.",
+     "aha": "Your night out may attract mosquitoes more than sunscreen, because alcohol changes your scent.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+     "published": "2026-12-11T16:25:10.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "ca9a7cd206d4",
+     "topic": "Geopolitics",
+     "emoji": "🚍",
+     "headline": "Why did Zelensky label the bus strike ‘insane’?",
+     "body": "A Russian missile hit a passenger bus in Zaporizhzhia, killing twenty people. But the attack targeted civilians, prompting Zelensky to call it savage and insane. So the incident sparked calls for Christmas‑time ceasefires backed by the US president. Meanwhile, both sides discussed limited pauses, though fighting continues elsewhere. The tragedy highlighted the human cost of the war amid holiday peace hopes. Thus the strike intensified international pressure for temporary truces. Its impact shows how single events can shape diplomatic negotiations.",
+     "aha": "Even amid ceasefire talks, isolated attacks can swing public opinion and diplomatic moves.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T22:21:56.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "6d75da55df83",
+     "topic": "Money",
+     "emoji": "📊",
+     "headline": "How does the latest CPI report affect everyday prices?",
+     "body": "Economist Ken Rogoff explained the new Consumer Price Index numbers. But he noted that inflation trends still influence buying power for families. So the report’s modest rise suggests prices aren’t soaring as fast as before. Yet core categories like food and housing remain stubbornly high. Therefore policymakers watch these figures to decide interest‑rate moves. Consequently, borrowers and savers feel the ripple in loan costs and savings rates. In short, CPI shifts signal how affordable everyday goods will be soon.",
+     "aha": "CPI tweaks can subtly shift loan rates, directly touching household budgets.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+     "published": "2026-12-11T11:38:54.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "b1c333d58660",
+    "topic": "Science",
+    "emoji": "🧬",
+    "title": "What does a rare memory gene reveal about recall?",
+    "body": "Scientists traced a man’s extraordinary memory to a single genetic mutation. But when they inserted that mutation into mice, the rodents remembered longer. So the experiment proved the gene directly boosts recall ability across species. Thus the discovery links a tiny DNA change to powerful memory enhancement.",
+    "dig": [
+     {
+      "q": "Can this gene be safely edited in humans?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20gene%20be%20safely%20edited%20in%20humans%3F"
+     },
+     {
+      "q": "What other traits might single mutations affect?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20other%20traits%20might%20single%20mutations%20affect%3F"
+     },
+     {
+      "q": "How does memory improvement impact learning strategies?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20memory%20improvement%20impact%20learning%20strategies%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "try": {
+    "id": "8cd024ef4b66",
+    "name": "Underlay",
+    "emoji": "💻",
+    "what": "Underlay runs Arch Linux full‑screen on a Mac without dual‑booting. It downloads, installs, and launches Linux instantly, using the Mac’s GPU.",
+    "why": "It lets Mac users experience Linux speed and integration with a single click.",
+    "url": "https://seg6.space/underlay/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-11T15:29:32.224Z",
    "stories": [
     {
@@ -642,83 +739,7 @@
     "source": "MIT Technology Review",
     "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
    }
-  },
-  {
-   "at": "2026-12-09T22:42:19.404Z",
-   "stories": [
-    {
-     "id": "7f3eb9825bdb",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why did investors sell Paytm shares worth nearly ₹2,000 Cr?",
-     "body": "Elevation Capital sold Paytm shares worth nearly ₹2,000 Cr recently. But they had invested in the company back in 2007. So the stock price had risen by over 60% in six months. This surge happened because Paytm reported strong financial profits. Also, regulators approved its wallet business and merchant discounts. Big funds like Morgan Stanley bought the shares from them. This move shows smart investors cash out when value peaks.",
-     "aha": "You'd think holding a stake forever is best, but selling into a surge locks in massive gains.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
-     "published": "2026-12-09T21:11:22.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "b46f06980957",
-     "topic": "AI",
-     "emoji": "🧸",
-     "headline": "Do AI plush toys help children learn language better?",
-     "body": "Harvard scholar Ying Xu studied how AI toys affect play. But critics worry these toys might be naughty or unnecessary. So Neufeld explored the research using a comics format. The study looked at how kids interact with chatbot stuffed animals. It aims to understand if these tools encourage language use. The work is currently undergoing peer review for publication. This matters because it changes how we view educational tech.",
-     "aha": "A comic strip can explain complex academic research more clearly than a traditional paper.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
-     "published": "2026-12-09T13:13:14.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "d46a7ba25526",
-     "topic": "Mind",
-     "emoji": "🪞",
-     "headline": "Why do successful people still feel like total imposters?",
-     "body": "Some accomplished people feel unworthy of their own success. But psychologist Marisa Franco found this is a common trap. So she studied the science behind true self-worth. She realized relationship skills alone were not enough for her. Research shows two types of high self-esteem exist in people. One type is defensive and blames others for problems. The other type is kind, empathic, and takes accountability.",
-     "aha": "True confidence isn't just feeling good about yourself; it's also seeing value in everyone else.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-     "published": "2026-12-07T16:18:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "89d4ec53a88a",
-     "topic": "Society",
-     "emoji": "🏜️",
-     "headline": "Why was the Empty Quarter green but empty of people?",
-     "body": "The Rub’ al Khali is the world's largest sand desert. But archaeologists once believed it was lush and watery. So they assumed early humans lived and settled there. However, a 2023 expedition found lakes and wildlife evidence. Yet, they found absolutely no signs of human presence. This mystery suggests early humans needed more than just water. It challenges our understanding of how early societies flourished.",
-     "aha": "Water alone didn't guarantee human settlement; other unknown factors were likely critical for survival.",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-     "published": "2026-12-09T11:01:00.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "d5c7f2cc8908",
-    "topic": "Math",
-    "emoji": "⚛️",
-    "title": "How did AI help solve a 25-year math puzzle?",
-    "body": "Physicists use approximations to understand quantum field theories. But no one had built the exact mathematical theory yet. So AI models helped construct the missing Yang-Mills field. This validates decades of physics thinking on quantum fields.",
-    "dig": [
-     {
-      "q": "What is the Yang-Mills field?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Yang-Mills%20field%3F"
-     },
-     {
-      "q": "How do AI models check math?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20check%20math%3F"
-     },
-     {
-      "q": "Why is quantum field theory hard?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20quantum%20field%20theory%20hard%3F"
-     }
-    ],
-    "source": "Quanta Magazine",
-    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-   }
   }
  ],
- "updated": "2026-12-11T15:29:32.224Z"
+ "updated": "2026-12-12T00:45:22.951Z"
 }
