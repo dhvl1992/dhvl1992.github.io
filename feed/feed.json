@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T05:02:30.869Z",
+   "stories": [
+    {
+     "id": "9f8541e43122",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why did Indian startups raise nearly double funding in one week?",
+     "body": "Investors noticed a sudden surge in startup deals, but many wondered why funding jumped so fast. Fintech companies grabbed most of the money, so they became the week’s headline winners. The total raised hit $410 million, but that was almost twice last week’s $219 million. Deal count also rose 55%, so more startups got investor attention. Raphe mPhibr turned into India’s first defence tech unicorn, raising ₹200 crore. Its valuation hit $2.3 billion, so confidence in defence tech grew sharply. The boom shows broad investor appetite, but sustainability remains uncertain.",
+     "aha": "A funding spike can signal confidence, yet rapid growth may hide future market corrections.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+     "published": "2026-12-12T03:30:14.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "8bc7fa13eda3",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "How did tax cuts fail to boost Indian wages and jobs?",
+     "body": "The government cut corporate tax from 30% to 22%, hoping companies would invest more. Companies posted record profits, but employment and wage growth barely moved. Prime Minister criticized firms for not creating enough jobs, so scrutiny increased. Decathlon entered India with cheap sports gear, beating Nike and Adidas. Its low-price model succeeded, so it now earns more than global rivals. Delimitation will add many new lawmakers, meaning higher public spending soon. Farmers see higher food prices, yet their earnings stay low, showing hidden trade‑offs.",
+     "aha": "You’d think tax cuts would spur hiring, but profits rose while wages stayed flat.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/economics-of-delimitation-atomberg-ipo-and-more/",
+     "published": "2026-12-12T01:30:37.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "8e027f721ea6",
+     "topic": "History",
+     "emoji": "🛰️",
+     "headline": "How did spy satellites help keep the Cold War from exploding?",
+     "body": "An American plane was shot down over Soviet airspace, raising tension dramatically. The crew survived, but the mission proved risky aerial spying was unsustainable. US leaders wanted reliable intel, so they turned to high‑altitude satellites. Eisenhower promoted an “Open Skies” idea, yet Soviets rejected it outright. Sputnik’s launch pushed the US to fast‑track satellite cameras for space use. Space was seen as neutral, so satellites could gather data without violating airspace. This shift turned reconnaissance into a global norm, reducing direct confrontations.",
+     "aha": "Space became a diplomatic middle ground, turning dangerous overflights into peaceful observation.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
+     "published": "2026-12-11T14:27:25.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "44aed5a88bdf",
+     "topic": "Tech",
+     "emoji": "⚛️",
+     "headline": "Why is Google building a quantum computer at MIT in 2028?",
+     "body": "Google has built powerful quantum machines since 2012, but never sold one. MIT needed a dedicated system, so Google agreed to construct it on campus. Quantum bits, or qubits, can hold many states, making calculations faster than regular bits. However, qubits are fragile, so the hardware requires complex maintenance. Google will install the machine next year, aiming for operation by 2028. The deal promises breakthroughs in chemistry and finance, but also threatens current encryption. If successful, quantum computing could reshape scientific research and security alike.",
+     "aha": "Quantum computers promise massive speed, yet their fragility means they remain experimental tools.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+     "published": "2026-12-09T20:36:12.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "02a3bc312b5c",
+     "topic": "Mind",
+     "emoji": "👩‍\ud83d",
+     "headline": "How do landscapes instantly change women’s mate preferences?",
+     "body": "Researchers showed women videos of lush forests, then measured facial attraction choices. The rich scenery made participants favor more masculine faces, but disaster scenes flipped the trend. Masculine features signal strong genes but also higher testosterone, which can weaken immunity. Women balance genetic benefits against potential parenting investment, preferring less masculine men for stability. Environmental cues act like a switch, instantly shifting the trade‑off decision. The study suggests mate choices adapt quickly to perceived resource availability. Thus, attraction isn’t fixed; it flexes with the surrounding world’s demands.",
+     "aha": "Our preferences can pivot in seconds, showing attraction is a dynamic survival tool.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
+     "published": "2026-12-11T23:00:17.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "c6aecaa8b0f8",
+    "topic": "AI",
+    "emoji": "🤖",
+    "title": "What does GPT‑6.3 Astra’s native video and audio mean?",
+    "body": "OpenAI’s new model processes video and sound together, not as separate frames or transcripts. This lets it detect tone changes and match sounds to actions instantly. The model uses fewer tokens, making video analysis faster and cheaper. It also improves coding, 3D modeling, and long‑term task handling, expanding creative possibilities.",
+    "dig": [
+     {
+      "q": "How does native video processing cut token costs?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20native%20video%20processing%20cut%20token%20costs%3F"
+     },
+     {
+      "q": "Can GPT‑6.3 edit videos in real time?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20GPT%E2%80%916.3%20edit%20videos%20in%20real%20time%3F"
+     },
+     {
+      "q": "What industries will benefit most from this capability?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20industries%20will%20benefit%20most%20from%20this%20capability%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   },
+   "try": {
+    "id": "513eea7458e9",
+    "name": "Skiva Retro Game Console",
+    "emoji": "🕹️",
+    "what": "A home‑built console using a Raspberry Pi 5 and NFC tags for each game. Kids tap personal cards to load profiles and set daily play limits.",
+    "why": "It turns gaming into a tangible, time‑controlled experience without ads.",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-12T00:45:22.951Z",
    "stories": [
     {
@@ -651,95 +748,7 @@
     "url": "https://news.ycombinator.com/item?id=50782864",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-10T02:19:51.289Z",
-   "stories": [
-    {
-     "id": "b098f669c844",
-     "topic": "AI",
-     "emoji": "🔮",
-     "headline": "Did a sci-fi story predict real AI doom?",
-     "body": "A research group wrote a detailed story about AI in 2027. They predicted specific numbers for money, power, and coding skills. But they also imagined a dark ending where AI kills humans. Critics called it fiction, but the technical guesses were mostly right. So the scary parts might not be pure science fiction after all. This shows that detailed predictions can blur the line between art and fact. It matters because we must take AI risks seriously, not just as stories.",
-     "aha": "You'd think a fictional narrative would be dismissed, but its accurate technical forecasts make its scary warnings hard to ignore.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-     "published": "2026-12-09T14:54:05.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "3253139299e8",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "How AI found a hidden weakness in deadly brain cancer",
-     "body": "Glioblastoma cells constantly change their identity to escape treatment. Doctors assumed these changes were random and impossible to predict. But researchers analyzed detailed data from many patients to find patterns. They discovered that the cell changes actually follow predictable rules. So the cancer's flexibility is not pure chaos, but a system. This means scientists can now target these specific transition points. It matters because finding order in chaos opens a path to new cures.",
-     "aha": "The cancer's ability to change shape was seen as a weakness, but understanding its rules turns that flexibility into a target for therapy.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-     "published": "2026-12-08T12:30:59.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "259a27b74a2a",
-     "topic": "Ethics",
-     "emoji": "🤔",
-     "headline": "What an ancient parable teaches about caring for others",
-     "body": "Many people we care for cannot tell us what they need. We often try to guess their needs using our own logic. But an ancient Chinese parable suggests a different approach. It teaches us a 'know-how of not-knowing' instead of guessing. So we must accept that we do not fully understand them. This humility allows us to listen more deeply and respond better. It matters because true care requires admitting the limits of our knowledge.",
-     "aha": "Trying to solve everyone's problems with your own logic can fail; admitting you don't know everything is actually a skill.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
-     "published": "2026-12-09T11:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "ff2bc00fcb78",
-     "topic": "Society",
-     "emoji": "⚓",
-     "headline": "Why saving refugees can feel like a legal trap",
-     "body": "Rohingya refugees drifted for two weeks before reaching Sri Lanka. Local fishermen rescued them and helped them reach the shore. But authorities treated them as cargo in a trafficking case. So the refugees were locked in a military base under guard. They were denied access to UN aid and legal help. This shows that physical rescue does not guarantee legal safety. It matters because borders often turn humanitarian help into detention.",
-     "aha": "Saving a life at sea does not mean the law will protect that life once they reach shore.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-     "published": "2026-12-07T11:00:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "5a2b142184c5",
-     "topic": "Wow",
-     "emoji": "🌍",
-     "headline": "How one tiny earthquake can trigger another far away",
-     "body": "Scientists have known that distant earthquakes can trigger others. But they did not know why this happened so far away. Researchers studied the tiny particles inside deep geological faults. They found that seismic waves squeeze fluid in these particles. This pressure builds up and weakens the fault over time. So the fault breaks later, even after the waves pass. It matters because this explains why danger lingers long after the quake.",
-     "aha": "Earthquakes do not just push rocks; they squeeze hidden fluids that slowly weaken the ground for future quakes.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-     "published": "2026-12-09T12:31:22.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "2f04e52fe1e8",
-    "topic": "Business",
-    "emoji": "📈",
-    "title": "Can stopping fraud actually help businesses grow faster?",
-    "body": "Companies used to see fraud prevention as just a security cost. But new tools let them verify customers quickly and easily. This reduces friction and helps legitimate users sign up faster. So fraud prevention is becoming a driver for business expansion.",
-    "dig": [
-     {
-      "q": "How does AI verify identity faster?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20verify%20identity%20faster%3F"
-     },
-     {
-      "q": "What are the risks of automated checks?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20the%20risks%20of%20automated%20checks%3F"
-     },
-     {
-      "q": "How does this affect small businesses?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20affect%20small%20businesses%3F"
-     }
-    ],
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-   }
   }
  ],
- "updated": "2026-12-12T00:45:22.951Z"
+ "updated": "2026-12-12T05:02:30.869Z"
 }
