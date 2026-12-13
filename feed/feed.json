@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T13:40:41.175Z",
+   "stories": [
+    {
+     "id": "d9435b160c23",
+     "topic": "Science",
+     "emoji": "⏱️",
+     "headline": "Why perfect clocks might fail due to time’s hidden flaw",
+     "body": "Physicists wonder if time itself has a tiny, unavoidable error. Quantum particles can exist in multiple states at once. But standard theory says measuring forces one single outcome. So researchers tested if gravity causes this sudden collapse. They found this process might limit clock precision. Even a perfect clock could face this fundamental barrier. This helps distinguish new gravity theories from old ones.",
+     "aha": "You'd think time is a steady ruler, but quantum rules might make it fundamentally fuzzy at the smallest scale.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+     "published": "2026-12-13T13:13:20.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "04cb7997a7f1",
+     "topic": "Ethics",
+     "emoji": "📚",
+     "headline": "Why psychology textbooks hide their dark eugenics history",
+     "body": "Most US and Australian psychology textbooks skip a dark chapter. Early psychologists helped create laws for forced sterilization. They wrongly claimed race was a fixed biological trait. But modern genetics shows all humans share 99.9% DNA. So racial categories are social ideas, not biological facts. Professions have apologized, yet textbooks still avoid the truth. This omission prevents students from understanding past scientific harms.",
+     "aha": "Textbooks often present science as purely objective, but its history includes harmful biases that shaped early research methods.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/most-introductory-psychology-textbooks-skip-psychologys-role-in-eugenics-audit-finds/",
+     "published": "2026-12-13T13:00:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "7cae16f4460e",
+     "topic": "History",
+     "emoji": "🐈",
+     "headline": "How a stray cat became a new species",
+     "body": "Scientists found a new cat species in Bolivia. It was the first new cat found in over a century. The animal was initially mistaken for a common stray. This discovery highlights how many species remain unknown. It shows nature still holds surprising secrets for us.",
+     "aha": "Rare discoveries often start with something looking ordinary, reminding us that familiar sights can hide new biological realities.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-13T10:00:00.000Z",
+     "readSec": 21
+    },
+    {
+     "id": "12a42a16c0e2",
+     "topic": "Money",
+     "emoji": "🎄",
+     "headline": "Why families are swapping gifts for simple Christmas fun",
+     "body": "Rising food prices make Christmas dinners much costlier. One woman cut her food budget by two-thirds. She now buys chicken instead of expensive turkey. Parents also buy fewer presents for their children. So families are turning to charity shops for gifts. They now focus on movies and games instead. This shift helps keep the holiday spirit affordable.",
+     "aha": "When money gets tight, the pressure to buy things often reveals that simple shared moments are the real source of holiday joy.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-13T07:12:23.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "362528663f88",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why Demi Moore avoided acting classes for years",
+     "body": "Demi Moore avoided acting classes due to deep fear. She wanted excuses ready if auditions failed. Psychologists call this habit self-handicapping behavior. It protects your ego from direct criticism. But it actually stops you from improving skills. Believing you can grow reduces this defensive habit. Confidence in specific tasks leads to better results.",
+     "aha": "Preparing excuses for failure feels safe, but it quietly blocks the practice needed to actually become skilled.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/demi-moore-says-weird-psychology-kept-her-out-of-acting-classes-early-in-her-career-and-psychologists-have-a-name-for-it/",
+     "published": "2026-12-13T12:00:58.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "b185aafccc44",
+    "topic": "Science",
+    "emoji": "🦴",
+    "title": "What fossilized vomit reveals about ancient sea monsters",
+    "body": "Fossilized vomit shows plesiosaurs visited shallow river deltas. Their stomachs crushed shells into indigestible pellets. This explains why ocean shells appear in river fossils. It reveals how these reptiles actually ate and lived.",
+    "dig": [
+     {
+      "q": "How do scientists identify fossilized vomit?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20scientists%20identify%20fossilized%20vomit%3F"
+     },
+     {
+      "q": "What else lives in ancient river deltas?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20else%20lives%20in%20ancient%20river%20deltas%3F"
+     },
+     {
+      "q": "How do plesiosaurs compare to modern seals?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20plesiosaurs%20compare%20to%20modern%20seals%3F"
+     }
+    ],
+    "source": "ScienceDaily Strange & Offbeat",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+   }
+  },
+  {
    "at": "2026-12-13T06:04:00.329Z",
    "stories": [
     {
@@ -669,104 +757,7 @@
     "url": "https://seg6.space/underlay/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-11T15:29:32.224Z",
-   "stories": [
-    {
-     "id": "424acd8ac60d",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Did skipping college actually pay off for these fellows?",
-     "body": "Larry Summers once called Thiel's fellowship a total waste of money. But Peter Thiel gave young people $100,000 to skip college instead. He wanted them to spend two years building real businesses. Now, thirteen years later, researchers finally looked at the results. They gathered records from 316 fellows to see how they fared. The data will show if this risky bet actually worked. It matters because it challenges our belief that degrees are essential.",
-     "aha": "The value of a degree may depend less on the certificate and more on the specific skills you build while skipping it.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows",
-     "published": "2026-12-11T12:18:39.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "c10f545a6aae",
-     "topic": "Economics",
-     "emoji": "⛽",
-     "headline": "Why do some petrol stations charge you more?",
-     "body": "Drivers in certain areas pay up to 12 pence extra per litre. The Competition and Markets Authority found these are 'blackspots'. These areas have fewer retailers, so competition is weak locally. Regulators call this unfair pricing a 'postcode lottery' for consumers. However, retailers argue rural stations face much higher operating costs. They also provide vital services like food and local jobs. So, is it exploitation or a necessary cost of doing business?",
-     "aha": "You'd think low competition always hurts consumers, but rural stations argue higher prices keep essential services alive in small communities.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-11T13:47:05.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "e2f1dc767209",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Does harsh parenting really make you a psychopath?",
-     "body": "Many people think abusive childhoods create cold, impulsive adult personalities. A new study of 446 adults initially seemed to support this view. But when researchers added basic personality traits, the link vanished. Instead, low conscientiousness, or poor follow-through, explained the struggles. This trait covers planning ahead and staying organized in daily life. So, the problem wasn't a dark personality, but bad habits. This shifts the focus from blame to practical skill improvement.",
-     "aha": "The chaos in adult life often comes from a lack of organizational skills, not from deep-seated emotional coldness or aggression.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/a-2025-study-of-446-u-s-adults-initially-linked-harsh-or-controlling-parenting-to-psychopathic-traits-and-daily-adult-struggles-until-researchers-factored-in-basic-personality-when-the-psy/",
-     "published": "2026-12-11T14:00:01.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "92e204dc8608",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why AI and humans write better stories together",
-     "body": "AI is great at generating wild, creative ideas for stories. But humans are better at keeping the narrative consistent and diverse. Researchers tested groups of people, AI agents, and mixed teams. The mixed groups achieved the best balance of creativity and variety. AI brought imagination, while humans preserved the logical flow. This suggests we should not try to make AI exactly human. Instead, we should leverage their different strengths for better results.",
-     "aha": "Trying to make AI think exactly like humans might actually reduce creativity, whereas combining their different approaches yields better outcomes.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-     "published": "2026-12-11T12:54:29.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "5e309e35a57a",
-     "topic": "Wow",
-     "emoji": "🪐",
-     "headline": "How can a planet simply vanish from view?",
-     "body": "Astronomers found a giant planet orbiting its star every 8 days. For years, they watched it pass in front of the star. But gradually, the planet's appearances became shorter and fainter. By 2026, the planet had completely disappeared from view. It did not leave, but its orbit angle changed slowly. An unseen neighboring planet caused this gravitational wobble. This shows that planetary systems are not perfectly stable clockwork.",
-     "aha": "Planets don't just sit in fixed paths; invisible gravitational forces can tilt their orbits until they hide from our view.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-     "published": "2026-12-10T12:52:44.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "af14a524934d",
-    "topic": "Science",
-    "emoji": "🔮",
-    "title": "Is the universe just a collection of observations?",
-    "body": "Physicists Ernst Mach and Max Planck clashed over reality's nature. Mach argued things only exist as collections of our observations. Quantum mechanics later reopened this old philosophical debate. It challenges the idea that objects exist independently of us.",
-    "dig": [
-     {
-      "q": "What is the thing-in-itself?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20thing-in-itself%3F"
-     },
-     {
-      "q": "How does quantum mechanics affect reality?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20quantum%20mechanics%20affect%20reality%3F"
-     },
-     {
-      "q": "Did Mach win the debate?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Did%20Mach%20win%20the%20debate%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
-   },
-   "try": {
-    "id": "133a879b845c",
-    "name": "Cekura",
-    "emoji": "🎙️",
-    "what": "It is a benchmarking tool for voice AI systems. It specifically measures emotional intelligence in these interactions.",
-    "why": "It helps developers understand how well AI handles human emotions in voice.",
-    "url": "https://news.ycombinator.com/item?id=50840628",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-13T06:04:00.329Z"
+ "updated": "2026-12-13T13:40:41.175Z"
 }
