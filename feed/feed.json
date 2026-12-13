@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T06:04:00.329Z",
+   "stories": [
+    {
+     "id": "7cf23f79cdba",
+     "topic": "Business",
+     "emoji": "🕵️",
+     "headline": "How AI helped thieves drain ₹26 Cr from fintech?",
+     "body": "CBI arrested three people for a massive fintech hack. But the attack used AI to breach the system. So investigators searched nine states to find the money. They found mule accounts and shell companies involved. The money trail led to frozen crypto wallets too. Now agencies are working with partners abroad. This shows AI can make cybercrime faster and bigger.",
+     "aha": "You'd think hackers are lone wolves, but this was a coordinated chain of mules and shell companies.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+     "published": "2026-12-12T19:30:01.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "549b4eba5d64",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why do girls now feel lonelier than boys at school?",
+     "body": "Teenagers feel more isolated at school than before. But the pattern flipped from boys to girls recently. So wealthier nations see the sharpest rise in loneliness. Students from poor homes feel lonely everywhere though. Loneliness links to later mental health problems. Digital changes may be driving this shift. Rich countries are not safe from this social gap.",
+     "aha": "Economic development does not shield young people from social disconnection; the gap is widening in rich nations.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+     "published": "2026-12-13T01:00:40.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "bd9b3d478c77",
+     "topic": "Tech",
+     "emoji": "💻",
+     "headline": "Why is this Windows bug a hacker free-for-all?",
+     "body": "A critical Windows flaw is being exploited massively. Hackers use AI to automate these attacks quickly. So thousands of servers were hit within days. The bug lets them steal credentials and install malware. Unpatched systems are considered already compromised now. Attackers hide in folders to survive fixes. This shows how fast AI can weaponize security gaps.",
+     "aha": "One unpatched server is enough to compromise an entire organization, making speed the only defense.",
+     "source": "Ars Technica Tech",
+     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+     "published": "2026-12-10T21:02:53.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "d581804c6b2d",
+     "topic": "Communication & Persuasion",
+     "emoji": "📚",
+     "headline": "Why did a critic fight for 'shabby' love stories?",
+     "body": "A critic hated the realistic novels of his day. But he wanted exciting, incident-rich romances instead. So he used his power to promote adventure writers. He championed authors like Kipling and Doyle. His book surveys these entertaining surface-level stories. He believes they shape what we read today. Entertainment value matters more than deep theory here.",
+     "aha": "Dissecting a thriller is like dissecting a frog; the fun dies when you analyze it too closely.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
+     "published": "2026-12-11T15:30:00.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "2f46df91b6db",
+     "topic": "Ethics",
+     "emoji": "⚖️",
+     "headline": "Why are AI safety insiders leaving to lobby?",
+     "body": "Former safety staff from top AI labs quit. But they believe companies cannot police themselves. So they joined a nonprofit to push for laws. They want rules to limit dangerous AI development. The goal is to force a slowdown in racing. They cite gaps between promises and internal actions. Legislation is now the main tool for safety.",
+     "aha": "The race to build superhuman AI is a collective action problem that only government policy can solve.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "published": "2026-12-12T18:00:00.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "33daa5e5bda4",
+    "topic": "Science",
+    "emoji": "🌀",
+    "title": "Why do twin cyclones spin opposite ways near the Equator?",
+    "body": "Scientists never see cyclones cross the Equator. But two storms got very close to the midline. They spun in opposite directions next to each other. This rare event challenges our understanding of weather.",
+    "dig": [
+     {
+      "q": "Why can't cyclones cross the Equator?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20can't%20cyclones%20cross%20the%20Equator%3F"
+     },
+     {
+      "q": "How does the Coriolis effect work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20Coriolis%20effect%20work%3F"
+     },
+     {
+      "q": "What happens when storms meet midline?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20happens%20when%20storms%20meet%20midline%3F"
+     }
+    ],
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/"
+   },
+   "try": {
+    "id": "1e81b9b9d4de",
+    "name": "Glance",
+    "emoji": "📱",
+    "what": "It is an open-source web app for old iPads. You can turn an unused device into a wall dashboard.",
+    "why": "It gives new life to old hardware without needing the App Store.",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-13T03:52:59.324Z",
    "stories": [
     {
@@ -669,95 +766,7 @@
     "url": "https://news.ycombinator.com/item?id=50840628",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-11T07:46:49.519Z",
-   "stories": [
-    {
-     "id": "f9d95606b220",
-     "topic": "Business",
-     "emoji": "💸",
-     "headline": "Why does a hit fan maker still lose money?",
-     "body": "Atomberg sells famous fans but has never made a full-year profit. Fans bring in most sales, but new products eat up that cash. Kitchen appliances and an idle motor plant create ongoing heavy losses. A recent small profit came only from a one-time bonus waiver. The company is raising money through a large public stock offer. Most cash goes to investors, leaving less for growth and debt. The IPO buys time, but it does not fix the core problem.",
-     "aha": "A company can have a best-selling product yet still bleed money if new ventures drain its cash.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/can-atomberg-earn-money-beyond-its",
-     "published": "2026-12-11T02:20:32.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "2beb31d7113e",
-     "topic": "Economics",
-     "emoji": "📈",
-     "headline": "Why do prices stay high when gas gets cheaper?",
-     "body": "Gasoline prices recently dropped, giving drivers some financial relief. But the overall cost of living is still climbing steadily. The Labor Department report confirms inflation remains high at 3.7%. This means daily essentials are getting more expensive despite cheaper fuel.",
-     "aha": "Cheaper gas does not stop inflation because other daily costs keep rising independently.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-     "published": "2026-12-10T13:40:28.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "5b428f1293ae",
-     "topic": "Science",
-     "emoji": "🌌",
-     "headline": "Did scientists finally catch a particle of dark matter?",
-     "body": "Dark matter remains one of the universe’s most puzzling mysteries. In 2026, researchers at the LUX-ZEPLIN detector reported a breakthrough. They may have finally detected a single particle of this invisible substance. This finding could help explain how galaxies hold together.",
-     "aha": "Detecting just one particle of dark matter could unlock the secrets of the invisible universe.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-11T07:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "f07c085bb095",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Do personality traits change when depression gets better?",
-     "body": "Psychologists once thought personality traits stayed fixed throughout adult life. A new study tracked patients during psychiatric hospital treatment. As depression symptoms reduced, patients became less neurotic and more outgoing. This shows personality can shift rapidly during intensive psychological interventions. The findings challenge the idea that our core traits are unchangeable.",
-     "aha": "Treating mental health issues might also reshape your personality, not just your mood.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/personality-traits-shift-alongside-depression-symptoms-during-psychiatric-treatm/",
-     "published": "2026-12-10T23:00:28.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "7d02a2199b24",
-     "topic": "Science",
-     "emoji": "🪼",
-     "headline": "How do immortal jellyfish avoid death and aging?",
-     "body": "Immortal jellyfish can reverse their development when stressed or sick. They shrink back into their childhood polyp stage to restart life. Scientists found their cells transform into a type never seen before. This process, called transmorphosis, allows them to avoid aging and death. Specific genes act like switches to control this incredible cellular reset.",
-     "aha": "Immortal jellyfish do not just live long; they biologically revert to childhood to escape death.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
-     "published": "2026-12-10T21:00:00.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "311c91e7dcd3",
-    "topic": "Science",
-    "emoji": "🌍",
-    "title": "How did a dead planet become full of life?",
-    "body": "Scientists trace life's origin from simple chemical reactions on the seafloor. It took billions of years for single cells to become complex organisms. Each step in this process was incredibly unlikely and rare. Understanding this history helps us know if life is common in space.",
-    "dig": [
-     {
-      "q": "How did simple chemicals become living cells?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20simple%20chemicals%20become%20living%20cells%3F"
-     },
-     {
-      "q": "Why are complex cells so rare in the universe?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20complex%20cells%20so%20rare%20in%20the%20universe%3F"
-     },
-     {
-      "q": "What role did alkaline vents play in life?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20role%20did%20alkaline%20vents%20play%20in%20life%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/"
-   }
   }
  ],
- "updated": "2026-12-13T03:52:59.324Z"
+ "updated": "2026-12-13T06:04:00.329Z"
 }
