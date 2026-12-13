@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T03:52:59.324Z",
+   "stories": [
+    {
+     "id": "300f0f34493a",
+     "topic": "Business",
+     "emoji": "🐢",
+     "headline": "How a 194-year-old tortoise reveals secrets of slow ageing?",
+     "body": "Scientists have long struggled to find ways to stop the body from ageing. But a giant tortoise named Jonathan has lived for nearly two centuries. Researchers studied his DNA and found special genes that repair damage. So they looked at his energy cells, which usually get disorganized with age. Yet Jonathan’s energy cells looked as young as a five-year-old tortoise. This suggests his body keeps its energy systems running smoothly for decades. Understanding this could help humans find ways to stay healthier longer.",
+     "aha": "You'd think ageing is just time passing, but a tortoise shows that keeping energy cells young might be the key.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/grandmas-and-the-business-of-warmth-what-can-a-tortoise-teach-us-about-human-ageing-and-more/",
+     "published": "2026-12-13T01:30:45.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "a11e72a5a7c1",
+     "topic": "Health",
+     "emoji": "💉",
+     "headline": "Why does a weight-loss drug lower death risk from infections?",
+     "body": "Doctors want to know if weight-loss drugs offer benefits beyond shrinking waistlines. Researchers compared patients on Mounjaro with those on standard diabetes pills. They found Mounjaro users had much lower risks of heart attacks and strokes. But the biggest surprise was how much less often they got serious infections. So patients on the drug were far less likely to die from infections. This may happen because extra body fat causes inflammation that weakens immunity. The study suggests losing weight might protect the immune system in unexpected ways.",
+     "aha": "Weight-loss drugs might protect you from deadly infections, not just help you fit into smaller clothes.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+     "published": "2026-12-12T13:52:12.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "faf0a30936e3",
+     "topic": "Society",
+     "emoji": "🎓",
+     "headline": "Why do early-career researchers face such high rates of depression?",
+     "body": "A new study found nearly one in three early researchers feel high distress. This rate is two to three times higher than in the general public. The problem appears across different genders, fields, and personal backgrounds. So the issue likely comes from the structure of academic work itself. These researchers face short contracts, heavy competition, and financial strain. They also rely heavily on single supervisors and often feel isolated. This suggests the system, not just individual choices, drives their mental health struggles.",
+     "aha": "The pressure isn't just about studying hard; it's about the unstable, competitive structure of academic jobs.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
+     "published": "2026-12-12T21:00:13.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "a39141c8b72c",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why did fixing brain blood flow fail to improve thinking?",
+     "body": "Doctors thought opening blocked neck arteries would help people think more clearly. They ran a major trial to test this common medical assumption. But patients who had surgery or stents showed no extra cognitive gains. So the brain did not improve just because blood flow was restored. This was surprising because animal studies had hinted at such benefits. The results show that fixing the plumbing does not fix the software. Now doctors must look for other ways to protect brain function.",
+     "aha": "You'd think more blood means better thinking, but the brain needs more than just a clear pipe.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+     "published": "2026-12-11T02:08:24.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "189e1567f9fc",
+     "topic": "Tech",
+     "emoji": "🎞️",
+     "headline": "Why is Kodak bringing back microfilm to fight digital deepfakes?",
+     "body": "Cyberattacks and deepfakes are making digital records feel unsafe and untrustworthy. So Kodak is restarting its microfilm production after three years of silence. The new film is designed to last for up to five hundred years. Unlike digital files, these physical rolls cannot be easily altered or deleted. This makes them a secure backup for governments and libraries. It offers a way to trust records in an age of easy fakes. The revival shows that old technology can solve new digital problems.",
+     "aha": "In an age of easy digital fakes, the hardest thing to fake is a physical piece of film.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
+     "published": "2026-12-11T21:51:53.000Z",
+     "readSec": 33
+    }
+   ],
+   "rabbit": {
+    "id": "b6760e2aa349",
+    "topic": "Science",
+    "emoji": "👽",
+    "title": "Could hostile AI explain why we see no aliens?",
+    "body": "Scientists cannot find any signs of intelligent life in the vast universe. A new theory suggests advanced species might destroy themselves with AI. If every advanced civilization falls to its own technology, the silence makes sense. This idea links our current AI fears to the mystery of the cosmos.",
+    "dig": [
+     {
+      "q": "What is the Fermi Paradox?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Fermi%20Paradox%3F"
+     },
+     {
+      "q": "How could AI end a civilization?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20could%20AI%20end%20a%20civilization%3F"
+     },
+     {
+      "q": "Are there signs of alien tech?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20signs%20of%20alien%20tech%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/"
+   },
+   "try": {
+    "id": "55a6a7542f02",
+    "name": "Not Provided",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a title or text for a 'Try This' card.",
+    "why": "Cannot generate a recommendation without a specific tool or resource.",
+    "url": "https://github.com/Azzurriii/egron",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-12T23:18:57.363Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "source": "Big Think",
     "url": "https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/"
    }
-  },
-  {
-   "at": "2026-12-11T05:00:12.999Z",
-   "stories": [
-    {
-     "id": "de50a1e3c9bc",
-     "topic": "Business",
-     "emoji": "🏢",
-     "headline": "Why will PRISM’s IPO succeed or stumble?",
-     "body": "OYO’s parent PRISM announced a massive ₹1,507 Cr anchor round, sparking market buzz. But the fresh issue will sell only new shares, giving no existing owners a chance to cash out. So the proceeds will mainly pay down debt, not fund new growth projects. But investors wonder if the profit surge is real or just a deferred tax credit boost. So heavy reliance on overseas bookings could hurt when global travel slows. But a diversified brand portfolio may cushion the impact. Finally, competing startup IPOs may split investor money, making PRISM’s test tougher.",
-     "aha": "Debt‑paying IPOs can look safe, yet they may hide limited growth potential.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/oyos-d-street-check-in-quick-commerce-in-2026-more/",
-     "published": "2026-12-11T02:30:08.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "a6b851db5bbb",
-     "topic": "Tech",
-     "emoji": "⚙️",
-     "headline": "How does Alta turn e‑waste into rare earth magnets?",
-     "body": "Alta’s founders wanted a cleaner way to get critical minerals from trash. But traditional refining uses harsh chemicals that damage the environment. So they built a plant that uses biology to separate neodymium, praseodymium, and dysprosium powders. But the process only works at semi‑commercial scale, needing more funding to expand. So investors like Salesforce Ventures see both profit and national‑security value. But the Pentagon’s DARPA contract shows the tech could help the whole periodic table. Finally, if it scales, America could reduce dependence on foreign rare‑earth supplies.",
-     "aha": "Biology can replace chemistry in mining, turning waste into high‑tech power.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-     "published": "2026-12-10T15:15:14.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "6d28695342c3",
-     "topic": "History",
-     "emoji": "📜",
-     "headline": "Why was Bodega Bay a Russian outpost before Hollywood?",
-     "body": "In 1818 Russian explorers named the harbor Port Rumiantsev, marking early settlement. But the Russians left the area in the 1830s because trade costs rose too high. So the abandoned forts were sold in 1841, ending Russia’s Californian presence. But the town later became famous for Hitchcock’s 1963 film, reshaping its image forever.",
-     "aha": "A quiet fishing village once served imperial Russia, long before movie cameras arrived.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
-     "published": "2026-12-09T14:35:17.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "58fce21d6f7e",
-     "topic": "Communication & Persuasion",
-     "emoji": "✍️",
-     "headline": "How did Knausgård turn personal pain into bestselling books?",
-     "body": "Karl Ove Knausgård felt stuck writing only what critics expected. But he decided to write where his emotions burned, exposing raw vulnerability. So his six‑volume memoir resonated with readers craving honest stories. But this openness also freed him from external pressures, letting his voice evolve.",
-     "aha": "Writing your own truth can unlock both creative freedom and audience connection.",
-     "source": "Psyche",
-     "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
-     "published": "2026-12-09T11:01:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "4f368fedcb39",
-     "topic": "Business",
-     "emoji": "⛽",
-     "headline": "How many gas stations can disappear as EVs rise?",
-     "body": "Researchers simulated removing fuel pumps while keeping a few gasoline drivers on the road. But they measured a “convenience distance” to see how far extra travel became. So they found many stations could close before drivers felt inconvenience. But the study warns that the shutdown isn’t simply reversing the EV trend; new challenges appear.",
-     "aha": "Even as EVs grow, a small network of gas stations will still be essential for remaining drivers.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-     "published": "2026-12-10T11:00:00.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "62badf16b724",
-    "topic": "Science",
-    "emoji": "🪐",
-    "title": "Why does a planet’s orbit sometimes hide it from Earth?",
-    "body": "Astronomers watched TOI‑2535 b fade as its transits grew shorter over years. But a neighboring planet’s gravity tilts the orbit, changing the viewing angle. So the planet’s shadow no longer lines up with Earth, making it seem to disappear. But this wobble shows how multi‑planet systems can mask worlds from our eyes.",
-    "dig": [
-     {
-      "q": "Can other hidden planets be found this way?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20other%20hidden%20planets%20be%20found%20this%20way%3F"
-     },
-     {
-      "q": "How does orbital tilt affect climate on such planets?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20orbital%20tilt%20affect%20climate%20on%20such%20planets%3F"
-     },
-     {
-      "q": "What does this mean for future exoplanet surveys?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20does%20this%20mean%20for%20future%20exoplanet%20surveys%3F"
-     }
-    ],
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-   },
-   "try": {
-    "id": "5fab57e5adfe",
-    "name": "Ultra‑wideband Explained",
-    "emoji": "📡",
-    "what": "A blog series teaching how ultra‑wideband (UWB) radio works. It shows how nanosecond pulses measure distances, like Apple’s AirTag.",
-    "why": "Understanding UWB lets you build precise indoor positioning systems without costly hardware.",
-    "url": "https://awill.co/uwb-pt1",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-12T23:18:57.363Z"
+ "updated": "2026-12-13T03:52:59.324Z"
 }
