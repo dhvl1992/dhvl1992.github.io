@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T23:02:34.103Z",
+   "stories": [
+    {
+     "id": "be3cd8a1227f",
+     "topic": "AI",
+     "emoji": "💧",
+     "headline": "Why does OpenAI’s water claim miss the bigger picture?",
+     "body": "OpenAI announced a single ChatGPT query uses a drop of water, sparking curiosity. But the report only measures each prompt, not the massive data centers behind them. So the tiny water figure hides the unknown strain on nearby communities. Yet OpenAI admits it cannot show how any data center affects local water supply. Because community impact depends on total power use, not just per‑query drops. Thus the disclosed numbers give a narrow view, while the real footprint stays hidden. It matters because policymakers need full data to protect local resources.",
+     "aha": "The tiny drop figure looks harmless, but it masks unknown community‑level water and energy stresses.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "published": "2026-12-12T17:24:57.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "aa1619366238",
+     "topic": "Economics",
+     "emoji": "📈",
+     "headline": "How could crypto sneak into your 401(k) now?",
+     "body": "The Labor Department lowered rules that kept risky assets out of retirement plans. But this change opens doors for crypto and private‑equity funds to be offered. So employers may add these volatile investments to employee accounts. Yet the new guardrails still require fiduciaries to act in workers’ best interests. Because of that, advisors must weigh higher returns against greater risk. Therefore some 401(k) plans might soon list crypto options alongside stocks. It matters as retirees could face bigger swings in their savings.",
+     "aha": "Lowered guardrails don’t guarantee crypto inclusion, but they make it legally possible for firms to try.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
+     "published": "2026-12-13T12:15:50.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "fd8998b936b5",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why did India’s 2026 startup IPO boom fizzle?",
+     "body": "Investors expected 2026 to match 2025’s record IPO wave. But geopolitical tension and valuation doubts slowed company listings. So startups like PhonePe and Zepto delayed or cut their offerings. Because investors demanded realistic prices and cash‑flow proof. Thus only 17 firms went public, far below the previous year’s count. And the war between Iran and the US‑Israel coalition hurt market confidence. The slowdown shows future IPOs will hinge on profitability, not hype.",
+     "aha": "High hopes fell short; real earnings and stable geopolitics now drive India’s IPO rhythm.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
+     "published": "2026-12-13T13:21:18.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "fef1c8757797",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How does nostalgia push parents to repeat holiday rituals?",
+     "body": "Researchers wondered why families cling to the same festive customs each year. But they found parents feeling nostalgic felt closer to their kids at that moment. So nostalgic parents spent more time making dumplings and sharing stories. Because that closeness, not mere habit, drove the tradition‑keeping behavior. In experiments, recalling old memories boosted willingness to teach traditions. Listening to 1970s songs increased parent‑child warmth and ritual desire. Thus nostalgia acts as an emotional shortcut to bonding during holidays.",
+     "aha": "Nostalgia isn’t just sentiment; it directly fuels present‑day family bonding activities.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
+     "published": "2026-12-13T19:00:10.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "b11fa12f0392",
+     "topic": "Wow",
+     "emoji": "🌪️",
+     "headline": "Why did twin cyclones spin opposite ways side by side?",
+     "body": "Scientists spotted two storms near the Equator, each rotating opposite directions. But the Coriolis effect, which normally spins storms, drops to zero at the Equator. So it seemed impossible for cyclones to form there at all. Yet both storms already existed and approached the midline together. Because surrounding wind patterns pushed them toward each other, they supported one another. Thus the storms maintained strength despite the weak spin‑up zone. Their rare dance shows storms can survive near the Equator under special conditions.",
+     "aha": "Even where Earth’s spin offers no help, neighboring storms can boost each other’s power.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+     "published": "2026-12-11T21:00:37.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "3c588660b16d",
+    "topic": "AI",
+    "emoji": "🕵️",
+    "title": "What does the rise of AI‑driven cyberattacks mean for everyday security?",
+    "body": "AI tools now launch attacks on unemployment portals, CIA systems, and crypto exchanges. But platforms like Artex, meant for testing, are being repurposed by hackers. So malicious code spreads quickly after the original source is removed. Because AI can plan and execute missions autonomously, defenses must adapt faster.",
+    "dig": [
+     {
+      "q": "How can organizations detect AI‑generated threats?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20organizations%20detect%20AI%E2%80%91generated%20threats%3F"
+     },
+     {
+      "q": "What safeguards exist for open‑source AI tools?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20safeguards%20exist%20for%20open%E2%80%91source%20AI%20tools%3F"
+     },
+     {
+      "q": "Will regulations limit AI use in hacking?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Will%20regulations%20limit%20AI%20use%20in%20hacking%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/"
+   },
+   "try": {
+    "id": "9ed300713719",
+    "name": "PlainWeb",
+    "emoji": "🌐",
+    "what": "PlainWeb is a server‑less web that stores pages across many user nodes. It lets anyone browse built‑in .plain sites or publish .pwb pages without central servers.",
+    "why": "It lets you explore a truly decentralized internet where no single point can shut you down.",
+    "url": "https://github.com/plainprince/pwb",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-13T13:40:41.175Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-12T00:45:22.951Z",
-   "stories": [
-    {
-     "id": "6372549b903f",
-     "topic": "Math",
-     "emoji": "🧮",
-     "headline": "How is AI reshaping mathematical breakthroughs?",
-     "body": "Mathematicians felt overwhelmed by a flood of AI‑generated proofs. But companies like OpenAI and Anthropic quietly pushed code updates instead of press releases. So in early December, Anthropic disproved a long‑standing problem with a counterexample. Then OpenAI announced a four‑dimensional shape that shattered a classic conjecture. Soon after, Princeton received millions of lines of Lean code solving singularities. Later, an Anthropic researcher claimed AI helped prove the Riemann hypothesis and abc conjecture. All these moves show AI can produce proofs faster, though verification still lags.",
-     "aha": "AI can draft proofs at record speed, but human trust still hinges on checking the details.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-     "published": "2026-12-11T16:15:03.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "10235f027a93",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why did InCred’s IPO attract massive institutional demand?",
-     "body": "Investors saw InCred’s fresh capital as a boost for its lending business. But the IPO offered only a limited share quota for retail buyers. So institutions snapped up most shares, driving a 4.41‑times oversubscription. Meanwhile, employees nearly filled their reserved shares, showing internal confidence. The company’s profit jump and revenue growth added credibility to the offer. Thus the strong financials and growth plan convinced big investors to bid heavily. The result: a well‑subscribed IPO that fuels future loan expansion.",
-     "aha": "Strong earnings can turn a modest share pool into a bidding war among big investors.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
-     "published": "2026-12-11T14:40:56.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "022f6b0c68f6",
-     "topic": "Society",
-     "emoji": "🦟",
-     "headline": "How do beer and festivals make you a mosquito magnet?",
-     "body": "Scientists wanted to know why some people get bitten more often. But they discovered that drinking beer, using cannabis, and sharing beds increase attraction. So they studied 465 festival‑goers at a Dutch music event. The data showed those habits correlated with higher bite counts than sunscreen use. Researchers linked the effect to body odor changes from alcohol and heat. Thus party habits create scents that mosquitoes find irresistible. The finding suggests simple lifestyle tweaks can reduce bite risk.",
-     "aha": "Your night out may attract mosquitoes more than sunscreen, because alcohol changes your scent.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-     "published": "2026-12-11T16:25:10.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "ca9a7cd206d4",
-     "topic": "Geopolitics",
-     "emoji": "🚍",
-     "headline": "Why did Zelensky label the bus strike ‘insane’?",
-     "body": "A Russian missile hit a passenger bus in Zaporizhzhia, killing twenty people. But the attack targeted civilians, prompting Zelensky to call it savage and insane. So the incident sparked calls for Christmas‑time ceasefires backed by the US president. Meanwhile, both sides discussed limited pauses, though fighting continues elsewhere. The tragedy highlighted the human cost of the war amid holiday peace hopes. Thus the strike intensified international pressure for temporary truces. Its impact shows how single events can shape diplomatic negotiations.",
-     "aha": "Even amid ceasefire talks, isolated attacks can swing public opinion and diplomatic moves.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-11T22:21:56.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "6d75da55df83",
-     "topic": "Money",
-     "emoji": "📊",
-     "headline": "How does the latest CPI report affect everyday prices?",
-     "body": "Economist Ken Rogoff explained the new Consumer Price Index numbers. But he noted that inflation trends still influence buying power for families. So the report’s modest rise suggests prices aren’t soaring as fast as before. Yet core categories like food and housing remain stubbornly high. Therefore policymakers watch these figures to decide interest‑rate moves. Consequently, borrowers and savers feel the ripple in loan costs and savings rates. In short, CPI shifts signal how affordable everyday goods will be soon.",
-     "aha": "CPI tweaks can subtly shift loan rates, directly touching household budgets.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
-     "published": "2026-12-11T11:38:54.000Z",
-     "readSec": 30
-    }
-   ],
-   "rabbit": {
-    "id": "b1c333d58660",
-    "topic": "Science",
-    "emoji": "🧬",
-    "title": "What does a rare memory gene reveal about recall?",
-    "body": "Scientists traced a man’s extraordinary memory to a single genetic mutation. But when they inserted that mutation into mice, the rodents remembered longer. So the experiment proved the gene directly boosts recall ability across species. Thus the discovery links a tiny DNA change to powerful memory enhancement.",
-    "dig": [
-     {
-      "q": "Can this gene be safely edited in humans?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20gene%20be%20safely%20edited%20in%20humans%3F"
-     },
-     {
-      "q": "What other traits might single mutations affect?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20other%20traits%20might%20single%20mutations%20affect%3F"
-     },
-     {
-      "q": "How does memory improvement impact learning strategies?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20memory%20improvement%20impact%20learning%20strategies%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   },
-   "try": {
-    "id": "8cd024ef4b66",
-    "name": "Underlay",
-    "emoji": "💻",
-    "what": "Underlay runs Arch Linux full‑screen on a Mac without dual‑booting. It downloads, installs, and launches Linux instantly, using the Mac’s GPU.",
-    "why": "It lets Mac users experience Linux speed and integration with a single click.",
-    "url": "https://seg6.space/underlay/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-13T13:40:41.175Z"
+ "updated": "2026-12-13T23:02:34.103Z"
 }
