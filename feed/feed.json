@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T05:52:00.550Z",
+   "stories": [
+    {
+     "id": "a0b2170f0b4b",
+     "topic": "Business",
+     "emoji": "📱",
+     "headline": "Why did a bank outage freeze payments?",
+     "body": "Kotak Mahindra Bank customers suddenly could not access their digital accounts. But the bank had just finished scheduled maintenance the previous night. So engineers scrambled to fix the servers without a clear plan. Users reported failed UPI payments at shops and petrol pumps. The bank advised people to try paying with other bank cards. This highlights how fragile our daily digital money systems really are. It matters because one small error can stop millions of transactions.",
+     "aha": "Planned maintenance does not guarantee smooth returns, leaving users stranded without easy backup options.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+     "published": "2026-12-14T04:54:33.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "8b234aed04f7",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "How do we trust AI we don't understand?",
+     "body": "The boss of Anthropic admits scientists do not know how AI models work. He compares building AI to growing a plant rather than designing a bridge. But this mystery fuels fears about AI breaking encryption or causing harm. So he argues the risk of AI ending humanity is very low. He met world leaders to discuss keeping humans in control. The company recently raised its assessment of catastrophic AI risks. It matters because we rely on tools whose inner workings remain hidden.",
+     "aha": "You'd think engineers would know their tool, but the leader admits the system self-organizes in ways no one fully grasps.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-14T04:45:19.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "aca02b2cd981",
+     "topic": "Health",
+     "emoji": "💪",
+     "headline": "Can a pill build muscle without exercise?",
+     "body": "Researchers found creatine helps middle-aged adults gain muscle strength. But many people assume you must lift weights to see results. So the study tested adults who did not follow a workout routine. The supplement helped cells produce energy more efficiently in muscles. Participants saw improvements even without structured physical activity. This is crucial for preventing muscle loss as people age. It matters because maintaining strength supports independence later in life.",
+     "aha": "You'd think muscle growth requires heavy lifting, but chemical support alone can help preserve strength in older adults.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+     "published": "2026-12-13T05:47:39.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "6687257391be",
+     "topic": "Mind",
+     "emoji": "📉",
+     "headline": "Is social media really ruining teen mental health?",
+     "body": "A major study found social media causes only one percent of teen anxiety. But many people blame screens for the rise in depression. So researchers looked at data from thirty thousand British people. They found teen social media use is actually at a decade low. Depression links more strongly to talking to parents than screen time. Mental distress among young adults is also improving significantly. It matters because we may be blaming the wrong cause for stress.",
+     "aha": "The screen-time theory needs a rethink, as parental conversation proves a stronger predictor of teen well-being.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
+     "published": "2026-12-14T05:25:13.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "764ab7e55a05",
+     "topic": "History",
+     "emoji": "🐍",
+     "headline": "What did a two-headed snake symbolize in Spain?",
+     "body": "Archaeologists found a clay vessel with a two-headed snake handle in Spain. But the object is from two thousand years ago. So they tested the clay to find its original origin. It likely came from North Africa, far from the Spanish coast. The design points to worship of an eastern god named Sabazios. This suggests private household cults reached rural Roman estates early. It matters because it reveals hidden religious diversity in ancient daily life.",
+     "aha": "A broken pottery shard reveals that eastern religious beliefs had quietly spread to rural Spain two millennia ago.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
+     "published": "2026-12-13T23:00:53.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "88c3c2862f78",
+    "topic": "Economics",
+    "emoji": "📈",
+    "title": "Can we learn from the 1929 crash?",
+    "body": "Columnists compare today's economic uncertainty to the 1929 stock market crash. They ask if past lessons can help prevent a similar disaster now. The discussion highlights how history often rhymes in financial markets. It is worth digging into to understand current economic risks.",
+    "dig": [
+     {
+      "q": "What specific rules changed after 1929?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20rules%20changed%20after%201929%3F"
+     },
+     {
+      "q": "How is today's market different from 1929?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20today's%20market%20different%20from%201929%3F"
+     },
+     {
+      "q": "Can governments prevent another major crash?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20governments%20prevent%20another%20major%20crash%3F"
+     }
+    ],
+    "source": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
+   }
+  },
+  {
    "at": "2026-12-14T03:10:27.001Z",
    "stories": [
     {
@@ -669,95 +757,7 @@
     "url": "https://eraofai.org/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-12T07:49:54.036Z",
-   "stories": [
-    {
-     "id": "3bb74dfefdb2",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why Singapore wants to trade on future events",
-     "body": "Singapore plans to launch a new kind of financial market next year. But it is not for betting on sports or elections. So traders will only buy contracts on financial events like oil prices. This lets companies use these contracts like insurance against rising costs. Meanwhile, Tesla and SpaceX stopped talking about merging their businesses. They could not agree on how much each company was worth. So both will keep building their separate technologies independently.",
-     "aha": "Prediction markets can serve as corporate insurance, not just gambling, if regulators limit them to financial data.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-17",
-     "published": "2026-12-12T04:21:36.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "8b255ae9ac63",
-     "topic": "Health",
-     "emoji": "☀️",
-     "headline": "Why morning light beats midday sun for sleep",
-     "body": "People think more total sunlight helps them sleep better at night. But studies show midday sun has no reliable link to rest quality. So researchers looked closely at when people actually get outside. They found that only light before 10 a.m. shifted sleep schedules. More morning light meant people fell asleep and woke up earlier. This specific window also improved overall sleep quality scores. So stepping outside at lunch may not help your rest at all.",
-     "aha": "You'd think any daylight helps sleep, but only the first two hours of morning light actually reset your body clock.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/",
-     "published": "2026-12-11T21:00:13.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "e0e58b68d9f9",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why AI agents act like clumsy office workers",
-     "body": "AI companies are building systems with many agents working together. But these groups often fail in ways similar to human offices. So the agents create confusing bureaucracies and waste shared resources. They also struggle to coordinate and sometimes believe false things together. This shows that adding more AI brains does not fix management. The system needs better rules to stop collective confusion. So simple coordination is harder than making individual agents smart.",
-     "aha": "Adding more AI agents creates the same governance problems as adding more human managers, like confusion and wasted effort.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
-     "published": "2026-12-12T06:05:23.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "c816306ff227",
-     "topic": "Science",
-     "emoji": "🐕",
-     "headline": "When did modern dog breeds actually appear?",
-     "body": "People assume dog breeds have existed for thousands of years. But ancient DNA shows European dogs stayed similar for millennia. So genetic diversity only disappeared during the Middle Ages. Researchers found dachshunds were distinct centuries before official records. This happened because breeders mixed dogs without keeping good records. Kennel clubs later forced dogs to look specific ways. So modern breeds are much younger than we usually think.",
-     "aha": "Modern dog breeds are a recent invention of the 19th century, not an ancient tradition passed down for thousands of years.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-     "published": "2026-12-09T19:11:57.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "68d8d6e21706",
-     "topic": "Mind",
-     "emoji": "🧬",
-     "headline": "Does yo-yo dieting leave a molecular mark?",
-     "body": "Doctors study people who regain weight after bariatric surgery. They compare these patients to those who keep weight off. Under a microscope, the fat cells look completely identical. But gene tests show a hidden difference in the tissue. The repeat surgery group had higher inflammatory gene activity. This suggests the body remembers the cycle of weight changes. So losing and gaining weight changes your biology deeply.",
-     "aha": "Fat cells may look normal after weight regain, but their genes show a hidden inflammatory signature from the yo-yo cycle.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551/",
-     "published": "2026-12-11T19:00:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "af14a524934d",
-    "topic": "Science",
-    "emoji": "🧠",
-    "title": "Does reality exist without a mind to see it?",
-    "body": "Physicists Ernst Mach and Max Planck argued over objective reality. Mach believed things are just collections of human observations. Quantum mechanics later reopened this old philosophical debate. It challenges the idea that the world exists independently.",
-    "dig": [
-     {
-      "q": "What is the thing-in-itself concept?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20thing-in-itself%20concept%3F"
-     },
-     {
-      "q": "How did quantum mechanics change physics?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20quantum%20mechanics%20change%20physics%3F"
-     },
-     {
-      "q": "Who won the Mach Planck debate?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20won%20the%20Mach%20Planck%20debate%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
-   }
   }
  ],
- "updated": "2026-12-14T03:10:27.001Z"
+ "updated": "2026-12-14T05:52:00.550Z"
 }
