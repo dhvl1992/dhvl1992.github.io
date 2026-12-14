@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T03:10:27.001Z",
+   "stories": [
+    {
+     "id": "cc6bc586b32c",
+     "topic": "Business",
+     "emoji": "🛒",
+     "headline": "Why is a small grocery startup beating giants?",
+     "body": "Big quick commerce apps are cutting cities and laying off staff now. But a young startup called FirstClub is raising huge money instead. It sells fewer, higher-quality items rather than everything under the sun. So customers pay more for better food and order bigger baskets. This model seems to make money without burning cash on discounts. Investors now value it at over half a billion dollars. It proves that selling less but better can beat selling everything cheaply.",
+     "aha": "You'd think more products mean more sales, but FirstClub shows that fewer, premium items can actually drive higher profits.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+     "published": "2026-12-13T05:30:15.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "4287848c9aa5",
+     "topic": "Geopolitics",
+     "emoji": "🤝",
+     "headline": "Can trade deals fix a broken diplomatic relationship?",
+     "body": "India and Canada had a tense relationship for several years. But Prime Minister Modi recently visited Canada for the first time in ten years. They announced a major trade deal to cut most tariffs between them. However, protests broke out from some members of the Indian diaspora. So the warm welcome was mixed with serious political disagreements. Both countries want economic growth but have deep security concerns. The deal shows that money can rebuild bridges even when politics are hard.",
+     "aha": "Trade agreements can act as a reset button for diplomatic relations, even when human rights and security issues remain unresolved.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
+     "published": "2026-12-13T20:45:08.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "1dd455110c57",
+     "topic": "Society",
+     "emoji": "📝",
+     "headline": "How did AI cheating break South Korea's exam system?",
+     "body": "South Korea's national exam is the gateway to good jobs and status. But students started using smart glasses and hidden cameras to cheat. Authorities found over a hundred violations during the recent test. So the education minister resigned in the wake of the scandal. The president now wants to redesign the entire exam system from scratch. This forces the country to rethink what learning really means. The crisis shows that technology can break old testing methods faster than they can adapt.",
+     "aha": "When a society relies on one high-stakes test for life outcomes, any new cheating tool can trigger a total system collapse.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
+     "published": "2026-12-13T14:29:02.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "8221e6c90816",
+     "topic": "Wow",
+     "emoji": "🦕",
+     "headline": "What do fossilized plesiosaur vomit reveal about ancient sea life?",
+     "body": "Scientists found fossilized vomit from plesiosaurs near the coast of Norway. The vomit contained shells from animals that lived in salty ocean water. But the fossils were found in ancient river delta deposits. This puzzle suggested the plesiosaurs traveled to shallow, fresh water areas. They likely went there to spit out hard shells they could not digest. This behavior is similar to how modern seals handle indigestible parts. The discovery proves these ancient reptiles had complex hunting and digestion habits.",
+     "aha": "Fossilized vomit can reveal animal behavior and migration patterns that bones alone cannot explain.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+     "published": "2026-12-13T05:47:04.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "e4629f144fc0",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why does a comfortable life feel soulless and empty?",
+     "body": "A young man had a good job, money, and friends. But he felt a deep, nagging sense that something was wrong. He spent months in a repetitive cycle of drinking and boredom. This feeling was not caused by a single bad event. It was the weight of a life lacking deeper meaning. The article explores why short-term pleasure does not equal happiness. It suggests we need to distinguish between fleeting fun and lasting satisfaction.",
+     "aha": "External success like money or comfort cannot fill the void of internal meaning or purpose.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
+     "published": "2026-12-13T14:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "88c3c2862f78",
+    "topic": "Economics",
+    "emoji": "📉",
+    "title": "Can 1929 lessons prevent a modern crash?",
+    "body": "Andrew Ross Sorkin compares today's markets to the 1929 crash. He looks for similar patterns in current economic uncertainty. Understanding history might help avoid future financial disasters. It is worth digging into what actually caused the 1929 collapse.",
+    "dig": [
+     {
+      "q": "What caused the 1929 stock market crash?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20caused%20the%201929%20stock%20market%20crash%3F"
+     },
+     {
+      "q": "How is today's market similar to 1929?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20today's%20market%20similar%20to%201929%3F"
+     },
+     {
+      "q": "What lessons did we learn from 1929?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20lessons%20did%20we%20learn%20from%201929%3F"
+     }
+    ],
+    "source": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
+   },
+   "try": {
+    "id": "47cf490993af",
+    "name": "Big Think",
+    "emoji": "💡",
+    "what": "It is a platform featuring insights from world experts. You can read and watch articles on philosophy and life.",
+    "why": "It helps you understand complex ideas through simple, engaging stories.",
+    "url": "https://no-slop-ui.dev/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-13T23:02:34.103Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "source": "Aeon",
     "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
    }
-  },
-  {
-   "at": "2026-12-12T05:02:30.869Z",
-   "stories": [
-    {
-     "id": "9f8541e43122",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why did Indian startups raise nearly double funding in one week?",
-     "body": "Investors noticed a sudden surge in startup deals, but many wondered why funding jumped so fast. Fintech companies grabbed most of the money, so they became the week’s headline winners. The total raised hit $410 million, but that was almost twice last week’s $219 million. Deal count also rose 55%, so more startups got investor attention. Raphe mPhibr turned into India’s first defence tech unicorn, raising ₹200 crore. Its valuation hit $2.3 billion, so confidence in defence tech grew sharply. The boom shows broad investor appetite, but sustainability remains uncertain.",
-     "aha": "A funding spike can signal confidence, yet rapid growth may hide future market corrections.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
-     "published": "2026-12-12T03:30:14.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "8bc7fa13eda3",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "How did tax cuts fail to boost Indian wages and jobs?",
-     "body": "The government cut corporate tax from 30% to 22%, hoping companies would invest more. Companies posted record profits, but employment and wage growth barely moved. Prime Minister criticized firms for not creating enough jobs, so scrutiny increased. Decathlon entered India with cheap sports gear, beating Nike and Adidas. Its low-price model succeeded, so it now earns more than global rivals. Delimitation will add many new lawmakers, meaning higher public spending soon. Farmers see higher food prices, yet their earnings stay low, showing hidden trade‑offs.",
-     "aha": "You’d think tax cuts would spur hiring, but profits rose while wages stayed flat.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/economics-of-delimitation-atomberg-ipo-and-more/",
-     "published": "2026-12-12T01:30:37.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "8e027f721ea6",
-     "topic": "History",
-     "emoji": "🛰️",
-     "headline": "How did spy satellites help keep the Cold War from exploding?",
-     "body": "An American plane was shot down over Soviet airspace, raising tension dramatically. The crew survived, but the mission proved risky aerial spying was unsustainable. US leaders wanted reliable intel, so they turned to high‑altitude satellites. Eisenhower promoted an “Open Skies” idea, yet Soviets rejected it outright. Sputnik’s launch pushed the US to fast‑track satellite cameras for space use. Space was seen as neutral, so satellites could gather data without violating airspace. This shift turned reconnaissance into a global norm, reducing direct confrontations.",
-     "aha": "Space became a diplomatic middle ground, turning dangerous overflights into peaceful observation.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
-     "published": "2026-12-11T14:27:25.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "44aed5a88bdf",
-     "topic": "Tech",
-     "emoji": "⚛️",
-     "headline": "Why is Google building a quantum computer at MIT in 2028?",
-     "body": "Google has built powerful quantum machines since 2012, but never sold one. MIT needed a dedicated system, so Google agreed to construct it on campus. Quantum bits, or qubits, can hold many states, making calculations faster than regular bits. However, qubits are fragile, so the hardware requires complex maintenance. Google will install the machine next year, aiming for operation by 2028. The deal promises breakthroughs in chemistry and finance, but also threatens current encryption. If successful, quantum computing could reshape scientific research and security alike.",
-     "aha": "Quantum computers promise massive speed, yet their fragility means they remain experimental tools.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-     "published": "2026-12-09T20:36:12.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "02a3bc312b5c",
-     "topic": "Mind",
-     "emoji": "👩‍\ud83d",
-     "headline": "How do landscapes instantly change women’s mate preferences?",
-     "body": "Researchers showed women videos of lush forests, then measured facial attraction choices. The rich scenery made participants favor more masculine faces, but disaster scenes flipped the trend. Masculine features signal strong genes but also higher testosterone, which can weaken immunity. Women balance genetic benefits against potential parenting investment, preferring less masculine men for stability. Environmental cues act like a switch, instantly shifting the trade‑off decision. The study suggests mate choices adapt quickly to perceived resource availability. Thus, attraction isn’t fixed; it flexes with the surrounding world’s demands.",
-     "aha": "Our preferences can pivot in seconds, showing attraction is a dynamic survival tool.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/environmental-cues-rapidly-alter-women-s-preferences-for-masculine-faces/",
-     "published": "2026-12-11T23:00:17.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "c6aecaa8b0f8",
-    "topic": "AI",
-    "emoji": "🤖",
-    "title": "What does GPT‑6.3 Astra’s native video and audio mean?",
-    "body": "OpenAI’s new model processes video and sound together, not as separate frames or transcripts. This lets it detect tone changes and match sounds to actions instantly. The model uses fewer tokens, making video analysis faster and cheaper. It also improves coding, 3D modeling, and long‑term task handling, expanding creative possibilities.",
-    "dig": [
-     {
-      "q": "How does native video processing cut token costs?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20native%20video%20processing%20cut%20token%20costs%3F"
-     },
-     {
-      "q": "Can GPT‑6.3 edit videos in real time?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20GPT%E2%80%916.3%20edit%20videos%20in%20real%20time%3F"
-     },
-     {
-      "q": "What industries will benefit most from this capability?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20industries%20will%20benefit%20most%20from%20this%20capability%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-   },
-   "try": {
-    "id": "513eea7458e9",
-    "name": "Skiva Retro Game Console",
-    "emoji": "🕹️",
-    "what": "A home‑built console using a Raspberry Pi 5 and NFC tags for each game. Kids tap personal cards to load profiles and set daily play limits.",
-    "why": "It turns gaming into a tangible, time‑controlled experience without ads.",
-    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-13T23:02:34.103Z"
+ "updated": "2026-12-14T03:10:27.001Z"
 }
