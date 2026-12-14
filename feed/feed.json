@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T13:58:06.991Z",
+   "stories": [
+    {
+     "id": "ddd43bc107c4",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Does high IQ actually measure less ability?",
+     "body": "Psychologists wondered if IQ tests work the same for everyone. They analyzed data from over 42,000 children to find out. Usually, good scores on one test predict good scores on others. But for the smartest kids, this link seemed to weaken. So, general intelligence explained less of their specific results. This suggests high ability might rely on specialized skills. It matters because test manuals assume equal reliability for all.",
+     "aha": "You'd think a higher IQ means a stronger link to general ability, but the data suggests the opposite.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
+     "published": "2026-12-14T12:00:23.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "c0cddf7e692b",
+     "topic": "Science",
+     "emoji": "🦴",
+     "headline": "Why ancient hunters ate a wide variety of food",
+     "body": "Scientists thought ancient people ate diverse foods only when hungry. But bones from 45,000 years ago in Australia told a different story. Hunters ate many animals like wallabies, snakes, and turtles. They carefully chose only the most nutritious parts to eat. This choosiness showed they had plenty of food, not scarcity. So, variety was a smart strategy for unpredictable rainfall. It proves flexibility helped them survive in changing climates.",
+     "aha": "Eating many different foods was a sign of abundance and smart planning, not desperation.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+     "published": "2026-12-14T10:57:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "345c6238cbdd",
+     "topic": "Health",
+     "emoji": "💊",
+     "headline": "How a diabetes drug fights heart inflammation fast",
+     "body": "Doctors knew diabetes drugs helped hearts but not how they worked. Researchers tested SGLT2 inhibitors on sixteen women with obesity. They looked for sticky clusters of immune cells in the blood. These clusters usually cause inflammation and damage blood vessels. The drug significantly reduced these harmful clusters in two weeks. This was the first direct proof of this immune effect. It helps doctors understand how the drug protects the heart.",
+     "aha": "A common blood sugar medicine quietly changes your immune system to protect your heart.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+     "published": "2026-12-14T13:19:35.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "3df25fbcde10",
+     "topic": "Society",
+     "emoji": "🦜",
+     "headline": "Why exotic parakeets are conquering European cities",
+     "body": "Wild parakeets from the Himalayas now fill European cities. Legends blame Jimi Hendrix or movie crews for releasing them. Maps show dense populations in London and southern England. The birds are spreading into Germany, France, and Hungary. They thrive in urban parks and adapt to city life. This invasion reflects how humans view sudden changes. It shows how easily exotic species can establish new homes.",
+     "aha": "The spread of these birds is a mirror for how society handles unexpected change.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/strange-maps/jimi-and-the-parakeets/",
+     "published": "2026-12-14T02:09:29.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "19c7975a932a",
+     "topic": "Economics",
+     "emoji": "📉",
+     "headline": "Can 1929 lessons prevent another economic crisis?",
+     "body": "A financial columnist compares today's markets to 1929. He looks for parallels in current economic uncertainty. The goal is to see if we can avoid a crash. History often repeats itself in financial markets. Understanding past mistakes might help us now. This analysis aims to avert future economic disasters.",
+     "aha": "Studying past crashes is not just history; it is a tool for preventing the next one.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+     "published": "2026-12-11T10:00:00.000Z",
+     "readSec": 22
+    }
+   ],
+   "rabbit": {
+    "id": "10271cf83e67",
+    "topic": "Mind",
+    "emoji": "🌀",
+    "title": "Do psychedelics improve brain flexibility after use?",
+    "body": "A study found psychedelic users scored higher on executive function tests. This was true for both past and recent users. The number of times used did not change the results. It suggests these drugs might help brains reorganize better.",
+    "dig": [
+     {
+      "q": "Do psychedelics permanently change brain structure?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20psychedelics%20permanently%20change%20brain%20structure%3F"
+     },
+     {
+      "q": "How does this compare to meditation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20compare%20to%20meditation%3F"
+     },
+     {
+      "q": "Are there risks to frequent use?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20risks%20to%20frequent%20use%3F"
+     }
+    ],
+    "source": "PsyPost",
+    "url": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/"
+   },
+   "try": {
+    "id": "6c9fe37f163c",
+    "name": "Laser Logic Puzzle Game",
+    "emoji": "🔦",
+    "what": "It is a logic puzzle game where you guide lasers. You use mirrors and portals to solve the levels.",
+    "why": "It is a fun way to test your spatial reasoning and problem-solving skills.",
+    "url": "https://lasergrid.app/?from=rd-hn2",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-14T05:52:00.550Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "url": "https://www.isochrone.dk/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-12T14:57:56.432Z",
-   "stories": [
-    {
-     "id": "e5dac4b4819b",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "Does reality exist when nobody is looking at it?",
-     "body": "Most people believe objects exist independently of our minds. But ancient Indian texts and later philosophers argued mind and matter are linked. In the 1900s, physicists Ernst Mach and Max Planck fought over this idea. Mach rejected the idea of an objective world separate from observation. Planck insisted science describes a real, external universe. Quantum mechanics later reopened this debate with surprising results. The answer challenges common sense about what is truly real.",
-     "aha": "You’d think physics settled reality, but quantum mechanics suggests observation might help create it.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-     "published": "2026-12-11T11:00:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "d26f14ffd795",
-     "topic": "Mind",
-     "emoji": "🚫",
-     "headline": "Why saying no might be the key to your happiness",
-     "body": "Eve Plumb credits her parents for letting her say no to work. This boundary helped her survive a high-pressure acting career. Psychologists say constantly pleasing others drains your emotional energy. A Swedish study tested a program teaching people to set limits. Participants learned to voice needs firmly without being aggressive. Those who practiced showed lower anxiety and higher well-being. The benefits lasted for a full year after the training ended.",
-     "aha": "Saying no is not rude; it is a skill that protects your mental health.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/52-years-after-the-brady-bunch-eve-plumb-says-the-power-to-say-no-is-everything-and-psychology-says-she-is-right/",
-     "published": "2026-12-12T13:00:05.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "b6eb3b962eac",
-     "topic": "Business",
-     "emoji": "🏭",
-     "headline": "Why human code review is failing AI software factories",
-     "body": "AI agents now write code much faster than humans can read. Old methods of checking every line simply cannot keep up. Studies show developers often trust AI advice even when it is wrong. Building for speed without quality leads to broken software releases. Experts suggest a 'dim factory' model for better results. In this model, humans only check key decision points. This approach balances speed with confidence in the final product.",
-     "aha": "Quality comes from designing the system well, not from checking every single line.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-     "published": "2026-12-11T18:23:07.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "1f86b7f1a5da",
-     "topic": "Business",
-     "emoji": "🏨",
-     "headline": "Why a global hotel giant is betting on OYO",
-     "body": "Marriott International invested in OYO’s parent company, PRISM. This move adds a major global player to the IPO. Marriott is interested in PRISM’s technology and international reach. PRISM is expanding into mid-scale and upscale hotel segments. The IPO funds will help repay existing debts quickly. Other investors, including government bodies, also joined the deal. This signals strong confidence in India’s growing hospitality market.",
-     "aha": "Global giants are now seeing Indian tech platforms as key partners for expansion.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
-     "published": "2026-12-12T13:57:43.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "c4d283eb6713",
-     "topic": "AI",
-     "emoji": "🎬",
-     "headline": "Why AI fan films lack the charm of human ones",
-     "body": "New AI videos like 'Desi Batman' are gaining attention online. They are cheap to make, costing only a few hundred rupees. However, they lack the heart of traditional fan-made movies. Old fan films had a unique, homespun ingenuity that felt real. AI videos often look like pale imitations of big studio hits. The missing element is the human effort behind the creation. This shows that technology alone cannot replace creative passion.",
-     "aha": "The value of a fan film is not just the image, but the human effort behind it.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-     "published": "2026-12-12T12:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "70775d0f46a8",
-    "topic": "Science",
-    "emoji": "🕵️",
-    "title": "How to spot fake data in scientific papers",
-    "body": "Researchers found a way to detect unreported random data. They used code to check figures in published papers. This method revealed hundreds of potentially flawed studies. It helps ensure scientific research remains trustworthy and honest.",
-    "dig": [
-     {
-      "q": "How does RNG detection work in code?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20RNG%20detection%20work%20in%20code%3F"
-     },
-     {
-      "q": "What penalties exist for data fabrication?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20penalties%20exist%20for%20data%20fabrication%3F"
-     },
-     {
-      "q": "Can AI find other types of fraud?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20find%20other%20types%20of%20fraud%3F"
-     }
-    ],
-    "source": "Hacker News",
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
-   },
-   "try": {
-    "id": "791b4facd4fc",
-    "name": "AI Era",
-    "emoji": "📅",
-    "what": "It is an open timeline of artificial intelligence history. It covers events from 1700 to the present day. Each event includes sources and is reviewed by humans.",
-    "why": "It is a great way to see how far AI has come in one place.",
-    "url": "https://eraofai.org/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-14T05:52:00.550Z"
+ "updated": "2026-12-14T13:58:06.991Z"
 }
