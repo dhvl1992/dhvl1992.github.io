@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T12:10:23.604Z",
+   "stories": [
+    {
+     "id": "21a0114f12e9",
+     "topic": "Business",
+     "emoji": "💼",
+     "headline": "Why early jobs matter more than startup money",
+     "body": "Policymakers often give cash to help people start businesses. But new research suggests this money might not be the key. Instead, the first jobs people take shape their future success. These early roles provide skills and mentors that cash cannot buy. Without these foundations, even funded startups often fail to thrive. So the real secret is getting the right early experience. This means schools and employers should focus on mentorship more.",
+     "aha": "You might think money unlocks entrepreneurship, but early workplace exposure builds the actual skills needed to succeed.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+     "published": "2026-12-15T11:30:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "f75bb34ebc0e",
+     "topic": "AI",
+     "emoji": "📷",
+     "headline": "How AI tools let hackers rewrite camera brains",
+     "body": "Photographers love custom software that adds new camera features. But Fujifilm now warns this can permanently damage your gear. AI coding tools made it easy for anyone to write this code. So unofficial programs are spreading faster than companies can track. These hacks can corrupt photos or stop cameras from starting. The company says only official software is safe to install. This shows how easy tools can create risky digital side effects.",
+     "aha": "Easy AI coding tools turned a niche hobby into a widespread risk for expensive camera hardware.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+     "published": "2026-12-15T11:30:59.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "61195a737ea0",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why a 150-year brain speech mystery finally cracked",
+     "body": "Doctors found that brain damage caused strange speech errors. But the area blamed for understanding speech shouldn't control speaking. This contradiction confused scientists for over a century and a half. New studies used direct brain recordings to look closer. They found a small pocket that plans whole words before sound. So the brain prepares language internally before your mouth moves. This solves the puzzle of why understanding and speaking link.",
+     "aha": "The brain doesn't just listen to itself to catch mistakes; it pre-builds entire words in a hidden pocket.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/in-the-1870s-carl-wernicke-identified-a-brain-region-critical-to-speech-but-one-symptom-never-made-sense-a-landmark-new-study-finally-has-an-answer/",
+     "published": "2026-12-15T11:00:33.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "a93e48f13411",
+     "topic": "Tech",
+     "emoji": "⌨️",
+     "headline": "Can your MacBook secretly read your secret keystrokes?",
+     "body": "Every key press creates a tiny vibration in your laptop. A new tool reads these shakes to guess the letters. It needs no microphone or camera to do this task. The system uses the built-in motion sensor to listen. It correctly identifies most typed characters without special permission. This proves your device can spy on you silently. So your privacy might be shaking with every single key.",
+     "aha": "Your laptop's motion sensor, meant for stability, can actually be used to read what you type.",
+     "source": "Hacker News",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "published": "2026-12-14T20:43:21.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "9fba0a342f7a",
+     "topic": "Science",
+     "emoji": "🔥",
+     "headline": "How a tiny amoeba survives boiling hot springs",
+     "body": "Scientists found a new amoeba in California hot springs. It lives in water hot enough to cook most life. This creature feeds and reproduces at extreme temperatures. It changes shape to protect itself from the heat. This breaks the old limit for complex cell survival. So nature is tougher and more adaptable than we thought. This discovery changes what we know about life limits.",
+     "aha": "Complex life can survive much hotter conditions than previously believed, thanks to clever shape-shifting defenses.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+     "published": "2026-12-15T03:49:38.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "715bae0ad092",
+    "topic": "AI",
+    "emoji": "🧬",
+    "title": "Can AI truly solve hard scientific problems?",
+    "body": "AI claims to solve major math and biology puzzles. But experts question if these results are fully verified. Protein folding success shows real scientific impact already. We need to separate hype from actual breakthroughs.",
+    "dig": [
+     {
+      "q": "Did AI really solve the Riemann hypothesis?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Did%20AI%20really%20solve%20the%20Riemann%20hypothesis%3F"
+     },
+     {
+      "q": "How does AlphaFold predict protein shapes?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AlphaFold%20predict%20protein%20shapes%3F"
+     },
+     {
+      "q": "Who gets credit for AI scientific discoveries?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20gets%20credit%20for%20AI%20scientific%20discoveries%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+   },
+   "try": {
+    "id": "44d9fb51a361",
+    "name": "Muscle.fyi",
+    "emoji": "💪",
+    "what": "It is a 3D atlas showing 191 human muscles. You can click muscles to see exercises that work them.",
+    "why": "It makes it easy to visualize which muscles an exercise targets.",
+    "url": "https://muscle.fyi/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-15T09:28:44.296Z",
    "stories": [
     {
@@ -653,5 +750,5 @@
    }
   }
  ],
- "updated": "2026-12-15T09:28:44.296Z"
+ "updated": "2026-12-15T12:10:23.604Z"
 }
