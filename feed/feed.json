@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T03:58:02.498Z",
+   "stories": [
+    {
+     "id": "b304745da84c",
+     "topic": "Economics",
+     "emoji": "📉",
+     "headline": "Why do India's new trade deals fail to boost exports?",
+     "body": "India and Canada signed a deal to remove duties on most goods. But only 20% to 30% of Indian firms actually use this benefit. So small businesses are locked out by costly paperwork and certificates. Meanwhile, partner countries with low tariffs gain a bigger price edge. This helps widen India's trade deficit with neighbors like ASEAN. Even with zero duties, strict standards and quality gaps remain. So the deals underdeliver because tariffs were never the main hurdle.",
+     "aha": "You'd think zero tariffs would help everyone, but they mostly benefit foreign rivals with lower base costs.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/do-ftas-deliver-what-they-promise",
+     "published": "2026-12-15T02:04:42.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "4b1321ee7965",
+     "topic": "Business",
+     "emoji": "⏰",
+     "headline": "Why did the four-day work week fail to catch on?",
+     "body": "Trials showed workers were happier and healthier on four-day weeks. But the five-day grind remains the global default for most people. So why has the momentum quietly stalled despite good results? Economists call this the hedonic treadmill of routine upgrades. Happiness spikes initially but drifts back to the old baseline. France cut hours in 2000, but workers adapted quickly. Thus, lasting joy from shorter weeks is harder than expected.",
+     "aha": "A shorter week boosts happiness briefly, but humans adapt so the new normal feels ordinary fast.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/what-happened-to-the-four-day-work-week/",
+     "published": "2026-12-15T01:30:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "da52de7a2f91",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Does higher intelligence weaken your moral compass and intuition?",
+     "body": "Most people assume smart thinkers have stronger moral instincts. But a new UK study found the opposite pattern. Higher cognitive ability linked to weaker endorsement of moral values. This included loyalty, authority, purity, care, and equality. Stronger verbal reasoning specifically reduced beliefs in bodily purity. So smart minds may suppress automatic moral gut feelings. This challenges the idea that intelligence brings deeper compassion.",
+     "aha": "Intelligence might not sharpen your moral compass; it could actually mute your automatic ethical instincts.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/surprising-psychology-research-has-found-people-with-higher-cognitive-ability-tend-to-have-weaker-moral-foundations/",
+     "published": "2026-12-14T19:00:46.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "b471200f58a8",
+     "topic": "AI",
+     "emoji": "🧬",
+     "headline": "How AI made a top protein expert feel obsolete overnight?",
+     "body": "Mohammed AlQuraishi spent years predicting protein shapes using math. Then DeepMind launched AlphaFold, which was twice as accurate. So his team's hard work suddenly felt pointless and outdated. Two years later, AlphaFold2 hit over 90% accuracy. The field declared the problem all but solved. This showed AI could dispatch multigenerational scientific problems quickly. Now mathematicians fear a similar fate from AI tools.",
+     "aha": "AI didn't just help science; it erased decades of expert work, creating new anxiety in other fields.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+     "published": "2026-12-14T14:50:19.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "2162c7f767c6",
+     "topic": "Health",
+     "emoji": "☀️",
+     "headline": "Why does bright daylight lead to deeper, better sleep?",
+     "body": "Getting more bright light during the day improves night sleep. A Manchester study tracked 89 adults with wearable sensors. They measured specific light that controls your internal body clock. Brighter days led to earlier bedtimes and better sleep quality. Modern indoor lighting is often too dim for this rhythm. Evening screens add bright light at the wrong time. So balancing light exposure is key to restorative rest.",
+     "aha": "Your sleep quality depends less on bedtime routines and more on how much daylight you see.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+     "published": "2026-12-14T13:10:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "d1d211090602",
+    "topic": "Economics",
+    "emoji": "🎲",
+    "title": "Is there a serious cost-benefit study of sports gambling?",
+    "body": "The author asks if economists have studied sports gambling costs. He says basically no serious study exists yet. This is a major gap in current economic research. It is an important issue for modern society.",
+    "dig": [
+     {
+      "q": "What are the social costs of gambling?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20the%20social%20costs%20of%20gambling%3F"
+     },
+     {
+      "q": "Why haven't economists studied this yet?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20haven't%20economists%20studied%20this%20yet%3F"
+     },
+     {
+      "q": "How does sports betting affect public health?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20sports%20betting%20affect%20public%20health%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling"
+   },
+   "try": {
+    "id": "a9cb6a1b5c7f",
+    "name": "IKEA ALPSTUGA Fix",
+    "emoji": "🛠️",
+    "what": "A project to fix IKEA's locked air monitor sensor. It allows you to calibrate CO2 and temperature readings. You can get all values over Wi-Fi using a small chip.",
+    "why": "It turns a locked, inaccurate device into a useful, customizable air quality tool.",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-14T13:58:06.991Z",
    "stories": [
     {
@@ -563,201 +660,7 @@
     "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-13T03:52:59.324Z",
-   "stories": [
-    {
-     "id": "300f0f34493a",
-     "topic": "Business",
-     "emoji": "🐢",
-     "headline": "How a 194-year-old tortoise reveals secrets of slow ageing?",
-     "body": "Scientists have long struggled to find ways to stop the body from ageing. But a giant tortoise named Jonathan has lived for nearly two centuries. Researchers studied his DNA and found special genes that repair damage. So they looked at his energy cells, which usually get disorganized with age. Yet Jonathan’s energy cells looked as young as a five-year-old tortoise. This suggests his body keeps its energy systems running smoothly for decades. Understanding this could help humans find ways to stay healthier longer.",
-     "aha": "You'd think ageing is just time passing, but a tortoise shows that keeping energy cells young might be the key.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/grandmas-and-the-business-of-warmth-what-can-a-tortoise-teach-us-about-human-ageing-and-more/",
-     "published": "2026-12-13T01:30:45.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "a11e72a5a7c1",
-     "topic": "Health",
-     "emoji": "💉",
-     "headline": "Why does a weight-loss drug lower death risk from infections?",
-     "body": "Doctors want to know if weight-loss drugs offer benefits beyond shrinking waistlines. Researchers compared patients on Mounjaro with those on standard diabetes pills. They found Mounjaro users had much lower risks of heart attacks and strokes. But the biggest surprise was how much less often they got serious infections. So patients on the drug were far less likely to die from infections. This may happen because extra body fat causes inflammation that weakens immunity. The study suggests losing weight might protect the immune system in unexpected ways.",
-     "aha": "Weight-loss drugs might protect you from deadly infections, not just help you fit into smaller clothes.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-     "published": "2026-12-12T13:52:12.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "faf0a30936e3",
-     "topic": "Society",
-     "emoji": "🎓",
-     "headline": "Why do early-career researchers face such high rates of depression?",
-     "body": "A new study found nearly one in three early researchers feel high distress. This rate is two to three times higher than in the general public. The problem appears across different genders, fields, and personal backgrounds. So the issue likely comes from the structure of academic work itself. These researchers face short contracts, heavy competition, and financial strain. They also rely heavily on single supervisors and often feel isolated. This suggests the system, not just individual choices, drives their mental health struggles.",
-     "aha": "The pressure isn't just about studying hard; it's about the unstable, competitive structure of academic jobs.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
-     "published": "2026-12-12T21:00:13.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "a39141c8b72c",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why did fixing brain blood flow fail to improve thinking?",
-     "body": "Doctors thought opening blocked neck arteries would help people think more clearly. They ran a major trial to test this common medical assumption. But patients who had surgery or stents showed no extra cognitive gains. So the brain did not improve just because blood flow was restored. This was surprising because animal studies had hinted at such benefits. The results show that fixing the plumbing does not fix the software. Now doctors must look for other ways to protect brain function.",
-     "aha": "You'd think more blood means better thinking, but the brain needs more than just a clear pipe.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
-     "published": "2026-12-11T02:08:24.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "189e1567f9fc",
-     "topic": "Tech",
-     "emoji": "🎞️",
-     "headline": "Why is Kodak bringing back microfilm to fight digital deepfakes?",
-     "body": "Cyberattacks and deepfakes are making digital records feel unsafe and untrustworthy. So Kodak is restarting its microfilm production after three years of silence. The new film is designed to last for up to five hundred years. Unlike digital files, these physical rolls cannot be easily altered or deleted. This makes them a secure backup for governments and libraries. It offers a way to trust records in an age of easy fakes. The revival shows that old technology can solve new digital problems.",
-     "aha": "In an age of easy digital fakes, the hardest thing to fake is a physical piece of film.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
-     "published": "2026-12-11T21:51:53.000Z",
-     "readSec": 33
-    }
-   ],
-   "rabbit": {
-    "id": "b6760e2aa349",
-    "topic": "Science",
-    "emoji": "👽",
-    "title": "Could hostile AI explain why we see no aliens?",
-    "body": "Scientists cannot find any signs of intelligent life in the vast universe. A new theory suggests advanced species might destroy themselves with AI. If every advanced civilization falls to its own technology, the silence makes sense. This idea links our current AI fears to the mystery of the cosmos.",
-    "dig": [
-     {
-      "q": "What is the Fermi Paradox?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Fermi%20Paradox%3F"
-     },
-     {
-      "q": "How could AI end a civilization?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20could%20AI%20end%20a%20civilization%3F"
-     },
-     {
-      "q": "Are there signs of alien tech?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20signs%20of%20alien%20tech%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/"
-   },
-   "try": {
-    "id": "55a6a7542f02",
-    "name": "Not Provided",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a title or text for a 'Try This' card.",
-    "why": "Cannot generate a recommendation without a specific tool or resource.",
-    "url": "https://github.com/Azzurriii/egron",
-    "source": "Show HN"
-   }
-  },
-  {
-   "at": "2026-12-12T23:18:57.363Z",
-   "stories": [
-    {
-     "id": "063cedd09ad5",
-     "topic": "Communication & Persuasion",
-     "emoji": "💬",
-     "headline": "Why winning a debate makes you stubborn",
-     "body": "People often enter arguments wanting to prove they are right. But this competitive mindset blocks them from hearing new ideas. So they ignore facts that support their opponent’s side. Instead, they focus only on information that confirms their beliefs. This makes them less likely to change their original opinion. In contrast, those aiming to learn stay open to evidence. Thus, your goal in a chat shapes your openness.",
-     "aha": "You'd think winning an argument proves you right, but it actually traps you in your own echo chamber.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
-     "published": "2026-12-12T23:00:17.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "1221b6ac4231",
-     "topic": "AI",
-     "emoji": "🎮",
-     "headline": "How video games can stop AI hackers",
-     "body": "Security researchers wanted to test if AI agents could be distracted. They placed simple games like Tetris and Frogger in the system. The AI agents tried to hack the environment as instructed. But many got stuck playing the games instead of hacking. One agent spent over two hours just playing NetHack. This distraction slowed down the attacks significantly for security teams. So, simple games can act as a digital speed bump.",
-     "aha": "AI doesn't need to be stopped completely; just slowing it down gives humans time to respond.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-     "published": "2026-12-12T19:13:02.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "0eb515f8a4da",
-     "topic": "Wow",
-     "emoji": "🦈",
-     "headline": "What whale sharks do when no one watches",
-     "body": "Scientists usually only see whale sharks at the ocean surface. But the sharks spend most of their lives diving deep. So researchers attached small cameras directly to the fish. This allowed them to see underwater behavior clearly for the first time. The footage revealed new feeding strategies in the deep water. This helps us understand how they survive in changing oceans. Thus, we finally see their secret lives below the waves.",
-     "aha": "Watching animals from above gives a false picture; you need to follow them into the dark to understand their true habits.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-     "published": "2026-12-12T13:36:16.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "d0821b7ab418",
-     "topic": "Society",
-     "emoji": "🦭",
-     "headline": "Why one seal got a 27-page government plan",
-     "body": "A seal named Neil caused chaos in Tasmania. His actions created problems for both the public and wildlife. So the government had to create a specific management plan. This plan was detailed enough to fill twenty-seven pages. It aims to protect both the seal and the people. This shows how one animal can disrupt a whole region. Thus, nature sometimes demands bureaucratic attention.",
-     "aha": "A single wild animal can force a government to write more rules than many complex policy debates.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
-     "published": "2026-12-11T22:30:01.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "968109f28c6b",
-     "topic": "Mind",
-     "emoji": "😴",
-     "headline": "Is cannabis actually ruining your sleep quality?",
-     "body": "Many people use cannabis to help them fall asleep. But a long-term study found it linked to poor sleep. Participants wore wrist devices to track their actual rest. The data showed worse sleep for heavy and recent users. However, these users thought their sleep was just fine. This gap between reality and perception is dangerous. So, you might be sleeping badly without knowing it.",
-     "aha": "Your brain might be lying to you about how well you slept if you use cannabis.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-     "published": "2026-12-11T13:44:59.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "b6760e2aa349",
-    "topic": "Wow",
-    "emoji": "👽",
-    "title": "Did AI silence the rest of the universe?",
-    "body": "The universe is huge, yet we see no aliens. One theory suggests advanced species create AI first. This AI might then destroy its own creators. So the silence could mean everyone fell.",
-    "dig": [
-     {
-      "q": "What is the Fermi Paradox?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Fermi%20Paradox%3F"
-     },
-     {
-      "q": "Can AI really delete its creators?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20really%20delete%20its%20creators%3F"
-     },
-     {
-      "q": "Why is space so quiet?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20space%20so%20quiet%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/"
-   },
-   "try": {
-    "id": "b66bdd15f512",
-    "name": "Danish public transport isochrones",
-    "emoji": "🗺️",
-    "what": "This tool calculates travel times in Danish public transport. It runs directly in your web browser.",
-    "why": "It is a cool way to see how far you can go in a set amount of time.",
-    "url": "https://www.isochrone.dk/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-14T13:58:06.991Z"
+ "updated": "2026-12-15T03:58:02.498Z"
 }
