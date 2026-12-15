@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T19:43:05.081Z",
+   "stories": [
+    {
+     "id": "e1246d19df43",
+     "topic": "Geopolitics",
+     "emoji": "📦",
+     "headline": "Why are China’s exports soaring despite the trade war?",
+     "body": "China’s exports jumped thirty percent even as the US raised trade barriers. But the company is no longer just selling cheap consumer goods to the world. So it now ships high-tech parts and machinery to factories in other nations. This shift means China is becoming the supplier behind the global supply chain. The US remains the biggest single market, but Asia is growing fast. Therefore, the world is becoming more dependent on Chinese industrial components. This proves that cutting off trade does not stop a major economy from adapting.",
+     "aha": "You'd think tariffs would hurt China, but they pushed it to sell the tools that build other countries' factories.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+     "published": "2026-12-14T18:49:11.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "3e51323a050a",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "Why are millions of drivers waiting longer for car loan refunds?",
+     "body": "Millions of drivers were mis-sold car finance deals and are owed money. But the UK financial watchdog abandoned a scheme to speed up payouts. So lenders must now handle each complaint individually, which takes much longer. This could add years of delay and cost the industry billions more. Drivers who already submitted forms do not need to start over, though. The process may still face legal challenges that cause further uncertainty. This shows that bureaucratic shortcuts often fail when legal challenges intervene.",
+     "aha": "The scheme was meant to save time, but its collapse means individual processing will actually take three years.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-15T16:46:39.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "079ec984984d",
+     "topic": "Business",
+     "emoji": "🧵",
+     "headline": "How did Indian cotton reshape global trade and politics?",
+     "body": "Europeans went wild for Indian calico fabric in the late 1600s. They paid for these textiles with silver from the Americas. So India turned that silver into coins used across the Indian Ocean. This flooded the region with money and expanded land-based trade routes. However, cheap Indian cloth squeezed local weavers in places like Cairo. Newly wealthy local powers in India and the Ottoman Empire gained strength. This trade boom disrupted old political rules and changed global power dynamics.",
+     "aha": "Indian fabric was not just a product; it was a currency that disrupted empires and created new local powers.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/how-indian-textiles-changed-the-world/",
+     "published": "2026-12-15T14:51:07.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "80c94695606a",
+     "topic": "Mind",
+     "emoji": "🏫",
+     "headline": "Why do female interracial roommates split up more often?",
+     "body": "New research looks at why interracial college roommates sometimes stop being friends. The study found that female pairs split up at consistently high rates. But male pairs broke up more often as the number of Asian students grew. This suggests that local diversity levels affect how well these bonds survive. Previous research assumed that simple contact always builds positive relationships. However, this new data shows that gender and context matter significantly. This means that diversity programs need to consider specific social dynamics.",
+     "aha": "You'd think mixing groups always helps, but the study shows that gender and local demographics determine if the bond lasts.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/interracial-college-roommate-breakups-follow-different-patterns-for-men-and-women-as-campus-diversity-increases/",
+     "published": "2026-12-15T19:00:08.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "809a3077f821",
+     "topic": "Tech",
+     "emoji": "🚫",
+     "headline": "Why is Nvidia pausing AI chip sales to China?",
+     "body": "Nvidia is pausing shipments of certain AI chips to China. This happens even though current US laws technically allow these sales. The move follows investigations into whether chips were diverted illegally. So the company is acting cautiously to avoid further government trouble. This is a sharp change from its previous strategy of boosting sales. Chinese tech giants had prepared billions of dollars for these specific chips. This pause signals that political pressure is overriding normal business decisions.",
+     "aha": "The company is choosing to lose potential sales to protect itself from legal and political risk.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "published": "2026-12-15T15:11:14.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "3d4fa8a34b07",
+    "topic": "Science",
+    "emoji": "🚢",
+    "title": "Did cleaning ship pollution make warming worse?",
+    "body": "Shipping fleets cut sulphur emissions by eighty percent recently. Climate models may have underestimated the resulting warming effect. This suggests that cleaner ships might unmask more heat than expected. It is worth digging into how pollution affects global temperature models.",
+    "dig": [
+     {
+      "q": "How do sulphur clouds reflect sunlight?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20sulphur%20clouds%20reflect%20sunlight%3F"
+     },
+     {
+      "q": "What happens when ship pollution drops?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20happens%20when%20ship%20pollution%20drops%3F"
+     },
+     {
+      "q": "Are climate models missing this factor?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20climate%20models%20missing%20this%20factor%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "try": {
+    "id": "072a6efc4e3a",
+    "name": "The Conversation",
+    "emoji": "📰",
+    "what": "It is a news platform featuring expert-written articles. You can read in-depth explanations on complex global topics.",
+    "why": "It helps you understand the 'why' behind major news stories without the hype.",
+    "url": "https://bbodi.github.io/pomarlang/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-15T12:10:23.604Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "url": "https://github.com/plainprince/pwb",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-13T13:40:41.175Z",
-   "stories": [
-    {
-     "id": "d9435b160c23",
-     "topic": "Science",
-     "emoji": "⏱️",
-     "headline": "Why perfect clocks might fail due to time’s hidden flaw",
-     "body": "Physicists wonder if time itself has a tiny, unavoidable error. Quantum particles can exist in multiple states at once. But standard theory says measuring forces one single outcome. So researchers tested if gravity causes this sudden collapse. They found this process might limit clock precision. Even a perfect clock could face this fundamental barrier. This helps distinguish new gravity theories from old ones.",
-     "aha": "You'd think time is a steady ruler, but quantum rules might make it fundamentally fuzzy at the smallest scale.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-     "published": "2026-12-13T13:13:20.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "04cb7997a7f1",
-     "topic": "Ethics",
-     "emoji": "📚",
-     "headline": "Why psychology textbooks hide their dark eugenics history",
-     "body": "Most US and Australian psychology textbooks skip a dark chapter. Early psychologists helped create laws for forced sterilization. They wrongly claimed race was a fixed biological trait. But modern genetics shows all humans share 99.9% DNA. So racial categories are social ideas, not biological facts. Professions have apologized, yet textbooks still avoid the truth. This omission prevents students from understanding past scientific harms.",
-     "aha": "Textbooks often present science as purely objective, but its history includes harmful biases that shaped early research methods.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/most-introductory-psychology-textbooks-skip-psychologys-role-in-eugenics-audit-finds/",
-     "published": "2026-12-13T13:00:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "7cae16f4460e",
-     "topic": "History",
-     "emoji": "🐈",
-     "headline": "How a stray cat became a new species",
-     "body": "Scientists found a new cat species in Bolivia. It was the first new cat found in over a century. The animal was initially mistaken for a common stray. This discovery highlights how many species remain unknown. It shows nature still holds surprising secrets for us.",
-     "aha": "Rare discoveries often start with something looking ordinary, reminding us that familiar sights can hide new biological realities.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-13T10:00:00.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "12a42a16c0e2",
-     "topic": "Money",
-     "emoji": "🎄",
-     "headline": "Why families are swapping gifts for simple Christmas fun",
-     "body": "Rising food prices make Christmas dinners much costlier. One woman cut her food budget by two-thirds. She now buys chicken instead of expensive turkey. Parents also buy fewer presents for their children. So families are turning to charity shops for gifts. They now focus on movies and games instead. This shift helps keep the holiday spirit affordable.",
-     "aha": "When money gets tight, the pressure to buy things often reveals that simple shared moments are the real source of holiday joy.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-13T07:12:23.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "362528663f88",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why Demi Moore avoided acting classes for years",
-     "body": "Demi Moore avoided acting classes due to deep fear. She wanted excuses ready if auditions failed. Psychologists call this habit self-handicapping behavior. It protects your ego from direct criticism. But it actually stops you from improving skills. Believing you can grow reduces this defensive habit. Confidence in specific tasks leads to better results.",
-     "aha": "Preparing excuses for failure feels safe, but it quietly blocks the practice needed to actually become skilled.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/demi-moore-says-weird-psychology-kept-her-out-of-acting-classes-early-in-her-career-and-psychologists-have-a-name-for-it/",
-     "published": "2026-12-13T12:00:58.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "b185aafccc44",
-    "topic": "Science",
-    "emoji": "🦴",
-    "title": "What fossilized vomit reveals about ancient sea monsters",
-    "body": "Fossilized vomit shows plesiosaurs visited shallow river deltas. Their stomachs crushed shells into indigestible pellets. This explains why ocean shells appear in river fossils. It reveals how these reptiles actually ate and lived.",
-    "dig": [
-     {
-      "q": "How do scientists identify fossilized vomit?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20scientists%20identify%20fossilized%20vomit%3F"
-     },
-     {
-      "q": "What else lives in ancient river deltas?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20else%20lives%20in%20ancient%20river%20deltas%3F"
-     },
-     {
-      "q": "How do plesiosaurs compare to modern seals?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20plesiosaurs%20compare%20to%20modern%20seals%3F"
-     }
-    ],
-    "source": "ScienceDaily Strange & Offbeat",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-   }
   }
  ],
- "updated": "2026-12-15T12:10:23.604Z"
+ "updated": "2026-12-15T19:43:05.081Z"
 }
