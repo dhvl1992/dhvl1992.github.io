@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T09:28:44.296Z",
+   "stories": [
+    {
+     "id": "2e0fc7cf49ef",
+     "topic": "Business",
+     "emoji": "💰",
+     "headline": "Why is SOLARA betting on its own factories now?",
+     "body": "SOLARA needed capital to grow beyond online sales, but its funds were limited. So they secured ₹250 Cr from Faering Capital, but the money also helped early investors cash out. Then they planned in‑house manufacturing, but that required research and development work. So they could control product quality, but also lower costs for new categories. Next they aimed to open offline stores, but only had presence in South India. So they expanded to 1,000 outlets, but hope to reach more regions soon. Finally their own platforms became the biggest sales channel, proving the strategy worked.",
+     "aha": "Building factories lets SOLARA own quality and costs, not just rely on third‑party makers.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/",
+     "published": "2026-12-15T06:44:50.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "05283174ccb5",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How can AI founders avoid the 2021 funding trap?",
+     "body": "Founders saw endless money in 2021, but growth often ignored profit. So startups expanded fast, but many later struggled when cash slowed. Ramaswami warned that disciplined capital use avoids that pitfall, but many still chase hype. So he advises focusing on core business, yet balancing investor exits with cash needs. Founders should build stable cap tables, but also plan for public listings early. So they can attract right investors, but not become dependent on funding cycles. Ultimately disciplined finance helps businesses outlast boom‑and‑bust waves.",
+     "aha": "Profit focus beats hype; steady finance keeps AI firms alive beyond funding fads.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/",
+     "published": "2026-12-15T07:33:49.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "6cfc852bf291",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "Why aren’t wages keeping up with rising prices?",
+     "body": "UK wages grew 3.4% in three months, but inflation rose to 3.6%, so real pay fell. Workers saw slower public‑sector raises, but that slowed overall earnings growth. Energy costs spiked because of the Iran war, so inflation kept climbing. Thus pay couldn’t outrun price hikes, and households feel tighter budgets.",
+     "aha": "When energy wars lift prices, even steady wage growth can feel like a loss.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-15T08:44:20.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "5a971145a079",
+     "topic": "Math",
+     "emoji": "🧠",
+     "headline": "How does language ability shape math success?",
+     "body": "Researchers wanted to know why some kids struggle with math, but many tests focus only on numbers. They examined 122 test batteries, so they could link many mental skills to math. They found comprehension knowledge mattered most, but that means reading and vocabulary help math too. So students with strong language skills often solve problems faster, while weak readers lag behind. They also highlighted fluid reasoning, which lets kids spot patterns, but it’s harder to teach directly. Thus teaching language and reasoning together could boost math performance. The study suggests schools should nurture reading alongside numbers for better outcomes.",
+     "aha": "Strong reading skills are a hidden lever for better math scores, not just number drills.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+     "published": "2026-12-14T02:02:12.000Z",
+     "readSec": 36
+    },
+    {
+     "id": "dd0a1ccf9ed9",
+     "topic": "Tech",
+     "emoji": "🚀",
+     "headline": "How fast can voice‑controlled AI really work?",
+     "body": "OpenAI added Skydrive to ChatGPT, but existing voice tools felt sluggish. They built a low‑latency system, so commands run 17× faster than before. Engineers tested it live, but any slow component would bottleneck the whole flow. So they created a safety stack, yet it consumes many tokens, making it pricey. Thus Pro users can try it briefly, but long sessions drain their allowance quickly. The result shows speed gains, but cost limits everyday use for most.",
+     "aha": "Skydive’s speed shines, but its token hunger means only brief, high‑value bursts are practical.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "published": "2026-12-14T19:38:11.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "cb2822e934f1",
+    "topic": "Science",
+    "emoji": "🪐",
+    "title": "Can UV light fake life signs on exoplanets?",
+    "body": "Scientists studied TRAPPIST‑1’s UV radiation, but found it can create false biosignature gases. They simulated early‑Earth‑like atmospheres, yet UV changes produced misleading signals. The study shows gas detection alone doesn’t prove life, so interpretations must be careful. Thus searching for alien life needs more than just atmospheric chemistry clues.",
+    "dig": [
+     {
+      "q": "How does UV radiation alter planetary gases?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20UV%20radiation%20alter%20planetary%20gases%3F"
+     },
+     {
+      "q": "What biosignature gases are most easily faked?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20biosignature%20gases%20are%20most%20easily%20faked%3F"
+     },
+     {
+      "q": "Can we design telescopes to filter UV effects?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20design%20telescopes%20to%20filter%20UV%20effects%3F"
+     }
+    ],
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
+   }
+  },
+  {
    "at": "2026-12-15T03:58:02.498Z",
    "stories": [
     {
@@ -563,104 +651,7 @@
     "source": "ScienceDaily Strange & Offbeat",
     "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
    }
-  },
-  {
-   "at": "2026-12-13T06:04:00.329Z",
-   "stories": [
-    {
-     "id": "7cf23f79cdba",
-     "topic": "Business",
-     "emoji": "🕵️",
-     "headline": "How AI helped thieves drain ₹26 Cr from fintech?",
-     "body": "CBI arrested three people for a massive fintech hack. But the attack used AI to breach the system. So investigators searched nine states to find the money. They found mule accounts and shell companies involved. The money trail led to frozen crypto wallets too. Now agencies are working with partners abroad. This shows AI can make cybercrime faster and bigger.",
-     "aha": "You'd think hackers are lone wolves, but this was a coordinated chain of mules and shell companies.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-     "published": "2026-12-12T19:30:01.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "549b4eba5d64",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why do girls now feel lonelier than boys at school?",
-     "body": "Teenagers feel more isolated at school than before. But the pattern flipped from boys to girls recently. So wealthier nations see the sharpest rise in loneliness. Students from poor homes feel lonely everywhere though. Loneliness links to later mental health problems. Digital changes may be driving this shift. Rich countries are not safe from this social gap.",
-     "aha": "Economic development does not shield young people from social disconnection; the gap is widening in rich nations.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
-     "published": "2026-12-13T01:00:40.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "bd9b3d478c77",
-     "topic": "Tech",
-     "emoji": "💻",
-     "headline": "Why is this Windows bug a hacker free-for-all?",
-     "body": "A critical Windows flaw is being exploited massively. Hackers use AI to automate these attacks quickly. So thousands of servers were hit within days. The bug lets them steal credentials and install malware. Unpatched systems are considered already compromised now. Attackers hide in folders to survive fixes. This shows how fast AI can weaponize security gaps.",
-     "aha": "One unpatched server is enough to compromise an entire organization, making speed the only defense.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-     "published": "2026-12-10T21:02:53.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "d581804c6b2d",
-     "topic": "Communication & Persuasion",
-     "emoji": "📚",
-     "headline": "Why did a critic fight for 'shabby' love stories?",
-     "body": "A critic hated the realistic novels of his day. But he wanted exciting, incident-rich romances instead. So he used his power to promote adventure writers. He championed authors like Kipling and Doyle. His book surveys these entertaining surface-level stories. He believes they shape what we read today. Entertainment value matters more than deep theory here.",
-     "aha": "Dissecting a thriller is like dissecting a frog; the fun dies when you analyze it too closely.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
-     "published": "2026-12-11T15:30:00.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "2f46df91b6db",
-     "topic": "Ethics",
-     "emoji": "⚖️",
-     "headline": "Why are AI safety insiders leaving to lobby?",
-     "body": "Former safety staff from top AI labs quit. But they believe companies cannot police themselves. So they joined a nonprofit to push for laws. They want rules to limit dangerous AI development. The goal is to force a slowdown in racing. They cite gaps between promises and internal actions. Legislation is now the main tool for safety.",
-     "aha": "The race to build superhuman AI is a collective action problem that only government policy can solve.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-     "published": "2026-12-12T18:00:00.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "33daa5e5bda4",
-    "topic": "Science",
-    "emoji": "🌀",
-    "title": "Why do twin cyclones spin opposite ways near the Equator?",
-    "body": "Scientists never see cyclones cross the Equator. But two storms got very close to the midline. They spun in opposite directions next to each other. This rare event challenges our understanding of weather.",
-    "dig": [
-     {
-      "q": "Why can't cyclones cross the Equator?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20can't%20cyclones%20cross%20the%20Equator%3F"
-     },
-     {
-      "q": "How does the Coriolis effect work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20Coriolis%20effect%20work%3F"
-     },
-     {
-      "q": "What happens when storms meet midline?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20happens%20when%20storms%20meet%20midline%3F"
-     }
-    ],
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/"
-   },
-   "try": {
-    "id": "1e81b9b9d4de",
-    "name": "Glance",
-    "emoji": "📱",
-    "what": "It is an open-source web app for old iPads. You can turn an unused device into a wall dashboard.",
-    "why": "It gives new life to old hardware without needing the App Store.",
-    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-15T03:58:02.498Z"
+ "updated": "2026-12-15T09:28:44.296Z"
 }
