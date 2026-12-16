@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T18:14:30.323Z",
+   "stories": [
+    {
+     "id": "36d2709e2a1b",
+     "topic": "Business",
+     "emoji": "💼",
+     "headline": "Why early jobs matter more than startup money",
+     "body": "Many people think cash is the key to starting a business. But a new study suggests early work experience matters more. So researchers looked at how young workers gain skills and mentors. They found that these ingredients help people launch companies later. This challenges the idea that grants and loans are the main fix. Policymakers should focus on giving young people better job exposure. It matters because real skills build better businesses than money alone.",
+     "aha": "You'd think funding is the biggest hurdle, but lack of early mentorship might be the real barrier to success.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+     "published": "2026-12-16T11:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "58b492dc861f",
+     "topic": "Business",
+     "emoji": "🛵",
+     "headline": "How Rapido fights food giants with zero commissions",
+     "body": "Rapido wanted to challenge Swiggy and Zomato in food delivery. So they launched Ownly, which charges restaurants no commission. This allowed them to use their existing rider network quickly. But without commissions, the business struggles to make money. So they started charging customers delivery fees in Bengaluru. Now they must balance low prices with financial survival. It matters because this model could change how food delivery works.",
+     "aha": "Zero commissions attract customers, but without a revenue stream, the business model faces a serious sustainability test.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/",
+     "published": "2026-12-16T13:51:34.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "b58f395e0bf1",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why OpenAI is making AI agents simpler",
+     "body": "AI agents used to be complex and hard for normal people. So OpenAI decided to merge tools into one simple interface. This makes it easier for users to handle emails and shopping. The company wants to reach more customers in the coming year. They are moving away from side projects to focus on core work. This strategy aims to make AI useful in daily life. It matters because simplicity helps AI become a real tool for everyone.",
+     "aha": "Complexity often limits adoption, so stripping away features can actually make AI more valuable and widely used.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "published": "2026-12-16T16:33:19.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "d6a3b6974907",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why your holiday memories keep changing every year",
+     "body": "You think memories are like videos you can replay. But your brain actually rebuilds them every single time. It fills gaps using your current mood and new information. So the story you tell might change the next day. Talking about memories also changes how you remember them. This means your past is never exactly the same twice. It matters because we trust our memories more than we should.",
+     "aha": "Memories are not static records but active reconstructions, meaning the past you recall is partly invented by your present self.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
+     "published": "2026-12-16T15:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "a37920c92225",
+     "topic": "Society",
+     "emoji": "🌐",
+     "headline": "Why bots now outnumber humans on the internet",
+     "body": "The internet feels lonely even though it is very busy. That is because bots now outnumber real human users. AI training is driving most of this automated traffic. This shift changes how we measure online popularity. It also raises questions about what is real online. Experts are watching this trend closely for the future. It matters because human connection is becoming harder to verify.",
+     "aha": "The internet's growth is no longer driven by human curiosity but by automated AI systems seeking data.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+     "published": "2026-12-16T14:10:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "72861e7bb52b",
+    "topic": "Science",
+    "emoji": "☄️",
+    "title": "Why fast-spinning asteroids don't fall apart",
+    "body": "Astronomers found asteroids spinning faster than they should. Physics says they should tear themselves to pieces. But these rocks remain intact despite the speed. This forces scientists to rethink asteroid structure theories.",
+    "dig": [
+     {
+      "q": "What holds fast-spinning asteroids together?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20holds%20fast-spinning%20asteroids%20together%3F"
+     },
+     {
+      "q": "How big can a spinning asteroid be?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20big%20can%20a%20spinning%20asteroid%20be%3F"
+     },
+     {
+      "q": "What did the Rubin Observatory find?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20did%20the%20Rubin%20Observatory%20find%3F"
+     }
+    ],
+    "source": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+   },
+   "try": {
+    "id": "423245563418",
+    "name": "MIT Technology Review Narrated",
+    "emoji": "🎧",
+    "what": "It is a podcast series from MIT Technology Review. You can listen to their latest tech stories on Spotify or Apple Podcasts.",
+    "why": "It turns complex technology news into easy-to-listen audio for busy people.",
+    "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-16T11:50:20.836Z",
    "stories": [
     {
@@ -669,104 +766,7 @@
     "url": "https://github.com/tuct/alpstuga-esphome",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-14T13:58:06.991Z",
-   "stories": [
-    {
-     "id": "ddd43bc107c4",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Does high IQ actually measure less ability?",
-     "body": "Psychologists wondered if IQ tests work the same for everyone. They analyzed data from over 42,000 children to find out. Usually, good scores on one test predict good scores on others. But for the smartest kids, this link seemed to weaken. So, general intelligence explained less of their specific results. This suggests high ability might rely on specialized skills. It matters because test manuals assume equal reliability for all.",
-     "aha": "You'd think a higher IQ means a stronger link to general ability, but the data suggests the opposite.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
-     "published": "2026-12-14T12:00:23.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "c0cddf7e692b",
-     "topic": "Science",
-     "emoji": "🦴",
-     "headline": "Why ancient hunters ate a wide variety of food",
-     "body": "Scientists thought ancient people ate diverse foods only when hungry. But bones from 45,000 years ago in Australia told a different story. Hunters ate many animals like wallabies, snakes, and turtles. They carefully chose only the most nutritious parts to eat. This choosiness showed they had plenty of food, not scarcity. So, variety was a smart strategy for unpredictable rainfall. It proves flexibility helped them survive in changing climates.",
-     "aha": "Eating many different foods was a sign of abundance and smart planning, not desperation.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-     "published": "2026-12-14T10:57:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "345c6238cbdd",
-     "topic": "Health",
-     "emoji": "💊",
-     "headline": "How a diabetes drug fights heart inflammation fast",
-     "body": "Doctors knew diabetes drugs helped hearts but not how they worked. Researchers tested SGLT2 inhibitors on sixteen women with obesity. They looked for sticky clusters of immune cells in the blood. These clusters usually cause inflammation and damage blood vessels. The drug significantly reduced these harmful clusters in two weeks. This was the first direct proof of this immune effect. It helps doctors understand how the drug protects the heart.",
-     "aha": "A common blood sugar medicine quietly changes your immune system to protect your heart.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-     "published": "2026-12-14T13:19:35.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "3df25fbcde10",
-     "topic": "Society",
-     "emoji": "🦜",
-     "headline": "Why exotic parakeets are conquering European cities",
-     "body": "Wild parakeets from the Himalayas now fill European cities. Legends blame Jimi Hendrix or movie crews for releasing them. Maps show dense populations in London and southern England. The birds are spreading into Germany, France, and Hungary. They thrive in urban parks and adapt to city life. This invasion reflects how humans view sudden changes. It shows how easily exotic species can establish new homes.",
-     "aha": "The spread of these birds is a mirror for how society handles unexpected change.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/strange-maps/jimi-and-the-parakeets/",
-     "published": "2026-12-14T02:09:29.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "19c7975a932a",
-     "topic": "Economics",
-     "emoji": "📉",
-     "headline": "Can 1929 lessons prevent another economic crisis?",
-     "body": "A financial columnist compares today's markets to 1929. He looks for parallels in current economic uncertainty. The goal is to see if we can avoid a crash. History often repeats itself in financial markets. Understanding past mistakes might help us now. This analysis aims to avert future economic disasters.",
-     "aha": "Studying past crashes is not just history; it is a tool for preventing the next one.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-     "published": "2026-12-11T10:00:00.000Z",
-     "readSec": 22
-    }
-   ],
-   "rabbit": {
-    "id": "10271cf83e67",
-    "topic": "Mind",
-    "emoji": "🌀",
-    "title": "Do psychedelics improve brain flexibility after use?",
-    "body": "A study found psychedelic users scored higher on executive function tests. This was true for both past and recent users. The number of times used did not change the results. It suggests these drugs might help brains reorganize better.",
-    "dig": [
-     {
-      "q": "Do psychedelics permanently change brain structure?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Do%20psychedelics%20permanently%20change%20brain%20structure%3F"
-     },
-     {
-      "q": "How does this compare to meditation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20compare%20to%20meditation%3F"
-     },
-     {
-      "q": "Are there risks to frequent use?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20risks%20to%20frequent%20use%3F"
-     }
-    ],
-    "source": "PsyPost",
-    "url": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/"
-   },
-   "try": {
-    "id": "6c9fe37f163c",
-    "name": "Laser Logic Puzzle Game",
-    "emoji": "🔦",
-    "what": "It is a logic puzzle game where you guide lasers. You use mirrors and portals to solve the levels.",
-    "why": "It is a fun way to test your spatial reasoning and problem-solving skills.",
-    "url": "https://lasergrid.app/?from=rd-hn2",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-16T11:50:20.836Z"
+ "updated": "2026-12-16T18:14:30.323Z"
 }
