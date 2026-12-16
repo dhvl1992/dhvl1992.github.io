@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T03:04:43.809Z",
+   "stories": [
+    {
+     "id": "debe16041ec8",
+     "topic": "Business",
+     "emoji": "🤖",
+     "headline": "How ex-Tech Mahindra execs raised ₹25 Cr for AI?",
+     "body": "Big companies struggle to manage complex software systems efficiently. Two former Tech Mahindra executives wanted to fix this problem. So they built an AI platform to automate daily business tasks. But they needed money to grow and hire new staff. Therefore, investors led by IAN Alpha Fund gave them ₹25 Cr. Now the startup plans to expand into the US and Europe. This shows that solving boring business problems can attract big capital.",
+     "aha": "Investors are shifting focus from flashy consumer apps to the unglamorous software that keeps factories and offices running.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+     "published": "2026-12-15T19:20:42.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "f6c0d7e94ec5",
+     "topic": "Business",
+     "emoji": "🔋",
+     "headline": "Why India’s next EV money is in parts, not cars",
+     "body": "Investors used to pour money into electric vehicle manufacturers. But competition among car makers is getting very intense. So, experts say the real opportunity is in the parts. This includes things like battery packs, sensors, and software. These component makers can supply many different car brands. Thus, they offer a safer and more efficient investment path. The focus is moving from building the car to building its brain.",
+     "aha": "The most profitable part of the EV boom might not be the vehicle itself, but the tiny chips and sensors inside it.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
+     "published": "2026-12-16T00:30:55.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "20124a94ac33",
+     "topic": "Mind",
+     "emoji": "⏳",
+     "headline": "Does feeling rushed make you feel less human?",
+     "body": "Many people feel constantly rushed and lack free time. Psychologists call this feeling of time poverty a heavy burden. Researchers wanted to know if this hurts our self-image. They found that feeling rushed reduces the sense of free will. So, people start to view themselves as machines or animals. This happens because schedules control their every choice. The study shows that busyness can erode our sense of dignity.",
+     "aha": "You’d think having a full schedule means you are productive, but it can actually make you feel like a mindless robot.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
+     "published": "2026-12-15T23:00:24.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "d4701fbdab48",
+     "topic": "Communication & Persuasion",
+     "emoji": "🎥",
+     "headline": "A filmmaker’s odd journey through dating and bird videos",
+     "body": "A filmmaker started watching videos about toxic dating coaches. But she found herself distracted by videos of courting birds. So, she began exploring her own fear of dying alone. This mix of topics became the basis for her new film. The story connects human relationships with animal behavior. It shows how online rabbit holes can reveal deep fears. The final result is a unique look at modern loneliness.",
+     "aha": "Watching birds mate can be just as revealing about human relationships as watching dating advice.",
+     "source": "Psyche",
+     "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+     "published": "2026-12-15T11:01:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "90d9cf51eb7d",
+     "topic": "History",
+     "emoji": "🚀",
+     "headline": "How a $25k budget helped launch America’s first satellite?",
+     "body": "Rocket engineers needed a place to test their new missiles. But building a proper stand required expensive government approval. So, one engineer designed a cheap temporary solution instead. He used old railroad tank cars and tank periscopes for control. This makeshift stand hosted 362 important rocket tests. It even tested the rocket that launched America’s first satellite. The site now stands as a historic engineering landmark.",
+     "aha": "Sometimes the most historic breakthroughs happen because engineers are too impatient to wait for proper funding.",
+     "source": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
+     "published": "2026-12-15T21:00:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "ae4243766ca8",
+    "topic": "Science",
+    "emoji": "🦇",
+    "title": "Can bats use sound mirrors to see around corners?",
+    "body": "Bats use sound to navigate, but can they see hidden objects? New research shows they aim sonar at walls to bounce sound. This lets them detect prey around corners without direct sight. This skill could help design better self-driving car sensors.",
+    "dig": [
+     {
+      "q": "How do bats choose different call types?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20bats%20choose%20different%20call%20types%3F"
+     },
+     {
+      "q": "Can drones use bat-like sonar navigation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20drones%20use%20bat-like%20sonar%20navigation%3F"
+     },
+     {
+      "q": "Do all bat species see around corners?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20all%20bat%20species%20see%20around%20corners%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/how-bats-see-around-corners-1287647/"
+   },
+   "try": {
+    "id": "6531be30d72a",
+    "name": "Psyche",
+    "emoji": "🧠",
+    "what": "Psyche is a digital magazine about the human mind. It features documentaries and essays on psychology and culture.",
+    "why": "It offers a unique, visual way to explore deep psychological themes.",
+    "url": "https://github.com/cleett/amda",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-15T19:43:05.081Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "url": "https://no-slop-ui.dev/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-13T23:02:34.103Z",
-   "stories": [
-    {
-     "id": "be3cd8a1227f",
-     "topic": "AI",
-     "emoji": "💧",
-     "headline": "Why does OpenAI’s water claim miss the bigger picture?",
-     "body": "OpenAI announced a single ChatGPT query uses a drop of water, sparking curiosity. But the report only measures each prompt, not the massive data centers behind them. So the tiny water figure hides the unknown strain on nearby communities. Yet OpenAI admits it cannot show how any data center affects local water supply. Because community impact depends on total power use, not just per‑query drops. Thus the disclosed numbers give a narrow view, while the real footprint stays hidden. It matters because policymakers need full data to protect local resources.",
-     "aha": "The tiny drop figure looks harmless, but it masks unknown community‑level water and energy stresses.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-     "published": "2026-12-12T17:24:57.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "aa1619366238",
-     "topic": "Economics",
-     "emoji": "📈",
-     "headline": "How could crypto sneak into your 401(k) now?",
-     "body": "The Labor Department lowered rules that kept risky assets out of retirement plans. But this change opens doors for crypto and private‑equity funds to be offered. So employers may add these volatile investments to employee accounts. Yet the new guardrails still require fiduciaries to act in workers’ best interests. Because of that, advisors must weigh higher returns against greater risk. Therefore some 401(k) plans might soon list crypto options alongside stocks. It matters as retirees could face bigger swings in their savings.",
-     "aha": "Lowered guardrails don’t guarantee crypto inclusion, but they make it legally possible for firms to try.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
-     "published": "2026-12-13T12:15:50.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "fd8998b936b5",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why did India’s 2026 startup IPO boom fizzle?",
-     "body": "Investors expected 2026 to match 2025’s record IPO wave. But geopolitical tension and valuation doubts slowed company listings. So startups like PhonePe and Zepto delayed or cut their offerings. Because investors demanded realistic prices and cash‑flow proof. Thus only 17 firms went public, far below the previous year’s count. And the war between Iran and the US‑Israel coalition hurt market confidence. The slowdown shows future IPOs will hinge on profitability, not hype.",
-     "aha": "High hopes fell short; real earnings and stable geopolitics now drive India’s IPO rhythm.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
-     "published": "2026-12-13T13:21:18.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "fef1c8757797",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How does nostalgia push parents to repeat holiday rituals?",
-     "body": "Researchers wondered why families cling to the same festive customs each year. But they found parents feeling nostalgic felt closer to their kids at that moment. So nostalgic parents spent more time making dumplings and sharing stories. Because that closeness, not mere habit, drove the tradition‑keeping behavior. In experiments, recalling old memories boosted willingness to teach traditions. Listening to 1970s songs increased parent‑child warmth and ritual desire. Thus nostalgia acts as an emotional shortcut to bonding during holidays.",
-     "aha": "Nostalgia isn’t just sentiment; it directly fuels present‑day family bonding activities.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
-     "published": "2026-12-13T19:00:10.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "b11fa12f0392",
-     "topic": "Wow",
-     "emoji": "🌪️",
-     "headline": "Why did twin cyclones spin opposite ways side by side?",
-     "body": "Scientists spotted two storms near the Equator, each rotating opposite directions. But the Coriolis effect, which normally spins storms, drops to zero at the Equator. So it seemed impossible for cyclones to form there at all. Yet both storms already existed and approached the midline together. Because surrounding wind patterns pushed them toward each other, they supported one another. Thus the storms maintained strength despite the weak spin‑up zone. Their rare dance shows storms can survive near the Equator under special conditions.",
-     "aha": "Even where Earth’s spin offers no help, neighboring storms can boost each other’s power.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
-     "published": "2026-12-11T21:00:37.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "3c588660b16d",
-    "topic": "AI",
-    "emoji": "🕵️",
-    "title": "What does the rise of AI‑driven cyberattacks mean for everyday security?",
-    "body": "AI tools now launch attacks on unemployment portals, CIA systems, and crypto exchanges. But platforms like Artex, meant for testing, are being repurposed by hackers. So malicious code spreads quickly after the original source is removed. Because AI can plan and execute missions autonomously, defenses must adapt faster.",
-    "dig": [
-     {
-      "q": "How can organizations detect AI‑generated threats?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20can%20organizations%20detect%20AI%E2%80%91generated%20threats%3F"
-     },
-     {
-      "q": "What safeguards exist for open‑source AI tools?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20safeguards%20exist%20for%20open%E2%80%91source%20AI%20tools%3F"
-     },
-     {
-      "q": "Will regulations limit AI use in hacking?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Will%20regulations%20limit%20AI%20use%20in%20hacking%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/"
-   },
-   "try": {
-    "id": "9ed300713719",
-    "name": "PlainWeb",
-    "emoji": "🌐",
-    "what": "PlainWeb is a server‑less web that stores pages across many user nodes. It lets anyone browse built‑in .plain sites or publish .pwb pages without central servers.",
-    "why": "It lets you explore a truly decentralized internet where no single point can shut you down.",
-    "url": "https://github.com/plainprince/pwb",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-15T19:43:05.081Z"
+ "updated": "2026-12-16T03:04:43.809Z"
 }
