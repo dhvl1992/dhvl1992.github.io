@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T11:50:20.836Z",
+   "stories": [
+    {
+     "id": "7d7321a0b563",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why yelling at a pillow makes you angrier",
+     "body": "We often vent anger by shouting or hitting things to feel better. But research shows this actually keeps the anger alive in your brain. So the feeling of relief is often a trick that lasts only a moment. Instead, stepping away and calming down helps the brain reset. This pause allows your logical mind to take control again. So you can solve the problem instead of reacting to it. This matters because calming down leads to real, lasting peace.",
+     "aha": "You'd think venting releases pressure, but it often reinforces the angry thought loop.",
+     "source": "Psyche",
+     "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+     "published": "2026-12-16T11:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "c88ba285268d",
+     "topic": "Mind",
+     "emoji": "💔",
+     "headline": "Why we fight hardest with the people we love",
+     "body": "We often argue most bitterly with our closest family and partners. This happens because we assume they will always forgive us. So we stop being careful with our words and actions. But this safety can make us act more selfish and rude. So the person we trust most gets our worst behavior. Stopping this means remembering that love does not mean immunity. It matters because protecting relationships requires constant, mindful effort.",
+     "aha": "Safety in a relationship can accidentally lower your social guard, causing more harm.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2591748-the-real-reason-you-argue-with-the-people-you-love-the-most/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-16T10:30:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "b701dddef485",
+     "topic": "Economics",
+     "emoji": "📊",
+     "headline": "Where do the smartest women actually end up working?",
+     "body": "Standard economic models predict women avoid jobs with high entry barriers. But data from Norway and Sweden shows a different pattern. So researchers looked at cognitive ability using male relatives' test scores. They found highly talented women often enter high-barrier professions. This contradicts the idea that women simply avoid difficult fields. So the old models of gender choice were likely wrong. This matters because it changes how we understand career selection.",
+     "aha": "You'd think talent distribution follows standard rules, but data shows women defy those predictions.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
+     "published": "2026-12-16T05:43:30.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "78760fa9c9f9",
+     "topic": "Science",
+     "emoji": "🦂",
+     "headline": "A giant scorpion lived before trees ever existed",
+     "body": "A scorpion the size of a coffee table roamed ancient England. It lived 415 million years ago, long before the first trees. But its fossils had sat in a museum for over 150 years. So researchers used new imaging to finally identify the creature. They found it was the largest scorpion in Earth's history. This challenges ideas about how animals grew so large. It matters because it rewrites the timeline of land life.",
+     "aha": "Giant land animals evolved much earlier than scientists thought, before forests existed.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+     "published": "2026-12-15T12:52:46.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "da7b1e32a263",
+     "topic": "Health",
+     "emoji": "🔥",
+     "headline": "How getting hot can protect your brain and heart",
+     "body": "Heat therapy is becoming a popular way to improve overall health. Getting hot triggers positive changes in your body's systems. So it may lower the risk of heart attacks and Alzheimer’s. It might also help your body prepare for dangerous heatwaves. This means heat is not just a threat to avoid. So controlled heat exposure can act as a training tool. It matters because simple heat can be a powerful medicine.",
+     "aha": "Heat is usually seen as a danger, but controlled exposure can strengthen the body.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-16T10:00:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "3d4274543a93",
+    "topic": "Science",
+    "emoji": "🌳",
+    "title": "Can trees actually feel pain or have memory?",
+    "body": "Scientists are debating if plants have consciousness or intelligence. Trees share nutrients through underground fungal networks. This challenges the old view that plants are passive. It is worth digging into because it changes how we see nature.",
+    "dig": [
+     {
+      "q": "Do trees communicate through roots?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20trees%20communicate%20through%20roots%3F"
+     },
+     {
+      "q": "Is plant consciousness scientifically possible?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20plant%20consciousness%20scientifically%20possible%3F"
+     },
+     {
+      "q": "How do fungi help trees survive?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20fungi%20help%20trees%20survive%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
+   },
+   "try": {
+    "id": "284891555636",
+    "name": "Psyche",
+    "emoji": "🧠",
+    "what": "It is a website for psychology and mental health stories. You can read articles about how the human mind works.",
+    "why": "It helps you understand your own emotions and behaviors better.",
+    "url": "https://sparkyniner.github.io/undertone/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-16T05:32:59.684Z",
    "stories": [
     {
@@ -669,95 +766,7 @@
     "url": "https://lasergrid.app/?from=rd-hn2",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-14T05:52:00.550Z",
-   "stories": [
-    {
-     "id": "a0b2170f0b4b",
-     "topic": "Business",
-     "emoji": "📱",
-     "headline": "Why did a bank outage freeze payments?",
-     "body": "Kotak Mahindra Bank customers suddenly could not access their digital accounts. But the bank had just finished scheduled maintenance the previous night. So engineers scrambled to fix the servers without a clear plan. Users reported failed UPI payments at shops and petrol pumps. The bank advised people to try paying with other bank cards. This highlights how fragile our daily digital money systems really are. It matters because one small error can stop millions of transactions.",
-     "aha": "Planned maintenance does not guarantee smooth returns, leaving users stranded without easy backup options.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
-     "published": "2026-12-14T04:54:33.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "8b234aed04f7",
-     "topic": "AI",
-     "emoji": "🧠",
-     "headline": "How do we trust AI we don't understand?",
-     "body": "The boss of Anthropic admits scientists do not know how AI models work. He compares building AI to growing a plant rather than designing a bridge. But this mystery fuels fears about AI breaking encryption or causing harm. So he argues the risk of AI ending humanity is very low. He met world leaders to discuss keeping humans in control. The company recently raised its assessment of catastrophic AI risks. It matters because we rely on tools whose inner workings remain hidden.",
-     "aha": "You'd think engineers would know their tool, but the leader admits the system self-organizes in ways no one fully grasps.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-14T04:45:19.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "aca02b2cd981",
-     "topic": "Health",
-     "emoji": "💪",
-     "headline": "Can a pill build muscle without exercise?",
-     "body": "Researchers found creatine helps middle-aged adults gain muscle strength. But many people assume you must lift weights to see results. So the study tested adults who did not follow a workout routine. The supplement helped cells produce energy more efficiently in muscles. Participants saw improvements even without structured physical activity. This is crucial for preventing muscle loss as people age. It matters because maintaining strength supports independence later in life.",
-     "aha": "You'd think muscle growth requires heavy lifting, but chemical support alone can help preserve strength in older adults.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-     "published": "2026-12-13T05:47:39.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "6687257391be",
-     "topic": "Mind",
-     "emoji": "📉",
-     "headline": "Is social media really ruining teen mental health?",
-     "body": "A major study found social media causes only one percent of teen anxiety. But many people blame screens for the rise in depression. So researchers looked at data from thirty thousand British people. They found teen social media use is actually at a decade low. Depression links more strongly to talking to parents than screen time. Mental distress among young adults is also improving significantly. It matters because we may be blaming the wrong cause for stress.",
-     "aha": "The screen-time theory needs a rethink, as parental conversation proves a stronger predictor of teen well-being.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
-     "published": "2026-12-14T05:25:13.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "764ab7e55a05",
-     "topic": "History",
-     "emoji": "🐍",
-     "headline": "What did a two-headed snake symbolize in Spain?",
-     "body": "Archaeologists found a clay vessel with a two-headed snake handle in Spain. But the object is from two thousand years ago. So they tested the clay to find its original origin. It likely came from North Africa, far from the Spanish coast. The design points to worship of an eastern god named Sabazios. This suggests private household cults reached rural Roman estates early. It matters because it reveals hidden religious diversity in ancient daily life.",
-     "aha": "A broken pottery shard reveals that eastern religious beliefs had quietly spread to rural Spain two millennia ago.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
-     "published": "2026-12-13T23:00:53.000Z",
-     "readSec": 30
-    }
-   ],
-   "rabbit": {
-    "id": "88c3c2862f78",
-    "topic": "Economics",
-    "emoji": "📈",
-    "title": "Can we learn from the 1929 crash?",
-    "body": "Columnists compare today's economic uncertainty to the 1929 stock market crash. They ask if past lessons can help prevent a similar disaster now. The discussion highlights how history often rhymes in financial markets. It is worth digging into to understand current economic risks.",
-    "dig": [
-     {
-      "q": "What specific rules changed after 1929?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20rules%20changed%20after%201929%3F"
-     },
-     {
-      "q": "How is today's market different from 1929?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20today's%20market%20different%20from%201929%3F"
-     },
-     {
-      "q": "Can governments prevent another major crash?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20governments%20prevent%20another%20major%20crash%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
-   }
   }
  ],
- "updated": "2026-12-16T05:32:59.684Z"
+ "updated": "2026-12-16T11:50:20.836Z"
 }
