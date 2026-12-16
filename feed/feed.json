@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T05:32:59.684Z",
+   "stories": [
+    {
+     "id": "7a1639c52606",
+     "topic": "AI",
+     "emoji": "🧬",
+     "headline": "Can AI really solve hard science problems?",
+     "body": "AI claims to solve huge math and biology puzzles today. But hype often outpaces what the technology actually proves. So scientists look at AlphaFold, a proven success in biology. It predicted protein shapes, which won a Nobel Prize. This shows AI works best with clear, data-rich problems. Yet vague or new scientific questions remain difficult for it. The lesson is that AI is a tool, not a magic fix.",
+     "aha": "AI shines on structured data like protein shapes, but struggles with messy, open-ended scientific discovery.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+     "published": "2026-12-15T11:00:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "4c8e7aa07bec",
+     "topic": "Ethics",
+     "emoji": "📰",
+     "headline": "Why are news companies selling their stories to AI?",
+     "body": "The New York Times struck a deal with Google for AI use. Google can now train its models on NYT articles. This is the second such deal, following one with Amazon. But the NYT still sues other tech giants for copying. So the legal line between licensing and theft is blurry. Publishers hope this paid access keeps them relevant in AI. It shows content is now a key fuel for AI engines.",
+     "aha": "Newsrooms are trading exclusive content for AI partnerships, blurring the line between licensing and copyright infringement.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "published": "2026-12-15T21:09:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "6bf2d024f79b",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "Why did this lending tech IPO start low?",
+     "body": "InCred Holdings listed on the stock market at a discount. The price was slightly lower than the IPO issue price. Investors had heavily subscribed to the offer before listing. But the muted debut reflects cautious market sentiment today. The company plans to use funds to strengthen its lending arm. Its profits and revenue have grown significantly in recent years. This shows strong business growth does not guarantee a stock pop.",
+     "aha": "A company can have strong financial growth yet still see its stock price dip at debut due to market mood.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
+     "published": "2026-12-16T04:41:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "93c0e09f13d7",
+     "topic": "Mind",
+     "emoji": "🧘",
+     "headline": "How does trusting your body affect your mental health?",
+     "body": "Many people feel disconnected from their own physical sensations. This lack of 'body trust' is linked to mental health issues. Research shows low body trust can predict psychiatric disorders. It also affects how well mindfulness and therapy work. So learning to listen to internal signals is scientifically vital. This ability is called interoception, a measurable biological process. Improving it may help regulate emotions and reduce stress.",
+     "aha": "Ignoring your body's signals isn't just annoying; it is a measurable risk factor for serious mental health conditions.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/perception-box/the-science-of-body-trust-how-interoception-shapes-mental-health-and-well-being/",
+     "published": "2026-12-15T14:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "6e86ab3a7e0d",
+     "topic": "Wow",
+     "emoji": "🐀",
+     "headline": "How do naked mole rats breathe through skin?",
+     "body": "Most mammals cannot breathe effectively through their skin. But naked mole rats are a strange exception to this rule. They can achieve a fifth of their breathing via skin. This ability helps them survive in low-oxygen underground tunnels. Their wrinkly skin allows for this unusual gas exchange. It is a rare adaptation among mammals for extreme environments. This shows evolution finds creative solutions to breathing challenges.",
+     "aha": "Naked mole rats use their skin as a secondary lung, a rare mammalian trait for surviving underground.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-16T00:01:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "ae4243766ca8",
+    "topic": "Science",
+    "emoji": "🦇",
+    "title": "How do bats see around corners using sound?",
+    "body": "Bats use sound to detect objects hidden from direct view. They aim their sonar at surfaces to bounce sound back. This acts like a mirror for their auditory senses. This skill could help design better drone navigation systems.",
+    "dig": [
+     {
+      "q": "How do bats choose specific sound frequencies?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20bats%20choose%20specific%20sound%20frequencies%3F"
+     },
+     {
+      "q": "Can drones use similar acoustic navigation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20drones%20use%20similar%20acoustic%20navigation%3F"
+     },
+     {
+      "q": "Do other animals use sound reflection?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20other%20animals%20use%20sound%20reflection%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/how-bats-see-around-corners-1287647/"
+   },
+   "try": {
+    "id": "72cd830734d4",
+    "name": "Polyhedron Nets",
+    "emoji": "📐",
+    "what": "This tool lets you rearrange and fold 3D shapes in your browser. It uses SVG and JavaScript to create interactive geometric nets.",
+    "why": "It is a fun way to visualize 3D geometry without physical paper folding.",
+    "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-16T03:04:43.809Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "source": "NPR Economy",
     "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
    }
-  },
-  {
-   "at": "2026-12-14T03:10:27.001Z",
-   "stories": [
-    {
-     "id": "cc6bc586b32c",
-     "topic": "Business",
-     "emoji": "🛒",
-     "headline": "Why is a small grocery startup beating giants?",
-     "body": "Big quick commerce apps are cutting cities and laying off staff now. But a young startup called FirstClub is raising huge money instead. It sells fewer, higher-quality items rather than everything under the sun. So customers pay more for better food and order bigger baskets. This model seems to make money without burning cash on discounts. Investors now value it at over half a billion dollars. It proves that selling less but better can beat selling everything cheaply.",
-     "aha": "You'd think more products mean more sales, but FirstClub shows that fewer, premium items can actually drive higher profits.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
-     "published": "2026-12-13T05:30:15.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "4287848c9aa5",
-     "topic": "Geopolitics",
-     "emoji": "🤝",
-     "headline": "Can trade deals fix a broken diplomatic relationship?",
-     "body": "India and Canada had a tense relationship for several years. But Prime Minister Modi recently visited Canada for the first time in ten years. They announced a major trade deal to cut most tariffs between them. However, protests broke out from some members of the Indian diaspora. So the warm welcome was mixed with serious political disagreements. Both countries want economic growth but have deep security concerns. The deal shows that money can rebuild bridges even when politics are hard.",
-     "aha": "Trade agreements can act as a reset button for diplomatic relations, even when human rights and security issues remain unresolved.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
-     "published": "2026-12-13T20:45:08.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "1dd455110c57",
-     "topic": "Society",
-     "emoji": "📝",
-     "headline": "How did AI cheating break South Korea's exam system?",
-     "body": "South Korea's national exam is the gateway to good jobs and status. But students started using smart glasses and hidden cameras to cheat. Authorities found over a hundred violations during the recent test. So the education minister resigned in the wake of the scandal. The president now wants to redesign the entire exam system from scratch. This forces the country to rethink what learning really means. The crisis shows that technology can break old testing methods faster than they can adapt.",
-     "aha": "When a society relies on one high-stakes test for life outcomes, any new cheating tool can trigger a total system collapse.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
-     "published": "2026-12-13T14:29:02.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "8221e6c90816",
-     "topic": "Wow",
-     "emoji": "🦕",
-     "headline": "What do fossilized plesiosaur vomit reveal about ancient sea life?",
-     "body": "Scientists found fossilized vomit from plesiosaurs near the coast of Norway. The vomit contained shells from animals that lived in salty ocean water. But the fossils were found in ancient river delta deposits. This puzzle suggested the plesiosaurs traveled to shallow, fresh water areas. They likely went there to spit out hard shells they could not digest. This behavior is similar to how modern seals handle indigestible parts. The discovery proves these ancient reptiles had complex hunting and digestion habits.",
-     "aha": "Fossilized vomit can reveal animal behavior and migration patterns that bones alone cannot explain.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-     "published": "2026-12-13T05:47:04.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "e4629f144fc0",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why does a comfortable life feel soulless and empty?",
-     "body": "A young man had a good job, money, and friends. But he felt a deep, nagging sense that something was wrong. He spent months in a repetitive cycle of drinking and boredom. This feeling was not caused by a single bad event. It was the weight of a life lacking deeper meaning. The article explores why short-term pleasure does not equal happiness. It suggests we need to distinguish between fleeting fun and lasting satisfaction.",
-     "aha": "External success like money or comfort cannot fill the void of internal meaning or purpose.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
-     "published": "2026-12-13T14:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "88c3c2862f78",
-    "topic": "Economics",
-    "emoji": "📉",
-    "title": "Can 1929 lessons prevent a modern crash?",
-    "body": "Andrew Ross Sorkin compares today's markets to the 1929 crash. He looks for similar patterns in current economic uncertainty. Understanding history might help avoid future financial disasters. It is worth digging into what actually caused the 1929 collapse.",
-    "dig": [
-     {
-      "q": "What caused the 1929 stock market crash?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20caused%20the%201929%20stock%20market%20crash%3F"
-     },
-     {
-      "q": "How is today's market similar to 1929?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20today's%20market%20similar%20to%201929%3F"
-     },
-     {
-      "q": "What lessons did we learn from 1929?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20lessons%20did%20we%20learn%20from%201929%3F"
-     }
-    ],
-    "source": "NPR Economy",
-    "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
-   },
-   "try": {
-    "id": "47cf490993af",
-    "name": "Big Think",
-    "emoji": "💡",
-    "what": "It is a platform featuring insights from world experts. You can read and watch articles on philosophy and life.",
-    "why": "It helps you understand complex ideas through simple, engaging stories.",
-    "url": "https://no-slop-ui.dev/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-16T03:04:43.809Z"
+ "updated": "2026-12-16T05:32:59.684Z"
 }
