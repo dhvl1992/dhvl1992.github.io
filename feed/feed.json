@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T20:47:38.995Z",
+   "stories": [
+    {
+     "id": "1a1330a05289",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why does Fibe stick to unsecured loans after IPO?",
+     "body": "Fibe launched its IPO while 98.7% of its loan book stayed unsecured, sparking curiosity. But the founders said they dislike property‑backed loans, fearing they only look diversified. So they focus on purchase‑linked financing that brings merchants and borrowers together. But this model still leaves credit risk on Fibe’s balance sheet, not partners. So the fresh ₹750 Cr issue mainly fuels its NBFC arm to lend more. But investors watch if added capital can stay profitable without collateral. Thus, success hinges on scaling unsecured credit responsibly.",
+     "aha": "Unsecured lending can grow fast, yet it tests a firm’s risk management more than collateral‑based loans.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/",
+     "published": "2026-12-16T18:55:20.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "5f493025f07d",
+     "topic": "Business",
+     "emoji": "🚴‍♂",
+     "headline": "How is Rapido’s Ownly challenging food‑delivery giants?",
+     "body": "Rapido rolled out Ownly to seven new cities, aiming beyond its ride‑hailing roots. But instead of charging restaurants commissions, it lets them keep every order’s value. So it offers discounts and waives fees for customers to attract early users. But this zero‑commission model depends on Rapido’s own delivery fleet for profit. So merchants gain pricing freedom while Rapido hopes fleet usage covers costs. But the strategy tests whether volume can replace commission revenue. Thus, its impact will show if logistics can fund a commission‑free platform.",
+     "aha": "Ownly proves that a delivery service can survive by leveraging existing rider networks, not by charging restaurants.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
+     "published": "2026-12-16T14:05:50.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "dfdbddeb904d",
+     "topic": "Society",
+     "emoji": "🏞️",
+     "headline": "Why is Kota’s riverfront called a heritage marvel?",
+     "body": "Kota transformed a neglected Chambal stretch into a vibrant riverfront, sparking tourism hopes. But the project features 26 uniquely styled ghats, each reflecting different Rajasthani regions. So it installed the world’s tallest Nandi statue and a bell heard ten kilometres away. But these cultural icons aim to boost local economy and attract foreign visitors. So the riverfront blends heritage with recreation, redefining the city’s identity. But its success depends on sustained visitor interest and maintenance. Thus, it showcases how urban design can drive social and financial benefits.",
+     "aha": "Heritage riverfronts can turn ordinary waterways into economic engines, not just scenic spots.",
+     "source": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/riverfront",
+     "published": "2026-12-16T19:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "ceb8840a216c",
+     "topic": "Wow",
+     "emoji": "🐌",
+     "headline": "How did a 99‑million‑year‑old snail keep its hair?",
+     "body": "Scientists found a snail fossil in amber with hair‑like shell projections, astonishing researchers. But the amber preserved delicate soft tissues, letting them see the periostracum layer. So they used micro‑CT scanning to build a 3‑D model without breaking the specimen. But the hairs reminded them of a rock‑star’s hairstyle, inspiring its name. So the snail, Archaeospirostoma flinti, joins a family known for coiled shells. But the find highlights how amber can reveal tiny ancient details. Thus, ancient snails can look surprisingly modern, challenging our view of evolution.",
+     "aha": "Even fossils can surprise us with features that look like modern pop‑culture icons.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+     "published": "2026-12-15T12:27:29.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "643d48a2ec74",
+     "topic": "Geopolitics",
+     "emoji": "🤝",
+     "headline": "Why are Trump and Xi meeting as trade truce ends?",
+     "body": "Trump hosted Xi at his Miami golf resort, signaling a desire for dialogue. But a trade truce expires on Jan 10, pressuring both leaders to act fast. So they publicly debated tariffs, with Trump praising them and Xi rejecting protectionism. But U.S. lawmakers push tougher export controls after chip leaks to China. So the talks must balance political posturing with real economic stakes. But any agreement will hinge on resolving critical minerals and tech concerns. Thus, the summit’s outcome could reshape global trade rules.",
+     "aha": "High‑profile meetings can mask deeper policy battles that decide whether tariffs stay or fall.",
+     "source": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
+     "published": "2026-12-15T21:33:58.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "ccc80f84e441",
+    "topic": "Mind",
+    "emoji": "🧠",
+    "title": "What brain circuits help fight glioma growth?",
+    "body": "Researchers discovered inhibitory neurons can slow glioma by dampening calcium signals. But most studies focused on excitatory signals that usually boost tumor spread. So boosting inhibition created synapses that reduced cancer cell multiplication. But restoring calcium activity weakened this protective effect, highlighting its role.",
+    "dig": [
+     {
+      "q": "Can GABA‑based drugs mimic this inhibition?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20GABA%E2%80%91based%20drugs%20mimic%20this%20inhibition%3F"
+     },
+     {
+      "q": "How does calcium signaling drive tumor growth?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20calcium%20signaling%20drive%20tumor%20growth%3F"
+     },
+     {
+      "q": "Are similar circuits present in human brains?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20similar%20circuits%20present%20in%20human%20brains%3F"
+     }
+    ],
+    "source": "ScienceDaily Mind & Brain",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
+   }
+  },
+  {
    "at": "2026-12-16T18:14:30.323Z",
    "stories": [
     {
@@ -669,104 +757,7 @@
     "source": "Ars Technica",
     "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
    }
-  },
-  {
-   "at": "2026-12-15T03:58:02.498Z",
-   "stories": [
-    {
-     "id": "b304745da84c",
-     "topic": "Economics",
-     "emoji": "📉",
-     "headline": "Why do India's new trade deals fail to boost exports?",
-     "body": "India and Canada signed a deal to remove duties on most goods. But only 20% to 30% of Indian firms actually use this benefit. So small businesses are locked out by costly paperwork and certificates. Meanwhile, partner countries with low tariffs gain a bigger price edge. This helps widen India's trade deficit with neighbors like ASEAN. Even with zero duties, strict standards and quality gaps remain. So the deals underdeliver because tariffs were never the main hurdle.",
-     "aha": "You'd think zero tariffs would help everyone, but they mostly benefit foreign rivals with lower base costs.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/do-ftas-deliver-what-they-promise",
-     "published": "2026-12-15T02:04:42.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "4b1321ee7965",
-     "topic": "Business",
-     "emoji": "⏰",
-     "headline": "Why did the four-day work week fail to catch on?",
-     "body": "Trials showed workers were happier and healthier on four-day weeks. But the five-day grind remains the global default for most people. So why has the momentum quietly stalled despite good results? Economists call this the hedonic treadmill of routine upgrades. Happiness spikes initially but drifts back to the old baseline. France cut hours in 2000, but workers adapted quickly. Thus, lasting joy from shorter weeks is harder than expected.",
-     "aha": "A shorter week boosts happiness briefly, but humans adapt so the new normal feels ordinary fast.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/what-happened-to-the-four-day-work-week/",
-     "published": "2026-12-15T01:30:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "da52de7a2f91",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Does higher intelligence weaken your moral compass and intuition?",
-     "body": "Most people assume smart thinkers have stronger moral instincts. But a new UK study found the opposite pattern. Higher cognitive ability linked to weaker endorsement of moral values. This included loyalty, authority, purity, care, and equality. Stronger verbal reasoning specifically reduced beliefs in bodily purity. So smart minds may suppress automatic moral gut feelings. This challenges the idea that intelligence brings deeper compassion.",
-     "aha": "Intelligence might not sharpen your moral compass; it could actually mute your automatic ethical instincts.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/surprising-psychology-research-has-found-people-with-higher-cognitive-ability-tend-to-have-weaker-moral-foundations/",
-     "published": "2026-12-14T19:00:46.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "b471200f58a8",
-     "topic": "AI",
-     "emoji": "🧬",
-     "headline": "How AI made a top protein expert feel obsolete overnight?",
-     "body": "Mohammed AlQuraishi spent years predicting protein shapes using math. Then DeepMind launched AlphaFold, which was twice as accurate. So his team's hard work suddenly felt pointless and outdated. Two years later, AlphaFold2 hit over 90% accuracy. The field declared the problem all but solved. This showed AI could dispatch multigenerational scientific problems quickly. Now mathematicians fear a similar fate from AI tools.",
-     "aha": "AI didn't just help science; it erased decades of expert work, creating new anxiety in other fields.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-     "published": "2026-12-14T14:50:19.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "2162c7f767c6",
-     "topic": "Health",
-     "emoji": "☀️",
-     "headline": "Why does bright daylight lead to deeper, better sleep?",
-     "body": "Getting more bright light during the day improves night sleep. A Manchester study tracked 89 adults with wearable sensors. They measured specific light that controls your internal body clock. Brighter days led to earlier bedtimes and better sleep quality. Modern indoor lighting is often too dim for this rhythm. Evening screens add bright light at the wrong time. So balancing light exposure is key to restorative rest.",
-     "aha": "Your sleep quality depends less on bedtime routines and more on how much daylight you see.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-     "published": "2026-12-14T13:10:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "d1d211090602",
-    "topic": "Economics",
-    "emoji": "🎲",
-    "title": "Is there a serious cost-benefit study of sports gambling?",
-    "body": "The author asks if economists have studied sports gambling costs. He says basically no serious study exists yet. This is a major gap in current economic research. It is an important issue for modern society.",
-    "dig": [
-     {
-      "q": "What are the social costs of gambling?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20the%20social%20costs%20of%20gambling%3F"
-     },
-     {
-      "q": "Why haven't economists studied this yet?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20haven't%20economists%20studied%20this%20yet%3F"
-     },
-     {
-      "q": "How does sports betting affect public health?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20sports%20betting%20affect%20public%20health%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling"
-   },
-   "try": {
-    "id": "a9cb6a1b5c7f",
-    "name": "IKEA ALPSTUGA Fix",
-    "emoji": "🛠️",
-    "what": "A project to fix IKEA's locked air monitor sensor. It allows you to calibrate CO2 and temperature readings. You can get all values over Wi-Fi using a small chip.",
-    "why": "It turns a locked, inaccurate device into a useful, customizable air quality tool.",
-    "url": "https://github.com/tuct/alpstuga-esphome",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-16T18:14:30.323Z"
+ "updated": "2026-12-16T20:47:38.995Z"
 }
