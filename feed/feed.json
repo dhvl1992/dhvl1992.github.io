@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T11:26:18.665Z",
+   "stories": [
+    {
+     "id": "989da028a3e7",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How early investors made huge profits from Atomberg IPO",
+     "body": "Atomberg raised money by selling shares to the public. Seven early investors sold their shares before the listing. A91 made the most cash by selling many shares. Survam Partners got the highest return multiple on its cost. Other big investors also sold a portion of their stake. The founders did not sell any of their own shares. This shows early backers can exit with large gains.",
+     "aha": "Retail investors bought shares at the top, while early backers sold at the same price to lock in profits.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/",
+     "published": "2026-12-17T10:34:24.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "c06be567955a",
+     "topic": "Tech",
+     "emoji": "📜",
+     "headline": "Can lead traces help read burnt Roman scrolls?",
+     "body": "Ancient scrolls from Herculaneum are too brittle to open. X-rays usually cannot tell ink from burnt paper. Researchers found lead traces in some ancient ink. Lead shows up clearly in X-ray images. So they can now scan for lead before unrolling. This helps pick the best scrolls to read virtually. It may reveal lost texts from two thousand years ago.",
+     "aha": "A tiny chemical impurity in ancient ink is now the key to reading books that cannot be physically opened.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+     "published": "2026-12-16T12:15:43.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "e42bc6d95bc1",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why do some people crave deep meaning?",
+     "body": "Some people feel a desperate need for life's meaning. Others prefer to talk about sports or hobbies. Philosopher Camus called this the absurd tension. We seek answers in a universe with none. But not everyone feels this existential pressure. Genes and environment mix to shape this trait. So your preference for depth is not a flaw.",
+     "aha": "Craving deep meaning is not a moral superiority but a specific psychological response to the universe's silence.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/mini-philosophy/why-do-some-people-crave-meaning-and-others-dont-care/",
+     "published": "2026-12-16T21:37:00.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "dfb9ec105f81",
+     "topic": "Mind",
+     "emoji": "🎭",
+     "headline": "Why the 'masked autism' idea might be wrong",
+     "body": "Many people believe autism is often hidden. This idea suggests normal behavior masks symptoms. But almost any behavior can look like a symptom. So diagnosis loses its clear meaning and power. People risk getting mislabelled by this broad view. The concept may blur real clinical boundaries. It matters for how we understand neurodiversity.",
+     "aha": "If every behavior can be interpreted as a hidden symptom, the diagnosis becomes too vague to be useful.",
+     "source": "Psyche",
+     "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+     "published": "2026-12-17T11:00:00.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "3b15f84b6694",
+     "topic": "Science",
+     "emoji": "☄️",
+     "headline": "Why fast-spinning asteroids do not break apart",
+     "body": "Asteroids spinning too fast should tear themselves apart. But new images show many spinning very quickly. Some are large, over two kilometers across. They spin in just five minutes per rotation. This breaks the old rule of thumb for size. Scientists now need new theories to explain this. It changes how we see asteroid structure.",
+     "aha": "Nature defied the simple rule that fast spinning rocks must shatter, forcing scientists to rethink asteroid strength.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+     "published": "2026-12-16T14:55:43.000Z",
+     "readSec": 24
+    }
+   ],
+   "rabbit": {
+    "id": "668ce49b9633",
+    "topic": "Mind",
+    "emoji": "🚀",
+    "title": "What remains of the Heaven's Gate cult online?",
+    "body": "A journalist found the cult's old website still active. Former members now run a foundation called TELAH. They have spent twenty years evolving their beliefs. It shows how certainty can survive even after tragedy.",
+    "dig": [
+     {
+      "q": "How did former members evolve their beliefs?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20former%20members%20evolve%20their%20beliefs%3F"
+     },
+     {
+      "q": "What is the TELAH foundation today?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20TELAH%20foundation%20today%3F"
+     },
+     {
+      "q": "Why did the cult website stay online?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%20cult%20website%20stay%20online%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+   },
+   "try": {
+    "id": "7cb2d59b0ce6",
+    "name": "Wisdom Playground",
+    "emoji": "🧘",
+    "what": "It is a playground for life's big questions. You can chat with history's wisest minds using AI.",
+    "why": "It offers a warm way to explore deep topics with historical voices.",
+    "url": "https://wisdomtable.ai/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-17T05:42:54.516Z",
    "stories": [
     {
@@ -669,104 +766,7 @@
     "url": "https://bbodi.github.io/pomarlang/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-15T12:10:23.604Z",
-   "stories": [
-    {
-     "id": "21a0114f12e9",
-     "topic": "Business",
-     "emoji": "💼",
-     "headline": "Why early jobs matter more than startup money",
-     "body": "Policymakers often give cash to help people start businesses. But new research suggests this money might not be the key. Instead, the first jobs people take shape their future success. These early roles provide skills and mentors that cash cannot buy. Without these foundations, even funded startups often fail to thrive. So the real secret is getting the right early experience. This means schools and employers should focus on mentorship more.",
-     "aha": "You might think money unlocks entrepreneurship, but early workplace exposure builds the actual skills needed to succeed.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-     "published": "2026-12-15T11:30:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "f75bb34ebc0e",
-     "topic": "AI",
-     "emoji": "📷",
-     "headline": "How AI tools let hackers rewrite camera brains",
-     "body": "Photographers love custom software that adds new camera features. But Fujifilm now warns this can permanently damage your gear. AI coding tools made it easy for anyone to write this code. So unofficial programs are spreading faster than companies can track. These hacks can corrupt photos or stop cameras from starting. The company says only official software is safe to install. This shows how easy tools can create risky digital side effects.",
-     "aha": "Easy AI coding tools turned a niche hobby into a widespread risk for expensive camera hardware.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-     "published": "2026-12-15T11:30:59.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "61195a737ea0",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why a 150-year brain speech mystery finally cracked",
-     "body": "Doctors found that brain damage caused strange speech errors. But the area blamed for understanding speech shouldn't control speaking. This contradiction confused scientists for over a century and a half. New studies used direct brain recordings to look closer. They found a small pocket that plans whole words before sound. So the brain prepares language internally before your mouth moves. This solves the puzzle of why understanding and speaking link.",
-     "aha": "The brain doesn't just listen to itself to catch mistakes; it pre-builds entire words in a hidden pocket.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/in-the-1870s-carl-wernicke-identified-a-brain-region-critical-to-speech-but-one-symptom-never-made-sense-a-landmark-new-study-finally-has-an-answer/",
-     "published": "2026-12-15T11:00:33.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "a93e48f13411",
-     "topic": "Tech",
-     "emoji": "⌨️",
-     "headline": "Can your MacBook secretly read your secret keystrokes?",
-     "body": "Every key press creates a tiny vibration in your laptop. A new tool reads these shakes to guess the letters. It needs no microphone or camera to do this task. The system uses the built-in motion sensor to listen. It correctly identifies most typed characters without special permission. This proves your device can spy on you silently. So your privacy might be shaking with every single key.",
-     "aha": "Your laptop's motion sensor, meant for stability, can actually be used to read what you type.",
-     "source": "Hacker News",
-     "url": "https://github.com/ds-kimi/keytremor",
-     "published": "2026-12-14T20:43:21.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "9fba0a342f7a",
-     "topic": "Science",
-     "emoji": "🔥",
-     "headline": "How a tiny amoeba survives boiling hot springs",
-     "body": "Scientists found a new amoeba in California hot springs. It lives in water hot enough to cook most life. This creature feeds and reproduces at extreme temperatures. It changes shape to protect itself from the heat. This breaks the old limit for complex cell survival. So nature is tougher and more adaptable than we thought. This discovery changes what we know about life limits.",
-     "aha": "Complex life can survive much hotter conditions than previously believed, thanks to clever shape-shifting defenses.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-     "published": "2026-12-15T03:49:38.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "715bae0ad092",
-    "topic": "AI",
-    "emoji": "🧬",
-    "title": "Can AI truly solve hard scientific problems?",
-    "body": "AI claims to solve major math and biology puzzles. But experts question if these results are fully verified. Protein folding success shows real scientific impact already. We need to separate hype from actual breakthroughs.",
-    "dig": [
-     {
-      "q": "Did AI really solve the Riemann hypothesis?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Did%20AI%20really%20solve%20the%20Riemann%20hypothesis%3F"
-     },
-     {
-      "q": "How does AlphaFold predict protein shapes?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AlphaFold%20predict%20protein%20shapes%3F"
-     },
-     {
-      "q": "Who gets credit for AI scientific discoveries?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20gets%20credit%20for%20AI%20scientific%20discoveries%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
-   },
-   "try": {
-    "id": "44d9fb51a361",
-    "name": "Muscle.fyi",
-    "emoji": "💪",
-    "what": "It is a 3D atlas showing 191 human muscles. You can click muscles to see exercises that work them.",
-    "why": "It makes it easy to visualize which muscles an exercise targets.",
-    "url": "https://muscle.fyi/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-17T05:42:54.516Z"
+ "updated": "2026-12-17T11:26:18.665Z"
 }
