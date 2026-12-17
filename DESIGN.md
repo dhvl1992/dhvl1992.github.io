@@ -6,7 +6,7 @@ The values live in [`theme.css`](theme.css). Do not invent new colors, fonts or 
 
 **Each app has its own colour.** Every colour in `theme.css` is made from one number, the hue `--h` (0–360).
 An app's hue is set in `apps.js` (`hue:`) and on its own `<html lang="en" style="--h:…">` (so the first paint is right).
-Current hues: hub 230 · MyBrain 265 · Investing 196 · Expenses 28 · Quiet Reader 218 · PDF to JPG 338 · ReelScribe 300 · Game Time 148 · Timetable 88.
+Current hues: hub 230 · MyBrain 265 · Investing 196 · Expenses 28 · Quiet Reader 218 · PDF to JPG 338 · ReelScribe 300 · Game Time 148.
 Pick a new app's hue far from the others.
 
 **Depth and particles — a nudge of 3D, not more.**
