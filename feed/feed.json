@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T05:42:54.516Z",
+   "stories": [
+    {
+     "id": "926642a5ba80",
+     "topic": "Money",
+     "emoji": "📈",
+     "headline": "Why did foreign money suddenly rush back to India?",
+     "body": "Foreign investors had pulled huge sums out of Indian markets for years. But in November 2026, they poured a record amount back in. This single month saw more money than a typical full year. Previously, investors chased AI stocks in the United States instead. So, the global focus on tech giants had shifted away from India. Now, those changing global trends have brought their attention back. This shift matters because it signals renewed confidence in Indian growth.",
+     "aha": "You'd think investors stay put, but they chase the hottest global trends, leaving and returning based on where the money flows.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/why-are-foreign-investors-coming-back-to-india/",
+     "published": "2026-12-17T01:30:28.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "e97920321f11",
+     "topic": "Health",
+     "emoji": "🐍",
+     "headline": "Why does snakebite treatment sometimes kill the patient?",
+     "body": "Antivenom saves lives, but making it is complicated and expensive. Scientists inject venom into animals to create protective antibodies. But these animal proteins can trigger severe allergic reactions in humans. So, about a quarter of patients suffer dangerous side effects. Doctors often wait for symptoms to appear before giving the shot. This delay happens because the cure itself can be deadly. This paradox shows how medical solutions can carry hidden risks.",
+     "aha": "The cure for a deadly bite can sometimes be more dangerous than the bite itself, forcing doctors to make tough timing choices.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-quest-for-a-universal-antivenom/",
+     "published": "2026-12-14T14:47:20.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "416c45f61a52",
+     "topic": "History",
+     "emoji": "🧊",
+     "headline": "Did ice ages spark human creativity instead of stopping it?",
+     "body": "Archaeologists found tiny crystals inside an ancient animal bone. These crystals proved stone tools were made 146,000 years ago. This was during a harsh, freezing ice age in central China. But experts usually think creativity flourishes in warm, good times. So, this discovery challenges that long-held scientific assumption. It suggests hard times forced these ancient humans to adapt. This matters because it rewrites our understanding of human resilience.",
+     "aha": "Hard times do not always crush innovation; they can actually force people to invent better tools to survive.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+     "published": "2026-12-16T12:38:32.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "1f5c23605f27",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why do we underestimate how often things go wrong?",
+     "body": "People consistently guess that bad things happen less often than they do. This blind spot is called the \"failure gap\" by psychologists. Failures feel embarrassing, so people rarely share them openly. So, news and social media mostly highlight wins and successes. This creates a lopsided view of reality for everyone. Even in sports, where losses are obvious, people still underestimate them. This matters because we make poor decisions based on this biased data.",
+     "aha": "We underestimate failure not because we are optimistic, but because society actively hides the embarrassing losses from our view.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+     "published": "2026-12-17T00:00:36.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "122fe6b2ae4f",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "How AI caught 500 papers using fake scientific data?",
+     "body": "A startup used AI to scan scientific papers for fake data. They found 500 papers that likely used computer-generated numbers. These numbers often started with the seed value \"42\". So, the data looked random but followed a predictable pattern. This included work by a famous Nobel laureate chemist. The AI detected these patterns that humans had missed. This matters because it threatens the trust in published science.",
+     "aha": "AI did not just find errors; it exposed a systemic weakness where even top scientists might unknowingly use placeholder data.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+     "published": "2026-12-16T20:39:12.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "d17092a81345",
+    "topic": "History",
+    "emoji": "📜",
+    "title": "Can lead help us read buried Roman scrolls?",
+    "body": "Roman scrolls are too brittle to open without destroying them. Researchers found traces of lead in the ancient ink. X-rays can easily spot lead, unlike the carbon in papyrus. This allows virtual unrolling without physically touching the fragile scrolls.",
+    "dig": [
+     {
+      "q": "How does X-ray tomography read text?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20X-ray%20tomography%20read%20text%3F"
+     },
+     {
+      "q": "Why was lead used in ancient ink?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20lead%20used%20in%20ancient%20ink%3F"
+     },
+     {
+      "q": "What secrets do Herculaneum scrolls hold?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20secrets%20do%20Herculaneum%20scrolls%20hold%3F"
+     }
+    ],
+    "source": "ScienceDaily Health",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
+   },
+   "try": {
+    "id": "fa8cfb1b9b52",
+    "name": "Relief Map Water Pour",
+    "emoji": "🗺️",
+    "what": "It is a relief map that you can pour water on. The water flows over the terrain to show elevation.",
+    "why": "It turns a static map into a fun, interactive way to visualize landscapes.",
+    "url": "https://tactile.earth/cloudburst/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-16T20:47:38.995Z",
    "stories": [
     {
@@ -669,95 +766,7 @@
     "url": "https://muscle.fyi/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-15T09:28:44.296Z",
-   "stories": [
-    {
-     "id": "2e0fc7cf49ef",
-     "topic": "Business",
-     "emoji": "💰",
-     "headline": "Why is SOLARA betting on its own factories now?",
-     "body": "SOLARA needed capital to grow beyond online sales, but its funds were limited. So they secured ₹250 Cr from Faering Capital, but the money also helped early investors cash out. Then they planned in‑house manufacturing, but that required research and development work. So they could control product quality, but also lower costs for new categories. Next they aimed to open offline stores, but only had presence in South India. So they expanded to 1,000 outlets, but hope to reach more regions soon. Finally their own platforms became the biggest sales channel, proving the strategy worked.",
-     "aha": "Building factories lets SOLARA own quality and costs, not just rely on third‑party makers.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/",
-     "published": "2026-12-15T06:44:50.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "05283174ccb5",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How can AI founders avoid the 2021 funding trap?",
-     "body": "Founders saw endless money in 2021, but growth often ignored profit. So startups expanded fast, but many later struggled when cash slowed. Ramaswami warned that disciplined capital use avoids that pitfall, but many still chase hype. So he advises focusing on core business, yet balancing investor exits with cash needs. Founders should build stable cap tables, but also plan for public listings early. So they can attract right investors, but not become dependent on funding cycles. Ultimately disciplined finance helps businesses outlast boom‑and‑bust waves.",
-     "aha": "Profit focus beats hype; steady finance keeps AI firms alive beyond funding fads.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/",
-     "published": "2026-12-15T07:33:49.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "6cfc852bf291",
-     "topic": "Money",
-     "emoji": "📉",
-     "headline": "Why aren’t wages keeping up with rising prices?",
-     "body": "UK wages grew 3.4% in three months, but inflation rose to 3.6%, so real pay fell. Workers saw slower public‑sector raises, but that slowed overall earnings growth. Energy costs spiked because of the Iran war, so inflation kept climbing. Thus pay couldn’t outrun price hikes, and households feel tighter budgets.",
-     "aha": "When energy wars lift prices, even steady wage growth can feel like a loss.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-15T08:44:20.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "5a971145a079",
-     "topic": "Math",
-     "emoji": "🧠",
-     "headline": "How does language ability shape math success?",
-     "body": "Researchers wanted to know why some kids struggle with math, but many tests focus only on numbers. They examined 122 test batteries, so they could link many mental skills to math. They found comprehension knowledge mattered most, but that means reading and vocabulary help math too. So students with strong language skills often solve problems faster, while weak readers lag behind. They also highlighted fluid reasoning, which lets kids spot patterns, but it’s harder to teach directly. Thus teaching language and reasoning together could boost math performance. The study suggests schools should nurture reading alongside numbers for better outcomes.",
-     "aha": "Strong reading skills are a hidden lever for better math scores, not just number drills.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-     "published": "2026-12-14T02:02:12.000Z",
-     "readSec": 36
-    },
-    {
-     "id": "dd0a1ccf9ed9",
-     "topic": "Tech",
-     "emoji": "🚀",
-     "headline": "How fast can voice‑controlled AI really work?",
-     "body": "OpenAI added Skydrive to ChatGPT, but existing voice tools felt sluggish. They built a low‑latency system, so commands run 17× faster than before. Engineers tested it live, but any slow component would bottleneck the whole flow. So they created a safety stack, yet it consumes many tokens, making it pricey. Thus Pro users can try it briefly, but long sessions drain their allowance quickly. The result shows speed gains, but cost limits everyday use for most.",
-     "aha": "Skydive’s speed shines, but its token hunger means only brief, high‑value bursts are practical.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-     "published": "2026-12-14T19:38:11.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "cb2822e934f1",
-    "topic": "Science",
-    "emoji": "🪐",
-    "title": "Can UV light fake life signs on exoplanets?",
-    "body": "Scientists studied TRAPPIST‑1’s UV radiation, but found it can create false biosignature gases. They simulated early‑Earth‑like atmospheres, yet UV changes produced misleading signals. The study shows gas detection alone doesn’t prove life, so interpretations must be careful. Thus searching for alien life needs more than just atmospheric chemistry clues.",
-    "dig": [
-     {
-      "q": "How does UV radiation alter planetary gases?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20UV%20radiation%20alter%20planetary%20gases%3F"
-     },
-     {
-      "q": "What biosignature gases are most easily faked?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20biosignature%20gases%20are%20most%20easily%20faked%3F"
-     },
-     {
-      "q": "Can we design telescopes to filter UV effects?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20design%20telescopes%20to%20filter%20UV%20effects%3F"
-     }
-    ],
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
-   }
   }
  ],
- "updated": "2026-12-16T20:47:38.995Z"
+ "updated": "2026-12-17T05:42:54.516Z"
 }
