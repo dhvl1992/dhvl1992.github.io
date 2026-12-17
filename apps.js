@@ -2,6 +2,7 @@
 // dhvl1992 — the ONE list of apps (single source of truth)
 // Used by the home page grid AND the shared top bar (/topbar.js).
 // Add a new app = add one line to HUB.apps below (+ an icon in HUB.icons).
+// group: "utility" = small tools. They share ONE "Utility" scene on the home page instead of a full scene each.
 // =========================================================
 (function () {
   // Shapes use the tile's own colours (--ti ink, --ta accent) so each app tile shows its own hue.
@@ -44,8 +45,8 @@
       { name: "Investing",      desc: "ETF SIP + momentum",   icon: "sip",   url: "/sipcalc/",   hue: 196 },
       { name: "Expenses",       desc: "Where money goes",     icon: "wallet", url: "/expenses/", hue: 28 },
       { name: "Quiet Reader",   desc: "Markdown book reader", icon: "book",  url: "/reader/",    hue: 218 },
-      { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/",   hue: 338 },
-      { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/", hue: 300 }, // repo name has a capital R; web addresses are case-sensitive
+      { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/",   hue: 338, group: "utility" },
+      { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/", hue: 300, group: "utility" }, // repo name has a capital R; web addresses are case-sensitive
       { name: "Game Time",      desc: "Calm, clever games",   icon: "game",  url: "/games/",     hue: 148 },
     ],
   };

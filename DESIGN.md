@@ -23,7 +23,8 @@ Readability never changes: the field is always deep (12% light) and text is alwa
 Full-screen modes (topbar:off) keep their own colours. Opt out per app with `window.__noHueShift = true`.
 
 **Hub = Scenes.** The home page shows one thing at a time, full screen, snapping as you scroll:
-Today → one scene per app (big floating icon, name in Literata, Open button, "Up next") → Curiosity Feed.
+Today → one scene per app (big floating icon, name in Literata, Open button, "Up next") → Utility → Curiosity Feed.
+Small tools (`group: "utility"` in `apps.js`: PDF to JPG, ReelScribe) share the one Utility scene, so the home page stays short.
 Arriving in a scene moves the page to that scene's hue; a dot rail on the right jumps between scenes.
 
 ## How an app uses it — two shared files, one line each
@@ -72,3 +73,4 @@ Always the deep look (no light mode): the page is a dark field of the app's hue 
 1. Make its own repo **with a lowercase name** (web addresses are case-sensitive: `Reelscribe` ≠ `reelscribe`), turn on GitHub Pages (Settings → Pages → `main` / root).
 2. Copy `_template/index.html` from this repo as its starting page (theme, manifest and top bar already linked).
 3. Add one line to `HUB.apps` in this repo's `apps.js` (+ an icon in `HUB.icons`) **with its own `hue`**, and put the same hue on the app's `<html style="--h:…">`. It then shows on the home page AND in the top bar.
+   For a small tool add `group: "utility"` and it goes into the Utility scene instead of getting its own.
