@@ -2,6 +2,7 @@
 // dhvl1992 — the ONE list of apps (single source of truth)
 // Used by the home page grid AND the shared top bar (/topbar.js).
 // Add a new app = add one line to HUB.apps below (+ an icon in HUB.icons).
+// group: "utility" = small tools. They share ONE "Utility" scene on the home page instead of a full scene each.
 // =========================================================
 (function () {
   // Shapes use the tile's own colours (--ti ink, --ta accent) so each app tile shows its own hue.
@@ -32,6 +33,10 @@
       // wallet with a blue clasp
       wallet: `<rect x="11" y="17" width="42" height="32" rx="7" fill="${K}"/><rect x="34" y="26" width="19" height="14" rx="5" fill="${A}"/>
               <circle cx="41" cy="33" r="2.5" fill="var(--tb, var(--surface, #2a2f45))"/>`,
+      // week grid, one filled slot
+      table: `<rect x="12" y="14" width="40" height="7" rx="3" fill="${K}"/><rect x="12" y="25" width="11" height="11" rx="3" fill="${K}"/>
+              <rect x="26.5" y="25" width="11" height="25" rx="3" fill="${A}"/><rect x="41" y="25" width="11" height="11" rx="3" fill="${K}"/>
+              <rect x="12" y="39" width="11" height="11" rx="3" fill="${K}"/><rect x="41" y="39" width="11" height="11" rx="3" fill="${K}"/>`,
       // pentagon of five dots, one blue
       game:  `<path d="M32 12 L51 26 L44 49 L20 49 L13 26 Z" fill="none" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
               <circle cx="32" cy="12" r="5" fill="${K}"/><circle cx="51" cy="26" r="5" fill="${A}"/><circle cx="44" cy="49" r="5" fill="${K}"/>
@@ -44,8 +49,9 @@
       { name: "Investing",      desc: "ETF SIP + momentum",   icon: "sip",   url: "/sipcalc/",   hue: 196 },
       { name: "Expenses",       desc: "Where money goes",     icon: "wallet", url: "/expenses/", hue: 28 },
       { name: "Quiet Reader",   desc: "Markdown book reader", icon: "book",  url: "/reader/",    hue: 218 },
-      { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/",   hue: 338 },
-      { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/", hue: 300 }, // repo name has a capital R; web addresses are case-sensitive
+      { name: "Timetable",      desc: "Plan the college week", icon: "table", url: "/timetable/", hue: 88 },
+      { name: "PDF to JPG",     desc: "Pages to images",      icon: "pdf",   url: "/pdf2jpg/",   hue: 338, group: "utility" },
+      { name: "ReelScribe",     desc: "Reel / voice → text",  icon: "reel",  url: "/Reelscribe/", hue: 300, group: "utility" }, // repo name has a capital R; web addresses are case-sensitive
       { name: "Game Time",      desc: "Calm, clever games",   icon: "game",  url: "/games/",     hue: 148 },
     ],
   };

@@ -74,6 +74,17 @@
   .open{min-width:200px}
   .idx{font-variant-numeric:tabular-nums}
 
+  /* ---------- Utility scene: small tools side by side ---------- */
+  .util-in{text-align:center}
+  .util-in .adesc{margin-inline:auto}
+  .tools{display:flex; flex-wrap:wrap; justify-content:center; gap:var(--s3)}
+  .tool{flex:0 1 250px; display:grid; justify-items:center; gap:4px; padding:var(--s3) var(--s2); text-decoration:none;
+        background:var(--sheen), var(--surface); border-radius:var(--r-card); box-shadow:var(--shadow); transition:transform .25s ease, box-shadow .25s ease}
+  .tool:hover{transform:translateY(-4px); box-shadow:var(--lift)}
+  .tool svg{width:clamp(72px, 10vw, 104px); height:auto; margin-bottom:10px}
+  .tool b{font-family:var(--serif); font-size:22px; font-weight:600}
+  .tool span{color:var(--muted); font-size:var(--fs-sm)}
+
   /* arriving in a scene: content rises in gently */
   .scene .sc-in{opacity:.25; transform:translateY(26px) scale(.98); transition:opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1)}
   .scene.here .sc-in{opacity:1; transform:none}
@@ -173,7 +184,7 @@
     <button class="nexthint" data-go="1">Your apps <i>↓</i></button>
   </section>
 
-  <!-- Scenes 2…: one per app, built from /apps.js -->
+  <!-- Scenes 2…: one per app, then one "Utility" scene for the small tools. Built from /apps.js -->
   <div id="appScenes" style="display:contents"></div>
 
   <!-- Last scene: Curiosity Feed, built 4× a day by .github/workflows/feed.yml into /feed/feed.json -->
@@ -191,10 +202,12 @@
 
 <script src="/apps.js"></script>
 <script>
-// ---- Scenes: Today → one scene per app → Curiosity Feed ----
-const appsN = HUB.apps.length, two = (n) => String(n).padStart(2, "0");
-document.getElementById("appScenes").innerHTML = HUB.apps.map((a, i) => {
-  const nx = HUB.apps[i + 1];
+// ---- Scenes: Today → one scene per app → Utility (small tools together) → Curiosity Feed ----
+const tools = HUB.apps.filter((a) => a.group === "utility");
+const mains = HUB.apps.filter((a) => a.group !== "utility");
+const appsN = mains.length, two = (n) => String(n).padStart(2, "0");
+document.getElementById("appScenes").innerHTML = mains.map((a, i) => {
+  const nx = mains[i + 1] || (tools.length ? { name: "Utility" } : null);
   return `
   <section class="scene appsc" data-hue="${a.hue}" data-label="${a.name}" style="--sh:${a.hue}">
     <div class="sc-in app-in">
@@ -208,7 +221,15 @@ document.getElementById("appScenes").innerHTML = HUB.apps.map((a, i) => {
     </div>
     <button class="nexthint" data-go="${i + 2}">${nx ? `Up next <b>${nx.name}</b>` : `Then <b>Curiosity Feed</b>`} <i>↓</i></button>
   </section>`;
-}).join("");
+}).join("") + (tools.length ? `
+  <section class="scene appsc" data-hue="${tools[0].hue}" data-label="Utility">
+    <div class="sc-in util-in">
+      <h2 class="aname">Utility</h2>
+      <p class="adesc">Small tools for quick jobs</p>
+      <div class="tools">${tools.map((a) => `<a class="tool" href="${a.url}">${HUB.tile(a.icon, "", a.hue)}<b>${a.name}</b><span>${a.desc}</span></a>`).join("")}</div>
+    </div>
+    <button class="nexthint" data-go="${appsN + 2}">Then <b>Curiosity Feed</b> <i>↓</i></button>
+  </section>` : "");
 
 const scenes = [...document.querySelectorAll(".scene")];
 const rail = document.getElementById("rail");
