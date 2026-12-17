@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T17:37:58.592Z",
+   "stories": [
+    {
+     "id": "beea060f0914",
+     "topic": "Ethics",
+     "emoji": "💸",
+     "headline": "Who pays when your AI agent makes a mistake?",
+     "body": "AI agents now buy things and move your money around. But banks like Citibank say you are fully responsible for them. So if the agent books a non-refundable hotel, you lose. Users are confused because the law is not settled yet. Meta’s agent even made up prices in internal tests. This means the risk stays with the human user. It matters because your wallet has no safety net.",
+     "aha": "You'd think the tech company would own the error, but banks are shifting the blame to you.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "published": "2026-12-17T13:30:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "a6d6d9b05c08",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How Indian brokers use AI without breaking the law",
+     "body": "Indian investment apps want to use AI to help investors. But SEBI rules say only registered advisers can give advice. So Groww built an assistant that researches stocks for you. Yet its AI recommendations are checked by human experts first. This keeps the company safe from legal trouble. Other apps like Zerodha let users connect AI tools directly. It matters because AI is a tool, not a revenue source yet.",
+     "aha": "AI is not the money-maker here; it is a compliance tool to stay within strict rules.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
+     "published": "2026-12-17T16:39:47.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "2f66dda379cb",
+     "topic": "Business",
+     "emoji": "🏨",
+     "headline": "Can ixigo fix its hotel losses with Yatra?",
+     "body": "ixigo wants to sell more hotels to its train users. It plans to buy a stake in Yatra for this. Yatra has many direct hotel contracts that ixigo lacks. So ixigo hopes to offer cheaper and better rooms. But ixigo’s hotel business currently loses money on every sale. Yatra’s corporate travel links could help bring in more clients. It matters because cross-selling could finally make the hotel side profitable.",
+     "aha": "The deal is not just about more hotels; it is about fixing a business that currently loses money.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
+     "published": "2026-12-17T15:57:20.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "c15f0a752998",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why focusing on body sensations stops angry arguments",
+     "body": "You feel angry when your partner ignores you at dinner. Your brain immediately creates a story about their behavior. But that story can make the conflict worse. So researchers suggest focusing on physical sensations instead. This creates a pause between feeling and reacting. It helps you ask questions rather than make assumptions. It matters because it expands your mental frame for empathy.",
+     "aha": "You'd think logic fixes arguments, but ignoring the story and feeling the body creates the space to listen.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/sponsored/how-sensory-awareness-and-self-representation-shape-emotional-response/",
+     "published": "2026-12-17T14:00:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "0fefa541990c",
+     "topic": "AI",
+     "emoji": "🔒",
+     "headline": "Could AI agents end private messaging within two years?",
+     "body": "Signal’s president warns that AI agents threaten privacy now. These agents need access to your messages to work. So they break the barrier between your phone and apps. Signal is blocking screenshots to stop this data theft. But AI companies are much larger and more powerful. This means encryption might not be enough protection soon. It matters because your private chats could become public data.",
+     "aha": "The threat is not government spies anymore; it is the AI tools you install to save time.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "published": "2026-12-17T15:00:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "c658d0a1aa6e",
+    "topic": "Geopolitics",
+    "emoji": "🌍",
+    "title": "Why rare earths are the new geopolitical weapon",
+    "body": "China controls most of the world's rare earth refining. These metals are essential for chips, cars, and turbines. China has started restricting exports to other countries. This makes global leaders scramble for alternative sources.",
+    "dig": [
+     {
+      "q": "Which countries are building rare earth mines?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Which%20countries%20are%20building%20rare%20earth%20mines%3F"
+     },
+     {
+      "q": "How do rare earths affect EV prices?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20rare%20earths%20affect%20EV%20prices%3F"
+     },
+     {
+      "q": "What is the US doing to reduce dependence?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20US%20doing%20to%20reduce%20dependence%3F"
+     }
+    ],
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+   },
+   "try": {
+    "id": "33b68e1ceb62",
+    "name": "Not Provided",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a title or text to generate a card.",
+    "why": "Cannot generate a recommendation without source material.",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-17T14:33:02.242Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "url": "https://erdos.dev/polyhedra/#cuboctahedron",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-16T03:04:43.809Z",
-   "stories": [
-    {
-     "id": "debe16041ec8",
-     "topic": "Business",
-     "emoji": "🤖",
-     "headline": "How ex-Tech Mahindra execs raised ₹25 Cr for AI?",
-     "body": "Big companies struggle to manage complex software systems efficiently. Two former Tech Mahindra executives wanted to fix this problem. So they built an AI platform to automate daily business tasks. But they needed money to grow and hire new staff. Therefore, investors led by IAN Alpha Fund gave them ₹25 Cr. Now the startup plans to expand into the US and Europe. This shows that solving boring business problems can attract big capital.",
-     "aha": "Investors are shifting focus from flashy consumer apps to the unglamorous software that keeps factories and offices running.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
-     "published": "2026-12-15T19:20:42.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "f6c0d7e94ec5",
-     "topic": "Business",
-     "emoji": "🔋",
-     "headline": "Why India’s next EV money is in parts, not cars",
-     "body": "Investors used to pour money into electric vehicle manufacturers. But competition among car makers is getting very intense. So, experts say the real opportunity is in the parts. This includes things like battery packs, sensors, and software. These component makers can supply many different car brands. Thus, they offer a safer and more efficient investment path. The focus is moving from building the car to building its brain.",
-     "aha": "The most profitable part of the EV boom might not be the vehicle itself, but the tiny chips and sensors inside it.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
-     "published": "2026-12-16T00:30:55.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "20124a94ac33",
-     "topic": "Mind",
-     "emoji": "⏳",
-     "headline": "Does feeling rushed make you feel less human?",
-     "body": "Many people feel constantly rushed and lack free time. Psychologists call this feeling of time poverty a heavy burden. Researchers wanted to know if this hurts our self-image. They found that feeling rushed reduces the sense of free will. So, people start to view themselves as machines or animals. This happens because schedules control their every choice. The study shows that busyness can erode our sense of dignity.",
-     "aha": "You’d think having a full schedule means you are productive, but it can actually make you feel like a mindless robot.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
-     "published": "2026-12-15T23:00:24.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "d4701fbdab48",
-     "topic": "Communication & Persuasion",
-     "emoji": "🎥",
-     "headline": "A filmmaker’s odd journey through dating and bird videos",
-     "body": "A filmmaker started watching videos about toxic dating coaches. But she found herself distracted by videos of courting birds. So, she began exploring her own fear of dying alone. This mix of topics became the basis for her new film. The story connects human relationships with animal behavior. It shows how online rabbit holes can reveal deep fears. The final result is a unique look at modern loneliness.",
-     "aha": "Watching birds mate can be just as revealing about human relationships as watching dating advice.",
-     "source": "Psyche",
-     "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
-     "published": "2026-12-15T11:01:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "90d9cf51eb7d",
-     "topic": "History",
-     "emoji": "🚀",
-     "headline": "How a $25k budget helped launch America’s first satellite?",
-     "body": "Rocket engineers needed a place to test their new missiles. But building a proper stand required expensive government approval. So, one engineer designed a cheap temporary solution instead. He used old railroad tank cars and tank periscopes for control. This makeshift stand hosted 362 important rocket tests. It even tested the rocket that launched America’s first satellite. The site now stands as a historic engineering landmark.",
-     "aha": "Sometimes the most historic breakthroughs happen because engineers are too impatient to wait for proper funding.",
-     "source": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
-     "published": "2026-12-15T21:00:00.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "ae4243766ca8",
-    "topic": "Science",
-    "emoji": "🦇",
-    "title": "Can bats use sound mirrors to see around corners?",
-    "body": "Bats use sound to navigate, but can they see hidden objects? New research shows they aim sonar at walls to bounce sound. This lets them detect prey around corners without direct sight. This skill could help design better self-driving car sensors.",
-    "dig": [
-     {
-      "q": "How do bats choose different call types?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20bats%20choose%20different%20call%20types%3F"
-     },
-     {
-      "q": "Can drones use bat-like sonar navigation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20drones%20use%20bat-like%20sonar%20navigation%3F"
-     },
-     {
-      "q": "Do all bat species see around corners?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Do%20all%20bat%20species%20see%20around%20corners%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/how-bats-see-around-corners-1287647/"
-   },
-   "try": {
-    "id": "6531be30d72a",
-    "name": "Psyche",
-    "emoji": "🧠",
-    "what": "Psyche is a digital magazine about the human mind. It features documentaries and essays on psychology and culture.",
-    "why": "It offers a unique, visual way to explore deep psychological themes.",
-    "url": "https://github.com/cleett/amda",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-17T14:33:02.242Z"
+ "updated": "2026-12-17T17:37:58.592Z"
 }
