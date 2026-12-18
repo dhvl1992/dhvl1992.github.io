@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T19:58:59.473Z",
+   "stories": [
+    {
+     "id": "5f9253e448b8",
+     "topic": "Business",
+     "emoji": "💸",
+     "headline": "Why Indian fintechs are chasing profit over growth",
+     "body": "Indian fintechs spent a decade racing to win more customers. But in 2026, they realized that scale alone did not pay bills. So PhonePe lost money while smaller rival Paytm actually made a profit. This gap showed that simply processing transactions is not enough. Regulators then tightened rules on lending and insurance commissions. Firms now bet on AI and recurring revenue to survive. The shift proves that sustainable business models beat raw volume.",
+     "aha": "You'd think more users meant more money, but diversifying revenue streams actually saved smaller firms from losses.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+     "published": "2026-12-18T13:55:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "92ef0a24971d",
+     "topic": "Wow",
+     "emoji": "🌿",
+     "headline": "Did Romans eat a plant into total extinction?",
+     "body": "Ancient Romans prized a mysterious Libyan plant called silphium. They used it for food, medicine, and even contraception. Its value was so high that emperors kept it in treasuries. But heavy demand from elites stripped the wild supply away. Greeks traded with locals who knew how to harvest it. Eventually, the plant disappeared completely from the known world. Its loss reminds us that luxury can destroy natural resources.",
+     "aha": "The plant’s heart-shaped seeds sparked false myths about its powers, hiding its true medicinal value.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+     "published": "2026-12-18T12:08:57.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "92f18b66a941",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why your holiday memories keep changing every year",
+     "body": "You remember a chaotic holiday dinner with vivid sensory details. But your family members describe the same event differently. This happens because your brain does not store static video. Instead, you rebuild the memory using current knowledge and mood. Talking about the event changes what you recall later. Your brain fills gaps with what feels familiar, not what happened. So your memories are creative stories, not perfect recordings.",
+     "aha": "Describing a memory to others actually changes how you remember it, a trick called verbal overshadowing.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/how_holiday_memories_evolve_over_time",
+     "published": "2026-12-16T21:28:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "43edf183e2b1",
+     "topic": "Geopolitics",
+     "emoji": "🚢",
+     "headline": "Is Russia’s Kaliningrad military buildup real or fake?",
+     "body": "Putin announced plans to strengthen troops in Kaliningrad. Ukrainian spies claim forty thousand soldiers are arriving soon. But Russia also spread a fake call transcript. That fake transcript claimed leaders planned to seize the land. The UK and France quickly denied the story publicly. This mix of real moves and fake news is confusing. It shows how disinformation blurs the line of war.",
+     "aha": "The region’s history as a Soviet naval base makes it a strategic choke point, not just a border dispute.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
+     "published": "2026-12-18T15:27:52.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "cdce1ee2cb7d",
+     "topic": "Society",
+     "emoji": "⚖️",
+     "headline": "How one man’s stops ended random police checks",
+     "body": "A Montreal man was stopped by police nearly a dozen times. He was never given a ticket or charged with a crime. He sued the province, claiming the stops were racial. The Supreme Court agreed that the law enabled bias. Justices said the practice was known as 'Driving while Black'. The ruling struck down the law allowing random stops. This decision prioritizes equality over vague safety arguments.",
+     "aha": "The court ruled that the safety benefits of random stops were outweighed by the harm to Black drivers.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T19:09:26.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "c9a667bd1c09",
+    "topic": "AI",
+    "emoji": "🔬",
+    "title": "Are AI biology discoveries actually useful?",
+    "body": "Anthropic released a list of biological findings using Claude AI. Scientists say these are minor curiosities, not big breakthroughs. They do not address major unsolved questions in biology. This raises doubts about the real impact of AI agents.",
+    "dig": [
+     {
+      "q": "What specific biological questions remain unsolved?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biological%20questions%20remain%20unsolved%3F"
+     },
+     {
+      "q": "How do AI agents differ from human researchers?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20agents%20differ%20from%20human%20researchers%3F"
+     },
+     {
+      "q": "Are there verified AI medical breakthroughs?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20verified%20AI%20medical%20breakthroughs%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   }
+  },
+  {
    "at": "2026-12-18T17:21:51.376Z",
    "stories": [
     {
@@ -642,104 +730,7 @@
     "url": "https://wisdomtable.ai/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-17T05:42:54.516Z",
-   "stories": [
-    {
-     "id": "926642a5ba80",
-     "topic": "Money",
-     "emoji": "📈",
-     "headline": "Why did foreign money suddenly rush back to India?",
-     "body": "Foreign investors had pulled huge sums out of Indian markets for years. But in November 2026, they poured a record amount back in. This single month saw more money than a typical full year. Previously, investors chased AI stocks in the United States instead. So, the global focus on tech giants had shifted away from India. Now, those changing global trends have brought their attention back. This shift matters because it signals renewed confidence in Indian growth.",
-     "aha": "You'd think investors stay put, but they chase the hottest global trends, leaving and returning based on where the money flows.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/why-are-foreign-investors-coming-back-to-india/",
-     "published": "2026-12-17T01:30:28.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "e97920321f11",
-     "topic": "Health",
-     "emoji": "🐍",
-     "headline": "Why does snakebite treatment sometimes kill the patient?",
-     "body": "Antivenom saves lives, but making it is complicated and expensive. Scientists inject venom into animals to create protective antibodies. But these animal proteins can trigger severe allergic reactions in humans. So, about a quarter of patients suffer dangerous side effects. Doctors often wait for symptoms to appear before giving the shot. This delay happens because the cure itself can be deadly. This paradox shows how medical solutions can carry hidden risks.",
-     "aha": "The cure for a deadly bite can sometimes be more dangerous than the bite itself, forcing doctors to make tough timing choices.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-quest-for-a-universal-antivenom/",
-     "published": "2026-12-14T14:47:20.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "416c45f61a52",
-     "topic": "History",
-     "emoji": "🧊",
-     "headline": "Did ice ages spark human creativity instead of stopping it?",
-     "body": "Archaeologists found tiny crystals inside an ancient animal bone. These crystals proved stone tools were made 146,000 years ago. This was during a harsh, freezing ice age in central China. But experts usually think creativity flourishes in warm, good times. So, this discovery challenges that long-held scientific assumption. It suggests hard times forced these ancient humans to adapt. This matters because it rewrites our understanding of human resilience.",
-     "aha": "Hard times do not always crush innovation; they can actually force people to invent better tools to survive.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-     "published": "2026-12-16T12:38:32.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "1f5c23605f27",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why do we underestimate how often things go wrong?",
-     "body": "People consistently guess that bad things happen less often than they do. This blind spot is called the \"failure gap\" by psychologists. Failures feel embarrassing, so people rarely share them openly. So, news and social media mostly highlight wins and successes. This creates a lopsided view of reality for everyone. Even in sports, where losses are obvious, people still underestimate them. This matters because we make poor decisions based on this biased data.",
-     "aha": "We underestimate failure not because we are optimistic, but because society actively hides the embarrassing losses from our view.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
-     "published": "2026-12-17T00:00:36.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "122fe6b2ae4f",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "How AI caught 500 papers using fake scientific data?",
-     "body": "A startup used AI to scan scientific papers for fake data. They found 500 papers that likely used computer-generated numbers. These numbers often started with the seed value \"42\". So, the data looked random but followed a predictable pattern. This included work by a famous Nobel laureate chemist. The AI detected these patterns that humans had missed. This matters because it threatens the trust in published science.",
-     "aha": "AI did not just find errors; it exposed a systemic weakness where even top scientists might unknowingly use placeholder data.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
-     "published": "2026-12-16T20:39:12.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "d17092a81345",
-    "topic": "History",
-    "emoji": "📜",
-    "title": "Can lead help us read buried Roman scrolls?",
-    "body": "Roman scrolls are too brittle to open without destroying them. Researchers found traces of lead in the ancient ink. X-rays can easily spot lead, unlike the carbon in papyrus. This allows virtual unrolling without physically touching the fragile scrolls.",
-    "dig": [
-     {
-      "q": "How does X-ray tomography read text?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20X-ray%20tomography%20read%20text%3F"
-     },
-     {
-      "q": "Why was lead used in ancient ink?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20was%20lead%20used%20in%20ancient%20ink%3F"
-     },
-     {
-      "q": "What secrets do Herculaneum scrolls hold?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20secrets%20do%20Herculaneum%20scrolls%20hold%3F"
-     }
-    ],
-    "source": "ScienceDaily Health",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
-   },
-   "try": {
-    "id": "fa8cfb1b9b52",
-    "name": "Relief Map Water Pour",
-    "emoji": "🗺️",
-    "what": "It is a relief map that you can pour water on. The water flows over the terrain to show elevation.",
-    "why": "It turns a static map into a fun, interactive way to visualize landscapes.",
-    "url": "https://tactile.earth/cloudburst/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-18T17:21:51.376Z"
+ "updated": "2026-12-18T19:58:59.473Z"
 }
