@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T05:41:29.909Z",
+   "stories": [
+    {
+     "id": "8cf5c5bcf428",
+     "topic": "Economics",
+     "emoji": "🚀",
+     "headline": "Why do some kids become founders while others do not?",
+     "body": "Researchers studied ten million business founders to find what makes them start companies. They found that early jobs in entrepreneurial fields matter more than money. But kids from poor areas rarely get these specific early career experiences. So their chance to become a founder is much lower than others. The study suggests that giving these jobs to more people helps. If poor kids had the same early jobs, more companies would form. This shows that access to experience is a key barrier to success.",
+     "aha": "You'd think money starts businesses, but early job experience actually predicts who becomes a founder.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
+     "published": "2026-12-18T05:33:37.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "7496165dde4f",
+     "topic": "Business",
+     "emoji": "💻",
+     "headline": "Why is an Indian AI startup moving to the U.S.?",
+     "body": "An Indian founder built an AI tool for designing circuit boards. But local investors did not understand the technology well enough. So he could not raise the money he needed to grow. He decided to move the company's core team to the U.S. This move was necessary to find investors who understood the tech. Many Indian VCs now wait for American validation before investing. This shows a gap in local expertise for deep tech startups.",
+     "aha": "Deep tech funding in India is shrinking for new startups, forcing founders to seek foreign validation.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+     "published": "2026-12-18T01:02:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "3e236c799acb",
+     "topic": "AI",
+     "emoji": "📜",
+     "headline": "How did AI help recover a lost 3,000-year-old poem?",
+     "body": "A Babylonian epic poem was broken into fragments for thousands of years. Researchers used AI to piece together 120 missing lines of text. This revealed a shocking twist about the city's destruction. The poem says Babylon's own god ordered its fall. This changes how historians understand that ancient historical event. The discovery was possible because of new digital reconstruction tools. It proves that old stories can still hold new historical secrets.",
+     "aha": "AI did not just restore text; it revealed a plot twist that changes history.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+     "published": "2026-12-17T22:51:51.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "951dac154e8d",
+     "topic": "Ethics",
+     "emoji": "🧠",
+     "headline": "Can you choose what you believe about morality?",
+     "body": "A thinker explores whether morality is discovered or invented by humans. He asks if people can choose their own beliefs freely. The discussion touches on the problem of human suffering. These questions remain open and difficult for philosophers to answer.",
+     "aha": "The video challenges the idea that moral truths are fixed and unchangeable.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/",
+     "published": "2026-12-17T18:45:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "256b76e9a4fd",
+     "topic": "Wow",
+     "emoji": "🌌",
+     "headline": "How did astronomers find a galaxy made of pure Big Bang stuff?",
+     "body": "Astronomers accidentally found a galaxy with almost no heavy elements. It is made mostly of hydrogen and helium from the Big Bang. This makes it the most chemically pristine galaxy ever seen. It helps scientists understand how stars form in simple environments. The discovery happened while mapping the structure of the universe. It shows that the early universe was much simpler than today. This galaxy offers a rare look at cosmic beginnings.",
+     "aha": "Accidental discoveries often reveal more about the universe's origins than targeted searches.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+     "published": "2026-12-17T08:16:48.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "668ce49b9633",
+    "topic": "Mind",
+    "emoji": "👽",
+    "title": "What happens to cult beliefs after the group ends?",
+    "body": "A journalist found a frozen cult website still active online. Former members still run a foundation based on those beliefs. The story explores how certainty survives even after tragedy. It raises questions about how ideas outlive their creators.",
+    "dig": [
+     {
+      "q": "How do former cult members cope?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20former%20cult%20members%20cope%3F"
+     },
+     {
+      "q": "What is the Next Level belief?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Next%20Level%20belief%3F"
+     },
+     {
+      "q": "Why do cult websites stay online?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20cult%20websites%20stay%20online%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+   }
+  },
+  {
    "at": "2026-12-17T19:54:47.053Z",
    "stories": [
     {
@@ -651,104 +739,7 @@
     "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-16T11:50:20.836Z",
-   "stories": [
-    {
-     "id": "7d7321a0b563",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why yelling at a pillow makes you angrier",
-     "body": "We often vent anger by shouting or hitting things to feel better. But research shows this actually keeps the anger alive in your brain. So the feeling of relief is often a trick that lasts only a moment. Instead, stepping away and calming down helps the brain reset. This pause allows your logical mind to take control again. So you can solve the problem instead of reacting to it. This matters because calming down leads to real, lasting peace.",
-     "aha": "You'd think venting releases pressure, but it often reinforces the angry thought loop.",
-     "source": "Psyche",
-     "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-     "published": "2026-12-16T11:00:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "c88ba285268d",
-     "topic": "Mind",
-     "emoji": "💔",
-     "headline": "Why we fight hardest with the people we love",
-     "body": "We often argue most bitterly with our closest family and partners. This happens because we assume they will always forgive us. So we stop being careful with our words and actions. But this safety can make us act more selfish and rude. So the person we trust most gets our worst behavior. Stopping this means remembering that love does not mean immunity. It matters because protecting relationships requires constant, mindful effort.",
-     "aha": "Safety in a relationship can accidentally lower your social guard, causing more harm.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2591748-the-real-reason-you-argue-with-the-people-you-love-the-most/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-16T10:30:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "b701dddef485",
-     "topic": "Economics",
-     "emoji": "📊",
-     "headline": "Where do the smartest women actually end up working?",
-     "body": "Standard economic models predict women avoid jobs with high entry barriers. But data from Norway and Sweden shows a different pattern. So researchers looked at cognitive ability using male relatives' test scores. They found highly talented women often enter high-barrier professions. This contradicts the idea that women simply avoid difficult fields. So the old models of gender choice were likely wrong. This matters because it changes how we understand career selection.",
-     "aha": "You'd think talent distribution follows standard rules, but data shows women defy those predictions.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
-     "published": "2026-12-16T05:43:30.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "78760fa9c9f9",
-     "topic": "Science",
-     "emoji": "🦂",
-     "headline": "A giant scorpion lived before trees ever existed",
-     "body": "A scorpion the size of a coffee table roamed ancient England. It lived 415 million years ago, long before the first trees. But its fossils had sat in a museum for over 150 years. So researchers used new imaging to finally identify the creature. They found it was the largest scorpion in Earth's history. This challenges ideas about how animals grew so large. It matters because it rewrites the timeline of land life.",
-     "aha": "Giant land animals evolved much earlier than scientists thought, before forests existed.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-     "published": "2026-12-15T12:52:46.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "da7b1e32a263",
-     "topic": "Health",
-     "emoji": "🔥",
-     "headline": "How getting hot can protect your brain and heart",
-     "body": "Heat therapy is becoming a popular way to improve overall health. Getting hot triggers positive changes in your body's systems. So it may lower the risk of heart attacks and Alzheimer’s. It might also help your body prepare for dangerous heatwaves. This means heat is not just a threat to avoid. So controlled heat exposure can act as a training tool. It matters because simple heat can be a powerful medicine.",
-     "aha": "Heat is usually seen as a danger, but controlled exposure can strengthen the body.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-16T10:00:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "3d4274543a93",
-    "topic": "Science",
-    "emoji": "🌳",
-    "title": "Can trees actually feel pain or have memory?",
-    "body": "Scientists are debating if plants have consciousness or intelligence. Trees share nutrients through underground fungal networks. This challenges the old view that plants are passive. It is worth digging into because it changes how we see nature.",
-    "dig": [
-     {
-      "q": "Do trees communicate through roots?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Do%20trees%20communicate%20through%20roots%3F"
-     },
-     {
-      "q": "Is plant consciousness scientifically possible?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20plant%20consciousness%20scientifically%20possible%3F"
-     },
-     {
-      "q": "How do fungi help trees survive?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20fungi%20help%20trees%20survive%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
-   },
-   "try": {
-    "id": "284891555636",
-    "name": "Psyche",
-    "emoji": "🧠",
-    "what": "It is a website for psychology and mental health stories. You can read articles about how the human mind works.",
-    "why": "It helps you understand your own emotions and behaviors better.",
-    "url": "https://sparkyniner.github.io/undertone/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-17T19:54:47.053Z"
+ "updated": "2026-12-18T05:41:29.909Z"
 }
