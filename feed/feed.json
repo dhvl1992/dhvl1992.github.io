@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T17:21:51.376Z",
+   "stories": [
+    {
+     "id": "27dec481bc31",
+     "topic": "Business",
+     "emoji": "📱",
+     "headline": "How does a payment app become a loan giant?",
+     "body": "Navi wanted to grow its lending business fast. But traditional marketing was too expensive for it. So they launched a UPI payment app in 2023. This gave them millions of users instantly. Now most new borrowers arrive via this app. However, keeping this growth profitable remains a challenge. Success depends on managing costs and bad loans carefully.",
+     "aha": "You'd think lending needs heavy ads, but Navi uses free payments to find borrowers.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+     "published": "2026-12-18T14:35:10.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "8a496b91024c",
+     "topic": "Economics",
+     "emoji": "🎲",
+     "headline": "Why do people ban useful prediction markets?",
+     "body": "Americans love betting on sports outcomes online. But they want to ban betting on medicine. Sports bets add little value to society. Medical bets could reveal useful public data. So the useful ones face legal trouble now. This creates a strange paradox for regulators. It shows we value entertainment over information.",
+     "aha": "We accept low-value gambling but fear high-value data, revealing a bias against useful uncertainty.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
+     "published": "2026-12-18T12:16:50.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "7cf452aa3207",
+     "topic": "Mind",
+     "emoji": "👶",
+     "headline": "Do kids actually make parents happier daily?",
+     "body": "People assume having children boosts daily happiness. But new research found no such link. The real mood boost comes from partners. Parents and non-parents feel similar daily joy. Kids do add a sense of meaning. But they may slightly lower relationship satisfaction. So the daily happiness myth is just a mix-up.",
+     "aha": "The happiness credit belongs to the partner, not the child, changing how we view family joy.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/",
+     "published": "2026-12-18T16:00:52.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "d79dabce70f4",
+     "topic": "Society",
+     "emoji": "🌍",
+     "headline": "Does one question really rank global happiness?",
+     "body": "Famous rankings claim to find the happiest country. But they rely on just one survey question. Asking a different question changes the results. So the top country might be different. This shows how fragile these rankings are. It highlights the limits of simple metrics. We must be careful with single-score rankings.",
+     "aha": "Changing one survey question can flip the entire global happiness ranking, making the scores unreliable.",
+     "source": "Psyche",
+     "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
+     "published": "2026-12-18T11:01:00.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "223864660bd3",
+     "topic": "Math",
+     "emoji": "🎼",
+     "headline": "Why do unrelated physics equations look identical?",
+     "body": "Gravity and electricity use the same math form. Superconductivity and mass also share this rhyme. These phenomena happen at vastly different scales. Yet their equations look almost exactly the same. Scientists have puzzled over this for decades. It suggests a deep hidden connection in nature. This mystery points to a unified underlying rule.",
+     "aha": "The same math describing tiny particles also explains giant planets, hinting at a universal code.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+     "published": "2026-12-18T14:37:27.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "a49acc523feb",
+    "topic": "Science",
+    "emoji": "🧬",
+    "title": "What exactly defines a living thing?",
+    "body": "Schrödinger asked what life is in 1944. He guessed DNA was an aperiodic crystal. He also said life keeps moving against entropy. Modern scientists are still testing these definitions.",
+    "dig": [
+     {
+      "q": "Does AI mimic or create life?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20AI%20mimic%20or%20create%20life%3F"
+     },
+     {
+      "q": "How does entropy relate to living?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20entropy%20relate%20to%20living%3F"
+     },
+     {
+      "q": "What is an aperiodic crystal?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20an%20aperiodic%20crystal%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/series/the-big-think-interview/entropy-life/"
+   },
+   "try": {
+    "id": "7c6eedba236d",
+    "name": "Big Think",
+    "emoji": "💡",
+    "what": "It is a platform for short educational videos. Experts discuss complex topics like physics and life.",
+    "why": "It makes deep scientific questions easy to digest in short bursts.",
+    "url": "https://lukstei.com/dsh-plugins/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-18T14:14:52.026Z",
    "stories": [
     {
@@ -642,95 +739,7 @@
     "url": "https://tactile.earth/cloudburst/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-16T20:47:38.995Z",
-   "stories": [
-    {
-     "id": "1a1330a05289",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why does Fibe stick to unsecured loans after IPO?",
-     "body": "Fibe launched its IPO while 98.7% of its loan book stayed unsecured, sparking curiosity. But the founders said they dislike property‑backed loans, fearing they only look diversified. So they focus on purchase‑linked financing that brings merchants and borrowers together. But this model still leaves credit risk on Fibe’s balance sheet, not partners. So the fresh ₹750 Cr issue mainly fuels its NBFC arm to lend more. But investors watch if added capital can stay profitable without collateral. Thus, success hinges on scaling unsecured credit responsibly.",
-     "aha": "Unsecured lending can grow fast, yet it tests a firm’s risk management more than collateral‑based loans.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/",
-     "published": "2026-12-16T18:55:20.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "5f493025f07d",
-     "topic": "Business",
-     "emoji": "🚴‍♂",
-     "headline": "How is Rapido’s Ownly challenging food‑delivery giants?",
-     "body": "Rapido rolled out Ownly to seven new cities, aiming beyond its ride‑hailing roots. But instead of charging restaurants commissions, it lets them keep every order’s value. So it offers discounts and waives fees for customers to attract early users. But this zero‑commission model depends on Rapido’s own delivery fleet for profit. So merchants gain pricing freedom while Rapido hopes fleet usage covers costs. But the strategy tests whether volume can replace commission revenue. Thus, its impact will show if logistics can fund a commission‑free platform.",
-     "aha": "Ownly proves that a delivery service can survive by leveraging existing rider networks, not by charging restaurants.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
-     "published": "2026-12-16T14:05:50.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "dfdbddeb904d",
-     "topic": "Society",
-     "emoji": "🏞️",
-     "headline": "Why is Kota’s riverfront called a heritage marvel?",
-     "body": "Kota transformed a neglected Chambal stretch into a vibrant riverfront, sparking tourism hopes. But the project features 26 uniquely styled ghats, each reflecting different Rajasthani regions. So it installed the world’s tallest Nandi statue and a bell heard ten kilometres away. But these cultural icons aim to boost local economy and attract foreign visitors. So the riverfront blends heritage with recreation, redefining the city’s identity. But its success depends on sustained visitor interest and maintenance. Thus, it showcases how urban design can drive social and financial benefits.",
-     "aha": "Heritage riverfronts can turn ordinary waterways into economic engines, not just scenic spots.",
-     "source": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/riverfront",
-     "published": "2026-12-16T19:00:00.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "ceb8840a216c",
-     "topic": "Wow",
-     "emoji": "🐌",
-     "headline": "How did a 99‑million‑year‑old snail keep its hair?",
-     "body": "Scientists found a snail fossil in amber with hair‑like shell projections, astonishing researchers. But the amber preserved delicate soft tissues, letting them see the periostracum layer. So they used micro‑CT scanning to build a 3‑D model without breaking the specimen. But the hairs reminded them of a rock‑star’s hairstyle, inspiring its name. So the snail, Archaeospirostoma flinti, joins a family known for coiled shells. But the find highlights how amber can reveal tiny ancient details. Thus, ancient snails can look surprisingly modern, challenging our view of evolution.",
-     "aha": "Even fossils can surprise us with features that look like modern pop‑culture icons.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-     "published": "2026-12-15T12:27:29.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "643d48a2ec74",
-     "topic": "Geopolitics",
-     "emoji": "🤝",
-     "headline": "Why are Trump and Xi meeting as trade truce ends?",
-     "body": "Trump hosted Xi at his Miami golf resort, signaling a desire for dialogue. But a trade truce expires on Jan 10, pressuring both leaders to act fast. So they publicly debated tariffs, with Trump praising them and Xi rejecting protectionism. But U.S. lawmakers push tougher export controls after chip leaks to China. So the talks must balance political posturing with real economic stakes. But any agreement will hinge on resolving critical minerals and tech concerns. Thus, the summit’s outcome could reshape global trade rules.",
-     "aha": "High‑profile meetings can mask deeper policy battles that decide whether tariffs stay or fall.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
-     "published": "2026-12-15T21:33:58.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "ccc80f84e441",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "What brain circuits help fight glioma growth?",
-    "body": "Researchers discovered inhibitory neurons can slow glioma by dampening calcium signals. But most studies focused on excitatory signals that usually boost tumor spread. So boosting inhibition created synapses that reduced cancer cell multiplication. But restoring calcium activity weakened this protective effect, highlighting its role.",
-    "dig": [
-     {
-      "q": "Can GABA‑based drugs mimic this inhibition?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20GABA%E2%80%91based%20drugs%20mimic%20this%20inhibition%3F"
-     },
-     {
-      "q": "How does calcium signaling drive tumor growth?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20calcium%20signaling%20drive%20tumor%20growth%3F"
-     },
-     {
-      "q": "Are similar circuits present in human brains?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20similar%20circuits%20present%20in%20human%20brains%3F"
-     }
-    ],
-    "source": "ScienceDaily Mind & Brain",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
-   }
   }
  ],
- "updated": "2026-12-18T14:14:52.026Z"
+ "updated": "2026-12-18T17:21:51.376Z"
 }
