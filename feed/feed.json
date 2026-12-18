@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T14:14:52.026Z",
+   "stories": [
+    {
+     "id": "c7c9d66ba603",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why older brains trust AI faces more than real ones",
+     "body": "Older adults often think fake AI faces look more real than photos. But their brains show less activity in areas that detect lies. So they rely more on feelings of familiarity to judge truth. AI makes average faces that are easy for the brain to process. This ease makes the images feel familiar and trustworthy quickly. Younger people use different brain signals to spot these subtle fakes. This gap makes older adults more vulnerable to digital deception.",
+     "aha": "Familiarity feels like truth, so the most 'average' AI faces are the most dangerous.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
+     "published": "2026-12-18T13:00:45.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "51ece29d8d93",
+     "topic": "Business",
+     "emoji": "⚡",
+     "headline": "Can one data center force a whole state to pay?",
+     "body": "Meta wants a huge AI data center in rural Louisiana. But local utilities must build seven new gas plants to power it. So nearby residents face higher electricity bills to cover these costs. A new federal law says data centers should pay for their own power. However, state regulators approved the plan anyway, ignoring the new rules. Critics call this approval unlawful because it shifts costs to locals. This fight tests if federal laws can stop local energy bills rising.",
+     "aha": "Big tech’s energy hunger can quietly raise your local electricity bill through loopholes.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "published": "2026-12-18T02:01:55.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "e6324236bda2",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "Do data centers without customers still get grid access?",
+     "body": "Texas grid operators approved most proposed data centers for power. But two-thirds of these projects have no customers yet. So the grid is filling up with empty, energy-hungry buildings. This creates strain on the system before any actual use begins. The grid operator rejected only 18 of 362 large requests. This rush ignores whether the projects will actually operate soon. It shows how fast infrastructure is being built for future AI demand.",
+     "aha": "Infrastructure is being built for AI demand that may not even exist yet.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+     "published": "2026-12-18T12:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "c20eb5509a27",
+     "topic": "Science",
+     "emoji": "⚾",
+     "headline": "Why umpires shrink the strike zone when batters are in trouble",
+     "body": "Baseball umpires unconsciously change the strike zone based on the count. When batters are in trouble, the zone shrinks toward the pitcher. But when batters are safe, the zone expands to favor them. This happens because brains combine sensory evidence with past expectations. So the umpire’s brain predicts where the pitch should be. This makes the call feel rational even if it is biased. It shows how uncertainty forces the brain to rely on context.",
+     "aha": "Umpires are not cheating; their brains are just solving for uncertainty using context.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
+     "published": "2026-12-18T13:00:00.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "51d95d70a7e5",
+     "topic": "Communication & Persuasion",
+     "emoji": "👂",
+     "headline": "How focusing on body sensations stops you from making assumptions",
+     "body": "We often build stories about why others behave a certain way. But these stories can trap us in anger or misunderstanding. So researchers suggest focusing on physical sensations in your body instead. This shifts attention from the narrative self to the minimal self. It creates space to ask questions rather than make assumptions. This helps expand your perception of what is actually happening. You gain clarity by observing feelings before interpreting events.",
+     "aha": "Your body’s raw data is often more accurate than the story your mind invents.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/",
+     "published": "2026-12-17T14:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "5f0846034ada",
+    "topic": "Business",
+    "emoji": "⚖️",
+    "title": "How a ₹700 Cr tax dispute changed Paytm’s gaming fate",
+    "body": "Paytm’s gaming unit faced a massive GST demand of over ₹700 crore. The tax authorities argued the company owes 28% on total entry amounts. But the company claimed it should only pay 18% on platform fees. This legal fight coincided with a national ban on real-money gaming.",
+    "dig": [
+     {
+      "q": "What is the 28% GST rule for gaming?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%2028%25%20GST%20rule%20for%20gaming%3F"
+     },
+     {
+      "q": "How did the RMG ban affect startups?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20the%20RMG%20ban%20affect%20startups%3F"
+     },
+     {
+      "q": "What is a liquidation basis in finance?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20liquidation%20basis%20in%20finance%3F"
+     }
+    ],
+    "source": "Inc42",
+    "url": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
+   }
+  },
+  {
    "at": "2026-12-18T05:41:29.909Z",
    "stories": [
     {
@@ -642,104 +730,7 @@
     "source": "ScienceDaily Mind & Brain",
     "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
    }
-  },
-  {
-   "at": "2026-12-16T18:14:30.323Z",
-   "stories": [
-    {
-     "id": "36d2709e2a1b",
-     "topic": "Business",
-     "emoji": "💼",
-     "headline": "Why early jobs matter more than startup money",
-     "body": "Many people think cash is the key to starting a business. But a new study suggests early work experience matters more. So researchers looked at how young workers gain skills and mentors. They found that these ingredients help people launch companies later. This challenges the idea that grants and loans are the main fix. Policymakers should focus on giving young people better job exposure. It matters because real skills build better businesses than money alone.",
-     "aha": "You'd think funding is the biggest hurdle, but lack of early mentorship might be the real barrier to success.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-     "published": "2026-12-16T11:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "58b492dc861f",
-     "topic": "Business",
-     "emoji": "🛵",
-     "headline": "How Rapido fights food giants with zero commissions",
-     "body": "Rapido wanted to challenge Swiggy and Zomato in food delivery. So they launched Ownly, which charges restaurants no commission. This allowed them to use their existing rider network quickly. But without commissions, the business struggles to make money. So they started charging customers delivery fees in Bengaluru. Now they must balance low prices with financial survival. It matters because this model could change how food delivery works.",
-     "aha": "Zero commissions attract customers, but without a revenue stream, the business model faces a serious sustainability test.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/",
-     "published": "2026-12-16T13:51:34.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "b58f395e0bf1",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why OpenAI is making AI agents simpler",
-     "body": "AI agents used to be complex and hard for normal people. So OpenAI decided to merge tools into one simple interface. This makes it easier for users to handle emails and shopping. The company wants to reach more customers in the coming year. They are moving away from side projects to focus on core work. This strategy aims to make AI useful in daily life. It matters because simplicity helps AI become a real tool for everyone.",
-     "aha": "Complexity often limits adoption, so stripping away features can actually make AI more valuable and widely used.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-     "published": "2026-12-16T16:33:19.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "d6a3b6974907",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why your holiday memories keep changing every year",
-     "body": "You think memories are like videos you can replay. But your brain actually rebuilds them every single time. It fills gaps using your current mood and new information. So the story you tell might change the next day. Talking about memories also changes how you remember them. This means your past is never exactly the same twice. It matters because we trust our memories more than we should.",
-     "aha": "Memories are not static records but active reconstructions, meaning the past you recall is partly invented by your present self.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
-     "published": "2026-12-16T15:00:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "a37920c92225",
-     "topic": "Society",
-     "emoji": "🌐",
-     "headline": "Why bots now outnumber humans on the internet",
-     "body": "The internet feels lonely even though it is very busy. That is because bots now outnumber real human users. AI training is driving most of this automated traffic. This shift changes how we measure online popularity. It also raises questions about what is real online. Experts are watching this trend closely for the future. It matters because human connection is becoming harder to verify.",
-     "aha": "The internet's growth is no longer driven by human curiosity but by automated AI systems seeking data.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-     "published": "2026-12-16T14:10:00.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "72861e7bb52b",
-    "topic": "Science",
-    "emoji": "☄️",
-    "title": "Why fast-spinning asteroids don't fall apart",
-    "body": "Astronomers found asteroids spinning faster than they should. Physics says they should tear themselves to pieces. But these rocks remain intact despite the speed. This forces scientists to rethink asteroid structure theories.",
-    "dig": [
-     {
-      "q": "What holds fast-spinning asteroids together?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20holds%20fast-spinning%20asteroids%20together%3F"
-     },
-     {
-      "q": "How big can a spinning asteroid be?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20big%20can%20a%20spinning%20asteroid%20be%3F"
-     },
-     {
-      "q": "What did the Rubin Observatory find?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20did%20the%20Rubin%20Observatory%20find%3F"
-     }
-    ],
-    "source": "Quanta Magazine",
-    "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
-   },
-   "try": {
-    "id": "423245563418",
-    "name": "MIT Technology Review Narrated",
-    "emoji": "🎧",
-    "what": "It is a podcast series from MIT Technology Review. You can listen to their latest tech stories on Spotify or Apple Podcasts.",
-    "why": "It turns complex technology news into easy-to-listen audio for busy people.",
-    "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-18T05:41:29.909Z"
+ "updated": "2026-12-18T14:14:52.026Z"
 }
