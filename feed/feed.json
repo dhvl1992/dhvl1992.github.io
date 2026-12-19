@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-19T13:29:58.861Z",
+   "stories": [
+    {
+     "id": "fdec9025ded1",
+     "topic": "Tech",
+     "emoji": "🏦",
+     "headline": "Why did a major bank go silent about its hack?",
+     "body": "Bank of Maharashtra told investors it faced a cybersecurity incident. But it refused to say which systems were actually attacked. So the bank started a detailed assessment to find the damage. This happened while other big banks also faced digital disruptions. The bank claimed no major impact on its daily business. It is now fixing vulnerabilities found during the investigation. This silence shows how hard it is to trust digital banks.",
+     "aha": "Banks often hide the specific details of hacks to prevent panic, leaving customers to guess how safe their data really is.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
+     "published": "2026-12-19T11:12:39.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "b82add0f9a53",
+     "topic": "Health",
+     "emoji": "⚖️",
+     "headline": "Why does losing weight too fast hurt your muscles?",
+     "body": "Researchers wanted to know if fast weight loss harms the body. They tested men on strict diets versus moderate calorie cuts. The strict diet caused them to lose twice as much protein. This protein came from their muscles and vital organs. So the scale dropped, but their physical strength suffered. The study showed that speed matters more than just total loss. This means slow weight loss protects your body's essential tissues.",
+     "aha": "You’d think a lower number is always better, but losing weight too quickly can actually weaken your organs and muscles.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+     "published": "2026-12-18T13:09:37.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "e54c613aa544",
+     "topic": "Money",
+     "emoji": "🕵️",
+     "headline": "How do hackers steal card data without being seen?",
+     "body": "Hackers infected over 100 popular shopping websites with secret code. This code steals credit card details when customers pay. But the thieves used a video call protocol to hide it. So security tools missed the data moving in the background. The traffic blended in with normal video call signals. This made the theft much harder to detect and stop. This shows that old security checks are failing against new tricks.",
+     "aha": "Hackers are now using video call technology to hide stolen data, making it invisible to standard security monitors.",
+     "source": "Ars Technica Tech",
+     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+     "published": "2026-12-18T17:23:52.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "4d8bcf20ed7b",
+     "topic": "AI",
+     "emoji": "🧬",
+     "headline": "Can an AI guess new biological discoveries for scientists?",
+     "body": "Anthropic asked its AI to look at public DNA data. The AI found thousands of potential new biological patterns. But AI cannot run real-world lab experiments itself. So the company offered scientists up to $100 million. This money pays researchers to test the AI's guesses. The AI found things like unusual shark smell receptors. This turns AI from a math tool into a biology partner.",
+     "aha": "AI is shifting from solving abstract math problems to suggesting real-world biological experiments that humans must verify.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "published": "2026-12-18T17:00:22.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "0c95da308de9",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Do 'what if' thoughts make trauma symptoms worse?",
+     "body": "People often imagine how a bad event could have ended differently. Researchers studied survivors of recent sexual assaults. Those with vivid 'what if' thoughts had more stress symptoms. But these thoughts did not change how fast they healed. The study found frequency and vividness mattered most. It did not matter if the imagined outcome was better or worse. This suggests the brain's replay loop drives the distress, not the content.",
+     "aha": "The specific details of your 'what if' thoughts matter less than how often and how vividly you replay them.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/",
+     "published": "2026-12-19T13:00:13.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "72c4c6023512",
+    "topic": "Society",
+    "emoji": "📉",
+    "title": "What is the real reason crime is falling?",
+    "body": "A Stanford psychologist argues crime drops are not about policing. He says it is not about technology or lead pollution either. The article hints at a different, less obvious cause. This challenges the common belief that police work drives safety.",
+    "dig": [
+     {
+      "q": "What is Keith Humphreys' main theory?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20Keith%20Humphreys'%20main%20theory%3F"
+     },
+     {
+      "q": "How does society change affect crime rates?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20society%20change%20affect%20crime%20rates%3F"
+     },
+     {
+      "q": "Why do experts disagree on crime causes?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20experts%20disagree%20on%20crime%20causes%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling"
+   }
+  },
+  {
    "at": "2026-12-19T05:31:12.378Z",
    "stories": [
     {
@@ -633,95 +721,7 @@
     "url": "https://news.ycombinator.com/item?id=50905886",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-17T14:33:02.242Z",
-   "stories": [
-    {
-     "id": "1ea33cc43580",
-     "topic": "History",
-     "emoji": "⚔️",
-     "headline": "How a typo exposed a 1,000-year-old Viking sword fake",
-     "body": "Vikings prized Ulfberht swords as the ultimate status symbol. But these blades were so expensive that Franks banned their export. So demand for cheaper copies likely grew among Scandinavian warriors. Researchers found a Finnish sword etched with the famous name. Yet the inscription contained a clear spelling mistake. Metal tests also showed its composition differed from genuine blades. This proves counterfeiting existed long before modern luxury brands.",
-     "aha": "You'd think ancient forgeries would be rare, but the same status anxiety drives fake goods today.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/",
-     "published": "2026-12-17T13:20:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "74545ddb800a",
-     "topic": "Mind",
-     "emoji": "🍽️",
-     "headline": "Does forcing kids to finish dinner actually harm their health?",
-     "body": "Parents often pressure children to clean their plates nightly. But research shows this can dull natural hunger signals. So children may lose their internal gauge for fullness. Yet data shows parents often react to child behavior. Kids who eat greedily prompt stricter feeding rules. This creates a two-way cycle of control. Thus, the issue is complex, not just bad parenting.",
-     "aha": "Strict feeding rules often result from a child's appetite, not just a parent's choice.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/",
-     "published": "2026-12-17T14:00:04.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "3863608ce3fb",
-     "topic": "Health",
-     "emoji": "📈",
-     "headline": "Why fluctuating blood pressure might be deadlier than high readings",
-     "body": "Doctors usually judge health by average blood pressure. But new data shows wild swings are dangerous. So unstable readings may hide serious underlying risks. Researchers tracked over 57,000 people for years. They found big changes linked to higher death rates. This risk was especially high for diabetics. Thus, stability matters more than a single number.",
-     "aha": "A stable reading is safer than a perfect average if your pressure swings wildly.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-     "published": "2026-12-17T13:07:29.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "ff56113436ef",
-     "topic": "Economics",
-     "emoji": "🏦",
-     "headline": "Why does Russia's small economy resist massive Western sanctions?",
-     "body": "Europe proposed new sanctions against Russia recently. But Russia's economy is relatively small overall. So one expects severe economic damage. Yet Russia does not seem bothered. This resilience puzzles many economists. The gap between size and strength is clear. So we must ask how it survives.",
-     "aha": "Economic size does not always predict a country's ability to withstand external pressure.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-     "published": "2026-12-16T22:54:29.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "fa5fe657ad18",
-     "topic": "Math",
-     "emoji": "🧠",
-     "headline": "Do commas actually slow down your brain's math processing?",
-     "body": "Commas help us read large numbers easily. But they may slow down comparisons. So the brain processes their meaning automatically. This happens even for simple length judgments. The marks change how we perceive size. Thus, formatting is not just visual aid. It actively alters cognitive processing speed.",
-     "aha": "Visual formatting tools like commas are not passive; they actively change how you process data.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/why-adding-commas-to-large-numbers-slows-your-brain-down-during-comparisons/",
-     "published": "2026-12-17T13:00:00.000Z",
-     "readSec": 21
-    }
-   ],
-   "rabbit": {
-    "id": "668ce49b9633",
-    "topic": "Mind",
-    "emoji": "👁️",
-    "title": "What happens to cult beliefs after the group dies?",
-    "body": "A journalist contacted a frozen 1990s cult website. Former members still ran it decades later. They maintained the site's original online presence. This raises questions about belief persistence.",
-    "dig": [
-     {
-      "q": "Why do former cult members stay online?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20former%20cult%20members%20stay%20online%3F"
-     },
-     {
-      "q": "How do cults maintain identity after collapse?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20cults%20maintain%20identity%20after%20collapse%3F"
-     },
-     {
-      "q": "What is the Next Level concept?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Next%20Level%20concept%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
-   }
   }
  ],
- "updated": "2026-12-19T05:31:12.378Z"
+ "updated": "2026-12-19T13:29:58.861Z"
 }
