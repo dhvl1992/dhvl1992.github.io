@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-19T19:15:58.656Z",
+   "stories": [
+    {
+     "id": "2941864d92a7",
+     "topic": "History",
+     "emoji": "📜",
+     "headline": "Why did Mexican shepherds stage a devilish play?",
+     "body": "In December 1891, Captain Bourke heard noisy celebrations on the Texas border. He asked locals and learned they were watching Los Pastores, a Christmas play. The three‑hour performance mixed sacred story with crude comedy, even the devil wore a cavalry uniform. Bourke thought the music poor and the acting crude, yet he felt the play was heartfelt. He persuaded director Collazo to write down the script, fearing the tradition might fade. After Bourke’s death, the transcript was published, surprising many with its American setting. The script shows how oral traditions survive by adapting, even under suppression.",
+     "aha": "Even rough, community theater preserves cultural memory when official records ignore it.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/",
+     "published": "2026-12-17T14:57:00.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "c2f1172465d4",
+     "topic": "Math",
+     "emoji": "🧮",
+     "headline": "How are math breakthroughs slipping into social media?",
+     "body": "Scientists announced major discoveries in brief online posts without explanation. Readers saw flashy claims but lacked the details needed to understand them. The media noted this trend, calling it a risky way to share knowledge. Without context, other researchers cannot verify or build on the work. The article warns that such shallow disclosure harms scientific progress. It suggests journals should enforce clearer communication before posting. Thus, responsible sharing protects credibility and future discoveries.",
+     "aha": "Short posts may look impressive, but they erode trust in mathematics like gossip erodes trust in friends.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-19T06:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "2c690a1f7d2e",
+     "topic": "Geopolitics",
+     "emoji": "🌐",
+     "headline": "What if the UN runs without a Secretary‑General?",
+     "body": "At midnight on Dec 31, the UN could face a leadership vacuum. Secretary‑General Guterres plans to step down after his second term. Eleven straw polls failed to produce a successor, deepening the deadlock. U.S. Secretary Rubio suggested a caretaker status, an unprecedented move. The Security Council’s paralysis shows its cooperation machinery is breaking down. Choosing a new leader requires Security Council recommendation and General Assembly appointment. If unresolved, the UN’s ability to manage global crises may weaken.",
+     "aha": "A leaderless UN would struggle to act, showing that even big institutions need clear succession plans.",
+     "source": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/",
+     "published": "2026-12-18T19:31:15.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "4edee20927f3",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why is Swiggy thriving in food delivery but sinking in Instamart?",
+     "body": "In 2026 Swiggy’s food‑delivery earned over ₹1,000 Cr adjusted EBITDA. Instamart expanded stores to 1,240 but its loss grew to ₹895 Cr. Leadership exits and 340 job cuts signaled pressure to tighten execution. The company questioned how much capital each unit needed for profit. Food delivery grew orders and users, boosting revenue and margins. Instamart kept spending, hoping market share would eventually pay off. Swiggy now balances growth with profitability, learning where money works best.",
+     "aha": "Success isn’t uniform; scaling one unit fast can drain resources if another unit stays unprofitable.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/",
+     "published": "2026-12-19T15:10:17.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "373974405aa2",
+     "topic": "Health",
+     "emoji": "🦠",
+     "headline": "How do childhood antibiotics affect gut health later?",
+     "body": "Researchers tracked 2,853 Swedish children’s antibiotic prescriptions from age 9‑11. By age 24, 10% had IBS, a painful digestive disorder. Those with IBS had taken antibiotics more often than those without. Even after adjusting for sex and family wealth, antibiotics raised IBS odds by 1.5 times. The risk grew with each additional prescription, especially for tetracyclines. The study used actual prescription records, avoiding memory‑based errors. It suggests early antibiotic exposure may disrupt gut bacteria, leading to later illness.",
+     "aha": "Kids’ meds can reshape gut microbes, meaning early choices echo in adult health.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+     "published": "2026-12-18T00:41:36.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "fb76df75151a",
+    "topic": "AI",
+    "emoji": "🤖",
+    "title": "Why does Martin Casado see low risk in AI‑driven hacking?",
+    "body": "Casado notes AI labs pour billions into creating powerful hacking tools. He argues AI also gives defenders equally strong capabilities. His background in cybersecurity and networking informs his confidence. He compares AI threats to past internet scares that proved manageable.",
+    "dig": [
+     {
+      "q": "Can AI truly level the playing field for attackers?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20truly%20level%20the%20playing%20field%20for%20attackers%3F"
+     },
+     {
+      "q": "What defenses are emerging from AI research?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20defenses%20are%20emerging%20from%20AI%20research%3F"
+     },
+     {
+      "q": "How did past tech scares shape current security policies?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20past%20tech%20scares%20shape%20current%20security%20policies%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+   }
+  },
+  {
    "at": "2026-12-19T16:29:29.728Z",
    "stories": [
     {
@@ -633,95 +721,7 @@
     "source": "Aeon",
     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
    }
-  },
-  {
-   "at": "2026-12-17T19:54:47.053Z",
-   "stories": [
-    {
-     "id": "4349a8f51f50",
-     "topic": "Science",
-     "emoji": "🦠",
-     "headline": "How an Arctic microbe eats like an animal",
-     "body": "Arctic waters are cold and lack easy food for tiny life. So scientists found a bacterium that solves this hunger problem. It uses acetone, a chemical naturally found in seawater. But it also grabs carbon dioxide from the air. This mix lets it eat food and trap carbon. It also harvests sunlight for extra energy. This strange strategy helps it survive in harsh places.",
-     "aha": "You'd think microbes just eat or photosynthesize, but this one blends both to survive.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-     "published": "2026-12-17T12:15:25.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "70c82f599921",
-     "topic": "Tech",
-     "emoji": "📉",
-     "headline": "Why rare earth metals control global power",
-     "body": "AI is changing lives but concentrating power in few hands. China has built a dominant industry for rare earth metals. These metals are essential for wind turbines and EVs. Now China is slowing exports to gain leverage. Global leaders are scrambling to find alternatives. The political order now depends on these elements. This shows how tech relies on physical resources.",
-     "aha": "AI power isn't just about code; it depends on controlling physical minerals.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-     "published": "2026-12-17T13:10:00.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "85559b6fccae",
-     "topic": "Mind",
-     "emoji": "🐱",
-     "headline": "Do pets actually buffer your stress?",
-     "body": "People believe pets reduce stress during hard moments. Researchers tracked owners' emotions over five days. Spending time with pets generally improved moods. But interaction did not block negative feelings. In fact, cat owners felt stressed more strongly. The benefit comes from general time together. Pets lift spirits but do not stop stress spikes.",
-     "aha": "Pets boost daily happiness, but they do not act as a shield against acute stress.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-     "published": "2026-12-17T12:49:19.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "7c8af31377de",
-     "topic": "Health",
-     "emoji": "🍄",
-     "headline": "Can psilocybin repair fear memories in mice?",
-     "body": "PTSD leaves people trapped in traumatic memories. Standard treatments often fail to help everyone. Researchers tested psilocybin on mice with fear responses. One dose reduced fear reactions quickly and lastingly. It restored physical connections in brain areas. New neurons also grew in emotional memory zones. This suggests the drug can repair brain damage.",
-     "aha": "The drug doesn't just mask symptoms; it physically rebuilds broken neural connections.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
-     "published": "2026-12-17T18:00:56.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "fe2465461f68",
-     "topic": "Communication & Persuasion",
-     "emoji": "💰",
-     "headline": "Why 'dirtbag rich' might mean true wealth",
-     "body": "Most people chase money to buy comfort and status. But this creates a life of obligation and duty. The article suggests pursuing a different kind of wealth. This new wealth focuses on waking up excited. It prioritizes what you get to do. This shift changes how you value your days. True richness may come from freedom, not stuff.",
-     "aha": "Wealth is not just money; it is the freedom to choose your daily joy.",
-     "source": "Psyche",
-     "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-     "published": "2026-12-16T11:00:00.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "668ce49b9633",
-    "topic": "Mind",
-    "emoji": "🚀",
-    "title": "What happens after a cult dissolves?",
-    "body": "A journalist found a frozen cult website online. Former members still run a foundation today. They have spent twenty years on this path. The story explores the afterlife of extreme belief.",
-    "dig": [
-     {
-      "q": "How do cults survive online?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20cults%20survive%20online%3F"
-     },
-     {
-      "q": "What is the Next Level?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Next%20Level%3F"
-     },
-     {
-      "q": "Why do members stay connected?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20members%20stay%20connected%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
-   }
   }
  ],
- "updated": "2026-12-19T16:29:29.728Z"
+ "updated": "2026-12-19T19:15:58.656Z"
 }
