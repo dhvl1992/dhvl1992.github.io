@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-19T05:31:12.378Z",
+   "stories": [
+    {
+     "id": "d4f8616b6a2e",
+     "topic": "Money",
+     "emoji": "📈",
+     "headline": "Why Japan’s rate hike shakes global markets",
+     "body": "Japan raised interest rates to 1.5%, its highest level since 1995. But this change matters far beyond Japanese borders and local banks. So investors who borrowed cheap yen to buy assets elsewhere face trouble. Now those loans cost more, making the previous bets less profitable. So they may sell assets in other countries to pay back debts. This forces global markets to adjust to the new, higher cost. The move shows how one country’s money policy affects everyone.",
+     "aha": "Cheap money in one country can quietly fund risky bets in another, creating hidden global links.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-18",
+     "published": "2026-12-19T05:01:06.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "926fbc1248b1",
+     "topic": "History",
+     "emoji": "🏛️",
+     "headline": "How colonial offices become India’s biggest museum",
+     "body": "New Delhi’s old government buildings are being turned into a huge museum. But the rooms still hold inscriptions from the British colonial era. So officials must decide how to handle these old, imperial texts. They want to preserve the historic architecture while changing the meaning. So they are using Indian artisans to craft the interior spaces. This approach aims to decolonize the space through local art and skill. It transforms a symbol of rule into a home for shared history.",
+     "aha": "You might think removing colonial symbols means tearing them down, but here they are recontextualized with Indian craft.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+     "published": "2026-12-18T21:53:20.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "d111f23dcbc9",
+     "topic": "Business",
+     "emoji": "🛒",
+     "headline": "Why the four-day workweek idea stalled",
+     "body": "Trials showed employees were happier and healthier on shorter weeks. But the five-day grind remains the standard in most workplaces. So the momentum behind the idea seems to have faded. This raises the question of why the change did not stick. The article notes that despite positive trial results, adoption stalled. It suggests that good results do not always guarantee widespread change. The gap between trial success and real-world adoption remains a puzzle.",
+     "aha": "Positive trial results do not automatically lead to permanent change, revealing the difficulty of shifting workplace norms.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/the-ixigo-yatra-deal-what-happened-to-the-four-day-work-week-more/",
+     "published": "2026-12-19T01:30:49.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "bb05b56bdcd6",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "How AI spots Alzheimer’s in under a minute",
+     "body": "Traditional dementia tests often take ten to fifteen minutes. But these tests can be inconsistent and miss subtle early signs. So researchers developed an AI tool that listens to speech. It looks for tiny linguistic changes that signal cognitive decline. The system can identify warning signs years before standard exams. This makes screening faster, cheaper, and more objective for doctors. It offers a way to catch the disease when early help works best.",
+     "aha": "Listening to how you speak might reveal brain health issues long before you notice memory lapses.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+     "published": "2026-12-18T12:53:19.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "032875c1a786",
+     "topic": "Science",
+     "emoji": "💧",
+     "headline": "Why swallowing water stops thirst before hydration",
+     "body": "Drinking water stops thirst before your body absorbs the liquid. But scientists have puzzled over this for over 150 years. So researchers studied mice to find the specific trigger. They found that water in the throat quieted thirst neurons. But simply having water there was not enough to stop drinking. So the act of swallowing itself, not just the water, was key. The speed of swallowing while drinking also played a crucial role.",
+     "aha": "Your brain registers the mechanical act of swallowing as a signal that hydration is on the way.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/",
+     "published": "2026-12-18T21:30:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "6ee9c03d0a3a",
+    "topic": "Economics",
+    "emoji": "⚖️",
+    "title": "Can hiring rivals dodge antitrust laws?",
+    "body": "Tech giants often hire startups to get talent and tech. But regulators now say these deals need antitrust review. So companies cannot just buy people to avoid scrutiny. This closes a loophole that allowed quiet market consolidation.",
+    "dig": [
+     {
+      "q": "What is a reverse acquihire?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20reverse%20acquihire%3F"
+     },
+     {
+      "q": "How does the HSR Act work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20HSR%20Act%20work%3F"
+     },
+     {
+      "q": "Why did Microsoft hire Inflection AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Microsoft%20hire%20Inflection%20AI%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   }
+  },
+  {
    "at": "2026-12-18T19:58:59.473Z",
    "stories": [
     {
@@ -633,104 +721,7 @@
     "source": "Aeon",
     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
    }
-  },
-  {
-   "at": "2026-12-17T11:26:18.665Z",
-   "stories": [
-    {
-     "id": "989da028a3e7",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How early investors made huge profits from Atomberg IPO",
-     "body": "Atomberg raised money by selling shares to the public. Seven early investors sold their shares before the listing. A91 made the most cash by selling many shares. Survam Partners got the highest return multiple on its cost. Other big investors also sold a portion of their stake. The founders did not sell any of their own shares. This shows early backers can exit with large gains.",
-     "aha": "Retail investors bought shares at the top, while early backers sold at the same price to lock in profits.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/",
-     "published": "2026-12-17T10:34:24.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "c06be567955a",
-     "topic": "Tech",
-     "emoji": "📜",
-     "headline": "Can lead traces help read burnt Roman scrolls?",
-     "body": "Ancient scrolls from Herculaneum are too brittle to open. X-rays usually cannot tell ink from burnt paper. Researchers found lead traces in some ancient ink. Lead shows up clearly in X-ray images. So they can now scan for lead before unrolling. This helps pick the best scrolls to read virtually. It may reveal lost texts from two thousand years ago.",
-     "aha": "A tiny chemical impurity in ancient ink is now the key to reading books that cannot be physically opened.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "published": "2026-12-16T12:15:43.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "e42bc6d95bc1",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why do some people crave deep meaning?",
-     "body": "Some people feel a desperate need for life's meaning. Others prefer to talk about sports or hobbies. Philosopher Camus called this the absurd tension. We seek answers in a universe with none. But not everyone feels this existential pressure. Genes and environment mix to shape this trait. So your preference for depth is not a flaw.",
-     "aha": "Craving deep meaning is not a moral superiority but a specific psychological response to the universe's silence.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/mini-philosophy/why-do-some-people-crave-meaning-and-others-dont-care/",
-     "published": "2026-12-16T21:37:00.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "dfb9ec105f81",
-     "topic": "Mind",
-     "emoji": "🎭",
-     "headline": "Why the 'masked autism' idea might be wrong",
-     "body": "Many people believe autism is often hidden. This idea suggests normal behavior masks symptoms. But almost any behavior can look like a symptom. So diagnosis loses its clear meaning and power. People risk getting mislabelled by this broad view. The concept may blur real clinical boundaries. It matters for how we understand neurodiversity.",
-     "aha": "If every behavior can be interpreted as a hidden symptom, the diagnosis becomes too vague to be useful.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
-     "published": "2026-12-17T11:00:00.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "3b15f84b6694",
-     "topic": "Science",
-     "emoji": "☄️",
-     "headline": "Why fast-spinning asteroids do not break apart",
-     "body": "Asteroids spinning too fast should tear themselves apart. But new images show many spinning very quickly. Some are large, over two kilometers across. They spin in just five minutes per rotation. This breaks the old rule of thumb for size. Scientists now need new theories to explain this. It changes how we see asteroid structure.",
-     "aha": "Nature defied the simple rule that fast spinning rocks must shatter, forcing scientists to rethink asteroid strength.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-     "published": "2026-12-16T14:55:43.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "668ce49b9633",
-    "topic": "Mind",
-    "emoji": "🚀",
-    "title": "What remains of the Heaven's Gate cult online?",
-    "body": "A journalist found the cult's old website still active. Former members now run a foundation called TELAH. They have spent twenty years evolving their beliefs. It shows how certainty can survive even after tragedy.",
-    "dig": [
-     {
-      "q": "How did former members evolve their beliefs?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20former%20members%20evolve%20their%20beliefs%3F"
-     },
-     {
-      "q": "What is the TELAH foundation today?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20TELAH%20foundation%20today%3F"
-     },
-     {
-      "q": "Why did the cult website stay online?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20the%20cult%20website%20stay%20online%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
-   },
-   "try": {
-    "id": "7cb2d59b0ce6",
-    "name": "Wisdom Playground",
-    "emoji": "🧘",
-    "what": "It is a playground for life's big questions. You can chat with history's wisest minds using AI.",
-    "why": "It offers a warm way to explore deep topics with historical voices.",
-    "url": "https://wisdomtable.ai/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-18T19:58:59.473Z"
+ "updated": "2026-12-19T05:31:12.378Z"
 }
