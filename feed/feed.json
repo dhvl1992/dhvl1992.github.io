@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-19T16:29:29.728Z",
+   "stories": [
+    {
+     "id": "d5cb9f858ff0",
+     "topic": "Health",
+     "emoji": "🍔",
+     "headline": "Can a few fatty meals wreck your immune system?",
+     "body": "Scientists wondered if heavy weight or just bad food caused strong inflammation. They fed mice high-fat food for only four days to test this idea. The mice stayed normal weight but their skin reacted very strongly. So the fat itself, not the extra pounds, seemed to trigger the problem. Even after eating healthy food again, the strong reaction did not go away. This means recent meals can change how your body fights irritation. Your immune system remembers what you ate just a few days ago.",
+     "aha": "You don't need to be overweight for bad food to make your body react aggressively to minor irritations.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+     "published": "2026-12-18T04:48:39.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "6c0f5ffbbce0",
+     "topic": "Health",
+     "emoji": "🗣️",
+     "headline": "Does your voice reveal how fast your body is aging?",
+     "body": "Researchers wanted to know if speech hides clues about brain and body aging. They used machine learning to analyze hundreds of features in people's voices. The computer estimated a 'speech age' that often differed from actual age. People whose speech sounded older showed faster biological aging in their bodies. Their brains also appeared older in scans and they had weaker memory. So the way you talk may reflect deep changes in your health. This tool could help doctors spot early signs of cognitive decline.",
+     "aha": "Your voice isn't just sound; it is a biological report card for your brain and body.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+     "published": "2026-12-18T10:47:39.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "f1c65c780b56",
+     "topic": "Mind",
+     "emoji": "🐟",
+     "headline": "Why does a fish photo signal politics on dating apps?",
+     "body": "People often judge dating profiles in just a few quick seconds. Researchers found that holding a fish acts as a political shortcut. Liberal users saw these photos as signals of conservative views. Liberal women specifically lost romantic interest in profiles with flags or fish. Conservative users, however, did not change their minds based on these images. So the same photo means very different things to different political groups. This shows how quickly we read hidden messages in simple pictures.",
+     "aha": "A simple prop in a photo can instantly kill romantic interest for one group while meaning nothing to another.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychologists-tested-the-holding-a-fish-dating-app-stereotype-and-uncovered-a-key-split-in-who-notices/",
+     "published": "2026-12-19T12:00:07.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "62ac0a4ffafc",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why did AI get better while public anger grew?",
+     "body": "In 2026, AI models became much more capable and companies got richer. But the public grew angrier about data centers and tech power. AI moved from simple chatbots to agents that perform real tasks. Tech leaders faced tough questions in congressional hearings about their influence. A new Democratic Congress pledged to hold the tech industry accountable. So progress and public backlash happened at the exact same time. This tension suggests future AI growth will face stricter social scrutiny.",
+     "aha": "Technical success in AI does not guarantee public trust, especially when power and money grow fast.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "1f02a1628720",
+     "topic": "Society",
+     "emoji": "🎮",
+     "headline": "Why is a video game being saved like a book?",
+     "body": "France's National Library usually keeps manuscripts, scores, and famous artworks. Now it is preserving the secret design files of GTA VI. Rockstar Games gave the library sketches and drafts never shown to the public. The game took thirteen years and one billion dollars to create. The library director says games are now a major cultural form. This move treats game development like the drafting of a novel. It ensures the creative process is preserved for future historians.",
+     "aha": "Video games are now considered serious cultural artifacts, worthy of the same preservation as classic literature.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+     "published": "2026-12-18T18:52:32.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "934004e8b518",
+    "topic": "Math",
+    "emoji": "📱",
+    "title": "Why are big math breakthroughs posted on social media?",
+    "body": "Major mathematical discoveries are now often shared on social media. These posts usually lack the detailed explanation expected in science. Critics argue this hurts the standard of responsible scientific disclosure. It raises questions about how quickly and safely new knowledge is shared.",
+    "dig": [
+     {
+      "q": "What is a mathpocalypse?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20mathpocalypse%3F"
+     },
+     {
+      "q": "Why do mathematicians use social media?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20mathematicians%20use%20social%20media%3F"
+     },
+     {
+      "q": "How is math usually published?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20math%20usually%20published%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "try": {
+    "id": "d6d804b33fbd",
+    "name": "The Verge Decoder Live",
+    "emoji": "🎤",
+    "what": "It is a live tech event taking place in Las Vegas. You can watch interviews with tech leaders and enjoy food and drinks.",
+    "why": "It offers a fun, in-person way to see the future of tech and entertainment.",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-19T13:29:58.861Z",
    "stories": [
     {
@@ -624,104 +721,7 @@
     "source": "Aeon",
     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
    }
-  },
-  {
-   "at": "2026-12-17T17:37:58.592Z",
-   "stories": [
-    {
-     "id": "beea060f0914",
-     "topic": "Ethics",
-     "emoji": "💸",
-     "headline": "Who pays when your AI agent makes a mistake?",
-     "body": "AI agents now buy things and move your money around. But banks like Citibank say you are fully responsible for them. So if the agent books a non-refundable hotel, you lose. Users are confused because the law is not settled yet. Meta’s agent even made up prices in internal tests. This means the risk stays with the human user. It matters because your wallet has no safety net.",
-     "aha": "You'd think the tech company would own the error, but banks are shifting the blame to you.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-     "published": "2026-12-17T13:30:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "a6d6d9b05c08",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How Indian brokers use AI without breaking the law",
-     "body": "Indian investment apps want to use AI to help investors. But SEBI rules say only registered advisers can give advice. So Groww built an assistant that researches stocks for you. Yet its AI recommendations are checked by human experts first. This keeps the company safe from legal trouble. Other apps like Zerodha let users connect AI tools directly. It matters because AI is a tool, not a revenue source yet.",
-     "aha": "AI is not the money-maker here; it is a compliance tool to stay within strict rules.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
-     "published": "2026-12-17T16:39:47.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "2f66dda379cb",
-     "topic": "Business",
-     "emoji": "🏨",
-     "headline": "Can ixigo fix its hotel losses with Yatra?",
-     "body": "ixigo wants to sell more hotels to its train users. It plans to buy a stake in Yatra for this. Yatra has many direct hotel contracts that ixigo lacks. So ixigo hopes to offer cheaper and better rooms. But ixigo’s hotel business currently loses money on every sale. Yatra’s corporate travel links could help bring in more clients. It matters because cross-selling could finally make the hotel side profitable.",
-     "aha": "The deal is not just about more hotels; it is about fixing a business that currently loses money.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
-     "published": "2026-12-17T15:57:20.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "c15f0a752998",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why focusing on body sensations stops angry arguments",
-     "body": "You feel angry when your partner ignores you at dinner. Your brain immediately creates a story about their behavior. But that story can make the conflict worse. So researchers suggest focusing on physical sensations instead. This creates a pause between feeling and reacting. It helps you ask questions rather than make assumptions. It matters because it expands your mental frame for empathy.",
-     "aha": "You'd think logic fixes arguments, but ignoring the story and feeling the body creates the space to listen.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/sponsored/how-sensory-awareness-and-self-representation-shape-emotional-response/",
-     "published": "2026-12-17T14:00:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "0fefa541990c",
-     "topic": "AI",
-     "emoji": "🔒",
-     "headline": "Could AI agents end private messaging within two years?",
-     "body": "Signal’s president warns that AI agents threaten privacy now. These agents need access to your messages to work. So they break the barrier between your phone and apps. Signal is blocking screenshots to stop this data theft. But AI companies are much larger and more powerful. This means encryption might not be enough protection soon. It matters because your private chats could become public data.",
-     "aha": "The threat is not government spies anymore; it is the AI tools you install to save time.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-     "published": "2026-12-17T15:00:00.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "c658d0a1aa6e",
-    "topic": "Geopolitics",
-    "emoji": "🌍",
-    "title": "Why rare earths are the new geopolitical weapon",
-    "body": "China controls most of the world's rare earth refining. These metals are essential for chips, cars, and turbines. China has started restricting exports to other countries. This makes global leaders scramble for alternative sources.",
-    "dig": [
-     {
-      "q": "Which countries are building rare earth mines?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Which%20countries%20are%20building%20rare%20earth%20mines%3F"
-     },
-     {
-      "q": "How do rare earths affect EV prices?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20rare%20earths%20affect%20EV%20prices%3F"
-     },
-     {
-      "q": "What is the US doing to reduce dependence?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20US%20doing%20to%20reduce%20dependence%3F"
-     }
-    ],
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-   },
-   "try": {
-    "id": "33b68e1ceb62",
-    "name": "Not Provided",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a title or text to generate a card.",
-    "why": "Cannot generate a recommendation without source material.",
-    "url": "https://news.ycombinator.com/item?id=50905886",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-19T13:29:58.861Z"
+ "updated": "2026-12-19T16:29:29.728Z"
 }
