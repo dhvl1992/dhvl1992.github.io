@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T13:39:23.537Z",
+   "stories": [
+    {
+     "id": "c42d35410246",
+     "topic": "AI",
+     "emoji": "🧮",
+     "headline": "Did AI finally solve a 60-year math puzzle?",
+     "body": "Mathematicians spent sixty years stuck on a complex curve problem. But OpenAI claimed their AI found the missing solution. So they published a massive nine-hundred-page proof document. Yet the code was written in a checking language. This allows computers to verify the logic instantly. However, human experts have not yet accepted the result. So the prize money remains locked away for now.",
+     "aha": "AI can write proofs that computers verify, but human trust is still the final gate.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "published": "2026-12-20T11:59:15.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "52e1dde8fb50",
+     "topic": "Wow",
+     "emoji": "💩",
+     "headline": "Did ancient poop trigger the explosion of life?",
+     "body": "Scientists found fossilized waste from animals living 540 million years ago. But this ancient poop was not just messy garbage. So it released nutrients into the early oceans. This extra food fueled the rapid growth of complex ecosystems. The waste helped drive the famous Cambrian Explosion. Thus, dirty animal droppings may have shaped Earth's history. It shows how small biological acts can change the planet.",
+     "aha": "You'd think waste is useless, but ancient poop actually fed the evolution of complex life.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+     "published": "2026-12-18T11:32:48.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "3b94fe589584",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "How a Nazi joke created the word meme",
+     "body": "Biologist Richard Dawkins coined the word meme in 1976. But it stayed stuck in academic books for years. Then a lawyer named Mike Godwin saw a pattern online. Users kept comparing arguments to Hitler in heated debates. So he created a rule to call out these lazy comparisons. His joke spread faster than the original bad behavior. This turned a scientific term into a global internet slang.",
+     "aha": "The word meme was born from a lawyer's frustration with bad online arguments, not art.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/blood-test-that-can-detect-100-cancers-origin-of-the-word-meme-more/",
+     "published": "2026-12-20T01:30:51.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "92e02a62cb62",
+     "topic": "Tech",
+     "emoji": "🏫",
+     "headline": "Is AI helping teachers or just adding noise?",
+     "body": "Schools are rushing to adopt new generative AI tools. But we do not know if students learn better. So researchers studied nationwide data on district adoption. They focused specifically on tools used by teachers. The results suggest the impact is mostly positive. This differs from phones, which often distract students. So AI might be a helpful assistant in the classroom.",
+     "aha": "Unlike phones, teacher-facing AI shows early signs of boosting education rather than hurting it.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
+     "published": "2026-12-20T05:49:53.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "d0bc4df52a92",
+     "topic": "Ethics",
+     "emoji": "🤰",
+     "headline": "What doulas see at life's most fragile threshold",
+     "body": "A doula witnessed over forty births in one room. But some babies did not survive their first days. So the experience mixed joy with deep grief. One mother bled heavily but laughed with triumph. Another birth happened during a storm in a yurt. These extreme moments reveal how fragile life really is. They show that birth is never just a medical event.",
+     "aha": "Birth is not just a medical procedure; it is a chaotic, emotional threshold between worlds.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+     "published": "2026-12-18T11:00:00.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "106a593b10b7",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Why can't we see the universe's missing mass?",
+    "body": "Galaxies move too fast to stay together without help. Something invisible provides the extra gravity needed. Scientists call this mysterious substance dark matter. It makes up five times more mass than we see.",
+    "dig": [
+     {
+      "q": "Is dark matter a particle or black hole?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20dark%20matter%20a%20particle%20or%20black%20hole%3F"
+     },
+     {
+      "q": "Can we change gravity laws to explain it?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20change%20gravity%20laws%20to%20explain%20it%3F"
+     },
+     {
+      "q": "How do we hunt for invisible mass?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20hunt%20for%20invisible%20mass%3F"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
+   },
+   "try": {
+    "id": "e1888353d931",
+    "name": "Rabbit Hole Browser",
+    "emoji": "🕳️",
+    "what": "It is a web browser designed for deep exploration. You can use it to follow links without getting lost.",
+    "why": "It helps you dive deep into topics without losing your place.",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-20T05:24:57.964Z",
    "stories": [
     {
@@ -621,95 +718,7 @@
     "url": "https://lukstei.com/dsh-plugins/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-18T14:14:52.026Z",
-   "stories": [
-    {
-     "id": "c7c9d66ba603",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why older brains trust AI faces more than real ones",
-     "body": "Older adults often think fake AI faces look more real than photos. But their brains show less activity in areas that detect lies. So they rely more on feelings of familiarity to judge truth. AI makes average faces that are easy for the brain to process. This ease makes the images feel familiar and trustworthy quickly. Younger people use different brain signals to spot these subtle fakes. This gap makes older adults more vulnerable to digital deception.",
-     "aha": "Familiarity feels like truth, so the most 'average' AI faces are the most dangerous.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/",
-     "published": "2026-12-18T13:00:45.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "51ece29d8d93",
-     "topic": "Business",
-     "emoji": "⚡",
-     "headline": "Can one data center force a whole state to pay?",
-     "body": "Meta wants a huge AI data center in rural Louisiana. But local utilities must build seven new gas plants to power it. So nearby residents face higher electricity bills to cover these costs. A new federal law says data centers should pay for their own power. However, state regulators approved the plan anyway, ignoring the new rules. Critics call this approval unlawful because it shifts costs to locals. This fight tests if federal laws can stop local energy bills rising.",
-     "aha": "Big tech’s energy hunger can quietly raise your local electricity bill through loopholes.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "published": "2026-12-18T02:01:55.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "e6324236bda2",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Do data centers without customers still get grid access?",
-     "body": "Texas grid operators approved most proposed data centers for power. But two-thirds of these projects have no customers yet. So the grid is filling up with empty, energy-hungry buildings. This creates strain on the system before any actual use begins. The grid operator rejected only 18 of 362 large requests. This rush ignores whether the projects will actually operate soon. It shows how fast infrastructure is being built for future AI demand.",
-     "aha": "Infrastructure is being built for AI demand that may not even exist yet.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-     "published": "2026-12-18T12:00:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "c20eb5509a27",
-     "topic": "Science",
-     "emoji": "⚾",
-     "headline": "Why umpires shrink the strike zone when batters are in trouble",
-     "body": "Baseball umpires unconsciously change the strike zone based on the count. When batters are in trouble, the zone shrinks toward the pitcher. But when batters are safe, the zone expands to favor them. This happens because brains combine sensory evidence with past expectations. So the umpire’s brain predicts where the pitch should be. This makes the call feel rational even if it is biased. It shows how uncertainty forces the brain to rely on context.",
-     "aha": "Umpires are not cheating; their brains are just solving for uncertainty using context.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
-     "published": "2026-12-18T13:00:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "51d95d70a7e5",
-     "topic": "Communication & Persuasion",
-     "emoji": "👂",
-     "headline": "How focusing on body sensations stops you from making assumptions",
-     "body": "We often build stories about why others behave a certain way. But these stories can trap us in anger or misunderstanding. So researchers suggest focusing on physical sensations in your body instead. This shifts attention from the narrative self to the minimal self. It creates space to ask questions rather than make assumptions. This helps expand your perception of what is actually happening. You gain clarity by observing feelings before interpreting events.",
-     "aha": "Your body’s raw data is often more accurate than the story your mind invents.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/",
-     "published": "2026-12-17T14:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "5f0846034ada",
-    "topic": "Business",
-    "emoji": "⚖️",
-    "title": "How a ₹700 Cr tax dispute changed Paytm’s gaming fate",
-    "body": "Paytm’s gaming unit faced a massive GST demand of over ₹700 crore. The tax authorities argued the company owes 28% on total entry amounts. But the company claimed it should only pay 18% on platform fees. This legal fight coincided with a national ban on real-money gaming.",
-    "dig": [
-     {
-      "q": "What is the 28% GST rule for gaming?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%2028%25%20GST%20rule%20for%20gaming%3F"
-     },
-     {
-      "q": "How did the RMG ban affect startups?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20the%20RMG%20ban%20affect%20startups%3F"
-     },
-     {
-      "q": "What is a liquidation basis in finance?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20liquidation%20basis%20in%20finance%3F"
-     }
-    ],
-    "source": "Inc42",
-    "url": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
-   }
   }
  ],
- "updated": "2026-12-20T05:24:57.964Z"
+ "updated": "2026-12-20T13:39:23.537Z"
 }
