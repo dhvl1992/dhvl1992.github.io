@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T19:30:27.945Z",
+   "stories": [
+    {
+     "id": "d160dfc6ce60",
+     "topic": "Economics",
+     "emoji": "💰",
+     "headline": "Why do farmers still struggle despite huge subsidies?",
+     "body": "Farmers received record subsidies covering over a third of their income, but payments fell short of lost earnings. The shortfall stemmed from trade losses tied to President Trump's foreign policy, which cut export markets. Farmers tried to offset losses with subsidies, yet the gap remained too wide to sustain profits. So they continued to scrape by, relying on other income sources to stay afloat.",
+     "aha": "Subsidies can soften shocks, but policy-driven trade impacts can still cripple farm earnings.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+     "published": "2026-12-16T09:07:57.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "ed4fd2654f0b",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How will Atomberg keep growing after a stellar debut?",
+     "body": "Atomberg’s IPO surged, giving it a $1 billion market cap, but investors now demand profit proof. The company’s fan sales dominate premium market, yet two e‑commerce partners supply over a quarter of revenue. So dependence on few channels risks volatility, pushing the firm to diversify sales routes. It also must expand beyond fans into other appliances to meet deep‑tech promises. Because without broader products and stable distribution, the initial hype may fade.",
+     "aha": "A dazzling debut isn’t enough; lasting success needs diversified products and balanced sales channels.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+     "published": "2026-12-20T05:30:35.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "4dc8dc3cdd6c",
+     "topic": "Communication & Persuasion",
+     "emoji": "🚗",
+     "headline": "Why does the font on your dashboard matter for safety?",
+     "body": "Drivers must read alerts instantly, but cramped or similar‑looking letters slow recognition. Researchers tested three popular sans‑serif fonts in a simulator, noting error spikes with Eurostile. So drivers using Eurostile made 60% more mistakes and responded 18% slower. The study showed that even subtle typeface choices can increase crash risk.",
+     "aha": "Choosing a clear font is as crucial as brake lights; it directly impacts reaction time.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774/",
+     "published": "2026-12-20T15:00:00.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "76953eebd5b5",
+     "topic": "Society",
+     "emoji": "📚",
+     "headline": "How can giving kids more freedom reduce anxiety?",
+     "body": "Parents often hover to keep children safe, but this limits self‑directed play, researchers say. Peter Gray argues that risk‑free environments hinder resilience, yet freedom fosters coping skills. So allowing age‑appropriate risks lets kids practice independence and manage stress better. His book shows that balanced freedom can rebuild confidence and mental health.",
+     "aha": "Less hovering can actually calm children, contrary to the fear of increased danger.",
+     "source": "Greater Good (Berkeley)",
+     "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
+     "published": "2026-12-15T13:59:00.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "7512e547e796",
+     "topic": "Mind",
+     "emoji": "🌀",
+     "headline": "How does lucid dreaming stretch your waking consciousness?",
+     "body": "A lucid dreamer learns to control sleep narratives, but waking awareness expands beyond dreams. The practice blurs lines between sleep and wake, revealing hidden mental layers. So each night becomes a lab for exploring consciousness, enriching daytime perception.",
+     "aha": "Lucid dreaming isn’t just night‑time fun; it can deepen everyday self‑awareness.",
+     "source": "Psyche",
+     "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+     "published": "2026-12-18T11:00:00.000Z",
+     "readSec": 20
+    }
+   ],
+   "rabbit": {
+    "id": "590bba604f72",
+    "topic": "Economics",
+    "emoji": "🍽️",
+    "title": "What cultural habits shape a country’s food greatness?",
+    "body": "The article ranks food quality by cultural indulgence, meticulousness, ingredient variety, and more. It suggests that seeing food as pleasure, not just fuel, drives culinary excellence. These factors together predict why some nations produce celebrated cuisines. Understanding this helps economists link culture to food industry success.",
+    "dig": [
+     {
+      "q": "How does indulgence affect food innovation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20indulgence%20affect%20food%20innovation%3F"
+     },
+     {
+      "q": "Which cultures score highest on culinary meticulousness?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Which%20cultures%20score%20highest%20on%20culinary%20meticulousness%3F"
+     },
+     {
+      "q": "Can policy boost ingredient diversity?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20policy%20boost%20ingredient%20diversity%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food"
+   },
+   "try": {
+    "id": "cacf38124f03",
+    "name": "Open list of 51 direct cancellation links and refund dispute",
+    "emoji": "🛠️",
+    "what": "A community‑maintained collection of direct cancellation portals for many subscriptions. It lets users find exact steps to cancel services without logging in or paying fees.",
+    "why": "It empowers consumers to stop unwanted bills quickly and safely.",
+    "url": "https://github.com/hitxueliang/cancel-without-pain",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-20T16:46:37.638Z",
    "stories": [
     {
@@ -630,95 +727,7 @@
     "source": "The Verge AI",
     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
    }
-  },
-  {
-   "at": "2026-12-18T19:58:59.473Z",
-   "stories": [
-    {
-     "id": "5f9253e448b8",
-     "topic": "Business",
-     "emoji": "💸",
-     "headline": "Why Indian fintechs are chasing profit over growth",
-     "body": "Indian fintechs spent a decade racing to win more customers. But in 2026, they realized that scale alone did not pay bills. So PhonePe lost money while smaller rival Paytm actually made a profit. This gap showed that simply processing transactions is not enough. Regulators then tightened rules on lending and insurance commissions. Firms now bet on AI and recurring revenue to survive. The shift proves that sustainable business models beat raw volume.",
-     "aha": "You'd think more users meant more money, but diversifying revenue streams actually saved smaller firms from losses.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
-     "published": "2026-12-18T13:55:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "92ef0a24971d",
-     "topic": "Wow",
-     "emoji": "🌿",
-     "headline": "Did Romans eat a plant into total extinction?",
-     "body": "Ancient Romans prized a mysterious Libyan plant called silphium. They used it for food, medicine, and even contraception. Its value was so high that emperors kept it in treasuries. But heavy demand from elites stripped the wild supply away. Greeks traded with locals who knew how to harvest it. Eventually, the plant disappeared completely from the known world. Its loss reminds us that luxury can destroy natural resources.",
-     "aha": "The plant’s heart-shaped seeds sparked false myths about its powers, hiding its true medicinal value.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-     "published": "2026-12-18T12:08:57.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "92f18b66a941",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why your holiday memories keep changing every year",
-     "body": "You remember a chaotic holiday dinner with vivid sensory details. But your family members describe the same event differently. This happens because your brain does not store static video. Instead, you rebuild the memory using current knowledge and mood. Talking about the event changes what you recall later. Your brain fills gaps with what feels familiar, not what happened. So your memories are creative stories, not perfect recordings.",
-     "aha": "Describing a memory to others actually changes how you remember it, a trick called verbal overshadowing.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/how_holiday_memories_evolve_over_time",
-     "published": "2026-12-16T21:28:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "43edf183e2b1",
-     "topic": "Geopolitics",
-     "emoji": "🚢",
-     "headline": "Is Russia’s Kaliningrad military buildup real or fake?",
-     "body": "Putin announced plans to strengthen troops in Kaliningrad. Ukrainian spies claim forty thousand soldiers are arriving soon. But Russia also spread a fake call transcript. That fake transcript claimed leaders planned to seize the land. The UK and France quickly denied the story publicly. This mix of real moves and fake news is confusing. It shows how disinformation blurs the line of war.",
-     "aha": "The region’s history as a Soviet naval base makes it a strategic choke point, not just a border dispute.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
-     "published": "2026-12-18T15:27:52.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "cdce1ee2cb7d",
-     "topic": "Society",
-     "emoji": "⚖️",
-     "headline": "How one man’s stops ended random police checks",
-     "body": "A Montreal man was stopped by police nearly a dozen times. He was never given a ticket or charged with a crime. He sued the province, claiming the stops were racial. The Supreme Court agreed that the law enabled bias. Justices said the practice was known as 'Driving while Black'. The ruling struck down the law allowing random stops. This decision prioritizes equality over vague safety arguments.",
-     "aha": "The court ruled that the safety benefits of random stops were outweighed by the harm to Black drivers.",
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-18T19:09:26.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "c9a667bd1c09",
-    "topic": "AI",
-    "emoji": "🔬",
-    "title": "Are AI biology discoveries actually useful?",
-    "body": "Anthropic released a list of biological findings using Claude AI. Scientists say these are minor curiosities, not big breakthroughs. They do not address major unsolved questions in biology. This raises doubts about the real impact of AI agents.",
-    "dig": [
-     {
-      "q": "What specific biological questions remain unsolved?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biological%20questions%20remain%20unsolved%3F"
-     },
-     {
-      "q": "How do AI agents differ from human researchers?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20agents%20differ%20from%20human%20researchers%3F"
-     },
-     {
-      "q": "Are there verified AI medical breakthroughs?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20there%20verified%20AI%20medical%20breakthroughs%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   }
   }
  ],
- "updated": "2026-12-20T16:46:37.638Z"
+ "updated": "2026-12-20T19:30:27.945Z"
 }
