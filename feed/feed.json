@@ -1,6 +1,82 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T05:24:57.964Z",
+   "stories": [
+    {
+     "id": "2bc8c8edbf11",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why refusing blame might save your marriage",
+     "body": "Most people think denying fault hurts a relationship badly. But a study found this habit can actually help couples. The key is staying calm and present during the argument. So partners can correct false assumptions without fighting. This stops small frustrations from turning into big fights. Researchers studied married couples who used this approach. It works because it clarifies truth instead of hiding it.",
+     "aha": "You'd think defensiveness always damages trust, but calm correction of misplaced blame can actually build it.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
+     "published": "2026-12-20T03:00:15.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "ec58ed4a7e9c",
+     "topic": "AI",
+     "emoji": "✈️",
+     "headline": "How AI confusion is frustrating air traffic controllers",
+     "body": "A whistleblower says a new AI tool is causing chaos. The system called SMART gives advice to controllers. But its recommendations often contradict local expert knowledge. So controllers feel confused and overwhelmed by extra work. This increases the risk for the flying public. Officials deny the AI caused recent flight delays. The hasty rollout shows technology needs careful testing first.",
+     "aha": "AI tools can create more work than they save if they ignore local human expertise.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "published": "2026-12-19T20:43:28.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "2a5938353958",
+     "topic": "Economics",
+     "emoji": "🏛️",
+     "headline": "What ancient Greek debt records reveal about law",
+     "body": "Ancient Greeks left behind many records of their debts. Researchers studied what information was actually written down. They found details like interest were often missing. This was not because the records were lost. Instead, people chose not to record certain parts. Public markers showed ownership, while private papers held proof. This split system helped manage legal risks and costs.",
+     "aha": "Ancient people strategically hid some financial details to balance public trust with private security.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
+     "published": "2026-12-19T19:42:27.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "a04ae13b838e",
+     "topic": "Science",
+     "emoji": "🐝",
+     "headline": "How honeybee semen fights a deadly parasite",
+     "body": "A deadly fungus called Nosema infects honeybees worldwide. It eats the bee's gut tissue from the inside. Researchers found acids in male bee semen help. These acids, like lemon acid, kill the parasite. Males evolved this defense to protect the queen. However, this natural defense takes two weeks to work. So beekeepers might use these acids for faster protection.",
+     "aha": "Male bees carry a chemical weapon in their mating fluid specifically to protect the hive's future.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+     "published": "2026-12-19T04:11:40.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "c9a667bd1c09",
+    "topic": "AI",
+    "emoji": "🔬",
+    "title": "Why AI biological discoveries seem surprisingly small",
+    "body": "Anthropic released a list of biological finds using AI. Critics say these discoveries are just trifling curiosities. They do not answer any big questions in biology. This raises doubts about the real impact of AI science. It is worth digging into why these findings lack depth.",
+    "dig": [
+     {
+      "q": "What specific biological questions did Claude answer?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biological%20questions%20did%20Claude%20answer%3F"
+     },
+     {
+      "q": "Why are these discoveries considered trivial?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20these%20discoveries%20considered%20trivial%3F"
+     },
+     {
+      "q": "Can AI solve complex biological mysteries?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20solve%20complex%20biological%20mysteries%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   }
+  },
+  {
    "at": "2026-12-19T19:15:58.656Z",
    "stories": [
     {
@@ -633,95 +709,7 @@
     "source": "Inc42",
     "url": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
    }
-  },
-  {
-   "at": "2026-12-18T05:41:29.909Z",
-   "stories": [
-    {
-     "id": "8cf5c5bcf428",
-     "topic": "Economics",
-     "emoji": "🚀",
-     "headline": "Why do some kids become founders while others do not?",
-     "body": "Researchers studied ten million business founders to find what makes them start companies. They found that early jobs in entrepreneurial fields matter more than money. But kids from poor areas rarely get these specific early career experiences. So their chance to become a founder is much lower than others. The study suggests that giving these jobs to more people helps. If poor kids had the same early jobs, more companies would form. This shows that access to experience is a key barrier to success.",
-     "aha": "You'd think money starts businesses, but early job experience actually predicts who becomes a founder.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
-     "published": "2026-12-18T05:33:37.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "7496165dde4f",
-     "topic": "Business",
-     "emoji": "💻",
-     "headline": "Why is an Indian AI startup moving to the U.S.?",
-     "body": "An Indian founder built an AI tool for designing circuit boards. But local investors did not understand the technology well enough. So he could not raise the money he needed to grow. He decided to move the company's core team to the U.S. This move was necessary to find investors who understood the tech. Many Indian VCs now wait for American validation before investing. This shows a gap in local expertise for deep tech startups.",
-     "aha": "Deep tech funding in India is shrinking for new startups, forcing founders to seek foreign validation.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-     "published": "2026-12-18T01:02:00.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "3e236c799acb",
-     "topic": "AI",
-     "emoji": "📜",
-     "headline": "How did AI help recover a lost 3,000-year-old poem?",
-     "body": "A Babylonian epic poem was broken into fragments for thousands of years. Researchers used AI to piece together 120 missing lines of text. This revealed a shocking twist about the city's destruction. The poem says Babylon's own god ordered its fall. This changes how historians understand that ancient historical event. The discovery was possible because of new digital reconstruction tools. It proves that old stories can still hold new historical secrets.",
-     "aha": "AI did not just restore text; it revealed a plot twist that changes history.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
-     "published": "2026-12-17T22:51:51.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "951dac154e8d",
-     "topic": "Ethics",
-     "emoji": "🧠",
-     "headline": "Can you choose what you believe about morality?",
-     "body": "A thinker explores whether morality is discovered or invented by humans. He asks if people can choose their own beliefs freely. The discussion touches on the problem of human suffering. These questions remain open and difficult for philosophers to answer.",
-     "aha": "The video challenges the idea that moral truths are fixed and unchangeable.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/",
-     "published": "2026-12-17T18:45:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "256b76e9a4fd",
-     "topic": "Wow",
-     "emoji": "🌌",
-     "headline": "How did astronomers find a galaxy made of pure Big Bang stuff?",
-     "body": "Astronomers accidentally found a galaxy with almost no heavy elements. It is made mostly of hydrogen and helium from the Big Bang. This makes it the most chemically pristine galaxy ever seen. It helps scientists understand how stars form in simple environments. The discovery happened while mapping the structure of the universe. It shows that the early universe was much simpler than today. This galaxy offers a rare look at cosmic beginnings.",
-     "aha": "Accidental discoveries often reveal more about the universe's origins than targeted searches.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-     "published": "2026-12-17T08:16:48.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "668ce49b9633",
-    "topic": "Mind",
-    "emoji": "👽",
-    "title": "What happens to cult beliefs after the group ends?",
-    "body": "A journalist found a frozen cult website still active online. Former members still run a foundation based on those beliefs. The story explores how certainty survives even after tragedy. It raises questions about how ideas outlive their creators.",
-    "dig": [
-     {
-      "q": "How do former cult members cope?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20former%20cult%20members%20cope%3F"
-     },
-     {
-      "q": "What is the Next Level belief?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Next%20Level%20belief%3F"
-     },
-     {
-      "q": "Why do cult websites stay online?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20cult%20websites%20stay%20online%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
-   }
   }
  ],
- "updated": "2026-12-19T19:15:58.656Z"
+ "updated": "2026-12-20T05:24:57.964Z"
 }
