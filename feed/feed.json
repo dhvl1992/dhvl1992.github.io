@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T16:46:37.638Z",
+   "stories": [
+    {
+     "id": "c1f0e243ac5a",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "How rockets and AI joined India's billion-dollar club",
+     "body": "India added thirteen new billion-dollar companies this year. But earlier years only saw eight such firms appear. So the growth rate has finally started to recover. Yet the total is still far below 2021 highs. Some firms like Skyroot built rockets to qualify. Others like Juspay took fourteen years to reach this. This mix shows tech is now everywhere in India.",
+     "aha": "You'd think only software startups become unicorns, but old hardware firms now join the club too.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+     "published": "2026-12-20T03:30:37.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "0cf72d8c134a",
+     "topic": "Money",
+     "emoji": "🛒",
+     "headline": "Why are people borrowing money just to buy groceries?",
+     "body": "Food prices remain high for many U.S. shoppers. But new loans let them buy now and pay later. So more people are splitting grocery bills into parts. This turns daily food shopping into a debt problem.",
+     "aha": "Buying food is no longer just spending cash; it is often taking on small loans.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+     "published": "2026-12-19T22:19:17.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "6c4ca554cc67",
+     "topic": "Communication & Persuasion",
+     "emoji": "🗣️",
+     "headline": "Do land acknowledgments actually change how people think?",
+     "body": "Scientists tested if reading land acknowledgments changes beliefs. But it did not raise guilt or support for reparations. So it mainly helped the organization's public image. In Australia, it even slightly reduced interest in history. The ritual works for brands, not for political change.",
+     "aha": "Naming Indigenous lands helps companies look good, but it does not make people feel responsible.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/do-land-acknowledgments-actually-work-experiments-in-australia-and-the-u-s-point-to-an-unexpected-drawback/",
+     "published": "2026-12-20T14:00:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "aca6f42cda02",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "How brain cells might secretly fight cancer growth",
+     "body": "Scientists found brain cells can slow tumor growth. But earlier studies thought signals only helped cancer spread. So this discovery flips the old understanding on its head. Inhibitory neurons suppress calcium signals inside cancer cells. This keeps the tumors from multiplying too quickly. Restoring calcium activity made the cancer grow again. So the brain's balance controls how fast tumors progress.",
+     "aha": "The brain's calming signals might be a natural tool to keep cancer in check.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+     "published": "2026-12-16T03:15:28.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "e9b47711a1b0",
+     "topic": "History",
+     "emoji": "🦴",
+     "headline": "Did Neanderthals eat their dead or practice a ritual?",
+     "body": "Scientists long thought cut marks meant cannibalism. But new analysis of 57,000-year-old bones shows a difference. Reindeer bones had lengthwise cuts for drying meat. Neanderthal bones had perpendicular cuts instead. So they likely butchered peers for cultural reasons. This suggests Neanderthals were complex beings, not simple hunters. The marks point to ritual, not just hunger.",
+     "aha": "Cut marks on bones might signal a cultural ritual, not just a meal.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
+     "published": "2026-12-18T17:35:54.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "c9a667bd1c09",
+    "topic": "AI",
+    "emoji": "🔬",
+    "title": "Are AI biology discoveries just small curiosities?",
+    "body": "Anthropic released a list of potential biological findings. But critics say these are trifling curiosities. They do not address big questions in biology. This raises doubts about the real value of AI science.",
+    "dig": [
+     {
+      "q": "What specific biology questions did Claude answer?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biology%20questions%20did%20Claude%20answer%3F"
+     },
+     {
+      "q": "Why are these findings considered trifling?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20these%20findings%20considered%20trifling%3F"
+     },
+     {
+      "q": "How does AI compare to human biologists?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20compare%20to%20human%20biologists%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "try": {
+    "id": "f3507ac983e3",
+    "name": "Not provided",
+    "emoji": "❓",
+    "what": "No specific website or app title was given in the prompt. Please provide a tool name to generate a description.",
+    "why": "Cannot generate a reason without a specific tool name.",
+    "url": "https://github.com/gianklug/esp-dect",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-20T13:39:23.537Z",
    "stories": [
     {
@@ -621,104 +718,7 @@
     "source": "New Scientist",
     "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
    }
-  },
-  {
-   "at": "2026-12-18T17:21:51.376Z",
-   "stories": [
-    {
-     "id": "27dec481bc31",
-     "topic": "Business",
-     "emoji": "📱",
-     "headline": "How does a payment app become a loan giant?",
-     "body": "Navi wanted to grow its lending business fast. But traditional marketing was too expensive for it. So they launched a UPI payment app in 2023. This gave them millions of users instantly. Now most new borrowers arrive via this app. However, keeping this growth profitable remains a challenge. Success depends on managing costs and bad loans carefully.",
-     "aha": "You'd think lending needs heavy ads, but Navi uses free payments to find borrowers.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
-     "published": "2026-12-18T14:35:10.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "8a496b91024c",
-     "topic": "Economics",
-     "emoji": "🎲",
-     "headline": "Why do people ban useful prediction markets?",
-     "body": "Americans love betting on sports outcomes online. But they want to ban betting on medicine. Sports bets add little value to society. Medical bets could reveal useful public data. So the useful ones face legal trouble now. This creates a strange paradox for regulators. It shows we value entertainment over information.",
-     "aha": "We accept low-value gambling but fear high-value data, revealing a bias against useful uncertainty.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
-     "published": "2026-12-18T12:16:50.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "7cf452aa3207",
-     "topic": "Mind",
-     "emoji": "👶",
-     "headline": "Do kids actually make parents happier daily?",
-     "body": "People assume having children boosts daily happiness. But new research found no such link. The real mood boost comes from partners. Parents and non-parents feel similar daily joy. Kids do add a sense of meaning. But they may slightly lower relationship satisfaction. So the daily happiness myth is just a mix-up.",
-     "aha": "The happiness credit belongs to the partner, not the child, changing how we view family joy.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/",
-     "published": "2026-12-18T16:00:52.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "d79dabce70f4",
-     "topic": "Society",
-     "emoji": "🌍",
-     "headline": "Does one question really rank global happiness?",
-     "body": "Famous rankings claim to find the happiest country. But they rely on just one survey question. Asking a different question changes the results. So the top country might be different. This shows how fragile these rankings are. It highlights the limits of simple metrics. We must be careful with single-score rankings.",
-     "aha": "Changing one survey question can flip the entire global happiness ranking, making the scores unreliable.",
-     "source": "Psyche",
-     "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
-     "published": "2026-12-18T11:01:00.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "223864660bd3",
-     "topic": "Math",
-     "emoji": "🎼",
-     "headline": "Why do unrelated physics equations look identical?",
-     "body": "Gravity and electricity use the same math form. Superconductivity and mass also share this rhyme. These phenomena happen at vastly different scales. Yet their equations look almost exactly the same. Scientists have puzzled over this for decades. It suggests a deep hidden connection in nature. This mystery points to a unified underlying rule.",
-     "aha": "The same math describing tiny particles also explains giant planets, hinting at a universal code.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-     "published": "2026-12-18T14:37:27.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "a49acc523feb",
-    "topic": "Science",
-    "emoji": "🧬",
-    "title": "What exactly defines a living thing?",
-    "body": "Schrödinger asked what life is in 1944. He guessed DNA was an aperiodic crystal. He also said life keeps moving against entropy. Modern scientists are still testing these definitions.",
-    "dig": [
-     {
-      "q": "Does AI mimic or create life?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20AI%20mimic%20or%20create%20life%3F"
-     },
-     {
-      "q": "How does entropy relate to living?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20entropy%20relate%20to%20living%3F"
-     },
-     {
-      "q": "What is an aperiodic crystal?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20an%20aperiodic%20crystal%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/the-big-think-interview/entropy-life/"
-   },
-   "try": {
-    "id": "7c6eedba236d",
-    "name": "Big Think",
-    "emoji": "💡",
-    "what": "It is a platform for short educational videos. Experts discuss complex topics like physics and life.",
-    "why": "It makes deep scientific questions easy to digest in short bursts.",
-    "url": "https://lukstei.com/dsh-plugins/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-20T13:39:23.537Z"
+ "updated": "2026-12-20T16:46:37.638Z"
 }
