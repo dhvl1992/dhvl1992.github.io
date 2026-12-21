@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-21T17:04:18.017Z",
+   "stories": [
+    {
+     "id": "53219799b96b",
+     "topic": "Science",
+     "emoji": "🪱",
+     "headline": "How a tiny worm deletes most of its own DNA?",
+     "body": "Scientists found a worm that throws away most of its genetic code. It deletes 61% of its DNA while still an embryo. Only cells making eggs and sperm keep the full genome. Old tech missed this because the DNA repeats too much. New long-read sequencing revealed the massive amount of lost code. This worm has two distinct versions of its genetic instructions. Understanding this could help us edit large DNA sections safely.",
+     "aha": "You'd think losing genetic code is a mistake, but this worm does it on purpose to survive.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+     "published": "2026-12-21T13:00:53.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "45a6ab484b57",
+     "topic": "Math",
+     "emoji": "🤯",
+     "headline": "Why did an AI break a core computer science rule?",
+     "body": "Computer scientists believed a certain problem was impossibly hard to solve. An AI model found a way to solve it much faster. This broke a long-held assumption called the exponential time hypothesis. Experts panicked because their whole field relied on that rule. Another AI company independently found the same shocking result. The discovery turned the field of computational theory upside down. It shows AI can now challenge deep mathematical beliefs.",
+     "aha": "AI is not just answering questions; it is now disproving the rules that define how hard math problems are.",
+     "source": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+     "published": "2026-12-21T16:25:56.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "dec29518124b",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why schools should teach kids to admit they don't know",
+     "body": "Society rewards people who sound certain and confident all the time. Children learn early that giving answers earns more praise than asking. This creates a culture where admitting mistakes feels dangerous. Researchers found that teachers modeling uncertainty can change this dynamic. Intellectual humility means knowing your knowledge is only partial. Teaching this skill helps students handle social media and AI better. It makes it easier to rethink your own views when new evidence appears.",
+     "aha": "Teaching kids to say 'I might be wrong' is a practical skill for navigating a world full of AI and noise.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/",
+     "published": "2026-12-21T14:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "e9dfae6b598a",
+     "topic": "Health",
+     "emoji": "🌬️",
+     "headline": "Can intense breathing mimic the brain effects of psychedelics?",
+     "body": "Psychedelic drugs are being studied to treat serious mental health conditions. Researchers found that intense breathwork creates similar brain states. Both methods seem to share the same neural signature in the brain. This suggests breathing could be a safer, accessible alternative. The finding opens a new path for non-drug mental health treatments.",
+     "aha": "You don't need a pill to access a specific brain state; your own breath might be enough.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-21T15:14:36.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "27540cdc0a54",
+     "topic": "Mind",
+     "emoji": "📉",
+     "headline": "Why is perfectionism rising in schools and workplaces since 1989?",
+     "body": "Perfectionism has been increasing steadily for the last three and a half decades. Psychologists track this trend to understand why it is accelerating. It often stems from a deep fear of not being good enough. This pressure usually comes from comparing oneself to others. The result is more anxiety, not better performance or happiness. Understanding the root causes helps break the cycle of constant stress. Recognizing this pattern is the first step toward healthier standards.",
+     "aha": "Perfectionism promises to make you better, but the data shows it actually makes you more anxious and less productive.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/series/conversations/thomas-curran-perfectionism/",
+     "published": "2026-12-21T14:00:00.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "724344104eb9",
+    "topic": "Science",
+    "emoji": "🌍",
+    "title": "Did the critic of Gaia finally change his mind?",
+    "body": "A famous scientist spent decades arguing that Earth is not a living system. He recently wrote a book supporting a new version of the Gaia idea. This shift suggests that nature might be more interconnected than we thought. It shows how scientific views can evolve even late in a career.",
+    "dig": [
+     {
+      "q": "What is Gaia 2.0?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20Gaia%202.0%3F"
+     },
+     {
+      "q": "Why did Doolittle change his mind?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Doolittle%20change%20his%20mind%3F"
+     },
+     {
+      "q": "Is Earth really a self-regulating system?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20Earth%20really%20a%20self-regulating%20system%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/"
+   },
+   "try": {
+    "id": "22c1ec0f945c",
+    "name": "Coffee Lid Optimizer",
+    "emoji": "☕",
+    "what": "It is a tool to find the best angle for your coffee cup hole. You can see which direction keeps the coffee inside the cup.",
+    "why": "It turns a daily annoyance into a fun physics puzzle you can solve instantly.",
+    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-21T05:37:47.904Z",
    "stories": [
     {
@@ -551,192 +648,7 @@
     "source": "TechCrunch AI",
     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
    }
-  },
-  {
-   "at": "2026-12-19T16:29:29.728Z",
-   "stories": [
-    {
-     "id": "d5cb9f858ff0",
-     "topic": "Health",
-     "emoji": "🍔",
-     "headline": "Can a few fatty meals wreck your immune system?",
-     "body": "Scientists wondered if heavy weight or just bad food caused strong inflammation. They fed mice high-fat food for only four days to test this idea. The mice stayed normal weight but their skin reacted very strongly. So the fat itself, not the extra pounds, seemed to trigger the problem. Even after eating healthy food again, the strong reaction did not go away. This means recent meals can change how your body fights irritation. Your immune system remembers what you ate just a few days ago.",
-     "aha": "You don't need to be overweight for bad food to make your body react aggressively to minor irritations.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-     "published": "2026-12-18T04:48:39.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "6c0f5ffbbce0",
-     "topic": "Health",
-     "emoji": "🗣️",
-     "headline": "Does your voice reveal how fast your body is aging?",
-     "body": "Researchers wanted to know if speech hides clues about brain and body aging. They used machine learning to analyze hundreds of features in people's voices. The computer estimated a 'speech age' that often differed from actual age. People whose speech sounded older showed faster biological aging in their bodies. Their brains also appeared older in scans and they had weaker memory. So the way you talk may reflect deep changes in your health. This tool could help doctors spot early signs of cognitive decline.",
-     "aha": "Your voice isn't just sound; it is a biological report card for your brain and body.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-     "published": "2026-12-18T10:47:39.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "f1c65c780b56",
-     "topic": "Mind",
-     "emoji": "🐟",
-     "headline": "Why does a fish photo signal politics on dating apps?",
-     "body": "People often judge dating profiles in just a few quick seconds. Researchers found that holding a fish acts as a political shortcut. Liberal users saw these photos as signals of conservative views. Liberal women specifically lost romantic interest in profiles with flags or fish. Conservative users, however, did not change their minds based on these images. So the same photo means very different things to different political groups. This shows how quickly we read hidden messages in simple pictures.",
-     "aha": "A simple prop in a photo can instantly kill romantic interest for one group while meaning nothing to another.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychologists-tested-the-holding-a-fish-dating-app-stereotype-and-uncovered-a-key-split-in-who-notices/",
-     "published": "2026-12-19T12:00:07.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "62ac0a4ffafc",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why did AI get better while public anger grew?",
-     "body": "In 2026, AI models became much more capable and companies got richer. But the public grew angrier about data centers and tech power. AI moved from simple chatbots to agents that perform real tasks. Tech leaders faced tough questions in congressional hearings about their influence. A new Democratic Congress pledged to hold the tech industry accountable. So progress and public backlash happened at the exact same time. This tension suggests future AI growth will face stricter social scrutiny.",
-     "aha": "Technical success in AI does not guarantee public trust, especially when power and money grow fast.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "published": "2026-12-19T15:00:00.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "1f02a1628720",
-     "topic": "Society",
-     "emoji": "🎮",
-     "headline": "Why is a video game being saved like a book?",
-     "body": "France's National Library usually keeps manuscripts, scores, and famous artworks. Now it is preserving the secret design files of GTA VI. Rockstar Games gave the library sketches and drafts never shown to the public. The game took thirteen years and one billion dollars to create. The library director says games are now a major cultural form. This move treats game development like the drafting of a novel. It ensures the creative process is preserved for future historians.",
-     "aha": "Video games are now considered serious cultural artifacts, worthy of the same preservation as classic literature.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
-     "published": "2026-12-18T18:52:32.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "934004e8b518",
-    "topic": "Math",
-    "emoji": "📱",
-    "title": "Why are big math breakthroughs posted on social media?",
-    "body": "Major mathematical discoveries are now often shared on social media. These posts usually lack the detailed explanation expected in science. Critics argue this hurts the standard of responsible scientific disclosure. It raises questions about how quickly and safely new knowledge is shared.",
-    "dig": [
-     {
-      "q": "What is a mathpocalypse?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20mathpocalypse%3F"
-     },
-     {
-      "q": "Why do mathematicians use social media?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20mathematicians%20use%20social%20media%3F"
-     },
-     {
-      "q": "How is math usually published?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20is%20math%20usually%20published%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   },
-   "try": {
-    "id": "d6d804b33fbd",
-    "name": "The Verge Decoder Live",
-    "emoji": "🎤",
-    "what": "It is a live tech event taking place in Las Vegas. You can watch interviews with tech leaders and enjoy food and drinks.",
-    "why": "It offers a fun, in-person way to see the future of tech and entertainment.",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "source": "Show HN"
-   }
-  },
-  {
-   "at": "2026-12-19T13:29:58.861Z",
-   "stories": [
-    {
-     "id": "fdec9025ded1",
-     "topic": "Tech",
-     "emoji": "🏦",
-     "headline": "Why did a major bank go silent about its hack?",
-     "body": "Bank of Maharashtra told investors it faced a cybersecurity incident. But it refused to say which systems were actually attacked. So the bank started a detailed assessment to find the damage. This happened while other big banks also faced digital disruptions. The bank claimed no major impact on its daily business. It is now fixing vulnerabilities found during the investigation. This silence shows how hard it is to trust digital banks.",
-     "aha": "Banks often hide the specific details of hacks to prevent panic, leaving customers to guess how safe their data really is.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
-     "published": "2026-12-19T11:12:39.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "b82add0f9a53",
-     "topic": "Health",
-     "emoji": "⚖️",
-     "headline": "Why does losing weight too fast hurt your muscles?",
-     "body": "Researchers wanted to know if fast weight loss harms the body. They tested men on strict diets versus moderate calorie cuts. The strict diet caused them to lose twice as much protein. This protein came from their muscles and vital organs. So the scale dropped, but their physical strength suffered. The study showed that speed matters more than just total loss. This means slow weight loss protects your body's essential tissues.",
-     "aha": "You’d think a lower number is always better, but losing weight too quickly can actually weaken your organs and muscles.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-     "published": "2026-12-18T13:09:37.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "e54c613aa544",
-     "topic": "Money",
-     "emoji": "🕵️",
-     "headline": "How do hackers steal card data without being seen?",
-     "body": "Hackers infected over 100 popular shopping websites with secret code. This code steals credit card details when customers pay. But the thieves used a video call protocol to hide it. So security tools missed the data moving in the background. The traffic blended in with normal video call signals. This made the theft much harder to detect and stop. This shows that old security checks are failing against new tricks.",
-     "aha": "Hackers are now using video call technology to hide stolen data, making it invisible to standard security monitors.",
-     "source": "Ars Technica Tech",
-     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-     "published": "2026-12-18T17:23:52.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "4d8bcf20ed7b",
-     "topic": "AI",
-     "emoji": "🧬",
-     "headline": "Can an AI guess new biological discoveries for scientists?",
-     "body": "Anthropic asked its AI to look at public DNA data. The AI found thousands of potential new biological patterns. But AI cannot run real-world lab experiments itself. So the company offered scientists up to $100 million. This money pays researchers to test the AI's guesses. The AI found things like unusual shark smell receptors. This turns AI from a math tool into a biology partner.",
-     "aha": "AI is shifting from solving abstract math problems to suggesting real-world biological experiments that humans must verify.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "published": "2026-12-18T17:00:22.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "0c95da308de9",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Do 'what if' thoughts make trauma symptoms worse?",
-     "body": "People often imagine how a bad event could have ended differently. Researchers studied survivors of recent sexual assaults. Those with vivid 'what if' thoughts had more stress symptoms. But these thoughts did not change how fast they healed. The study found frequency and vividness mattered most. It did not matter if the imagined outcome was better or worse. This suggests the brain's replay loop drives the distress, not the content.",
-     "aha": "The specific details of your 'what if' thoughts matter less than how often and how vividly you replay them.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/",
-     "published": "2026-12-19T13:00:13.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "72c4c6023512",
-    "topic": "Society",
-    "emoji": "📉",
-    "title": "What is the real reason crime is falling?",
-    "body": "A Stanford psychologist argues crime drops are not about policing. He says it is not about technology or lead pollution either. The article hints at a different, less obvious cause. This challenges the common belief that police work drives safety.",
-    "dig": [
-     {
-      "q": "What is Keith Humphreys' main theory?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20Keith%20Humphreys'%20main%20theory%3F"
-     },
-     {
-      "q": "How does society change affect crime rates?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20society%20change%20affect%20crime%20rates%3F"
-     },
-     {
-      "q": "Why do experts disagree on crime causes?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20experts%20disagree%20on%20crime%20causes%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling"
-   }
   }
  ],
- "updated": "2026-12-21T05:37:47.904Z"
+ "updated": "2026-12-21T17:04:18.017Z"
 }
