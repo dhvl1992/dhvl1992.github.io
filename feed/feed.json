@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T15:14:55.118Z",
+   "stories": [
+    {
+     "id": "0bdb0f6270f8",
+     "topic": "Money",
+     "emoji": "🛒",
+     "headline": "Why are 1p veg deals upsetting farmers?",
+     "body": "Supermarkets advertised 1p vegetable bags for Christmas, sparking excitement among shoppers. But a Suffolk farmer saw his trailer sales tumble, saying supermarkets were destroying small growers. So the British Retail Consortium defended the deals, claiming value isn’t a threat to farming. But farmers argued low prices send the wrong message that vegetables are cheap. So rising costs for fertilizer, fuel, and feed left growers unable to match supermarket prices. But shoppers kept buying cheap bags, leaving few customers for farm‑direct sales. Thus the clash highlights how deep discounts can hurt producers and distort food value.",
+     "aha": "Cheap holiday deals may boost sales now, but they can undermine farmers’ livelihoods long term.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T15:02:11.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "50393a901a99",
+     "topic": "Business",
+     "emoji": "⚖️",
+     "headline": "How does a legal claim threaten Acko’s IPO?",
+     "body": "Coverfox sent Acko a legal notice demanding ₹8.24 Cr in renewal commissions. But Acko’s CEO Varun Dua replied, denying involvement and calling the claim inflated. So the dispute resurfaced in Acko’s IPO filing, forcing extra regulatory disclosures. But Acko also asked SEBI for an exemption to avoid being labeled a group company. So the legal fight adds uncertainty for investors watching the upcoming public offering. But both firms continue arbitration over a 2018 sales agreement. Thus the claim could delay or complicate Acko’s market debut, affecting its capital raise.",
+     "aha": "Legal battles can stall a company’s public debut, turning a financial milestone into a risky gamble.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
+     "published": "2026-12-22T11:31:29.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "b60d5730f6bf",
+     "topic": "Society",
+     "emoji": "📽",
+     "headline": "How one man reunites lost Rohingya children?",
+     "body": "Kamal Hussein works in Kutupalong camp, searching for children separated during flight. But the camp’s massive size and chaos make locating families extremely hard. So he partners with UNHCR, using small centres to trace missing siblings. But each successful reunion shows how one patient effort can change a life. Thus his work proves individual dedication can shine amid a humanitarian crisis.",
+     "aha": "Even in the world’s largest refugee camp, a single person’s persistence can restore families.",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+     "published": "2026-12-21T11:01:00.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "1ee2b4c97a5c",
+     "topic": "Tech",
+     "emoji": "🚫",
+     "headline": "Why are US AI chip export rules sparking global tension?",
+     "body": "US Congress passed a law to restrict overseas sales of advanced AI chips after a scandal. But the rule also forces companies to track chips, aiming to stop smuggling to restricted nations. So China called the measures egregious and promised counter‑measures to protect sovereignty. But the EU warned it would take steps to guard its own interests and trade ties. Thus the legislation risks inflaming trade disputes while trying to secure technology security.",
+     "aha": "Security rules meant to protect tech can unintentionally strain diplomatic and commercial relationships.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T14:38:28.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "dfc659cabaaa",
+     "topic": "Mind",
+     "emoji": "💤",
+     "headline": "How does nonstop grinding hurt your progress?",
+     "body": "We’re told hard work leads to greatness, so many push themselves nonstop. But research shows that without rest, performance actually declines over time. So the phrase ‘no play, no gain’ flips the usual hustle narrative. But balanced breaks restore energy, making effort more effective in the long run. Thus over‑working can be self‑defeating, while rest fuels true growth.",
+     "aha": "Rest isn’t a luxury; it’s the hidden engine that turns effort into real achievement.",
+     "source": "Psyche",
+     "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+     "published": "2026-12-22T11:01:00.000Z",
+     "readSec": 24
+    }
+   ],
+   "rabbit": {
+    "id": "310f16a14c8d",
+    "topic": "Science",
+    "emoji": "🌡",
+    "title": "What made November 2026 unusually hot?",
+    "body": "Global average temperature for a month exceeded 2 °C above pre‑industrial levels for the first time. But scientists say El Niño alone can’t explain the spike, pointing to human‑added heat. So the extra warmth amplified storms, floods, and glacier collapses worldwide. But this event shows how a thin blanket of trapped heat can reshape daily life.",
+    "dig": [
+     {
+      "q": "How does human heat trapping work?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20human%20heat%20trapping%20work%3F"
+     },
+     {
+      "q": "What role did El Niño play?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20role%20did%20El%E2%80%AFNi%C3%B1o%20play%3F"
+     },
+     {
+      "q": "Will such temperature spikes become normal?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Will%20such%20temperature%20spikes%20become%20normal%3F"
+     }
+    ],
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+   }
+  },
+  {
    "at": "2026-12-22T06:53:42.280Z",
    "stories": [
     {
@@ -551,104 +639,7 @@
     "url": "https://github.com/gianklug/esp-dect",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-20T13:39:23.537Z",
-   "stories": [
-    {
-     "id": "c42d35410246",
-     "topic": "AI",
-     "emoji": "🧮",
-     "headline": "Did AI finally solve a 60-year math puzzle?",
-     "body": "Mathematicians spent sixty years stuck on a complex curve problem. But OpenAI claimed their AI found the missing solution. So they published a massive nine-hundred-page proof document. Yet the code was written in a checking language. This allows computers to verify the logic instantly. However, human experts have not yet accepted the result. So the prize money remains locked away for now.",
-     "aha": "AI can write proofs that computers verify, but human trust is still the final gate.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-     "published": "2026-12-20T11:59:15.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "52e1dde8fb50",
-     "topic": "Wow",
-     "emoji": "💩",
-     "headline": "Did ancient poop trigger the explosion of life?",
-     "body": "Scientists found fossilized waste from animals living 540 million years ago. But this ancient poop was not just messy garbage. So it released nutrients into the early oceans. This extra food fueled the rapid growth of complex ecosystems. The waste helped drive the famous Cambrian Explosion. Thus, dirty animal droppings may have shaped Earth's history. It shows how small biological acts can change the planet.",
-     "aha": "You'd think waste is useless, but ancient poop actually fed the evolution of complex life.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-     "published": "2026-12-18T11:32:48.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "3b94fe589584",
-     "topic": "Health",
-     "emoji": "🧠",
-     "headline": "How a Nazi joke created the word meme",
-     "body": "Biologist Richard Dawkins coined the word meme in 1976. But it stayed stuck in academic books for years. Then a lawyer named Mike Godwin saw a pattern online. Users kept comparing arguments to Hitler in heated debates. So he created a rule to call out these lazy comparisons. His joke spread faster than the original bad behavior. This turned a scientific term into a global internet slang.",
-     "aha": "The word meme was born from a lawyer's frustration with bad online arguments, not art.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/blood-test-that-can-detect-100-cancers-origin-of-the-word-meme-more/",
-     "published": "2026-12-20T01:30:51.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "92e02a62cb62",
-     "topic": "Tech",
-     "emoji": "🏫",
-     "headline": "Is AI helping teachers or just adding noise?",
-     "body": "Schools are rushing to adopt new generative AI tools. But we do not know if students learn better. So researchers studied nationwide data on district adoption. They focused specifically on tools used by teachers. The results suggest the impact is mostly positive. This differs from phones, which often distract students. So AI might be a helpful assistant in the classroom.",
-     "aha": "Unlike phones, teacher-facing AI shows early signs of boosting education rather than hurting it.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
-     "published": "2026-12-20T05:49:53.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "d0bc4df52a92",
-     "topic": "Ethics",
-     "emoji": "🤰",
-     "headline": "What doulas see at life's most fragile threshold",
-     "body": "A doula witnessed over forty births in one room. But some babies did not survive their first days. So the experience mixed joy with deep grief. One mother bled heavily but laughed with triumph. Another birth happened during a storm in a yurt. These extreme moments reveal how fragile life really is. They show that birth is never just a medical event.",
-     "aha": "Birth is not just a medical procedure; it is a chaotic, emotional threshold between worlds.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-     "published": "2026-12-18T11:00:00.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "106a593b10b7",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Why can't we see the universe's missing mass?",
-    "body": "Galaxies move too fast to stay together without help. Something invisible provides the extra gravity needed. Scientists call this mysterious substance dark matter. It makes up five times more mass than we see.",
-    "dig": [
-     {
-      "q": "Is dark matter a particle or black hole?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20dark%20matter%20a%20particle%20or%20black%20hole%3F"
-     },
-     {
-      "q": "Can we change gravity laws to explain it?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20change%20gravity%20laws%20to%20explain%20it%3F"
-     },
-     {
-      "q": "How do we hunt for invisible mass?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20hunt%20for%20invisible%20mass%3F"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
-   },
-   "try": {
-    "id": "e1888353d931",
-    "name": "Rabbit Hole Browser",
-    "emoji": "🕳️",
-    "what": "It is a web browser designed for deep exploration. You can use it to follow links without getting lost.",
-    "why": "It helps you dive deep into topics without losing your place.",
-    "url": "https://news.ycombinator.com/item?id=50975131",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-22T06:53:42.280Z"
+ "updated": "2026-12-22T15:14:55.118Z"
 }
