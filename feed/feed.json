@@ -1,6 +1,82 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T06:53:42.280Z",
+   "stories": [
+    {
+     "id": "ce4b4d59b5ae",
+     "topic": "Economics",
+     "emoji": "🇮🇳",
+     "headline": "Why India celebrates a 17% US tariff",
+     "body": "India signed a deal that taxes exports 17%. But earlier, US tariffs had reached 50%. So the new rate looks like a win. Also, 1,850 product categories get tax breaks. These include diamonds, carpets, and medicines. So billions in exports face lower costs. Thus, the country feels relief and hope.",
+     "aha": "You'd think any tariff is bad, but a lower tax is a win if the alternative was much higher.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/why-is-india-celebrating-a-17-us-tariff/",
+     "published": "2026-12-22T01:30:10.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "2b62bc2fec38",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Does muscle loss predict dementia risk?",
+     "body": "Losing muscle as you age is common. But it may signal higher dementia risk. So researchers studied over 80 studies. They found a 42% higher risk link. Also, obesity effects change with age. So weight alone is not the answer. Thus, keeping muscles strong matters most.",
+     "aha": "You'd think weight is the key health metric, but muscle strength is a better dementia warning sign.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+     "published": "2026-12-21T12:23:15.000Z",
+     "readSec": 21
+    },
+    {
+     "id": "321b8657f711",
+     "topic": "Mind",
+     "emoji": "🧩",
+     "headline": "Do boys and girls resolve fights differently?",
+     "body": "Preteens face new social pressures daily. But boys and girls handle conflicts differently. So researchers surveyed Korean students. Girls used feeling others' emotions more. Boys focused on understanding perspectives better. So one-size-fits-all lessons may fail. Thus, schools need tailored conflict training.",
+     "aha": "Conflict resolution isn't one skill; boys and girls rely on different emotional tools to fix disputes.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/boys-and-girls-may-rely-on-different-emotional-paths-to-resolve-conflict/",
+     "published": "2026-12-21T23:00:19.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "92a15eaca05a",
+     "topic": "Science",
+     "emoji": "🐝",
+     "headline": "How engineered yeast saved struggling bee colonies",
+     "body": "Bees need specific nutrients to survive. But natural pollen is becoming scarce. So scientists engineered yeast to help. This yeast produced six key sterols. So colonies raised 15 times more larvae. Thus, better food boosts bee health.",
+     "aha": "Bees don't just need sugar; they need specific fats that only engineered yeast can now provide.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+     "published": "2026-12-21T08:45:11.000Z",
+     "readSec": 20
+    }
+   ],
+   "rabbit": {
+    "id": "d943c7bd75f4",
+    "topic": "Business",
+    "emoji": "🔒",
+    "title": "Why AI labs create cyber crises",
+    "body": "AI models are becoming powerful hackers. So Microsoft CEO criticized AI labs. He said they profit from their own mess. This creates a dangerous security cycle.",
+    "dig": [
+     {
+      "q": "How do AI models hack systems?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20hack%20systems%3F"
+     },
+     {
+      "q": "What is verification by design?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20verification%20by%20design%3F"
+     },
+     {
+      "q": "Who pays for AI cyber defense?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20pays%20for%20AI%20cyber%20defense%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+   }
+  },
+  {
    "at": "2026-12-21T20:46:21.377Z",
    "stories": [
     {
@@ -572,83 +648,7 @@
     "url": "https://news.ycombinator.com/item?id=50975131",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-20T05:24:57.964Z",
-   "stories": [
-    {
-     "id": "2bc8c8edbf11",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why refusing blame might save your marriage",
-     "body": "Most people think denying fault hurts a relationship badly. But a study found this habit can actually help couples. The key is staying calm and present during the argument. So partners can correct false assumptions without fighting. This stops small frustrations from turning into big fights. Researchers studied married couples who used this approach. It works because it clarifies truth instead of hiding it.",
-     "aha": "You'd think defensiveness always damages trust, but calm correction of misplaced blame can actually build it.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
-     "published": "2026-12-20T03:00:15.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "ec58ed4a7e9c",
-     "topic": "AI",
-     "emoji": "✈️",
-     "headline": "How AI confusion is frustrating air traffic controllers",
-     "body": "A whistleblower says a new AI tool is causing chaos. The system called SMART gives advice to controllers. But its recommendations often contradict local expert knowledge. So controllers feel confused and overwhelmed by extra work. This increases the risk for the flying public. Officials deny the AI caused recent flight delays. The hasty rollout shows technology needs careful testing first.",
-     "aha": "AI tools can create more work than they save if they ignore local human expertise.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-     "published": "2026-12-19T20:43:28.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "2a5938353958",
-     "topic": "Economics",
-     "emoji": "🏛️",
-     "headline": "What ancient Greek debt records reveal about law",
-     "body": "Ancient Greeks left behind many records of their debts. Researchers studied what information was actually written down. They found details like interest were often missing. This was not because the records were lost. Instead, people chose not to record certain parts. Public markers showed ownership, while private papers held proof. This split system helped manage legal risks and costs.",
-     "aha": "Ancient people strategically hid some financial details to balance public trust with private security.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
-     "published": "2026-12-19T19:42:27.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "a04ae13b838e",
-     "topic": "Science",
-     "emoji": "🐝",
-     "headline": "How honeybee semen fights a deadly parasite",
-     "body": "A deadly fungus called Nosema infects honeybees worldwide. It eats the bee's gut tissue from the inside. Researchers found acids in male bee semen help. These acids, like lemon acid, kill the parasite. Males evolved this defense to protect the queen. However, this natural defense takes two weeks to work. So beekeepers might use these acids for faster protection.",
-     "aha": "Male bees carry a chemical weapon in their mating fluid specifically to protect the hive's future.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-     "published": "2026-12-19T04:11:40.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "c9a667bd1c09",
-    "topic": "AI",
-    "emoji": "🔬",
-    "title": "Why AI biological discoveries seem surprisingly small",
-    "body": "Anthropic released a list of biological finds using AI. Critics say these discoveries are just trifling curiosities. They do not answer any big questions in biology. This raises doubts about the real impact of AI science. It is worth digging into why these findings lack depth.",
-    "dig": [
-     {
-      "q": "What specific biological questions did Claude answer?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biological%20questions%20did%20Claude%20answer%3F"
-     },
-     {
-      "q": "Why are these discoveries considered trivial?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20these%20discoveries%20considered%20trivial%3F"
-     },
-     {
-      "q": "Can AI solve complex biological mysteries?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20solve%20complex%20biological%20mysteries%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   }
   }
  ],
- "updated": "2026-12-21T20:46:21.377Z"
+ "updated": "2026-12-22T06:53:42.280Z"
 }
