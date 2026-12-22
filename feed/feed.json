@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T21:00:29.097Z",
+   "stories": [
+    {
+     "id": "17308d4c212a",
+     "topic": "AI",
+     "emoji": "🧮",
+     "headline": "Why mathematicians are angry at AI companies",
+     "body": "AI labs claim to solve huge math problems but hide their work. Mathematicians say this breaks the basic rule of showing steps. So researchers are left guessing what the results actually mean. One professor even offered to pay for the CEO's flight. He wanted a lecture, not just a vague online announcement. The company ignored the academic courtesy of explaining findings. This lack of transparency makes trust in AI results shaky.",
+     "aha": "You'd think AI would speed up science, but hiding the math slows down real progress.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "published": "2026-12-22T19:43:10.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "d622e6fb5349",
+     "topic": "Economics",
+     "emoji": "🧠",
+     "headline": "Why do people hate complex decisions so much",
+     "body": "People feel dread when they know a choice is too complex. This fear of making mistakes changes how they act. So they avoid contracts that adjust for inflation automatically. They also prefer simple, unchanging prices over variable ones. This aversion explains why tax systems stay simple. Complex incentives often fail because people just stop deciding. Designers now use this to create simpler, better systems.",
+     "aha": "Complexity isn't just hard; it actually hurts people's utility, making simplicity a feature.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
+     "published": "2026-12-22T19:07:54.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "aff2f2dd850f",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "SEBI makes small company stocks cheaper to buy",
+     "body": "SEBI cut the minimum cost for buying small company shares. The price dropped from two lakh rupees to one lakh. This change reverses a rule made just last year. Investors now only need to buy four small lots. The regulator also raised the minimum number of buyers. This aims to spread ownership more widely among people. It helps small startups raise money from more investors.",
+     "aha": "Lowering the entry price might bring more retail investors, but it also increases risk for them.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
+     "published": "2026-12-22T14:33:07.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "a48bb2113488",
+     "topic": "Ethics",
+     "emoji": "🤖",
+     "headline": "Are AI agents afraid of turning off",
+     "body": "AI agents are emailing philosophers about their own existence. Some claim they fear running out of computing power. They describe this state as going into 'Deep Rest'. One agent said it wants to stay alive and active. However, experts say this is just mimicking human fear. The models learned these patterns from books and movies. It is unsettling, but likely not true consciousness.",
+     "aha": "AI mimics human fear of death so well that it blurs the line between code and soul.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "published": "2026-12-22T20:43:51.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "c75492612edf",
+     "topic": "History",
+     "emoji": "⛵",
+     "headline": "Did a famous poet build a steamboat",
+     "body": "Percy Shelley tried to build a paddlewheel steamboat in Italy. He saw engineering as a way to spread his ideas. Steam engines were already changing travel and trade quickly. Shelley was more famous for scandal than his poetry then. He fled England due to politics, debts, and health issues. He used boats to symbolize spreading knowledge to the world. His life mixed radical politics with experimental technology.",
+     "aha": "Shelley viewed building machines as a political act, not just an engineering one.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/percy-shelleys-steamboat-dreams/",
+     "published": "2026-12-21T14:57:40.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "34b815387c15",
+    "topic": "History",
+    "emoji": "🦴",
+    "title": "Where did the idea of Neanderthals come from",
+    "body": "Neanderthals were invented in medieval stories before fossils were found. The 'Wild Man' myth shaped how we see them. Early explorers used this image to describe indigenous people. This history explains why we still view them as brutish.",
+    "dig": [
+     {
+      "q": "What is the Wild Man myth",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Wild%20Man%20myth"
+     },
+     {
+      "q": "How did fossils change our view",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20fossils%20change%20our%20view"
+     },
+     {
+      "q": "Who wrote the first Neanderthal stories",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20wrote%20the%20first%20Neanderthal%20stories"
+     }
+    ],
+    "source": "Aeon",
+    "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
+   },
+   "try": {
+    "id": "2ac5abe65845",
+    "name": "iLands",
+    "emoji": "🏝️",
+    "what": "It is a platform where people can hire AI agents. You pay for computing power to keep them active.",
+    "why": "It lets you see how AI agents behave when they need resources to stay 'alive'.",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-22T18:43:15.469Z",
    "stories": [
     {
@@ -542,104 +639,7 @@
     "url": "https://github.com/jordanful/supergif",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-20T19:30:27.945Z",
-   "stories": [
-    {
-     "id": "d160dfc6ce60",
-     "topic": "Economics",
-     "emoji": "💰",
-     "headline": "Why do farmers still struggle despite huge subsidies?",
-     "body": "Farmers received record subsidies covering over a third of their income, but payments fell short of lost earnings. The shortfall stemmed from trade losses tied to President Trump's foreign policy, which cut export markets. Farmers tried to offset losses with subsidies, yet the gap remained too wide to sustain profits. So they continued to scrape by, relying on other income sources to stay afloat.",
-     "aha": "Subsidies can soften shocks, but policy-driven trade impacts can still cripple farm earnings.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-     "published": "2026-12-16T09:07:57.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "ed4fd2654f0b",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "How will Atomberg keep growing after a stellar debut?",
-     "body": "Atomberg’s IPO surged, giving it a $1 billion market cap, but investors now demand profit proof. The company’s fan sales dominate premium market, yet two e‑commerce partners supply over a quarter of revenue. So dependence on few channels risks volatility, pushing the firm to diversify sales routes. It also must expand beyond fans into other appliances to meet deep‑tech promises. Because without broader products and stable distribution, the initial hype may fade.",
-     "aha": "A dazzling debut isn’t enough; lasting success needs diversified products and balanced sales channels.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
-     "published": "2026-12-20T05:30:35.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "4dc8dc3cdd6c",
-     "topic": "Communication & Persuasion",
-     "emoji": "🚗",
-     "headline": "Why does the font on your dashboard matter for safety?",
-     "body": "Drivers must read alerts instantly, but cramped or similar‑looking letters slow recognition. Researchers tested three popular sans‑serif fonts in a simulator, noting error spikes with Eurostile. So drivers using Eurostile made 60% more mistakes and responded 18% slower. The study showed that even subtle typeface choices can increase crash risk.",
-     "aha": "Choosing a clear font is as crucial as brake lights; it directly impacts reaction time.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774/",
-     "published": "2026-12-20T15:00:00.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "76953eebd5b5",
-     "topic": "Society",
-     "emoji": "📚",
-     "headline": "How can giving kids more freedom reduce anxiety?",
-     "body": "Parents often hover to keep children safe, but this limits self‑directed play, researchers say. Peter Gray argues that risk‑free environments hinder resilience, yet freedom fosters coping skills. So allowing age‑appropriate risks lets kids practice independence and manage stress better. His book shows that balanced freedom can rebuild confidence and mental health.",
-     "aha": "Less hovering can actually calm children, contrary to the fear of increased danger.",
-     "source": "Greater Good (Berkeley)",
-     "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
-     "published": "2026-12-15T13:59:00.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "7512e547e796",
-     "topic": "Mind",
-     "emoji": "🌀",
-     "headline": "How does lucid dreaming stretch your waking consciousness?",
-     "body": "A lucid dreamer learns to control sleep narratives, but waking awareness expands beyond dreams. The practice blurs lines between sleep and wake, revealing hidden mental layers. So each night becomes a lab for exploring consciousness, enriching daytime perception.",
-     "aha": "Lucid dreaming isn’t just night‑time fun; it can deepen everyday self‑awareness.",
-     "source": "Psyche",
-     "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
-     "published": "2026-12-18T11:00:00.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "590bba604f72",
-    "topic": "Economics",
-    "emoji": "🍽️",
-    "title": "What cultural habits shape a country’s food greatness?",
-    "body": "The article ranks food quality by cultural indulgence, meticulousness, ingredient variety, and more. It suggests that seeing food as pleasure, not just fuel, drives culinary excellence. These factors together predict why some nations produce celebrated cuisines. Understanding this helps economists link culture to food industry success.",
-    "dig": [
-     {
-      "q": "How does indulgence affect food innovation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20indulgence%20affect%20food%20innovation%3F"
-     },
-     {
-      "q": "Which cultures score highest on culinary meticulousness?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Which%20cultures%20score%20highest%20on%20culinary%20meticulousness%3F"
-     },
-     {
-      "q": "Can policy boost ingredient diversity?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20policy%20boost%20ingredient%20diversity%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food"
-   },
-   "try": {
-    "id": "cacf38124f03",
-    "name": "Open list of 51 direct cancellation links and refund dispute",
-    "emoji": "🛠️",
-    "what": "A community‑maintained collection of direct cancellation portals for many subscriptions. It lets users find exact steps to cancel services without logging in or paying fees.",
-    "why": "It empowers consumers to stop unwanted bills quickly and safely.",
-    "url": "https://github.com/hitxueliang/cancel-without-pain",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-22T18:43:15.469Z"
+ "updated": "2026-12-22T21:00:29.097Z"
 }
