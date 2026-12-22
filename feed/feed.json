@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T18:43:15.469Z",
+   "stories": [
+    {
+     "id": "4f1781f0ccba",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why AI search is quietly killing website traffic",
+     "body": "For twenty-five years, search engines gave users ten blue links to click. But new AI tools now summarize answers directly instead of listing sources. So users get their information without ever visiting the original website. This means publishers lose the traffic they relied on for ad revenue. Google admitted this 'contract' is breaking in a deleted blog post. Websites are now invisible if AI cannot parse their content properly. The simple link-clicking era is ending, forcing publishers to adapt fast.",
+     "aha": "You'd think AI helps websites by finding them, but it actually removes the need to visit them at all.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "published": "2026-12-22T13:27:18.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "f8d338bf7e5c",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "Can Indian deeptech startups finally make real money?",
+     "body": "Indian deeptech startups have spent years building impressive prototypes and demos. But 2027 is the year they must turn tech into actual sales. Spacetech companies raised huge funding, yet revenue remains a distant goal. Robotics firms need affordable hardware to get adopted by real factories. So the focus shifts from raising capital to securing repeat government orders. Success now depends on building predictable income streams, not just cool tech. The next phase is about commercial execution, not just scientific breakthroughs.",
+     "aha": "Raising big funding doesn't mean a startup is successful; it just means they can keep building until they actually sell.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+     "published": "2026-12-22T14:50:53.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "089e725800a5",
+     "topic": "Tech",
+     "emoji": "🦠",
+     "headline": "How a living bacteria computer solves math problems",
+     "body": "Traditional computers solve complex problems by checking options one by one. But bacteria can explore many possible paths at the same time. Researchers built a network of tiny channels for bacteria to swim through. As the bacteria divide, they create more 'processors' to work faster. So the computer gets more powerful simply by letting the life grow. Scientists control the growth by adjusting the temperature of the device. This living system can solve certain math puzzles much faster than chips.",
+     "aha": "The more the bacteria grow, the more powerful the computer becomes, which is the opposite of how electronic chips work.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+     "published": "2026-12-22T03:47:23.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "22fbf3c3f180",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How engaged parenting changes what children inherit",
+     "body": "Children often inherit their parents' intelligence and personality traits. But new research shows active parenting can change this pattern. Engaged parents help lower-performing children avoid inheriting their struggles. So these children start from a stronger foundation for success. At the same time, high-performing children get even more support. This means parenting style matters more than just genetics alone. Active involvement can break the cycle of disadvantage or boost advantage.",
+     "aha": "Genetics set the starting line, but how much a parent engages determines how far the child can run.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/how-engaged-parenting-alters-the-transmission-of-intelligence-and-personality/",
+     "published": "2026-12-22T17:00:29.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "05c0f5e237c2",
+     "topic": "Mind",
+     "emoji": "🗺️",
+     "headline": "Why our brains struggle to predict the future",
+     "body": "Human consciousness lets us predict the future based on the past. But these long-term predictions often stop us from flourishing now. We are vulnerable and prone to suffering because of this ability. New whole-brain modelling aims to map these dynamic mind states. So scientists can understand how we make these difficult choices. This framework could help us use our time more wisely. Understanding the brain's dynamics might reduce our unnecessary suffering.",
+     "aha": "Our ability to predict the future is a gift that also causes suffering by keeping us stuck in worry.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+     "published": "2026-12-22T11:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "24005e2c3c6c",
+    "topic": "AI",
+    "emoji": "🤝",
+    "title": "Can AI agents negotiate with each other for you?",
+    "body": "Meta lets your personal AI agent talk to your friends' agents. They can coordinate school pickups or party plans in the background. Each person controls what their AI is allowed to share. This reduces the need for humans to constantly message each other.",
+    "dig": [
+     {
+      "q": "How do AI agents decide what to share?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20agents%20decide%20what%20to%20share%3F"
+     },
+     {
+      "q": "Can AI agents handle conflicting preferences?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20agents%20handle%20conflicting%20preferences%3F"
+     },
+     {
+      "q": "Is this safe for private family data?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20this%20safe%20for%20private%20family%20data%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+   },
+   "try": {
+    "id": "15b9a240aac9",
+    "name": "Free EU Stock Prices API",
+    "emoji": "📊",
+    "what": "It is a free API for European stock prices. It exists because EU regulation MiFID II requires data sharing.",
+    "why": "It lets developers build financial tools without paying for expensive data feeds.",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-22T15:14:55.118Z",
    "stories": [
     {
@@ -542,104 +639,7 @@
     "url": "https://github.com/hitxueliang/cancel-without-pain",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-20T16:46:37.638Z",
-   "stories": [
-    {
-     "id": "c1f0e243ac5a",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "How rockets and AI joined India's billion-dollar club",
-     "body": "India added thirteen new billion-dollar companies this year. But earlier years only saw eight such firms appear. So the growth rate has finally started to recover. Yet the total is still far below 2021 highs. Some firms like Skyroot built rockets to qualify. Others like Juspay took fourteen years to reach this. This mix shows tech is now everywhere in India.",
-     "aha": "You'd think only software startups become unicorns, but old hardware firms now join the club too.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
-     "published": "2026-12-20T03:30:37.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "0cf72d8c134a",
-     "topic": "Money",
-     "emoji": "🛒",
-     "headline": "Why are people borrowing money just to buy groceries?",
-     "body": "Food prices remain high for many U.S. shoppers. But new loans let them buy now and pay later. So more people are splitting grocery bills into parts. This turns daily food shopping into a debt problem.",
-     "aha": "Buying food is no longer just spending cash; it is often taking on small loans.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
-     "published": "2026-12-19T22:19:17.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "6c4ca554cc67",
-     "topic": "Communication & Persuasion",
-     "emoji": "🗣️",
-     "headline": "Do land acknowledgments actually change how people think?",
-     "body": "Scientists tested if reading land acknowledgments changes beliefs. But it did not raise guilt or support for reparations. So it mainly helped the organization's public image. In Australia, it even slightly reduced interest in history. The ritual works for brands, not for political change.",
-     "aha": "Naming Indigenous lands helps companies look good, but it does not make people feel responsible.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/do-land-acknowledgments-actually-work-experiments-in-australia-and-the-u-s-point-to-an-unexpected-drawback/",
-     "published": "2026-12-20T14:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "aca6f42cda02",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "How brain cells might secretly fight cancer growth",
-     "body": "Scientists found brain cells can slow tumor growth. But earlier studies thought signals only helped cancer spread. So this discovery flips the old understanding on its head. Inhibitory neurons suppress calcium signals inside cancer cells. This keeps the tumors from multiplying too quickly. Restoring calcium activity made the cancer grow again. So the brain's balance controls how fast tumors progress.",
-     "aha": "The brain's calming signals might be a natural tool to keep cancer in check.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-     "published": "2026-12-16T03:15:28.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "e9b47711a1b0",
-     "topic": "History",
-     "emoji": "🦴",
-     "headline": "Did Neanderthals eat their dead or practice a ritual?",
-     "body": "Scientists long thought cut marks meant cannibalism. But new analysis of 57,000-year-old bones shows a difference. Reindeer bones had lengthwise cuts for drying meat. Neanderthal bones had perpendicular cuts instead. So they likely butchered peers for cultural reasons. This suggests Neanderthals were complex beings, not simple hunters. The marks point to ritual, not just hunger.",
-     "aha": "Cut marks on bones might signal a cultural ritual, not just a meal.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
-     "published": "2026-12-18T17:35:54.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "c9a667bd1c09",
-    "topic": "AI",
-    "emoji": "🔬",
-    "title": "Are AI biology discoveries just small curiosities?",
-    "body": "Anthropic released a list of potential biological findings. But critics say these are trifling curiosities. They do not address big questions in biology. This raises doubts about the real value of AI science.",
-    "dig": [
-     {
-      "q": "What specific biology questions did Claude answer?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20biology%20questions%20did%20Claude%20answer%3F"
-     },
-     {
-      "q": "Why are these findings considered trifling?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20these%20findings%20considered%20trifling%3F"
-     },
-     {
-      "q": "How does AI compare to human biologists?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20compare%20to%20human%20biologists%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   },
-   "try": {
-    "id": "f3507ac983e3",
-    "name": "Not provided",
-    "emoji": "❓",
-    "what": "No specific website or app title was given in the prompt. Please provide a tool name to generate a description.",
-    "why": "Cannot generate a reason without a specific tool name.",
-    "url": "https://github.com/gianklug/esp-dect",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-22T15:14:55.118Z"
+ "updated": "2026-12-22T18:43:15.469Z"
 }
