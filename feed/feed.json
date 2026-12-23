@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-23T18:38:38.160Z",
+   "stories": [
+    {
+     "id": "4a59b7f8ac1f",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "How sugar rationing might protect your brain decades later",
+     "body": "Scientists wondered if early sugar intake shapes mental health years later. Britain ended sugar rationing in 1953, creating a natural experiment. Researchers compared people born before and after that policy change. Those exposed to rationing had lower risks of anxiety and depression. Longer restriction during the first two years showed stronger benefits. This suggests early nutrition helps the body regulate stress better. So what we eat in infancy may matter for our minds for life.",
+     "aha": "You'd think less sugar is just a diet tip, but it might be a long-term brain shield.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+     "published": "2026-12-22T18:58:35.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "a1ed11713de1",
+     "topic": "Society",
+     "emoji": "👀",
+     "headline": "Do strict parents stop kids from reading other minds?",
+     "body": "Parents often narrate stories to help kids understand feelings. But some moms drop words like 'think' or 'feel' for outsiders. This happened only when describing children of a different race. Mothers who valued strict authority used fewer perspective-taking words. Children of these moms struggled more to guess others' thoughts. Casual talk about feelings is how kids learn to read minds. So hidden biases in storytelling can quietly limit a child's empathy.",
+     "aha": "The way we describe strangers in stories can shape how well our kids understand people.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel-updated/",
+     "published": "2026-12-23T17:30:05.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "ff33cbc4fff1",
+     "topic": "Wow",
+     "emoji": "🐟",
+     "headline": "Can a cancer actually jump from one fish to another?",
+     "body": "Fish in a Canadian lake started growing strange black skin patches. Scientists first thought pollution or a virus was causing the problem. But DNA tests showed the tumors were identical across different fish. This meant the cancer cells were moving between animals directly. It is the first known contagious cancer in freshwater fish. The disease acts like a parasite rather than a normal tumor. This discovery changes how we understand cancer in wild populations.",
+     "aha": "Cancer is usually personal, but this one behaves like an infectious disease.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+     "published": "2026-12-22T18:40:30.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "6b8c7b187033",
+     "topic": "Health",
+     "emoji": "🥗",
+     "headline": "Why adding exercise to Mediterranean diet cuts diabetes risk",
+     "body": "The Mediterranean diet is healthy, but can it prevent diabetes alone? A huge Spanish trial tested adding exercise and weight support. Participants ate healthy food and moved more than usual for six years. This combination lowered the risk of type 2 diabetes by 31%. Just eating well without the extra lifestyle changes was less effective. The study tracked thousands of adults with metabolic syndrome. So pairing diet with movement creates a stronger shield against disease.",
+     "aha": "Eating well is good, but pairing it with movement makes the protection significantly stronger.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+     "published": "2026-12-23T11:51:31.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "77f2236660bf",
+     "topic": "Business",
+     "emoji": "✈️",
+     "headline": "Why crop-based jet fuel might be worse for the planet",
+     "body": "Airlines want cleaner fuels to cut their carbon footprint. Some fuels are made from crops like corn and soybeans. Growing these crops often requires clearing forests or soil. That clearing releases stored carbon back into the atmosphere. So the fuel might actually produce more emissions than oil. Used cooking oil and captured carbon fuels are much cleaner. Not all 'green' fuels are created equal in terms of climate impact.",
+     "aha": "You'd think plant-based fuel is always green, but land clearing can make it dirtier than oil.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+     "published": "2026-12-23T17:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "37767e8c9f71",
+    "topic": "Math",
+    "emoji": "🤖",
+    "title": "Did AI just solve math's hardest problems overnight?",
+    "body": "Mathematicians spent generations trying to prove the Kakeya conjecture. Then an AI model solved a harder version in four dimensions. AI also solved other famous problems like the Navier-Stokes equation. This shift makes human breakthroughs feel less special by comparison.",
+    "dig": [
+     {
+      "q": "How does AI find math proofs?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20find%20math%20proofs%3F"
+     },
+     {
+      "q": "Will mathematicians become obsolete soon?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Will%20mathematicians%20become%20obsolete%20soon%3F"
+     },
+     {
+      "q": "What is the Kakeya conjecture?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Kakeya%20conjecture%3F"
+     }
+    ],
+    "source": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+   },
+   "try": {
+    "id": "26fb7fbb9a52",
+    "name": "Semblense",
+    "emoji": "📸",
+    "what": "It is a native macOS app for browsing your Immich photo library. You can view photos, zoom in, and see metadata in an inspector.",
+    "why": "It gives you a fast, native way to explore your personal cloud photos on a Mac.",
+    "url": "https://semblense.ricobeck.de",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-23T15:04:39.418Z",
    "stories": [
     {
@@ -639,104 +736,7 @@
     "source": "TechCrunch AI",
     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
    }
-  },
-  {
-   "at": "2026-12-21T17:04:18.017Z",
-   "stories": [
-    {
-     "id": "53219799b96b",
-     "topic": "Science",
-     "emoji": "🪱",
-     "headline": "How a tiny worm deletes most of its own DNA?",
-     "body": "Scientists found a worm that throws away most of its genetic code. It deletes 61% of its DNA while still an embryo. Only cells making eggs and sperm keep the full genome. Old tech missed this because the DNA repeats too much. New long-read sequencing revealed the massive amount of lost code. This worm has two distinct versions of its genetic instructions. Understanding this could help us edit large DNA sections safely.",
-     "aha": "You'd think losing genetic code is a mistake, but this worm does it on purpose to survive.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-     "published": "2026-12-21T13:00:53.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "45a6ab484b57",
-     "topic": "Math",
-     "emoji": "🤯",
-     "headline": "Why did an AI break a core computer science rule?",
-     "body": "Computer scientists believed a certain problem was impossibly hard to solve. An AI model found a way to solve it much faster. This broke a long-held assumption called the exponential time hypothesis. Experts panicked because their whole field relied on that rule. Another AI company independently found the same shocking result. The discovery turned the field of computational theory upside down. It shows AI can now challenge deep mathematical beliefs.",
-     "aha": "AI is not just answering questions; it is now disproving the rules that define how hard math problems are.",
-     "source": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-     "published": "2026-12-21T16:25:56.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "dec29518124b",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why schools should teach kids to admit they don't know",
-     "body": "Society rewards people who sound certain and confident all the time. Children learn early that giving answers earns more praise than asking. This creates a culture where admitting mistakes feels dangerous. Researchers found that teachers modeling uncertainty can change this dynamic. Intellectual humility means knowing your knowledge is only partial. Teaching this skill helps students handle social media and AI better. It makes it easier to rethink your own views when new evidence appears.",
-     "aha": "Teaching kids to say 'I might be wrong' is a practical skill for navigating a world full of AI and noise.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/",
-     "published": "2026-12-21T14:00:00.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "e9dfae6b598a",
-     "topic": "Health",
-     "emoji": "🌬️",
-     "headline": "Can intense breathing mimic the brain effects of psychedelics?",
-     "body": "Psychedelic drugs are being studied to treat serious mental health conditions. Researchers found that intense breathwork creates similar brain states. Both methods seem to share the same neural signature in the brain. This suggests breathing could be a safer, accessible alternative. The finding opens a new path for non-drug mental health treatments.",
-     "aha": "You don't need a pill to access a specific brain state; your own breath might be enough.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-21T15:14:36.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "27540cdc0a54",
-     "topic": "Mind",
-     "emoji": "📉",
-     "headline": "Why is perfectionism rising in schools and workplaces since 1989?",
-     "body": "Perfectionism has been increasing steadily for the last three and a half decades. Psychologists track this trend to understand why it is accelerating. It often stems from a deep fear of not being good enough. This pressure usually comes from comparing oneself to others. The result is more anxiety, not better performance or happiness. Understanding the root causes helps break the cycle of constant stress. Recognizing this pattern is the first step toward healthier standards.",
-     "aha": "Perfectionism promises to make you better, but the data shows it actually makes you more anxious and less productive.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/series/conversations/thomas-curran-perfectionism/",
-     "published": "2026-12-21T14:00:00.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "724344104eb9",
-    "topic": "Science",
-    "emoji": "🌍",
-    "title": "Did the critic of Gaia finally change his mind?",
-    "body": "A famous scientist spent decades arguing that Earth is not a living system. He recently wrote a book supporting a new version of the Gaia idea. This shift suggests that nature might be more interconnected than we thought. It shows how scientific views can evolve even late in a career.",
-    "dig": [
-     {
-      "q": "What is Gaia 2.0?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20Gaia%202.0%3F"
-     },
-     {
-      "q": "Why did Doolittle change his mind?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20Doolittle%20change%20his%20mind%3F"
-     },
-     {
-      "q": "Is Earth really a self-regulating system?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20Earth%20really%20a%20self-regulating%20system%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/"
-   },
-   "try": {
-    "id": "22c1ec0f945c",
-    "name": "Coffee Lid Optimizer",
-    "emoji": "☕",
-    "what": "It is a tool to find the best angle for your coffee cup hole. You can see which direction keeps the coffee inside the cup.",
-    "why": "It turns a daily annoyance into a fun physics puzzle you can solve instantly.",
-    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-23T15:04:39.418Z"
+ "updated": "2026-12-23T18:38:38.160Z"
 }
