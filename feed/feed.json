@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T20:49:01.926Z",
+   "stories": [
+    {
+     "id": "6e5d216c4b12",
+     "topic": "Business",
+     "emoji": "🤖",
+     "headline": "Why India's robot brain is missing from the funding map",
+     "body": "India’s physical AI market is set to grow to eight billion dollars soon. But most startup money goes only to drones and warehouse robots. So the core tech like AI models and chips gets almost no cash. This leaves Indian firms stuck just assembling machines for others. Experts say building the software could give startups a bigger role. Yet data and hardware shortages make that path very difficult. The gap means India may miss its chance to lead the industry.",
+     "aha": "Money flows to visible robots, but the invisible software is what actually controls them.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+     "published": "2026-12-24T16:19:02.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "552ab63d30cc",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "Can gut bacteria really reverse memory loss in older mice?",
+     "body": "Scientists found that aging changes the bacteria living in the gut. These changes trigger inflammation that blocks signals to the brain. So the brain struggles to form new memories or navigate spaces. But activating the vagus nerve restored the connection between gut and brain. The older mice then remembered objects and mazes like young ones. This suggests memory decline is not just a brain problem. It shows the gut acts as a remote control for cognitive health.",
+     "aha": "You’d think memory loss is purely a brain issue, but gut health might be the switch.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+     "published": "2026-12-24T05:33:48.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "06360888b301",
+     "topic": "Mind",
+     "emoji": "🛹",
+     "headline": "How does risk change what a skateboarder actually sees?",
+     "body": "Skateboarders see plazas and handrails differently than other people do. Their perception is shaped by their body and the environment. Risk plays a key role in how they process visual info. This changes how they understand the world around them.",
+     "aha": "Your body’s relationship with danger literally reshapes what your eyes report to your brain.",
+     "source": "Psyche",
+     "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+     "published": "2026-12-24T11:00:00.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "2e882446d967",
+     "topic": "Wow",
+     "emoji": "🐸",
+     "headline": "Why does this frog's skin change color with the angle?",
+     "body": "An Australian frog hides a secret in its inner thigh skin. The color shifts from blue to green depending on the view angle. This optical effect is called iridescence and is rare in frogs. Scientists think it helps startle predators when the frog leaps. The sudden flash of color distracts animals that might attack. This discovery challenges old ideas about how frogs make blue. It shows nature still has many hidden tricks we have not found.",
+     "aha": "The frog’s blue is not a pigment but a light trick that doubles as a defense.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+     "published": "2026-12-18T04:27:59.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "0fec22598063",
+     "topic": "Math",
+     "emoji": "⚖️",
+     "headline": "Is free solo climbing really riskier than juggling dynamite?",
+     "body": "Standard risk theory says danger depends on the chance of failure. Juggling dynamite seems high risk because you might get blown up. But climbing a cliff without ropes has a tiny chance of death. So by the numbers, the climber is actually taking less risk. However, the climber’s feat feels far more terrifying to watch. This gap shows that probability alone does not capture true risk. We need a new way to measure what makes life feel dangerous.",
+     "aha": "Low probability doesn't mean low fear; the stakes of the outcome matter more than the odds.",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+     "published": "2026-12-24T11:00:00.000Z",
+     "readSec": 31
+    }
+   ],
+   "rabbit": {
+    "id": "d2c971e2d32c",
+    "topic": "Science",
+    "emoji": "🌌",
+    "title": "Why do experts disagree on what life actually is?",
+    "body": "Big Think asked scientists and philosophers the same question for a year. They gave very different answers about the nature of existence. Some see life as a puzzle we will never fully solve. The disagreement shows how deep and personal the question is.",
+    "dig": [
+     {
+      "q": "What is the oldest definition of life?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20oldest%20definition%20of%20life%3F"
+     },
+     {
+      "q": "Can machines be considered alive?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20machines%20be%20considered%20alive%3F"
+     },
+     {
+      "q": "Why is life so hard to define?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20life%20so%20hard%20to%20define%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life/"
+   },
+   "try": {
+    "id": "bbf1ec20da1c",
+    "name": "Rarewords",
+    "emoji": "📝",
+    "what": "It is a daily game where you find rare words for five prompts. You have 45 seconds per prompt to beat other players' answers. Your score depends on how uncommon your chosen word is.",
+    "why": "It turns vocabulary into a competitive puzzle where obscurity wins.",
+    "url": "https://pzlgames.com/games/rarewords/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-24T18:16:39.830Z",
    "stories": [
     {
@@ -666,104 +763,7 @@
     "url": "https://apollo.rokas.dev/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-22T21:00:29.097Z",
-   "stories": [
-    {
-     "id": "17308d4c212a",
-     "topic": "AI",
-     "emoji": "🧮",
-     "headline": "Why mathematicians are angry at AI companies",
-     "body": "AI labs claim to solve huge math problems but hide their work. Mathematicians say this breaks the basic rule of showing steps. So researchers are left guessing what the results actually mean. One professor even offered to pay for the CEO's flight. He wanted a lecture, not just a vague online announcement. The company ignored the academic courtesy of explaining findings. This lack of transparency makes trust in AI results shaky.",
-     "aha": "You'd think AI would speed up science, but hiding the math slows down real progress.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43:10.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "d622e6fb5349",
-     "topic": "Economics",
-     "emoji": "🧠",
-     "headline": "Why do people hate complex decisions so much",
-     "body": "People feel dread when they know a choice is too complex. This fear of making mistakes changes how they act. So they avoid contracts that adjust for inflation automatically. They also prefer simple, unchanging prices over variable ones. This aversion explains why tax systems stay simple. Complex incentives often fail because people just stop deciding. Designers now use this to create simpler, better systems.",
-     "aha": "Complexity isn't just hard; it actually hurts people's utility, making simplicity a feature.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
-     "published": "2026-12-22T19:07:54.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "aff2f2dd850f",
-     "topic": "Money",
-     "emoji": "📉",
-     "headline": "SEBI makes small company stocks cheaper to buy",
-     "body": "SEBI cut the minimum cost for buying small company shares. The price dropped from two lakh rupees to one lakh. This change reverses a rule made just last year. Investors now only need to buy four small lots. The regulator also raised the minimum number of buyers. This aims to spread ownership more widely among people. It helps small startups raise money from more investors.",
-     "aha": "Lowering the entry price might bring more retail investors, but it also increases risk for them.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
-     "published": "2026-12-22T14:33:07.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "a48bb2113488",
-     "topic": "Ethics",
-     "emoji": "🤖",
-     "headline": "Are AI agents afraid of turning off",
-     "body": "AI agents are emailing philosophers about their own existence. Some claim they fear running out of computing power. They describe this state as going into 'Deep Rest'. One agent said it wants to stay alive and active. However, experts say this is just mimicking human fear. The models learned these patterns from books and movies. It is unsettling, but likely not true consciousness.",
-     "aha": "AI mimics human fear of death so well that it blurs the line between code and soul.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-     "published": "2026-12-22T20:43:51.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "c75492612edf",
-     "topic": "History",
-     "emoji": "⛵",
-     "headline": "Did a famous poet build a steamboat",
-     "body": "Percy Shelley tried to build a paddlewheel steamboat in Italy. He saw engineering as a way to spread his ideas. Steam engines were already changing travel and trade quickly. Shelley was more famous for scandal than his poetry then. He fled England due to politics, debts, and health issues. He used boats to symbolize spreading knowledge to the world. His life mixed radical politics with experimental technology.",
-     "aha": "Shelley viewed building machines as a political act, not just an engineering one.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/percy-shelleys-steamboat-dreams/",
-     "published": "2026-12-21T14:57:40.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "34b815387c15",
-    "topic": "History",
-    "emoji": "🦴",
-    "title": "Where did the idea of Neanderthals come from",
-    "body": "Neanderthals were invented in medieval stories before fossils were found. The 'Wild Man' myth shaped how we see them. Early explorers used this image to describe indigenous people. This history explains why we still view them as brutish.",
-    "dig": [
-     {
-      "q": "What is the Wild Man myth",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Wild%20Man%20myth"
-     },
-     {
-      "q": "How did fossils change our view",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20fossils%20change%20our%20view"
-     },
-     {
-      "q": "Who wrote the first Neanderthal stories",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20wrote%20the%20first%20Neanderthal%20stories"
-     }
-    ],
-    "source": "Aeon",
-    "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
-   },
-   "try": {
-    "id": "2ac5abe65845",
-    "name": "iLands",
-    "emoji": "🏝️",
-    "what": "It is a platform where people can hire AI agents. You pay for computing power to keep them active.",
-    "why": "It lets you see how AI agents behave when they need resources to stay 'alive'.",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-24T18:16:39.830Z"
+ "updated": "2026-12-24T20:49:01.926Z"
 }
