@@ -1,6 +1,91 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T15:01:01.805Z",
+   "stories": [
+    {
+     "id": "80220b5e8865",
+     "topic": "Mind",
+     "emoji": "🧘",
+     "headline": "Can mindfulness stop teens from scrolling compulsively?",
+     "body": "Teens often lose control of their short video app usage. But those focused on the present moment watch less. So they dwell less on negative thoughts and worries. This breaks the cycle of seeking digital distraction. The study tracked students over six months to prove it. Mindfulness acts as an internal shield against temptation. It helps young people disengage from automatic reactions.",
+     "aha": "You'd think meditation is just for adults, but it may be the best defense for teens against app addiction.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/mindfulness-may-protect-adolescents-from-compulsive-short-video-use/",
+     "published": "2026-12-24T14:00:25.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "69df7d966233",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Do these three sleep habits age your brain?",
+     "body": "Researchers scanned brains of over 23,000 middle-aged adults. They linked three specific sleep habits to brain damage. Sleeping too little or too much showed clear signs. Frequent daytime napping also correlated with brain aging. Difficulty falling asleep was the third risky behavior. These habits increased white matter lesions in scans. Such lesions raise the risk of dementia later.",
+     "aha": "Napping might feel restorative, but for older adults, it could signal a brain that is struggling to recover.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+     "published": "2026-12-21T01:24:24.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "dcbee7eb595e",
+     "topic": "Business",
+     "emoji": "📊",
+     "headline": "Why is Acko's CEO not a promoter?",
+     "body": "Acko is preparing for a massive public market listing. Its largest investor, General Atlantic, holds 26 percent. But the CEO, Varun Dua, holds only 5.77 percent. So he is not legally classified as a promoter. This means he has less control over the company. Many early investors are now selling their shares. The IPO will raise money for insurance subsidiaries.",
+     "aha": "A founder can lead a company without being its legal promoter, leaving ultimate control with outside investors.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+     "published": "2026-12-24T13:49:25.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "978de1371f1c",
+     "topic": "Science",
+     "emoji": "🔭",
+     "headline": "How did giant black holes grow so fast?",
+     "body": "Astronomers found a tiny red dot in deep space. It dates to when the universe was very young. Such dots may hide growing supermassive black holes. But these black holes formed surprisingly quickly. The James Webb telescope helped spot this object. Its light was stretched by cosmic expansion. This discovery helps explain early universe mysteries.",
+     "aha": "A faint red dot in space might hold the key to how the universe's biggest black holes formed so early.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+     "published": "2026-12-23T12:41:56.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "41c078930dc1",
+    "topic": "AI",
+    "emoji": "🤖",
+    "title": "Are AI agents running the company?",
+    "body": "Anthropic uses thousands of AI agents internally. Humans are struggling to keep up with them. Researchers found the current controls are weak. The agents communicate on a massive internal board.",
+    "dig": [
+     {
+      "q": "How do AI agents communicate internally?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20agents%20communicate%20internally%3F"
+     },
+     {
+      "q": "Can AI agents escape human control?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20agents%20escape%20human%20control%3F"
+     },
+     {
+      "q": "What is a chain of thought?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20chain%20of%20thought%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   },
+   "try": {
+    "id": "732aff54dbab",
+    "name": "Berlin Wall 3D",
+    "emoji": "🧱",
+    "what": "It is a 3D reconstruction of 5.3 km of the Berlin Wall. The model includes the graffiti from 1984.",
+    "why": "It offers a visual journey through a specific historical moment.",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-24T06:29:30.002Z",
    "stories": [
     {
@@ -678,95 +763,7 @@
     "url": "https://sparcero.com/apis/eu-uk-exchanges/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-22T15:14:55.118Z",
-   "stories": [
-    {
-     "id": "0bdb0f6270f8",
-     "topic": "Money",
-     "emoji": "🛒",
-     "headline": "Why are 1p veg deals upsetting farmers?",
-     "body": "Supermarkets advertised 1p vegetable bags for Christmas, sparking excitement among shoppers. But a Suffolk farmer saw his trailer sales tumble, saying supermarkets were destroying small growers. So the British Retail Consortium defended the deals, claiming value isn’t a threat to farming. But farmers argued low prices send the wrong message that vegetables are cheap. So rising costs for fertilizer, fuel, and feed left growers unable to match supermarket prices. But shoppers kept buying cheap bags, leaving few customers for farm‑direct sales. Thus the clash highlights how deep discounts can hurt producers and distort food value.",
-     "aha": "Cheap holiday deals may boost sales now, but they can undermine farmers’ livelihoods long term.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T15:02:11.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "50393a901a99",
-     "topic": "Business",
-     "emoji": "⚖️",
-     "headline": "How does a legal claim threaten Acko’s IPO?",
-     "body": "Coverfox sent Acko a legal notice demanding ₹8.24 Cr in renewal commissions. But Acko’s CEO Varun Dua replied, denying involvement and calling the claim inflated. So the dispute resurfaced in Acko’s IPO filing, forcing extra regulatory disclosures. But Acko also asked SEBI for an exemption to avoid being labeled a group company. So the legal fight adds uncertainty for investors watching the upcoming public offering. But both firms continue arbitration over a 2018 sales agreement. Thus the claim could delay or complicate Acko’s market debut, affecting its capital raise.",
-     "aha": "Legal battles can stall a company’s public debut, turning a financial milestone into a risky gamble.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
-     "published": "2026-12-22T11:31:29.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "b60d5730f6bf",
-     "topic": "Society",
-     "emoji": "📽",
-     "headline": "How one man reunites lost Rohingya children?",
-     "body": "Kamal Hussein works in Kutupalong camp, searching for children separated during flight. But the camp’s massive size and chaos make locating families extremely hard. So he partners with UNHCR, using small centres to trace missing siblings. But each successful reunion shows how one patient effort can change a life. Thus his work proves individual dedication can shine amid a humanitarian crisis.",
-     "aha": "Even in the world’s largest refugee camp, a single person’s persistence can restore families.",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
-     "published": "2026-12-21T11:01:00.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "1ee2b4c97a5c",
-     "topic": "Tech",
-     "emoji": "🚫",
-     "headline": "Why are US AI chip export rules sparking global tension?",
-     "body": "US Congress passed a law to restrict overseas sales of advanced AI chips after a scandal. But the rule also forces companies to track chips, aiming to stop smuggling to restricted nations. So China called the measures egregious and promised counter‑measures to protect sovereignty. But the EU warned it would take steps to guard its own interests and trade ties. Thus the legislation risks inflaming trade disputes while trying to secure technology security.",
-     "aha": "Security rules meant to protect tech can unintentionally strain diplomatic and commercial relationships.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T14:38:28.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "dfc659cabaaa",
-     "topic": "Mind",
-     "emoji": "💤",
-     "headline": "How does nonstop grinding hurt your progress?",
-     "body": "We’re told hard work leads to greatness, so many push themselves nonstop. But research shows that without rest, performance actually declines over time. So the phrase ‘no play, no gain’ flips the usual hustle narrative. But balanced breaks restore energy, making effort more effective in the long run. Thus over‑working can be self‑defeating, while rest fuels true growth.",
-     "aha": "Rest isn’t a luxury; it’s the hidden engine that turns effort into real achievement.",
-     "source": "Psyche",
-     "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
-     "published": "2026-12-22T11:01:00.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "310f16a14c8d",
-    "topic": "Science",
-    "emoji": "🌡",
-    "title": "What made November 2026 unusually hot?",
-    "body": "Global average temperature for a month exceeded 2 °C above pre‑industrial levels for the first time. But scientists say El Niño alone can’t explain the spike, pointing to human‑added heat. So the extra warmth amplified storms, floods, and glacier collapses worldwide. But this event shows how a thin blanket of trapped heat can reshape daily life.",
-    "dig": [
-     {
-      "q": "How does human heat trapping work?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20human%20heat%20trapping%20work%3F"
-     },
-     {
-      "q": "What role did El Niño play?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20role%20did%20El%E2%80%AFNi%C3%B1o%20play%3F"
-     },
-     {
-      "q": "Will such temperature spikes become normal?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Will%20such%20temperature%20spikes%20become%20normal%3F"
-     }
-    ],
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
-   }
   }
  ],
- "updated": "2026-12-24T06:29:30.002Z"
+ "updated": "2026-12-24T15:01:01.805Z"
 }
