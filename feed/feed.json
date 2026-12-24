@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T18:16:39.830Z",
+   "stories": [
+    {
+     "id": "f3ffe535757b",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why does AI work better when it pretends to be human?",
+     "body": "Researchers wanted to know if a short AI chat could change false beliefs. But they found that people trusted the bot more when it seemed human. So the same AI model worked best when users thought it was an expert. This means the technology is good, but people doubt its identity. The study shows that trust matters more than the smart code itself. So using AI to fix misinformation might fail if users feel it is fake. The lesson is that how we present AI shapes how much we believe it.",
+     "aha": "You'd think smarter code would persuade better, but the article shows that perceived identity matters more than the model's actual intelligence.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+     "published": "2026-12-24T11:11:57.000Z",
+     "readSec": 37
+    },
+    {
+     "id": "a352e6fea74a",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "Who pays when your AI agent makes a wrong purchase?",
+     "body": "Indian fintech companies are building AI agents that can buy things for you. But the government is worried about who is responsible if they make mistakes. So MeitY is asking how to assign blame when AI acts without permission. The proposal includes keeping logs and requiring human approval for big actions. This is hard because many companies help build the AI system together. So clarity is needed to protect users from unauthorized digital transactions. The goal is to create rules that let AI shop safely without chaos.",
+     "aha": "As AI agents start spending money, the legal gap of who is liable for their errors becomes a major business risk.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+     "published": "2026-12-24T15:28:40.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "5c4e5b1fecc9",
+     "topic": "Health",
+     "emoji": "🌾",
+     "headline": "How does eating fiber actually lower your blood pressure?",
+     "body": "Doctors know fiber helps blood pressure, but they did not know why. So researchers looked at how gut bacteria digest that fiber. They found that this digestion creates acidity in the large intestine. But killer T cells have sensors that detect this specific acidity level. So these immune cells use that signal to reduce harmful inflammation. This means your gut acidity directly tells your immune system what to do. The finding explains why a high-fiber diet protects your heart and kidneys.",
+     "aha": "The link between diet and heart health is not just about nutrients, but about how gut acidity talks to your immune system.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+     "published": "2026-12-24T14:22:59.000Z",
+     "readSec": 34
+    },
+    {
+     "id": "cc8142a386f6",
+     "topic": "Science",
+     "emoji": "🐒",
+     "headline": "Do baboons choose hard tasks just for the joy of learning?",
+     "body": "Scientists wondered if baboons learn for fun or just for food rewards. So they gave the monkeys a choice between easy and hard tasks. Most baboons picked the easy way to get food quickly. But two specific monkeys kept choosing the much harder challenges. So their motivation seemed to be the challenge itself, not just the prize. This suggests that the pleasure of learning might exist in non-humans too. The study hints that curiosity for its own sake is not just a human trait.",
+     "aha": "While most animals act for survival, these baboons suggest that the intrinsic reward of mastering a skill might be a shared primate trait.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "published": "2026-12-24T10:24:55.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "875662682458",
+     "topic": "Society",
+     "emoji": "💔",
+     "headline": "Which masculine norm hurts women's relationship happiness the most?",
+     "body": "Researchers studied how traditional masculine norms affect women's relationship satisfaction. They found that a partner's interest in casual sex was the worst factor. So women felt less happy when their partners followed this specific norm. This often led women to hide their feelings to avoid conflict. So they felt they had less power in making shared decisions. The study shows that these dynamics directly lower relationship satisfaction. Understanding this helps explain why some partnerships feel unbalanced for women.",
+     "aha": "It is not just about control or aggression, but specifically the emphasis on casual sex that strongly predicts women's dissatisfaction.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/of-five-masculine-norms-one-stood-out-in-womens-dating-dissatisfaction/",
+     "published": "2026-12-24T15:00:27.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "b6611503e1dd",
+    "topic": "Business",
+    "emoji": "⚖️",
+    "title": "Did Meta intentionally design AI to kill publisher traffic?",
+    "body": "A lawsuit filing reveals Meta employees knew their AI would hurt publishers. One employee admitted the company benefits without sharing the profits. So the AI was built to keep users on Meta's platform. This raises serious questions about the ethics of training on copyrighted content.",
+    "dig": [
+     {
+      "q": "What is agentic commerce liability?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20agentic%20commerce%20liability%3F"
+     },
+     {
+      "q": "How does AI affect book sales?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20affect%20book%20sales%3F"
+     },
+     {
+      "q": "Who owns AI-generated answers?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20owns%20AI-generated%20answers%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+   },
+   "try": {
+    "id": "d5adf9363dfa",
+    "name": "MeitY Consultation",
+    "emoji": "📝",
+    "what": "This is a government paper seeking views on AI agent rules. It proposes safeguards like action logs and human approval for payments.",
+    "why": "It offers a rare look at how India is trying to regulate the future of AI shopping.",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-24T15:01:01.805Z",
    "stories": [
     {
@@ -666,104 +763,7 @@
     "url": "https://github.com/day50-dev/unrefuse",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-22T18:43:15.469Z",
-   "stories": [
-    {
-     "id": "4f1781f0ccba",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why AI search is quietly killing website traffic",
-     "body": "For twenty-five years, search engines gave users ten blue links to click. But new AI tools now summarize answers directly instead of listing sources. So users get their information without ever visiting the original website. This means publishers lose the traffic they relied on for ad revenue. Google admitted this 'contract' is breaking in a deleted blog post. Websites are now invisible if AI cannot parse their content properly. The simple link-clicking era is ending, forcing publishers to adapt fast.",
-     "aha": "You'd think AI helps websites by finding them, but it actually removes the need to visit them at all.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "published": "2026-12-22T13:27:18.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "f8d338bf7e5c",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "Can Indian deeptech startups finally make real money?",
-     "body": "Indian deeptech startups have spent years building impressive prototypes and demos. But 2027 is the year they must turn tech into actual sales. Spacetech companies raised huge funding, yet revenue remains a distant goal. Robotics firms need affordable hardware to get adopted by real factories. So the focus shifts from raising capital to securing repeat government orders. Success now depends on building predictable income streams, not just cool tech. The next phase is about commercial execution, not just scientific breakthroughs.",
-     "aha": "Raising big funding doesn't mean a startup is successful; it just means they can keep building until they actually sell.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
-     "published": "2026-12-22T14:50:53.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "089e725800a5",
-     "topic": "Tech",
-     "emoji": "🦠",
-     "headline": "How a living bacteria computer solves math problems",
-     "body": "Traditional computers solve complex problems by checking options one by one. But bacteria can explore many possible paths at the same time. Researchers built a network of tiny channels for bacteria to swim through. As the bacteria divide, they create more 'processors' to work faster. So the computer gets more powerful simply by letting the life grow. Scientists control the growth by adjusting the temperature of the device. This living system can solve certain math puzzles much faster than chips.",
-     "aha": "The more the bacteria grow, the more powerful the computer becomes, which is the opposite of how electronic chips work.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-     "published": "2026-12-22T03:47:23.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "22fbf3c3f180",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "How engaged parenting changes what children inherit",
-     "body": "Children often inherit their parents' intelligence and personality traits. But new research shows active parenting can change this pattern. Engaged parents help lower-performing children avoid inheriting their struggles. So these children start from a stronger foundation for success. At the same time, high-performing children get even more support. This means parenting style matters more than just genetics alone. Active involvement can break the cycle of disadvantage or boost advantage.",
-     "aha": "Genetics set the starting line, but how much a parent engages determines how far the child can run.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/how-engaged-parenting-alters-the-transmission-of-intelligence-and-personality/",
-     "published": "2026-12-22T17:00:29.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "05c0f5e237c2",
-     "topic": "Mind",
-     "emoji": "🗺️",
-     "headline": "Why our brains struggle to predict the future",
-     "body": "Human consciousness lets us predict the future based on the past. But these long-term predictions often stop us from flourishing now. We are vulnerable and prone to suffering because of this ability. New whole-brain modelling aims to map these dynamic mind states. So scientists can understand how we make these difficult choices. This framework could help us use our time more wisely. Understanding the brain's dynamics might reduce our unnecessary suffering.",
-     "aha": "Our ability to predict the future is a gift that also causes suffering by keeping us stuck in worry.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-     "published": "2026-12-22T11:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "24005e2c3c6c",
-    "topic": "AI",
-    "emoji": "🤝",
-    "title": "Can AI agents negotiate with each other for you?",
-    "body": "Meta lets your personal AI agent talk to your friends' agents. They can coordinate school pickups or party plans in the background. Each person controls what their AI is allowed to share. This reduces the need for humans to constantly message each other.",
-    "dig": [
-     {
-      "q": "How do AI agents decide what to share?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20agents%20decide%20what%20to%20share%3F"
-     },
-     {
-      "q": "Can AI agents handle conflicting preferences?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20agents%20handle%20conflicting%20preferences%3F"
-     },
-     {
-      "q": "Is this safe for private family data?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20this%20safe%20for%20private%20family%20data%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-   },
-   "try": {
-    "id": "15b9a240aac9",
-    "name": "Free EU Stock Prices API",
-    "emoji": "📊",
-    "what": "It is a free API for European stock prices. It exists because EU regulation MiFID II requires data sharing.",
-    "why": "It lets developers build financial tools without paying for expensive data feeds.",
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-24T15:01:01.805Z"
+ "updated": "2026-12-24T18:16:39.830Z"
 }
