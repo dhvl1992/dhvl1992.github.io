@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T06:29:30.002Z",
+   "stories": [
+    {
+     "id": "a9179ae57da5",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why selling more products can lead to lower profits?",
+     "body": "Big Indian food companies sold much more this year than last year. Their total sales revenue grew by a large double-digit percentage. But their actual profits barely grew, and some even shrank. The cost of key ingredients like palm oil and sugar rose sharply. Packaging materials also became significantly more expensive to buy. Companies raised prices or reduced pack sizes to cover these costs. Higher costs ate up the extra money from selling more units.",
+     "aha": "You'd think more sales mean more profit, but rising ingredient costs can erase those gains.",
+     "source": "Finshots",
+     "url": "https://finshots.in/archive/the-curious-case-of-fmcg-companies-making-more-but-earning-less-2/",
+     "published": "2026-12-24T01:30:08.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "5b236d599932",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Can a slimy sea creature help reverse brain aging?",
+     "body": "Scientists found a sea creature that might help fight aging. Sea squirts contain special fatty molecules called plasmalogens. These molecules help brain cells stay healthy and communicate well. Older mice given these molecules showed better memory and less inflammation. The mice also grew thicker, darker hair during the experiment. Human trials now suggest similar compounds may boost memory too. This could lead to new supplements for aging brains.",
+     "aha": "A food eaten raw in Asia is now being studied to repair human brain cells.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+     "published": "2026-12-22T15:37:12.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "b871559fff9e",
+     "topic": "Mind",
+     "emoji": "👁️",
+     "headline": "Why do healthy adults hear voices that aren't there?",
+     "body": "Many healthy adults experience hallucinations without having mental illness. A French study compared these experiences to involuntary mental images. Mental images, like a stuck song, felt more vivid and positive. Hallucinations felt like they came from outside and were distressing. About one in five adults report these experiences monthly. The study shows a line between normal mind-wandering and illness. Understanding this helps doctors distinguish normal from pathological experiences.",
+     "aha": "Hearing voices isn't always a sign of disease; it's a common human experience.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/hallucinations-arent-only-for-people-with-mental-illness-about-1-in-5-adults-report-them-monthly-scientists-find/",
+     "published": "2026-12-23T23:00:11.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "54444c6ff566",
+     "topic": "Wow",
+     "emoji": "🌋",
+     "headline": "How could one volcano freeze Earth for centuries?",
+     "body": "Earth has had many mysterious cold periods lasting hundreds of years. Scientists previously blamed icebergs or sun changes for these chills. New research links these cold spells to major volcanic eruptions. Ash from these eruptions can block sunlight and cool the planet. The cooling effect can trigger a chain reaction in glaciers. This feedback loop keeps the cold going for a long time. Volcanoes, not just the sun, can control Earth's long-term climate.",
+     "aha": "A single eruption can start a chain reaction that keeps Earth cold for centuries.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+     "published": "2026-12-19T13:30:03.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "567e44c5a7f5",
+     "topic": "Communication & Persuasion",
+     "emoji": "📺",
+     "headline": "Why are we obsessed with stories about a broken world?",
+     "body": "We love watching dystopian shows where society has fallen apart. Experts say this isn't just because our real world is bad. Constant bad news makes the world feel more dystopian than it is. These stories act as warnings to prevent those futures from happening. However, we are now reaching a point of dystopia fatigue. We are becoming cynical about human nature and hope. We need to embrace utopian stories to balance our fears.",
+     "aha": "Dystopian fiction is not a prediction of the future, but a warning to prevent it.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+     "published": "2026-12-23T16:05:31.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "1854fe9a6d74",
+    "topic": "Mind",
+    "emoji": "🃏",
+    "title": "How do autistic traits change poker betting styles?",
+    "body": "A poker study found men and women with autistic traits bet differently. Men with strong traits often bet heavily on weak hands. Women with strong traits played passively and kept stakes small. This difference helps explain why autism is often missed in women.",
+    "dig": [
+     {
+      "q": "Why is autism diagnosed less in women?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20autism%20diagnosed%20less%20in%20women%3F"
+     },
+     {
+      "q": "How does social masking affect diagnosis?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20social%20masking%20affect%20diagnosis%3F"
+     },
+     {
+      "q": "Do autistic men and women process risk differently?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20autistic%20men%20and%20women%20process%20risk%20differently%3F"
+     }
+    ],
+    "source": "PsyPost",
+    "url": "https://www.psypost.org/a-poker-experiment-turns-up-an-unexpected-split-in-how-men-and-women-with-autistic-traits-handle-risk/"
+   },
+   "try": {
+    "id": "1a3479536c06",
+    "name": "Paraph",
+    "emoji": "📝",
+    "what": "Paraph is a self-hosted tool for collaborative editing of Markdown files. It allows real-time editing, comments, and version history like Google Docs.",
+    "why": "It gives you full control over your collaborative writing workspace without relying on big tech.",
+    "url": "https://github.com/mr-karan/paraph",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-23T20:52:46.206Z",
    "stories": [
     {
@@ -669,83 +766,7 @@
     "source": "Ars Technica",
     "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
    }
-  },
-  {
-   "at": "2026-12-22T06:53:42.280Z",
-   "stories": [
-    {
-     "id": "ce4b4d59b5ae",
-     "topic": "Economics",
-     "emoji": "🇮🇳",
-     "headline": "Why India celebrates a 17% US tariff",
-     "body": "India signed a deal that taxes exports 17%. But earlier, US tariffs had reached 50%. So the new rate looks like a win. Also, 1,850 product categories get tax breaks. These include diamonds, carpets, and medicines. So billions in exports face lower costs. Thus, the country feels relief and hope.",
-     "aha": "You'd think any tariff is bad, but a lower tax is a win if the alternative was much higher.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/why-is-india-celebrating-a-17-us-tariff/",
-     "published": "2026-12-22T01:30:10.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "2b62bc2fec38",
-     "topic": "Health",
-     "emoji": "🧠",
-     "headline": "Does muscle loss predict dementia risk?",
-     "body": "Losing muscle as you age is common. But it may signal higher dementia risk. So researchers studied over 80 studies. They found a 42% higher risk link. Also, obesity effects change with age. So weight alone is not the answer. Thus, keeping muscles strong matters most.",
-     "aha": "You'd think weight is the key health metric, but muscle strength is a better dementia warning sign.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
-     "published": "2026-12-21T12:23:15.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "321b8657f711",
-     "topic": "Mind",
-     "emoji": "🧩",
-     "headline": "Do boys and girls resolve fights differently?",
-     "body": "Preteens face new social pressures daily. But boys and girls handle conflicts differently. So researchers surveyed Korean students. Girls used feeling others' emotions more. Boys focused on understanding perspectives better. So one-size-fits-all lessons may fail. Thus, schools need tailored conflict training.",
-     "aha": "Conflict resolution isn't one skill; boys and girls rely on different emotional tools to fix disputes.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/boys-and-girls-may-rely-on-different-emotional-paths-to-resolve-conflict/",
-     "published": "2026-12-21T23:00:19.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "92a15eaca05a",
-     "topic": "Science",
-     "emoji": "🐝",
-     "headline": "How engineered yeast saved struggling bee colonies",
-     "body": "Bees need specific nutrients to survive. But natural pollen is becoming scarce. So scientists engineered yeast to help. This yeast produced six key sterols. So colonies raised 15 times more larvae. Thus, better food boosts bee health.",
-     "aha": "Bees don't just need sugar; they need specific fats that only engineered yeast can now provide.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-     "published": "2026-12-21T08:45:11.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "d943c7bd75f4",
-    "topic": "Business",
-    "emoji": "🔒",
-    "title": "Why AI labs create cyber crises",
-    "body": "AI models are becoming powerful hackers. So Microsoft CEO criticized AI labs. He said they profit from their own mess. This creates a dangerous security cycle.",
-    "dig": [
-     {
-      "q": "How do AI models hack systems?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20AI%20models%20hack%20systems%3F"
-     },
-     {
-      "q": "What is verification by design?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20verification%20by%20design%3F"
-     },
-     {
-      "q": "Who pays for AI cyber defense?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20pays%20for%20AI%20cyber%20defense%3F"
-     }
-    ],
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-   }
   }
  ],
- "updated": "2026-12-23T20:52:46.206Z"
+ "updated": "2026-12-24T06:29:30.002Z"
 }
