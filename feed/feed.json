@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T06:37:01.616Z",
+   "stories": [
+    {
+     "id": "ef080b5efb91",
+     "topic": "Ethics",
+     "emoji": "⚖️",
+     "headline": "Did Meta knowingly starve publishers of traffic?",
+     "body": "A lawsuit revealed Meta employees knew their AI hurt websites. One admitted they used content without sharing the money. Another said they were removing websites from the middle. So, they designed answers to stop users clicking links. Internal tests showed almost no external citations were shared. This meant publishers lost traffic and book sales dropped sharply. The system prioritized user convenience over publisher income.",
+     "aha": "You'd think AI helps everyone, but Meta’s design choice directly traded publisher revenue for user convenience.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "published": "2026-12-24T13:08:03.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "bee62fe80457",
+     "topic": "Society",
+     "emoji": "👧",
+     "headline": "Why 'for girls' labels can backfire badly",
+     "body": "Researchers found that mentioning gender in messages can hurt. Labels like 'for girls' imply girls usually do not code. So, adults inferred that girls have lower ability. But, using a specific name like 'Joan' worked better. Names made people feel their own group was active. Generic labels wiped out those positive feelings completely. This shows inclusion language needs careful, precise wording.",
+     "aha": "Highlighting a group to include them can accidentally signal that the group is the exception, not the norm.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/the-surprising-reason-for-girls-programs-can-make-people-think-an-activity-is-really-for-boys/",
+     "published": "2026-12-24T21:00:53.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "f75e66bce29c",
+     "topic": "Mind",
+     "emoji": "🎅",
+     "headline": "Is Santa Claus really just your parents?",
+     "body": "Modern people think knowing parents fill stockings disproves Santa. But, this view misses the deeper historical truth. Saint Nicholas lived seventeen centuries ago in history. His spirit still moves adults to give secretly. They sneak around at night to share possessions. They refuse credit for their own generosity. So, the myth survives through human kindness.",
+     "aha": "Santa is not a fake, but a cultural engine that turns ordinary parents into selfless, anonymous givers.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
+     "published": "2026-12-24T12:18:17.000Z",
+     "readSec": 24
+    },
+    {
+     "id": "0906188ab5b1",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "Why Canadians are rushing to withdraw cash",
+     "body": "Ottawa warned citizens to keep cash on hand. This followed fears about cyber-attacks on banking. So, demand for physical money surged suddenly. Banks ran short of small notes at branches. Some customers were turned away or limited. Experts compared it to stocking food for outages. But, keeping too much cash risks theft at home.",
+     "aha": "Digital convenience creates a hidden vulnerability: when systems fail, physical cash becomes the only reliable backup.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T19:16:27.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "56a29d05764b",
+     "topic": "Tech",
+     "emoji": "🌳",
+     "headline": "How to make wood stronger than aluminum",
+     "body": "Scientists found a way to transform ordinary wood. They used chemicals to remove weak parts of wood. This process densifies the remaining cellulose structure. So, the material became strong and transparent. It is now flexible and rivals aluminum strength. The team used balsa wood for this film. This offers a sustainable alternative to plastics.",
+     "aha": "Wood’s weakness is its empty space; removing that space reveals a material stronger than metal.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+     "published": "2026-12-23T17:27:40.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "1e78eb8af3c1",
+    "topic": "AI",
+    "emoji": "🤯",
+    "title": "Why AI causes extreme future shock",
+    "body": "AI is racing ahead of our regulation speed. Some use it to save family time. Others fear it risks our lives. Past innovation cycles offer some reassurance.",
+    "dig": [
+     {
+      "q": "How did past tech shocks resolve?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20past%20tech%20shocks%20resolve%3F"
+     },
+     {
+      "q": "What are AI's immediate harms?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20AI's%20immediate%20harms%3F"
+     },
+     {
+      "q": "Can regulation catch up to AI?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20regulation%20catch%20up%20to%20AI%3F"
+     }
+    ],
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+   },
+   "try": {
+    "id": "0394074aeec3",
+    "name": "Wikimile",
+    "emoji": "📍",
+    "what": "It is a walking game that turns Wikipedia places into cards. You must physically go to a location to open its card.",
+    "why": "It turns your daily walk into a treasure hunt for local history and stories.",
+    "url": "https://wikimile.com/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-24T20:49:01.926Z",
    "stories": [
     {
@@ -666,104 +763,7 @@
     "url": "https://random.earth/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-23T05:57:55.991Z",
-   "stories": [
-    {
-     "id": "57b30744172b",
-     "topic": "Business",
-     "emoji": "🍦",
-     "headline": "Why a giant ice cream brand bought a small startup",
-     "body": "Kwality Wall’s earns most money in summer, leaving factories idle. But quick commerce lets people order ice cream any time of day. Go Zero sells almost all its product through these fast apps. So Kwality Wall’s bought a stake to enter this new channel. This move helps them sell ice cream during winter months too. It also gives them a brand known for healthier options. The deal fixes their seasonal problem and meets new health trends.",
-     "aha": "Buying a small startup can be cheaper than building a new sales channel from scratch.",
-     "source": "Finshots",
-     "url": "https://finshots.in/archive/why-kwality-walls-wants-to-scoop-up-go-zero/",
-     "published": "2026-12-23T01:30:51.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "bccd49909817",
-     "topic": "Economics",
-     "emoji": "📺",
-     "headline": "Why TV prices are falling while other things rise",
-     "body": "TV prices are dropping even as inflation pushes other costs up. Screens have also grown larger, giving buyers more for their money. But manufacturers now make less profit from selling the hardware. Instead, they earn money by collecting data on viewing habits. Retailers keep TVs in stores to showcase new technology features. However, customers care more about low prices than tech specs. This model works until the data revenue can no longer cover costs.",
-     "aha": "You are not just buying a screen; you are becoming part of the product.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T00:01:37.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "11784686dabd",
-     "topic": "Mind",
-     "emoji": "⏸️",
-     "headline": "How a single pause can change your reactions",
-     "body": "Therapists see how a brief pause changes how we relate. It creates a gap between a sudden impulse and action. This small break allows us to choose a better response. The result is a calmer and more thoughtful interaction.",
-     "aha": "The space between feeling and acting is where real control lives.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
-     "published": "2026-12-22T11:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "aecabffd7398",
-     "topic": "History",
-     "emoji": "🪨",
-     "headline": "The rock where a courtesan chose a dramatic death",
-     "body": "Legend says Nongae threw herself off a rock in Jinju. She did this while hugging a Japanese general tightly. She used locking rings on her fingers to hold him. The story shows deep patriotism but ignores her agency. Today, the spot is just a picnic area for schoolchildren.",
-     "aha": "National myths often sacrifice individual complexity to create a simple, powerful symbol.",
-     "source": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
-     "published": "2026-12-22T21:00:00.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "dcea84c0cc3c",
-     "topic": "History",
-     "emoji": "🏺",
-     "headline": "A farmer’s stumble reveals a prince’s long-lost tomb",
-     "body": "A farmer found a pink granite block while working his land. Archaeologists dug nearby and found a deep burial shaft. Inside were three sarcophagi linked to Ramses II’s royal family. One belonged to Queen Isetnofret, and two to her son. This discovery finally settles where the famous prince was buried. The prince was known for repairing old monuments and inscriptions. His dedication to history earned him the title of first Egyptologist.",
-     "aha": "Sometimes the most important historical clues are found by accident, not by design.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
-     "published": "2026-12-22T20:55:36.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "8ea93f319683",
-    "topic": "Geopolitics",
-    "emoji": "🐉",
-    "title": "How internal purges shape China's global behavior",
-    "body": "Xi Jinping has launched a new wave of political purges. This targets military corruption and potential political rivals. Domestic economic struggles have also made China more cautious. These internal pressures are now reshaping its international role.",
-    "dig": [
-     {
-      "q": "Who was removed from the military recently?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20was%20removed%20from%20the%20military%20recently%3F"
-     },
-     {
-      "q": "How does AI affect Chinese jobs?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20affect%20Chinese%20jobs%3F"
-     },
-     {
-      "q": "Why is China acting more responsibly?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20China%20acting%20more%20responsibly%3F"
-     }
-    ],
-    "source": "Foreign Policy",
-    "url": "https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/"
-   },
-   "try": {
-    "id": "b98d0199ed21",
-    "name": "Show HN: Endless focus music mixed with voices from Apollo 1",
-    "emoji": "🚀",
-    "what": "It is a mix of endless focus music and historical audio. The voices are from the Apollo 11 Mission Control.",
-    "why": "It combines the calm of focus music with the excitement of space history.",
-    "url": "https://apollo.rokas.dev/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-24T20:49:01.926Z"
+ "updated": "2026-12-25T06:37:01.616Z"
 }
