@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-26T17:17:17.840Z",
+   "stories": [
+    {
+     "id": "9cb50ceb8fd7",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Is your startup's new profit real or just a pause?",
+     "body": "Many Indian startups finally stopped losing money in early 2026. But some only cut costs instead of growing their actual business. Investors now ask if the company found a better way to work. Or did they just postpone spending to look profitable for now? Paytm and Meesho showed this shift by narrowing their big losses. This matters because going public requires consistent, real revenue growth. So a single profitable half-year does not guarantee long-term success.",
+     "aha": "You'd think profit means success, but investors now check if it came from cutting costs or real growth.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+     "published": "2026-12-26T15:42:44.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "1c532e105ab8",
+     "topic": "Health",
+     "emoji": "❤️",
+     "headline": "Can exercise fix irregular heartbeats better than medicine alone?",
+     "body": "Atrial fibrillation is a common, dangerous irregular heart rhythm disorder. Doctors recommend exercise, but few patients actually get structured help. So Norwegian researchers tested a year of supervised training for 295 patients. The exercise group had fewer hospital visits than those on standard care. However, their self-reported quality of life did not improve significantly. This shows physical fitness can reduce heart strain without feeling better daily. So exercise is a powerful tool, but it is not a magic cure-all.",
+     "aha": "Exercise reduced hospital visits and heart strain, but did not make patients feel happier in their daily lives.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+     "published": "2026-12-25T12:33:38.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "c6e6c7169d77",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why does trust in leaders drive vaccine-autism myths?",
+     "body": "Most US adults correctly believe genetics cause most autism risk. But nearly a third still wrongly blame childhood vaccines for it. This belief is strongly linked to political trust in specific leaders. Public figures recently renewed these outdated and retracted scientific claims. So political alignment now shapes what people accept as medical truth. The study shows that trust in authority overrides scientific evidence here. This makes correcting health misinformation much harder for educators and doctors.",
+     "aha": "Political trust, not just education, is the main driver behind persistent false beliefs about autism causes.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/trust-in-trump-emerges-as-one-of-the-strongest-predictors-of-belief-in-a-vaccine-autism-link/",
+     "published": "2026-12-26T15:00:07.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "ed44b8935379",
+     "topic": "AI",
+     "emoji": "🎵",
+     "headline": "Why is AI making all music sound exactly the same?",
+     "body": "Deezer receives 90,000 AI-generated tracks daily, more than half of uploads. These songs are built from existing human cultural material, not new ideas. This creates a monoculture where everything sounds like an average human. It is like an invasive species spreading through the cultural ecosystem. The result is an irresistible sameness rather than creative strangeness. So AI is not just adding noise, it is flattening diversity. This homogenization threatens the unique voices that make art interesting.",
+     "aha": "AI acts like an invasive species, using human culture to create a boring monoculture instead of new art.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
+     "published": "2026-12-26T17:00:00.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "538a13bbf27f",
+     "topic": "Communication & Persuasion",
+     "emoji": "📱",
+     "headline": "Will banning social media actually save children's mental health?",
+     "body": "Social media is blamed for worsening young people's mental health. But we have not had a proper randomised trial to prove it. So researchers are waiting for results coming out in 2027. This study will finally confirm if the concerns are scientifically valid. Until then, the debate remains based on correlation, not causation. The outcome will shape future policies on screen time limits. So patience is needed before we judge the true impact.",
+     "aha": "We have been arguing about social media's harm for years, but the first real proof arrives in 2027.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-24T08:00:00.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "fcbfe7180131",
+    "topic": "Business",
+    "emoji": "🚀",
+    "title": "Why do founders get special treatment when they fail?",
+    "body": "Jensen Huang returned as Nvidia CEO after resigning over personal scandals. Other tech leaders publicly supported his return despite the controversy. This reflects a Silicon Valley myth that founders are untouchable heroes. It shows how the 'founder myth' can override standard corporate rules.",
+    "dig": [
+     {
+      "q": "How does the founder myth affect hiring?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20founder%20myth%20affect%20hiring%3F"
+     },
+     {
+      "q": "Why do boards protect failing founders?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20do%20boards%20protect%20failing%20founders%3F"
+     },
+     {
+      "q": "Is the garage story still relevant today?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20the%20garage%20story%20still%20relevant%20today%3F"
+     }
+    ],
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+   },
+   "try": {
+    "id": "bb14c747db9b",
+    "name": "Kiri",
+    "emoji": "📝",
+    "what": "Kiri is a fast, native text editor for macOS 26. It opens files instantly and supports live Markdown preview.",
+    "why": "It is perfect for quick edits without the bloat of a full IDE.",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-26T14:24:14.339Z",
    "stories": [
     {
@@ -648,104 +745,7 @@
     "url": "https://pzlgames.com/games/rarewords/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-24T18:16:39.830Z",
-   "stories": [
-    {
-     "id": "f3ffe535757b",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why does AI work better when it pretends to be human?",
-     "body": "Researchers wanted to know if a short AI chat could change false beliefs. But they found that people trusted the bot more when it seemed human. So the same AI model worked best when users thought it was an expert. This means the technology is good, but people doubt its identity. The study shows that trust matters more than the smart code itself. So using AI to fix misinformation might fail if users feel it is fake. The lesson is that how we present AI shapes how much we believe it.",
-     "aha": "You'd think smarter code would persuade better, but the article shows that perceived identity matters more than the model's actual intelligence.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-     "published": "2026-12-24T11:11:57.000Z",
-     "readSec": 37
-    },
-    {
-     "id": "a352e6fea74a",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Who pays when your AI agent makes a wrong purchase?",
-     "body": "Indian fintech companies are building AI agents that can buy things for you. But the government is worried about who is responsible if they make mistakes. So MeitY is asking how to assign blame when AI acts without permission. The proposal includes keeping logs and requiring human approval for big actions. This is hard because many companies help build the AI system together. So clarity is needed to protect users from unauthorized digital transactions. The goal is to create rules that let AI shop safely without chaos.",
-     "aha": "As AI agents start spending money, the legal gap of who is liable for their errors becomes a major business risk.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-     "published": "2026-12-24T15:28:40.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "5c4e5b1fecc9",
-     "topic": "Health",
-     "emoji": "🌾",
-     "headline": "How does eating fiber actually lower your blood pressure?",
-     "body": "Doctors know fiber helps blood pressure, but they did not know why. So researchers looked at how gut bacteria digest that fiber. They found that this digestion creates acidity in the large intestine. But killer T cells have sensors that detect this specific acidity level. So these immune cells use that signal to reduce harmful inflammation. This means your gut acidity directly tells your immune system what to do. The finding explains why a high-fiber diet protects your heart and kidneys.",
-     "aha": "The link between diet and heart health is not just about nutrients, but about how gut acidity talks to your immune system.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-     "published": "2026-12-24T14:22:59.000Z",
-     "readSec": 34
-    },
-    {
-     "id": "cc8142a386f6",
-     "topic": "Science",
-     "emoji": "🐒",
-     "headline": "Do baboons choose hard tasks just for the joy of learning?",
-     "body": "Scientists wondered if baboons learn for fun or just for food rewards. So they gave the monkeys a choice between easy and hard tasks. Most baboons picked the easy way to get food quickly. But two specific monkeys kept choosing the much harder challenges. So their motivation seemed to be the challenge itself, not just the prize. This suggests that the pleasure of learning might exist in non-humans too. The study hints that curiosity for its own sake is not just a human trait.",
-     "aha": "While most animals act for survival, these baboons suggest that the intrinsic reward of mastering a skill might be a shared primate trait.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-     "published": "2026-12-24T10:24:55.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "875662682458",
-     "topic": "Society",
-     "emoji": "💔",
-     "headline": "Which masculine norm hurts women's relationship happiness the most?",
-     "body": "Researchers studied how traditional masculine norms affect women's relationship satisfaction. They found that a partner's interest in casual sex was the worst factor. So women felt less happy when their partners followed this specific norm. This often led women to hide their feelings to avoid conflict. So they felt they had less power in making shared decisions. The study shows that these dynamics directly lower relationship satisfaction. Understanding this helps explain why some partnerships feel unbalanced for women.",
-     "aha": "It is not just about control or aggression, but specifically the emphasis on casual sex that strongly predicts women's dissatisfaction.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/of-five-masculine-norms-one-stood-out-in-womens-dating-dissatisfaction/",
-     "published": "2026-12-24T15:00:27.000Z",
-     "readSec": 32
-    }
-   ],
-   "rabbit": {
-    "id": "b6611503e1dd",
-    "topic": "Business",
-    "emoji": "⚖️",
-    "title": "Did Meta intentionally design AI to kill publisher traffic?",
-    "body": "A lawsuit filing reveals Meta employees knew their AI would hurt publishers. One employee admitted the company benefits without sharing the profits. So the AI was built to keep users on Meta's platform. This raises serious questions about the ethics of training on copyrighted content.",
-    "dig": [
-     {
-      "q": "What is agentic commerce liability?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20agentic%20commerce%20liability%3F"
-     },
-     {
-      "q": "How does AI affect book sales?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20affect%20book%20sales%3F"
-     },
-     {
-      "q": "Who owns AI-generated answers?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20owns%20AI-generated%20answers%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-   },
-   "try": {
-    "id": "d5adf9363dfa",
-    "name": "MeitY Consultation",
-    "emoji": "📝",
-    "what": "This is a government paper seeking views on AI agent rules. It proposes safeguards like action logs and human approval for payments.",
-    "why": "It offers a rare look at how India is trying to regulate the future of AI shopping.",
-    "url": "https://github.com/erfanzar/inferrex",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-26T14:24:14.339Z"
+ "updated": "2026-12-26T17:17:17.840Z"
 }
