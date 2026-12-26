@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-26T19:36:52.576Z",
+   "stories": [
+    {
+     "id": "2cecd07f7aaf",
+     "topic": "Math",
+     "emoji": "🧠",
+     "headline": "AI proved a math mystery, but humans cannot check it.",
+     "body": "A mathematician used AI to solve a famous century-old puzzle. But the proof is too complex for any human to verify. So experts are unsure if the answer is actually correct. The AI found a path that no person could see. This creates a new problem: who trusts the machine? Math relies on proof, but now proof is opaque. We may solve mysteries faster, but we lose understanding.",
+     "aha": "Solving a problem is not the same as understanding it; AI can find answers humans cannot verify.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+     "published": "2026-12-26T17:47:54.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "1a485c7564cc",
+     "topic": "Health",
+     "emoji": "🧹",
+     "headline": "Star-shaped brain cells might clean up Alzheimer's plaques naturally.",
+     "body": "Alzheimer's disease fills the brain with sticky protein plaques. Doctors usually focus on neurons, but support cells matter too. Researchers found that boosting one protein helps these cells work. So the support cells started eating the bad plaques. This kept the mice's memories sharp and healthy. The brain already has a cleanup crew we ignored. Activating this crew could be a new treatment path.",
+     "aha": "The brain’s support cells, not just neurons, hold the key to clearing out disease-causing waste.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+     "published": "2026-12-21T12:31:27.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "9061e6ea954d",
+     "topic": "Science",
+     "emoji": "❤️",
+     "headline": "Why your heart beats forever but cannot heal itself.",
+     "body": "Your heart beats constantly to keep you alive. But this constant motion stops the cells from repairing damage. Scientists found that beating breaks down the cell's repair tools. So when the heart stops moving, it can start dividing. This means the heart chooses function over self-repair. The very thing that saves us also hurts us. Understanding this trade-off could help us fix heart damage.",
+     "aha": "The heart’s inability to heal is not a flaw, but a biological choice to prioritize constant beating.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+     "published": "2026-12-26T12:50:01.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "a04bfbf90379",
+     "topic": "Mind",
+     "emoji": "🧬",
+     "headline": "Do matching DNA copies make people less curious?",
+     "body": "People inherit half their DNA from each parent. Sometimes, they inherit matching copies from both sides. Research shows this matching DNA links to lower curiosity. So these people may be less open to new ideas. This happens because hidden genes only show with matching pairs. It suggests our personality has a subtle genetic root. Openness may be a trade-off against mental stability.",
+     "aha": "Personality traits like curiosity are not just habits; they may be shaped by hidden genetic patterns.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/traces-of-distant-inbreeding-in-dna-linked-to-a-less-open-personality/",
+     "published": "2026-12-26T19:00:53.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "781ae047c347",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "India's AI market will boom, but money misses the mark.",
+     "body": "India's business AI market is set to grow massively. Investors love the idea of industry-specific AI tools. But these startups only got a small slice of funding. So most money goes to general AI, not specific ones. Companies need AI to cut costs, not just impress users. Banking and healthcare are the first to adopt these tools. The gap between hype and real investment is widening.",
+     "aha": "Investors are betting on specific AI solutions, but the money is still flowing to general platforms.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+     "published": "2026-12-26T17:48:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "fc534ba56ed3",
+    "topic": "Science",
+    "emoji": "🤔",
+    "title": "What is consciousness actually for in evolution?",
+    "body": "Scientists still cannot explain why consciousness exists. We know how brains look, but not their purpose. A new theory looks at evolution, not just anatomy. It asks why natural selection would create awareness.",
+    "dig": [
+     {
+      "q": "Does consciousness help animals survive better?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20consciousness%20help%20animals%20survive%20better%3F"
+     },
+     {
+      "q": "Can machines ever become conscious?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20machines%20ever%20become%20conscious%3F"
+     },
+     {
+      "q": "Is awareness a side effect of thinking?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20awareness%20a%20side%20effect%20of%20thinking%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious"
+   },
+   "try": {
+    "id": "b7567f1e9e3a",
+    "name": "No specific tool provided",
+    "emoji": "❓",
+    "what": "No specific website or app was included in the input. Please provide a tool name or description to generate a card.",
+    "why": "Cannot determine usefulness without a specific tool description.",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-26T17:17:17.840Z",
    "stories": [
     {
@@ -648,104 +745,7 @@
     "url": "https://wikimile.com/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-24T20:49:01.926Z",
-   "stories": [
-    {
-     "id": "6e5d216c4b12",
-     "topic": "Business",
-     "emoji": "🤖",
-     "headline": "Why India's robot brain is missing from the funding map",
-     "body": "India’s physical AI market is set to grow to eight billion dollars soon. But most startup money goes only to drones and warehouse robots. So the core tech like AI models and chips gets almost no cash. This leaves Indian firms stuck just assembling machines for others. Experts say building the software could give startups a bigger role. Yet data and hardware shortages make that path very difficult. The gap means India may miss its chance to lead the industry.",
-     "aha": "Money flows to visible robots, but the invisible software is what actually controls them.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-     "published": "2026-12-24T16:19:02.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "552ab63d30cc",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "Can gut bacteria really reverse memory loss in older mice?",
-     "body": "Scientists found that aging changes the bacteria living in the gut. These changes trigger inflammation that blocks signals to the brain. So the brain struggles to form new memories or navigate spaces. But activating the vagus nerve restored the connection between gut and brain. The older mice then remembered objects and mazes like young ones. This suggests memory decline is not just a brain problem. It shows the gut acts as a remote control for cognitive health.",
-     "aha": "You’d think memory loss is purely a brain issue, but gut health might be the switch.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-     "published": "2026-12-24T05:33:48.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "06360888b301",
-     "topic": "Mind",
-     "emoji": "🛹",
-     "headline": "How does risk change what a skateboarder actually sees?",
-     "body": "Skateboarders see plazas and handrails differently than other people do. Their perception is shaped by their body and the environment. Risk plays a key role in how they process visual info. This changes how they understand the world around them.",
-     "aha": "Your body’s relationship with danger literally reshapes what your eyes report to your brain.",
-     "source": "Psyche",
-     "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
-     "published": "2026-12-24T11:00:00.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "2e882446d967",
-     "topic": "Wow",
-     "emoji": "🐸",
-     "headline": "Why does this frog's skin change color with the angle?",
-     "body": "An Australian frog hides a secret in its inner thigh skin. The color shifts from blue to green depending on the view angle. This optical effect is called iridescence and is rare in frogs. Scientists think it helps startle predators when the frog leaps. The sudden flash of color distracts animals that might attack. This discovery challenges old ideas about how frogs make blue. It shows nature still has many hidden tricks we have not found.",
-     "aha": "The frog’s blue is not a pigment but a light trick that doubles as a defense.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-     "published": "2026-12-18T04:27:59.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "0fec22598063",
-     "topic": "Math",
-     "emoji": "⚖️",
-     "headline": "Is free solo climbing really riskier than juggling dynamite?",
-     "body": "Standard risk theory says danger depends on the chance of failure. Juggling dynamite seems high risk because you might get blown up. But climbing a cliff without ropes has a tiny chance of death. So by the numbers, the climber is actually taking less risk. However, the climber’s feat feels far more terrifying to watch. This gap shows that probability alone does not capture true risk. We need a new way to measure what makes life feel dangerous.",
-     "aha": "Low probability doesn't mean low fear; the stakes of the outcome matter more than the odds.",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
-     "published": "2026-12-24T11:00:00.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "d2c971e2d32c",
-    "topic": "Science",
-    "emoji": "🌌",
-    "title": "Why do experts disagree on what life actually is?",
-    "body": "Big Think asked scientists and philosophers the same question for a year. They gave very different answers about the nature of existence. Some see life as a puzzle we will never fully solve. The disagreement shows how deep and personal the question is.",
-    "dig": [
-     {
-      "q": "What is the oldest definition of life?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20oldest%20definition%20of%20life%3F"
-     },
-     {
-      "q": "Can machines be considered alive?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20machines%20be%20considered%20alive%3F"
-     },
-     {
-      "q": "Why is life so hard to define?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20life%20so%20hard%20to%20define%3F"
-     }
-    ],
-    "source": "Big Think",
-    "url": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life/"
-   },
-   "try": {
-    "id": "bbf1ec20da1c",
-    "name": "Rarewords",
-    "emoji": "📝",
-    "what": "It is a daily game where you find rare words for five prompts. You have 45 seconds per prompt to beat other players' answers. Your score depends on how uncommon your chosen word is.",
-    "why": "It turns vocabulary into a competitive puzzle where obscurity wins.",
-    "url": "https://pzlgames.com/games/rarewords/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-26T17:17:17.840Z"
+ "updated": "2026-12-26T19:36:52.576Z"
 }
