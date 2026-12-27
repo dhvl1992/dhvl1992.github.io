@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-27T06:09:08.462Z",
+   "stories": [
+    {
+     "id": "b8e39b4e9506",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "How a cab loan default threatens an electric bike stock?",
+     "body": "Ola Cabs missed a huge loan payment recently. Lenders now want cash back quickly to feel safe. The company has little cash left to pay them. So they may sell shares in Ola Electric instead. That stock is already trading very low right now. Selling more shares could make the price drop further. This shows how one company's debt hurts its sister firm.",
+     "aha": "You'd think separate companies are safe, but shared owners can turn one debt crisis into a stock market crash for both.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+     "published": "2026-12-27T01:30:35.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "25f0e9f3e1cd",
+     "topic": "Money",
+     "emoji": "🔓",
+     "headline": "How hackers stole money through a third-party software vendor?",
+     "body": "Jio Payments Bank lost crores in a cyber fraud. Hackers did not break into the bank directly. They hacked a software provider handling agent transactions. This allowed 110 unauthorized transfers to leave the system. Bank staff detected the issue and shut the system down. Police froze some money but are still tracing the rest. This highlights how weak links in third-party systems cause big breaches.",
+     "aha": "Securing your own front door is useless if the plumber’s tools are left unlocked in the hallway.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+     "published": "2026-12-27T00:47:07.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "aacb0e1a3099",
+     "topic": "Mind",
+     "emoji": "😌",
+     "headline": "Why does gentle parenting leave parents exhausted and drained?",
+     "body": "Gentle parenting is popular but hard to define clearly. Researchers surveyed over one hundred parents about their methods. Many described their own parents as confrontational and reactive. They wanted to do the opposite for their children. This constant self-monitoring takes a lot of mental effort. The study suggests the style is exhausting for the parent. It matters because it shows parenting styles have hidden costs.",
+     "aha": "The goal to be different from your parents can become a exhausting mental marathon rather than a peaceful journey.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/gentle-parenting-can-be-really-hard-on-parents-according-to-psychology/",
+     "published": "2026-12-27T01:00:53.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "11e67c3b8fe8",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "Which specific neurons trigger the release of breast milk?",
+     "body": "Scientists finally identified the neurons that trigger milk release. These neurons are located in the nipple area. They sense when a baby is suckling on the nipple. This signal tells the body to start producing milk. Understanding this helps explain why some people cannot breastfeed well. It could lead to better medical support for new parents.",
+     "aha": "A tiny patch of skin holds the biological switch that determines whether feeding is possible or not.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-24T13:00:00.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "c1091c55604d",
+     "topic": "Communication & Persuasion",
+     "emoji": "🎭",
+     "headline": "Why does the founder myth protect CEOs from rules?",
+     "body": "Jensen Huang returned to lead Nvidia after resigning. He faced scandal but was welcomed back as a hero. Other tech leaders supported him because he is the founder. Silicon Valley treats founders as almost sacred figures. This myth says the genius started it all in a garage. It creates a culture where rules do not apply to them. This allows bad behavior to be ignored for the sake of innovation.",
+     "aha": "Calling someone a 'founder' acts like a shield, letting them break social rules that would fire a regular CEO.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "published": "2026-12-25T12:00:00.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "fc534ba56ed3",
+    "topic": "Mind",
+    "emoji": "👁️",
+    "title": "What is the actual function of human consciousness?",
+    "body": "Scientists still lack a clear explanation for consciousness. We do not know why it evolved in humans. A new theory looks away from brain anatomy. It focuses on how consciousness helps us survive socially.",
+    "dig": [
+     {
+      "q": "Does consciousness help us predict others?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20consciousness%20help%20us%20predict%20others%3F"
+     },
+     {
+      "q": "Why did consciousness evolve in primates?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20consciousness%20evolve%20in%20primates%3F"
+     },
+     {
+      "q": "Can we measure consciousness objectively?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20measure%20consciousness%20objectively%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious"
+   },
+   "try": {
+    "id": "55bfb22fc7ec",
+    "name": "Pirate Context Protocol",
+    "emoji": "🏴‍☠",
+    "what": "It is an open protocol for AI agents to use apps. You give agents read or write access via simple links.",
+    "why": "It lets you easily test how AI agents interact with your data safely.",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-26T19:36:52.576Z",
    "stories": [
     {
@@ -648,104 +745,7 @@
     "url": "https://adam.am/saysans/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-25T06:37:01.616Z",
-   "stories": [
-    {
-     "id": "ef080b5efb91",
-     "topic": "Ethics",
-     "emoji": "⚖️",
-     "headline": "Did Meta knowingly starve publishers of traffic?",
-     "body": "A lawsuit revealed Meta employees knew their AI hurt websites. One admitted they used content without sharing the money. Another said they were removing websites from the middle. So, they designed answers to stop users clicking links. Internal tests showed almost no external citations were shared. This meant publishers lost traffic and book sales dropped sharply. The system prioritized user convenience over publisher income.",
-     "aha": "You'd think AI helps everyone, but Meta’s design choice directly traded publisher revenue for user convenience.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "published": "2026-12-24T13:08:03.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "bee62fe80457",
-     "topic": "Society",
-     "emoji": "👧",
-     "headline": "Why 'for girls' labels can backfire badly",
-     "body": "Researchers found that mentioning gender in messages can hurt. Labels like 'for girls' imply girls usually do not code. So, adults inferred that girls have lower ability. But, using a specific name like 'Joan' worked better. Names made people feel their own group was active. Generic labels wiped out those positive feelings completely. This shows inclusion language needs careful, precise wording.",
-     "aha": "Highlighting a group to include them can accidentally signal that the group is the exception, not the norm.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/the-surprising-reason-for-girls-programs-can-make-people-think-an-activity-is-really-for-boys/",
-     "published": "2026-12-24T21:00:53.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "f75e66bce29c",
-     "topic": "Mind",
-     "emoji": "🎅",
-     "headline": "Is Santa Claus really just your parents?",
-     "body": "Modern people think knowing parents fill stockings disproves Santa. But, this view misses the deeper historical truth. Saint Nicholas lived seventeen centuries ago in history. His spirit still moves adults to give secretly. They sneak around at night to share possessions. They refuse credit for their own generosity. So, the myth survives through human kindness.",
-     "aha": "Santa is not a fake, but a cultural engine that turns ordinary parents into selfless, anonymous givers.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
-     "published": "2026-12-24T12:18:17.000Z",
-     "readSec": 24
-    },
-    {
-     "id": "0906188ab5b1",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "Why Canadians are rushing to withdraw cash",
-     "body": "Ottawa warned citizens to keep cash on hand. This followed fears about cyber-attacks on banking. So, demand for physical money surged suddenly. Banks ran short of small notes at branches. Some customers were turned away or limited. Experts compared it to stocking food for outages. But, keeping too much cash risks theft at home.",
-     "aha": "Digital convenience creates a hidden vulnerability: when systems fail, physical cash becomes the only reliable backup.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T19:16:27.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "56a29d05764b",
-     "topic": "Tech",
-     "emoji": "🌳",
-     "headline": "How to make wood stronger than aluminum",
-     "body": "Scientists found a way to transform ordinary wood. They used chemicals to remove weak parts of wood. This process densifies the remaining cellulose structure. So, the material became strong and transparent. It is now flexible and rivals aluminum strength. The team used balsa wood for this film. This offers a sustainable alternative to plastics.",
-     "aha": "Wood’s weakness is its empty space; removing that space reveals a material stronger than metal.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-     "published": "2026-12-23T17:27:40.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "1e78eb8af3c1",
-    "topic": "AI",
-    "emoji": "🤯",
-    "title": "Why AI causes extreme future shock",
-    "body": "AI is racing ahead of our regulation speed. Some use it to save family time. Others fear it risks our lives. Past innovation cycles offer some reassurance.",
-    "dig": [
-     {
-      "q": "How did past tech shocks resolve?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20past%20tech%20shocks%20resolve%3F"
-     },
-     {
-      "q": "What are AI's immediate harms?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20are%20AI's%20immediate%20harms%3F"
-     },
-     {
-      "q": "Can regulation catch up to AI?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20regulation%20catch%20up%20to%20AI%3F"
-     }
-    ],
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-   },
-   "try": {
-    "id": "0394074aeec3",
-    "name": "Wikimile",
-    "emoji": "📍",
-    "what": "It is a walking game that turns Wikipedia places into cards. You must physically go to a location to open its card.",
-    "why": "It turns your daily walk into a treasure hunt for local history and stories.",
-    "url": "https://wikimile.com/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-26T19:36:52.576Z"
+ "updated": "2026-12-27T06:09:08.462Z"
 }
