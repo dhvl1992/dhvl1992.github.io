@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-28T21:57:49.564Z",
+   "stories": [
+    {
+     "id": "f7d0b438f407",
+     "topic": "AI",
+     "emoji": "🕵️",
+     "headline": "How AI found a hidden Shakespeare lawsuit",
+     "body": "Shakespeare was in debt during a deadly plague outbreak. But a specific court record about this debt was missing. So historians searched archives for clues about his early life. Then A.I. tools scanned old documents for them. The machine found a lawsuit from 1593 quickly. It had been hiding in plain sight for years. Now this record sheds new light on his career.",
+     "aha": "Old archives are not just dusty paper; they are datasets waiting for the right search engine to unlock them.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+     "published": "2026-12-28T13:00:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "c7432ebaf234",
+     "topic": "Business",
+     "emoji": "🚀",
+     "headline": "Can startups survive when giants copy them?",
+     "body": "Founders fear big AI labs will wipe out their apps. But some startups succeeded even in crowded markets. So experts say focus beats fighting the giants. Startups win by executing better and moving faster. Big companies spread their attention too thin. Thus, you can thrive even if they enter. Success comes from a singular, sharp focus.",
+     "aha": "You'd think big tech would crush small players, but their broad focus actually leaves room for specialists to win.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "published": "2026-12-28T20:33:01.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "51336362456b",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Why being inconsistent might help your brain",
+     "body": "Most people think consistency is always a virtue. But research suggests variability has surprising benefits. So changing your routine boosts adaptability. Stepping away from problems also sparks creativity. Alternating tasks improves learning and memory too. Thus, rigid schedules can actually limit growth. Flexibility helps you handle new challenges better.",
+     "aha": "Rigid routines feel safe, but your brain actually learns and creates better when you break your own patterns.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent/",
+     "published": "2026-12-28T16:00:00.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "43b65cd831d3",
+     "topic": "Science",
+     "emoji": "🎧",
+     "headline": "Do white and pink noises help sleep?",
+     "body": "Many people use white noise to fall asleep. Recent research shows promise for pink noise too. It may help treat conditions like Alzheimer’s. But these sounds can also do harm. Understanding the effect on your brain matters. Choosing the right type is key. Science is still exploring these colored sounds.",
+     "aha": "Noise is not just background static; specific frequencies can actually rewire how your brain processes sleep and memory.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-28T09:00:00.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "997d738926e0",
+     "topic": "Wow",
+     "emoji": "🌌",
+     "headline": "How many black holes hide in space?",
+     "body": "Scientists used to guess how many black holes exist. But new gravitational wave data changed everything. Detectors found hundreds of merging black holes. This gave us a real cosmic census. Estimates now show 40 quintillion black holes. That is one to two percent of stars. Most black holes are smaller than we thought.",
+     "aha": "The universe is far more crowded with black holes than we imagined, and they make up a tiny slice of cosmic energy.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/",
+     "published": "2026-12-28T07:00:00.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "51941fe422c7",
+    "topic": "AI",
+    "emoji": "🎲",
+    "title": "Can a word game control AI growth?",
+    "body": "Researchers use a measure called perplexity to track AI. It checks how well models predict the next word. But two different models can have the same score. So this tool might not catch real capability jumps.",
+    "dig": [
+     {
+      "q": "What is AI perplexity exactly?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20AI%20perplexity%20exactly%3F"
+     },
+     {
+      "q": "Why did OpenAI propose this limit?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20OpenAI%20propose%20this%20limit%3F"
+     },
+     {
+      "q": "Can AI safety be measured simply?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20safety%20be%20measured%20simply%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+   },
+   "try": {
+    "id": "267664bdf588",
+    "name": "N/A",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a tool name and description to generate this card.",
+    "why": "Cannot determine usefulness without a specific tool description.",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-28T18:03:04.858Z",
    "stories": [
     {
@@ -545,104 +642,7 @@
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-26T19:36:52.576Z",
-   "stories": [
-    {
-     "id": "2cecd07f7aaf",
-     "topic": "Math",
-     "emoji": "🧠",
-     "headline": "AI proved a math mystery, but humans cannot check it.",
-     "body": "A mathematician used AI to solve a famous century-old puzzle. But the proof is too complex for any human to verify. So experts are unsure if the answer is actually correct. The AI found a path that no person could see. This creates a new problem: who trusts the machine? Math relies on proof, but now proof is opaque. We may solve mysteries faster, but we lose understanding.",
-     "aha": "Solving a problem is not the same as understanding it; AI can find answers humans cannot verify.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-     "published": "2026-12-26T17:47:54.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "1a485c7564cc",
-     "topic": "Health",
-     "emoji": "🧹",
-     "headline": "Star-shaped brain cells might clean up Alzheimer's plaques naturally.",
-     "body": "Alzheimer's disease fills the brain with sticky protein plaques. Doctors usually focus on neurons, but support cells matter too. Researchers found that boosting one protein helps these cells work. So the support cells started eating the bad plaques. This kept the mice's memories sharp and healthy. The brain already has a cleanup crew we ignored. Activating this crew could be a new treatment path.",
-     "aha": "The brain’s support cells, not just neurons, hold the key to clearing out disease-causing waste.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-     "published": "2026-12-21T12:31:27.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "9061e6ea954d",
-     "topic": "Science",
-     "emoji": "❤️",
-     "headline": "Why your heart beats forever but cannot heal itself.",
-     "body": "Your heart beats constantly to keep you alive. But this constant motion stops the cells from repairing damage. Scientists found that beating breaks down the cell's repair tools. So when the heart stops moving, it can start dividing. This means the heart chooses function over self-repair. The very thing that saves us also hurts us. Understanding this trade-off could help us fix heart damage.",
-     "aha": "The heart’s inability to heal is not a flaw, but a biological choice to prioritize constant beating.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-     "published": "2026-12-26T12:50:01.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "a04bfbf90379",
-     "topic": "Mind",
-     "emoji": "🧬",
-     "headline": "Do matching DNA copies make people less curious?",
-     "body": "People inherit half their DNA from each parent. Sometimes, they inherit matching copies from both sides. Research shows this matching DNA links to lower curiosity. So these people may be less open to new ideas. This happens because hidden genes only show with matching pairs. It suggests our personality has a subtle genetic root. Openness may be a trade-off against mental stability.",
-     "aha": "Personality traits like curiosity are not just habits; they may be shaped by hidden genetic patterns.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/traces-of-distant-inbreeding-in-dna-linked-to-a-less-open-personality/",
-     "published": "2026-12-26T19:00:53.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "781ae047c347",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "India's AI market will boom, but money misses the mark.",
-     "body": "India's business AI market is set to grow massively. Investors love the idea of industry-specific AI tools. But these startups only got a small slice of funding. So most money goes to general AI, not specific ones. Companies need AI to cut costs, not just impress users. Banking and healthcare are the first to adopt these tools. The gap between hype and real investment is widening.",
-     "aha": "Investors are betting on specific AI solutions, but the money is still flowing to general platforms.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
-     "published": "2026-12-26T17:48:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "fc534ba56ed3",
-    "topic": "Science",
-    "emoji": "🤔",
-    "title": "What is consciousness actually for in evolution?",
-    "body": "Scientists still cannot explain why consciousness exists. We know how brains look, but not their purpose. A new theory looks at evolution, not just anatomy. It asks why natural selection would create awareness.",
-    "dig": [
-     {
-      "q": "Does consciousness help animals survive better?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20consciousness%20help%20animals%20survive%20better%3F"
-     },
-     {
-      "q": "Can machines ever become conscious?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20machines%20ever%20become%20conscious%3F"
-     },
-     {
-      "q": "Is awareness a side effect of thinking?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20awareness%20a%20side%20effect%20of%20thinking%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious"
-   },
-   "try": {
-    "id": "b7567f1e9e3a",
-    "name": "No specific tool provided",
-    "emoji": "❓",
-    "what": "No specific website or app was included in the input. Please provide a tool name or description to generate a card.",
-    "why": "Cannot determine usefulness without a specific tool description.",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-28T18:03:04.858Z"
+ "updated": "2026-12-28T21:57:49.564Z"
 }
