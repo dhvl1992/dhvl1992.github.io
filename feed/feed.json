@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-29T07:30:02.216Z",
+   "stories": [
+    {
+     "id": "0719de06a874",
+     "topic": "Mind",
+     "emoji": "🎯",
+     "headline": "Why action beats avoidance for New Year's goals",
+     "body": "People often fail to keep resolutions made in January. But a study found doing something works better than stopping something. So researchers asked 1,000 adults to track their yearly goals. They noticed active goals like exercise had higher success rates. The team also tested if outside coaching helped people persist. Surprisingly, extra support did not make a significant difference. This suggests focusing on adding positive habits matters most.",
+     "aha": "You'd think professional coaching guarantees success, but simply framing goals as actions works better.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
+     "published": "2026-12-28T23:30:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "de90ef4f71e5",
+     "topic": "Mind",
+     "emoji": "⚖️",
+     "headline": "Why narcissists keep score in close relationships",
+     "body": "Most people give unconditional care to their closest partners. But some individuals keep a strict mental tally of favors. New research links this scorekeeping mindset to narcissism traits. The study surveyed 452 adults about their romantic relationship styles. They found narcissism drives people to monitor what they receive. This defensive strategy protects them from feeling vulnerable or exploited. So close bonds become transactions for those with high narcissism.",
+     "aha": "Scorekeeping in love is not about greed; it is a defensive shield against emotional vulnerability.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/why-some-people-keep-score-even-in-their-closest-relationships/",
+     "published": "2026-12-28T21:00:15.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "a4f8abe55cb7",
+     "topic": "Money",
+     "emoji": "💸",
+     "headline": "How rising costs push families into debt",
+     "body": "Rising living costs are pushing more households into financial trouble. Charities in Guernsey saw a sharp jump in debt advice seekers. One charity shop sold far more items than last November. In Jersey, support groups report record numbers of struggling clients. They simply do not have enough money for everyone. Experts warn festive spending and energy bills make it worse. So early advice is crucial to prevent deeper financial ruin.",
+     "aha": "Charity shops are becoming lifelines for basic needs, not just places for second-hand goods.",
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T06:28:44.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "ee26c59755b2",
+     "topic": "Communication & Persuasion",
+     "emoji": "🎬",
+     "headline": "How video essays became the new written word",
+     "body": "Video essays started as a niche hobby in 2014. But they now rival written essays in popularity online. Early creators watched Orson Welles to learn film structure. They realized video essays are films, not just talking heads. This approach uses visual storytelling to explain complex ideas. So the format appeals to viewers with shorter attention spans. It has become a dominant way to share intellectual content.",
+     "aha": "The best video essays are structured like movies, not lectures, which keeps viewers engaged.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/high-culture/the-video-essay/",
+     "published": "2026-12-27T16:00:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "05ac9c647981",
+     "topic": "Business",
+     "emoji": "🏗️",
+     "headline": "How L&T and NVIDIA are building AI power",
+     "body": "India needs massive computing power for artificial intelligence models. L&T is planning a huge facility to provide this capacity. NVIDIA invested money to take a small stake in the project. The facility will combine cloud services with managed software. It aims to serve both Indian and global AI developers. This move aligns with national goals for digital infrastructure. So India gains a major hub for training AI models.",
+     "aha": "This is not just a data center; it is a strategic move to make India a global AI hub.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+     "published": "2026-12-29T06:54:14.000Z",
+     "readSec": 29
+    }
+   ],
+   "rabbit": {
+    "id": "bd74f2f3d6a6",
+    "topic": "Science",
+    "emoji": "🐦",
+    "title": "Why canaries detected toxic gas in mines",
+    "body": "Canaries were used in mines to detect deadly gases. Their unique lungs make them sensitive to carbon monoxide. They would show symptoms before humans noticed danger. Electronic sensors eventually replaced these live warning birds.",
+    "dig": [
+     {
+      "q": "How do canary lungs differ from humans?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20canary%20lungs%20differ%20from%20humans%3F"
+     },
+     {
+      "q": "Did canaries always survive mine accidents?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Did%20canaries%20always%20survive%20mine%20accidents%3F"
+     },
+     {
+      "q": "Who first suggested using birds in mines?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20first%20suggested%20using%20birds%20in%20mines%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959/"
+   },
+   "try": {
+    "id": "fa3cecd4808a",
+    "name": "Yacht Simulator",
+    "emoji": "⛵",
+    "what": "This tool teaches you how to crew and skipper a yacht. It combines theory lessons with 3D simulated exercises.",
+    "why": "It lets you practice sailing skills safely in a virtual environment.",
+    "url": "https://yacht-simulator.up.railway.app",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-29T00:18:22.432Z",
    "stories": [
     {
@@ -633,104 +730,7 @@
     "source": "MIT Technology Review",
     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
    }
-  },
-  {
-   "at": "2026-12-27T06:09:08.462Z",
-   "stories": [
-    {
-     "id": "b8e39b4e9506",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "How a cab loan default threatens an electric bike stock?",
-     "body": "Ola Cabs missed a huge loan payment recently. Lenders now want cash back quickly to feel safe. The company has little cash left to pay them. So they may sell shares in Ola Electric instead. That stock is already trading very low right now. Selling more shares could make the price drop further. This shows how one company's debt hurts its sister firm.",
-     "aha": "You'd think separate companies are safe, but shared owners can turn one debt crisis into a stock market crash for both.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-     "published": "2026-12-27T01:30:35.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "25f0e9f3e1cd",
-     "topic": "Money",
-     "emoji": "🔓",
-     "headline": "How hackers stole money through a third-party software vendor?",
-     "body": "Jio Payments Bank lost crores in a cyber fraud. Hackers did not break into the bank directly. They hacked a software provider handling agent transactions. This allowed 110 unauthorized transfers to leave the system. Bank staff detected the issue and shut the system down. Police froze some money but are still tracing the rest. This highlights how weak links in third-party systems cause big breaches.",
-     "aha": "Securing your own front door is useless if the plumber’s tools are left unlocked in the hallway.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
-     "published": "2026-12-27T00:47:07.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "aacb0e1a3099",
-     "topic": "Mind",
-     "emoji": "😌",
-     "headline": "Why does gentle parenting leave parents exhausted and drained?",
-     "body": "Gentle parenting is popular but hard to define clearly. Researchers surveyed over one hundred parents about their methods. Many described their own parents as confrontational and reactive. They wanted to do the opposite for their children. This constant self-monitoring takes a lot of mental effort. The study suggests the style is exhausting for the parent. It matters because it shows parenting styles have hidden costs.",
-     "aha": "The goal to be different from your parents can become a exhausting mental marathon rather than a peaceful journey.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/gentle-parenting-can-be-really-hard-on-parents-according-to-psychology/",
-     "published": "2026-12-27T01:00:53.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "11e67c3b8fe8",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "Which specific neurons trigger the release of breast milk?",
-     "body": "Scientists finally identified the neurons that trigger milk release. These neurons are located in the nipple area. They sense when a baby is suckling on the nipple. This signal tells the body to start producing milk. Understanding this helps explain why some people cannot breastfeed well. It could lead to better medical support for new parents.",
-     "aha": "A tiny patch of skin holds the biological switch that determines whether feeding is possible or not.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-24T13:00:00.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "c1091c55604d",
-     "topic": "Communication & Persuasion",
-     "emoji": "🎭",
-     "headline": "Why does the founder myth protect CEOs from rules?",
-     "body": "Jensen Huang returned to lead Nvidia after resigning. He faced scandal but was welcomed back as a hero. Other tech leaders supported him because he is the founder. Silicon Valley treats founders as almost sacred figures. This myth says the genius started it all in a garage. It creates a culture where rules do not apply to them. This allows bad behavior to be ignored for the sake of innovation.",
-     "aha": "Calling someone a 'founder' acts like a shield, letting them break social rules that would fire a regular CEO.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-     "published": "2026-12-25T12:00:00.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "fc534ba56ed3",
-    "topic": "Mind",
-    "emoji": "👁️",
-    "title": "What is the actual function of human consciousness?",
-    "body": "Scientists still lack a clear explanation for consciousness. We do not know why it evolved in humans. A new theory looks away from brain anatomy. It focuses on how consciousness helps us survive socially.",
-    "dig": [
-     {
-      "q": "Does consciousness help us predict others?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Does%20consciousness%20help%20us%20predict%20others%3F"
-     },
-     {
-      "q": "Why did consciousness evolve in primates?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20consciousness%20evolve%20in%20primates%3F"
-     },
-     {
-      "q": "Can we measure consciousness objectively?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20measure%20consciousness%20objectively%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious"
-   },
-   "try": {
-    "id": "55bfb22fc7ec",
-    "name": "Pirate Context Protocol",
-    "emoji": "🏴‍☠",
-    "what": "It is an open protocol for AI agents to use apps. You give agents read or write access via simple links.",
-    "why": "It lets you easily test how AI agents interact with your data safely.",
-    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-29T00:18:22.432Z"
+ "updated": "2026-12-29T07:30:02.216Z"
 }
