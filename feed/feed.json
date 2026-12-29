@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-29T00:18:22.432Z",
+   "stories": [
+    {
+     "id": "10144059f4e9",
+     "topic": "Business",
+     "emoji": "💰",
+     "headline": "How will KleeNest turn seed money into four‑fold growth?",
+     "body": "KleeNest wanted to reach more families but lacked funds for big marketing. So investors gave $2.4 million, letting them boost brand building and research. But they still need to convince shoppers to try plant‑based cleaners. So they expanded onto many e‑commerce platforms, widening access. But they aim for 4× revenue growth without revealing current sales. So they target 2 crore families, ten times their present reach. Thus, success hinges on converting new users while keeping product quality.",
+     "aha": "Scaling fast requires more than money; convincing millions to switch habits is the real hurdle.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+     "published": "2026-12-28T12:39:12.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "8403b04b5556",
+     "topic": "Tech",
+     "emoji": "⚖️",
+     "headline": "Why is India questioning Meta’s automated content bans?",
+     "body": "Meta automatically removed millions of posts, sparking government alarm. So MeitY demanded a timeline for fixing the over‑zealous filters. But Meta blamed a glitch and promised extra checks on high‑profile accounts. So the ministry summoned executives, seeking accountability for future takedowns.",
+     "aha": "Automated tools can cut harmful content, yet unchecked they risk silencing legitimate speech.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
+     "published": "2026-12-28T14:18:34.000Z",
+     "readSec": 20
+    },
+    {
+     "id": "ae65ca36e93e",
+     "topic": "Health",
+     "emoji": "🦠",
+     "headline": "How does vitamin D affect cancer deaths for the deficient?",
+     "body": "Researchers noticed low vitamin D linked to higher cancer mortality. So they examined UK data and found most trial participants already had enough vitamin D. But those truly deficient showed far higher death rates. So boosting deficient levels could cut deaths by about 13 percent, while extra vitamin D helped no one else.",
+     "aha": "Supplementing only helps when it corrects a shortage, not when levels are already sufficient.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+     "published": "2026-12-28T14:50:22.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "610a3842738a",
+     "topic": "Wow",
+     "emoji": "🌌",
+     "headline": "How can fuzzy dark matter warp cosmic images?",
+     "body": "Scientists suspect ultralight dark matter behaves like waves but lack proof. So they simulated wave effects in three dimensions for the first time. But traditional models missed subtle distortions in lensed quasar images. So the new simulations matched observations better, hinting at wave‑like dark matter signatures.",
+     "aha": "If dark matter waves exist, they could leave hidden fingerprints in the universe’s natural lenses.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+     "published": "2026-12-28T16:53:48.000Z",
+     "readSec": 21
+    },
+    {
+     "id": "89a3a6fec923",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why might perplexity fail to gauge AI’s true abilities?",
+     "body": "OpenAI’s o1 outperforms GPT‑4o in reasoning yet shares the same perplexity score. So researchers proposed using perplexity to set limits on AI development. But the identical scores reveal perplexity can miss deeper problem‑solving skills. So relying on it alone may let powerful models slip through safety checks.",
+     "aha": "A single metric can mask big differences; diverse tests are needed to keep AI in check.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "published": "2026-12-28T21:27:00.000Z",
+     "readSec": 22
+    }
+   ],
+   "rabbit": {
+    "id": "1c8c640ffe64",
+    "topic": "Science",
+    "emoji": "🐜",
+    "title": "Why do zombie‑ant corpses linger longer than other insects?",
+    "body": "Cordyceps fungi turn ants into zombies, then slowly consume them. Researchers found infected ant bodies decompose far slower than other arthropods. The fungus’s mycelial network protects the corpse, extending its lifespan. Understanding this could reveal how pathogens manipulate host decay for spreading spores.",
+    "dig": [
+     {
+      "q": "How does the fungal network protect the ant’s body?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20fungal%20network%20protect%20the%20ant%E2%80%99s%20body%3F"
+     },
+     {
+      "q": "Do other parasites cause similar corpse preservation?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20other%20parasites%20cause%20similar%20corpse%20preservation%3F"
+     },
+     {
+      "q": "Can this knowledge help control fungal infections?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20knowledge%20help%20control%20fungal%20infections%3F"
+     }
+    ],
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+   }
+  },
+  {
    "at": "2026-12-28T21:57:49.564Z",
    "stories": [
     {
@@ -644,5 +732,5 @@
    }
   }
  ],
- "updated": "2026-12-28T21:57:49.564Z"
+ "updated": "2026-12-29T00:18:22.432Z"
 }
