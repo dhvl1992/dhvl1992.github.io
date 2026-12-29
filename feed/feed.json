@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-29T21:56:39.340Z",
+   "stories": [
+    {
+     "id": "6f744fb37646",
+     "topic": "Business",
+     "emoji": "🏈",
+     "headline": "Why did Utah sell its sports assets to private equity?",
+     "body": "The University of Utah’s team stayed unbeaten, yet needed more money. So they looked for investors to fund future growth. But a New York firm, Otro Capital, offered cash for a stake. So Utah sold part of its athletic department assets. But the deal gave the firm control over revenue streams. So the university gained cash while keeping the team. It worked because the partnership blended sports pride with capital.",
+     "aha": "Merging sports success with finance shows even undefeated teams need money to thrive.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
+     "published": "2026-12-29T19:28:20.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "fdc7896ae18d",
+     "topic": "Health",
+     "emoji": "🧪",
+     "headline": "How could a sugar substitute harm brain blood vessels?",
+     "body": "Researchers worried erythritol might affect brain health despite its popularity. So they examined cells lining brain blood vessels in labs. But erythritol disrupted those cells’ ability to control blood flow. So the cells became stressed and struggled to break clots. But this damage could raise stroke risk, the study suggests. So the sweetener’s safety is now questioned by scientists. It matters because many low‑carb foods rely on erythritol.",
+     "aha": "A sweet that protects weight may secretly weaken the brain’s blood‑vessel shield.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "published": "2026-12-29T16:28:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "b773f49cb4f8",
+     "topic": "Mind",
+     "emoji": "🚪",
+     "headline": "Why do doorways make us forget our plans?",
+     "body": "People often lose thoughts right after walking through a doorway. So psychologists called this a “chapter break” in memory. But experiments showed imagined walks caused the same loss. So the brain treats any doorway as a scene shift. But interruptions inside rooms, not at doors, hurt recall more. So the mind’s “scratchpad” gets overloaded during mid‑room tasks. It matters because simple pauses can protect memory.",
+     "aha": "You’d think doorways erase thoughts, but it’s the interruptions inside rooms that hurt memory most.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/walking-through-doorways-can-cause-forgetting-even-when-you-only-imagine-the-walk-with-your-eyes-shut-psychologists-found/",
+     "published": "2026-12-29T19:00:40.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "9228559bb965",
+     "topic": "Business",
+     "emoji": "🤖",
+     "headline": "How can robot profits outpace car sales at XPeng?",
+     "body": "XPeng’s CEO announced robots could beat car earnings soon. So the company started building humanoid machines in 2018. But they reuse 75% of car tech like navigation and AI. So robot production begins in January 2027. But robots need walking, handling, and social skills. So profits may rise faster than car sales. It matters because auto firms can diversify into AI hardware.",
+     "aha": "Reusing car technology lets XPeng turn a familiar platform into a whole new profit engine.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "published": "2026-12-29T20:15:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "316265e313d8",
+     "topic": "Communication & Persuasion",
+     "emoji": "⚠️",
+     "headline": "Why did Anthropic suspend a tiny startup’s account?",
+     "body": "Little Mochi Scrubs bought a Claude Team plan for $264. So they upgraded and added employees a few days later. But Anthropic abruptly suspended their whole account. So the startup couldn’t access the AI they paid for. But the company gave no reason and rejected appeal. So users fear hidden rules can block essential tools. It matters because trust erodes when services disappear without explanation.",
+     "aha": "A small purchase can trigger a full shutdown, highlighting how opaque AI vendor policies can cripple users.",
+     "source": "Hacker News",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "published": "2026-12-29T18:35:08.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "54c55eba9245",
+    "topic": "Science",
+    "emoji": "🧬",
+    "title": "Will in‑body CRISPR soon treat many diseases?",
+    "body": "Scientists aim to edit genes directly inside patients’ bodies. So the first in‑body CRISPR therapy is close to approval. But this method could handle far more conditions than current tricks. It matters because it promises cheaper, simpler treatments for many illnesses.",
+    "dig": [
+     {
+      "q": "How does in‑body CRISPR differ from lab editing?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20in%E2%80%91body%20CRISPR%20differ%20from%20lab%20editing%3F"
+     },
+     {
+      "q": "What diseases could be first targets?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20diseases%20could%20be%20first%20targets%3F"
+     },
+     {
+      "q": "What safety checks are required before approval?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20safety%20checks%20are%20required%20before%20approval%3F"
+     }
+    ],
+    "source": "New Scientist",
+    "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "try": {
+    "id": "25f6944a9deb",
+    "name": "Rogue",
+    "emoji": "🛠️",
+    "what": "Rogue edits open‑weight language models without a refusal filter. It rotates neuron columns to change model behavior without fine‑tuning.",
+    "why": "Try it to explore how subtle weight changes can bypass safety guards.",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-29T19:37:41.176Z",
    "stories": [
     {
@@ -651,95 +748,7 @@
     "source": "The Verge AI",
     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
    }
-  },
-  {
-   "at": "2026-12-27T19:58:08.442Z",
-   "stories": [
-    {
-     "id": "8e170930ce66",
-     "topic": "Ethics",
-     "emoji": "🛡️",
-     "headline": "How Google stops Gemini from breaking your internet security",
-     "body": "AI models might accidentally help hackers break internet encryption codes. But governments and tech firms got worried about this new threat. So Google decided to add strict safety rules to its Gemini AI. These rules stop the model from weakening standard cryptography methods. The change affects only very specific and dangerous user requests. Users can still learn about safer, future-proof encryption techniques. This move shows how AI safety now protects global digital trust.",
-     "aha": "You'd think AI restrictions limit freedom, but here they protect the digital foundation everyone relies on.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "published": "2026-12-27T19:32:22.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "f47e57ca9834",
-     "topic": "Geopolitics",
-     "emoji": "🛢️",
-     "headline": "Why war made oil prices jump wildly in 2026",
-     "body": "Oil prices became a major story when gas costs suddenly rose. This happened after the U.S. and Israel attacked Iran. The conflict created uncertainty about global energy supply and stability. So both political and economic consequences spread across the world. This event shaped the economic landscape of the entire year.",
-     "aha": "Geopolitical conflicts do not just affect borders; they instantly rewrite the price of everyday fuel.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-     "published": "2026-12-27T13:09:44.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "c1acc2c1cde9",
-     "topic": "Tech",
-     "emoji": "🚀",
-     "headline": "Why a space probe failed to drop its sunshield",
-     "body": "A complex space mission to Mercury hit an unexpected mechanical snag. The spacecraft failed to jettison a protective sunshield as planned. But engineers could not fix it immediately due to a solar conjunction. So radio communications between Earth and the probe were interrupted. The mission remains safe, but some science operations are delayed. This shows how intricate space plans face unpredictable physical challenges. The delay highlights the difficulty of managing complex robotic systems far away.",
-     "aha": "Complexity itself can become a failure point, even when every individual part works perfectly.",
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-     "published": "2026-12-23T19:00:10.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "d66b264cfd4e",
-     "topic": "Health",
-     "emoji": "🧂",
-     "headline": "Why simple salt substitutes are ignored by millions of people",
-     "body": "A cheap salt alternative could help lower high blood pressure. But fewer than six percent of U.S. adults actually use it. This is surprising because it replaces sodium with helpful potassium. So it addresses two major dietary causes of hypertension at once. Doctors often miss this simple tool in patient conversations. The substitute tastes similar, though it can be bitter when heated. Ignoring this option means missing an easy way to manage health.",
-     "aha": "Effective health solutions often fail not because they don't work, but because they are too simple to notice.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-     "published": "2026-12-27T16:03:59.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "f7060f5181d5",
-     "topic": "Economics",
-     "emoji": "🛍️",
-     "headline": "Why holiday spending is rising despite low consumer confidence",
-     "body": "Economists expect record retail spending during the upcoming holiday season. But this happens even though consumer confidence is currently low. So shoppers are buying more despite feeling uncertain about the future. This disconnect between feelings and actions puzzles financial analysts. It suggests spending habits may not always match emotional states.",
-     "aha": "Consumer behavior is not always a mirror of confidence; habits and cultural pressure can override fear.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-     "published": "2026-12-24T09:46:41.000Z",
-     "readSec": 23
-    }
-   ],
-   "rabbit": {
-    "id": "d3c5a0da9feb",
-    "topic": "AI",
-    "emoji": "📹",
-    "title": "How AI turns passive CCTV footage into searchable data",
-    "body": "CCTV records hours of video, but finding specific events is hard. New AI tools let users ask questions in natural language. This turns passive recordings into an active knowledge repository. It reduces the need for manual review of long footage.",
-    "dig": [
-     {
-      "q": "How do vision-language models interpret video?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20vision-language%20models%20interpret%20video%3F"
-     },
-     {
-      "q": "What privacy risks arise from searchable CCTV?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20privacy%20risks%20arise%20from%20searchable%20CCTV%3F"
-     },
-     {
-      "q": "Can this tech replace human security guards?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20tech%20replace%20human%20security%20guards%3F"
-     }
-    ],
-    "source": "Inc42",
-    "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/"
-   }
   }
  ],
- "updated": "2026-12-29T19:37:41.176Z"
+ "updated": "2026-12-29T21:56:39.340Z"
 }
