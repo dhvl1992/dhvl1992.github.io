@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-30T15:28:51.205Z",
+   "stories": [
+    {
+     "id": "f55b510fa12f",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "How did a simple password slip let thieves steal ₹5.2 Cr?",
+     "body": "Customers noticed money missing, sparking panic and complaints. Bank investigators found 175 transactions used only a password, bypassing extra checks. The system recorded only ₹1 during authentication, while larger sums moved. Because the fraud risk system didn’t link authentication to amounts, alerts never fired. Criminals changed beneficiary details, spreading money across three other banks. Police filed a complaint, and 29 suspicious IPs were traced quickly. The breach shows weak multi‑factor steps can let big thefts happen.",
+     "aha": "Weak MFA can be bypassed when checks ignore transaction size, not just passwords.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+     "published": "2026-12-30T12:03:24.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "231ff27073e5",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Why is India’s startup M&A surge still far from its 2022 peak?",
+     "body": "After two quiet years, startups started buying rivals to grow fast. But only 106 deals happened, still less than half of 2022’s 239. Large deals like Affle buying Perion showed appetite for global reach. Yet many acquisitions valued targets far below their earlier highs. Domestic buyers dominated, signing 88 of the 106 deals this year. Strategic sales gave struggling firms an exit when funding dried up. The trend hints at recovery, but market confidence remains cautious.",
+     "aha": "Even with more deals, lower valuations mean growth is still fragile.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/",
+     "published": "2026-12-30T13:30:43.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "108332e2f846",
+     "topic": "History",
+     "emoji": "⛪",
+     "headline": "How did medieval Christians turn a baby’s cut into a redemption promise?",
+     "body": "Medieval churches marked January 1 as Christ’s circumcision day. But believers saw the tiny cut as the first blood Jesus shed. So they called it a “down payment” for humanity’s future salvation. Artists then painted the scene, highlighting Jesus’s vulnerable flesh. Later viewers felt the image showed Christ’s humanity and suffering. Thus the ritual linked a Jewish law to Christian redemption symbolism. The story survived in art, shaping faith for centuries.",
+     "aha": "The ceremony turned a Jewish rite into a visual promise of the crucifixion.",
+     "source": "JSTOR Daily",
+     "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
+     "published": "2026-12-30T14:33:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "46065a5ba195",
+     "topic": "Ethics",
+     "emoji": "🦘",
+     "headline": "Why are English museums finally naming Indigenous collectors of Australian specimens?",
+     "body": "Old expeditions gathered animal samples for European museums centuries ago. But researchers later realized they relied heavily on Indigenous knowledge. So a new study urged museums to credit those original collectors. The institutions now revise records, adding Indigenous names and roles. This change acknowledges past collaborations and corrects historic erasure. It also reshapes how science honors local expertise worldwide. The effort shows museums can rewrite history to be more just.",
+     "aha": "Recognizing Indigenous contributors rewrites scientific credit, not just museum labels.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+     "published": "2026-12-30T13:00:00.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "2010a605e186",
+     "topic": "Science",
+     "emoji": "🥚",
+     "headline": "Why eating extra protein isn’t always the muscle‑building answer?",
+     "body": "People think more protein means stronger muscles and bones. But studies show insufficient protein speeds age‑related loss, while excess offers no extra gain. So doctors advise just enough protein for your body’s needs. Eating far beyond that doesn’t improve health and can waste calories. The balance helps maintain muscle without unnecessary strain on kidneys. Thus the sweet spot, not overload, supports healthy aging. Knowing the right amount keeps you strong without overdoing it.",
+     "aha": "Optimal protein supports aging bodies, while over‑eating offers no extra benefit.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-30T12:15:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "92dd1269666b",
+    "topic": "Economics",
+    "emoji": "🤖",
+    "title": "What does AI promise for economics research by 2027?",
+    "body": "An economist‑engineer shows AI can draft papers and analyze data fast. He shares how AI already writes code, finds patterns, and suggests models. The video reveals both productivity boosts and worries about originality. It invites economists to rethink methods as machines become research partners.",
+    "dig": [
+     {
+      "q": "How does AI generate economic models?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20generate%20economic%20models%3F"
+     },
+     {
+      "q": "Will AI replace human economists?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Will%20AI%20replace%20human%20economists%3F"
+     },
+     {
+      "q": "What ethical rules guide AI‑driven research?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20ethical%20rules%20guide%20AI%E2%80%91driven%20research%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok"
+   }
+  },
+  {
    "at": "2026-12-30T06:56:27.352Z",
    "stories": [
     {
@@ -669,95 +757,7 @@
     "url": "https://github.com/zhengnanli/round-gauge",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-28T18:03:04.858Z",
-   "stories": [
-    {
-     "id": "2b09a374e3b4",
-     "topic": "Mind",
-     "emoji": "🧘",
-     "headline": "How 20 minutes of meditation fixes your brain's error alarm.",
-     "body": "Many people make careless mistakes when they feel distracted or rushed. So researchers tested if one short meditation session could help them. They used a technique called open monitoring to stay aware. But this method does not focus on just one single object. Instead, it lets you notice every thought without judging it. The study found this strengthened a specific brain signal. So one session helped non-meditators recognize their own errors.",
-     "aha": "You do not need years of practice; a single 20-minute session can sharpen how your brain detects mistakes.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-     "published": "2026-12-28T17:07:57.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "e7d912dda222",
-     "topic": "Mind",
-     "emoji": "📱",
-     "headline": "Does social media ruin your mood? It depends on yesterday.",
-     "body": "Doctors wondered if phone use always makes people feel worse. So they tracked the iPhones of stressed medical residents for months. After a bad day, more social media use lowered their mood. But after a rare good day, it actually improved their mood. This suggests the effect changes based on your starting point. The data came directly from their phones, not guesses. So context matters more than the total time spent scrolling.",
-     "aha": "Social media is not always bad; its impact flips depending on whether you started the day feeling good or bad.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/does-social-media-go-with-a-worse-mood-iphone-tracking-suggests-it-depends-on-how-you-felt-yesterday/",
-     "published": "2026-12-28T15:00:39.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "dc78af40260b",
-     "topic": "Ethics",
-     "emoji": "☠️",
-     "headline": "Why buying an online mummy might put you in danger.",
-     "body": "People sell mummified remains online without proper safety rules. So researchers checked these listings for hidden health hazards. They found signs of dangerous microbial growth on the bodies. But sellers rarely gave instructions on how to handle them. Some posts even showed people touching the remains with bare hands. This puts buyers, sellers, and delivery workers at risk. So the curse is real, but it is biological, not supernatural.",
-     "aha": "The 'mummy's curse' is not magic; it is a biosecurity risk caused by unsafe handling and lack of regulation.",
-     "source": "ScienceDaily Strange & Offbeat",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-     "published": "2026-12-27T15:58:36.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "1e64b9669d23",
-     "topic": "AI",
-     "emoji": "🏗️",
-     "headline": "Why AI is not yet speeding up building permits.",
-     "body": "Governments want AI to fix slow and messy permit offices. So they are hoping technology will bring order to construction. But the system is not working as fast as hoped. The article notes that AI permitting is not speeding things up. This shows that complex bureaucracy resists simple digital fixes. So the promise of instant approvals remains unfulfilled for now.",
-     "aha": "Technology alone cannot solve bureaucratic bottlenecks; the complexity of local rules still slows down AI-driven processes.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet",
-     "published": "2026-12-28T12:17:24.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "30adaeae07c0",
-     "topic": "Economics",
-     "emoji": "📉",
-     "headline": "How did the U.S. economy actually do in 2026?",
-     "body": "The year 2026 brought a mix of good and bad news. Unemployment stayed low, which is generally a positive sign. But inflation remained high, making everyday goods more expensive. So the overall economic picture was complicated and uneven.",
-     "aha": "Low unemployment does not guarantee comfort if high inflation erodes the value of your paycheck.",
-     "source": "NPR Economy",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
-     "published": "2026-12-28T09:49:46.000Z",
-     "readSec": 20
-    }
-   ],
-   "rabbit": {
-    "id": "542570754f78",
-    "topic": "Mind",
-    "emoji": "🧠",
-    "title": "Why some brains handle childhood stress better than others.",
-    "body": "Many children face severe stress but avoid lasting mental health issues. New research looks at how brain wiring matches brain activity. This alignment may buffer youth against adversity-related distress. It explains why some brains adapt more flexibly to trauma.",
-    "dig": [
-     {
-      "q": "What is structure-function coupling in the brain?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20structure-function%20coupling%20in%20the%20brain%3F"
-     },
-     {
-      "q": "How does myelination affect stress resilience?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20myelination%20affect%20stress%20resilience%3F"
-     },
-     {
-      "q": "Can brain wiring predict mental health outcomes?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20brain%20wiring%20predict%20mental%20health%20outcomes%3F"
-     }
-    ],
-    "source": "PsyPost",
-    "url": "https://www.psypost.org/distinct-brain-wiring-patterns-may-buffer-youth-against-adversity-related-distre/"
-   }
   }
  ],
- "updated": "2026-12-30T06:56:27.352Z"
+ "updated": "2026-12-30T15:28:51.205Z"
 }
