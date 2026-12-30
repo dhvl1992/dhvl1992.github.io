@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-30T21:37:06.219Z",
+   "stories": [
+    {
+     "id": "9f21ca735090",
+     "topic": "History",
+     "emoji": "📸",
+     "headline": "How AI found a hidden nuclear photo from space.",
+     "body": "Apollo 8 astronauts took photos during their 1968 return trip home. But nobody noticed a bright flash in the images for decades. So an AI researcher asked a new model to scan old space photos. The AI spotted a nuclear blast over western China in the pictures. It turned out China tested a huge hydrogen bomb that day. The explosion was so bright it was visible from orbit. This shows AI can find secrets hiding in plain sight for years.",
+     "aha": "You'd think space photos were fully cataloged, but AI just found a 58-year-old secret in them.",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+     "published": "2026-12-30T20:58:49.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "d95e79460a39",
+     "topic": "Ethics",
+     "emoji": "⚖️",
+     "headline": "Who pays when AI makes a costly mistake?",
+     "body": "AI systems can make errors that cost businesses real money. But the model, app, and business are often separate companies. So India is asking how to divide responsibility for these harms. The goal is to give victims a clear way to get help. Different companies hold different pieces of the evidence needed. Experts want rules that force quick fixes and clear accountability. This matters because users often pay the price for technical failures.",
+     "aha": "The hardest part isn't the tech, but figuring out which company actually broke the rules.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+     "published": "2026-12-30T15:08:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "14b2d5809146",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why Nvidia's AI investments might backfire on them.",
+     "body": "Nvidia funded many new companies that rent out computing power. These neoclouds help keep big tech companies from buying all chips. But Nvidia is also their biggest customer and investor. So the companies rely on the very firm that competes with them. This creates a risky cycle where everyone depends on each other. If demand drops, these funded companies could suddenly struggle. The strategy works now, but it hides a dangerous financial link.",
+     "aha": "Nvidia's strategy creates competition, but it also makes its own investors fragile.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "published": "2026-12-30T13:00:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "8cc3d0c2edb7",
+     "topic": "Science",
+     "emoji": "🧠",
+     "headline": "Does exercise protect your brain via tiny blood particles?",
+     "body": "Exercise helps memory, but scientists didn't know exactly how. They found tiny particles in blood carry a protein called irisin. But irisin alone doesn't seem to protect the brain well. So researchers tested if the particles themselves were the key. Mice treated with these particles showed better memory performance. The particles also helped prevent memory loss in Alzheimer's models. This suggests the delivery vehicle matters more than the protein.",
+     "aha": "The protein isn't the hero; the tiny package carrying it is what actually works.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+     "published": "2026-12-30T16:10:10.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "ec6cf7f9c872",
+     "topic": "History",
+     "emoji": "💢",
+     "headline": "Did George Washington's swearing save the American army?",
+     "body": "Washington was known for being calm and avoiding bad language. But he once broke his own rule during a critical battle. A general made a mistake that threatened the whole army. So Washington rode over and yelled at him very loudly. The shock of the swearing stunned the general into silence. Washington then took command and rallied the confused troops. His outburst may have prevented a total military disaster.",
+     "aha": "Sometimes breaking your own rules is exactly what the situation demands.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/books/profanity-american-character/",
+     "published": "2026-12-30T15:30:00.000Z",
+     "readSec": 26
+    }
+   ],
+   "rabbit": {
+    "id": "4955472aa6e4",
+    "topic": "Mind",
+    "emoji": "🧩",
+    "title": "Are humans actually getting smarter or just testing differently?",
+    "body": "IQ scores rose for a century, then stopped improving. Scientists now think old tests measured different skills. New data suggests abilities change based on era needs. This means we might be comparing apples to oranges.",
+    "dig": [
+     {
+      "q": "What skills are modern IQ tests missing?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20skills%20are%20modern%20IQ%20tests%20missing%3F"
+     },
+     {
+      "q": "Did the Flynn effect really happen?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Did%20the%20Flynn%20effect%20really%20happen%3F"
+     },
+     {
+      "q": "How do we measure intelligence fairly?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20measure%20intelligence%20fairly%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/"
+   }
+  },
+  {
    "at": "2026-12-30T19:02:06.947Z",
    "stories": [
     {
@@ -669,95 +757,7 @@
     "url": "https://yacht-simulator.up.railway.app",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-29T00:18:22.432Z",
-   "stories": [
-    {
-     "id": "10144059f4e9",
-     "topic": "Business",
-     "emoji": "💰",
-     "headline": "How will KleeNest turn seed money into four‑fold growth?",
-     "body": "KleeNest wanted to reach more families but lacked funds for big marketing. So investors gave $2.4 million, letting them boost brand building and research. But they still need to convince shoppers to try plant‑based cleaners. So they expanded onto many e‑commerce platforms, widening access. But they aim for 4× revenue growth without revealing current sales. So they target 2 crore families, ten times their present reach. Thus, success hinges on converting new users while keeping product quality.",
-     "aha": "Scaling fast requires more than money; convincing millions to switch habits is the real hurdle.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
-     "published": "2026-12-28T12:39:12.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "8403b04b5556",
-     "topic": "Tech",
-     "emoji": "⚖️",
-     "headline": "Why is India questioning Meta’s automated content bans?",
-     "body": "Meta automatically removed millions of posts, sparking government alarm. So MeitY demanded a timeline for fixing the over‑zealous filters. But Meta blamed a glitch and promised extra checks on high‑profile accounts. So the ministry summoned executives, seeking accountability for future takedowns.",
-     "aha": "Automated tools can cut harmful content, yet unchecked they risk silencing legitimate speech.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
-     "published": "2026-12-28T14:18:34.000Z",
-     "readSec": 20
-    },
-    {
-     "id": "ae65ca36e93e",
-     "topic": "Health",
-     "emoji": "🦠",
-     "headline": "How does vitamin D affect cancer deaths for the deficient?",
-     "body": "Researchers noticed low vitamin D linked to higher cancer mortality. So they examined UK data and found most trial participants already had enough vitamin D. But those truly deficient showed far higher death rates. So boosting deficient levels could cut deaths by about 13 percent, while extra vitamin D helped no one else.",
-     "aha": "Supplementing only helps when it corrects a shortage, not when levels are already sufficient.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-     "published": "2026-12-28T14:50:22.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "610a3842738a",
-     "topic": "Wow",
-     "emoji": "🌌",
-     "headline": "How can fuzzy dark matter warp cosmic images?",
-     "body": "Scientists suspect ultralight dark matter behaves like waves but lack proof. So they simulated wave effects in three dimensions for the first time. But traditional models missed subtle distortions in lensed quasar images. So the new simulations matched observations better, hinting at wave‑like dark matter signatures.",
-     "aha": "If dark matter waves exist, they could leave hidden fingerprints in the universe’s natural lenses.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-     "published": "2026-12-28T16:53:48.000Z",
-     "readSec": 21
-    },
-    {
-     "id": "89a3a6fec923",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why might perplexity fail to gauge AI’s true abilities?",
-     "body": "OpenAI’s o1 outperforms GPT‑4o in reasoning yet shares the same perplexity score. So researchers proposed using perplexity to set limits on AI development. But the identical scores reveal perplexity can miss deeper problem‑solving skills. So relying on it alone may let powerful models slip through safety checks.",
-     "aha": "A single metric can mask big differences; diverse tests are needed to keep AI in check.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "published": "2026-12-28T21:27:00.000Z",
-     "readSec": 22
-    }
-   ],
-   "rabbit": {
-    "id": "1c8c640ffe64",
-    "topic": "Science",
-    "emoji": "🐜",
-    "title": "Why do zombie‑ant corpses linger longer than other insects?",
-    "body": "Cordyceps fungi turn ants into zombies, then slowly consume them. Researchers found infected ant bodies decompose far slower than other arthropods. The fungus’s mycelial network protects the corpse, extending its lifespan. Understanding this could reveal how pathogens manipulate host decay for spreading spores.",
-    "dig": [
-     {
-      "q": "How does the fungal network protect the ant’s body?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20the%20fungal%20network%20protect%20the%20ant%E2%80%99s%20body%3F"
-     },
-     {
-      "q": "Do other parasites cause similar corpse preservation?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Do%20other%20parasites%20cause%20similar%20corpse%20preservation%3F"
-     },
-     {
-      "q": "Can this knowledge help control fungal infections?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20knowledge%20help%20control%20fungal%20infections%3F"
-     }
-    ],
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
-   }
   }
  ],
- "updated": "2026-12-30T19:02:06.947Z"
+ "updated": "2026-12-30T21:37:06.219Z"
 }
