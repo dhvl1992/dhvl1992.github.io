@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-30T06:56:27.352Z",
+   "stories": [
+    {
+     "id": "944144f4561b",
+     "topic": "AI",
+     "emoji": "🤖",
+     "headline": "Why can India’s defence AI still miss the mark?",
+     "body": "India’s military gathers tons of data, but decisions stay slow. A drone spots a threat, yet radar and AI platforms stay separate. So engineers built sovereign AI models to link sensors together. But each system still talks in its own language. So startups created unified platforms like EKAM AI for the army. But secure, air‑gapped networks make sharing hard. Thus, connecting every cog will decide if the tech wins or stalls.",
+     "aha": "The real battle is not hardware but stitching data into one trusted decision chain.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+     "published": "2026-12-30T05:30:48.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "8f60cc8265f0",
+     "topic": "Money",
+     "emoji": "💰",
+     "headline": "How can Battery Smart profit while swapping batteries?",
+     "body": "Battery Smart lets drivers use batteries without buying them, simplifying rides. But buying and swapping thousands of batteries costs as much as revenue. So the company built a huge network of stations across cities. But depreciation and finance charges still eat profits. Thus, each battery contributes positive cash monthly, yet overall loss remains. So the upcoming IPO hopes cheaper borrowing will help. Finally, scaling efficiently will decide if the model finally turns profit.",
+     "aha": "Positive per‑battery cash flow isn’t enough; the whole business must outgrow its heavy asset costs.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+     "published": "2026-12-30T06:22:24.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "229ff109078d",
+     "topic": "Math",
+     "emoji": "🔗",
+     "headline": "Why do assorted links matter to a math reader?",
+     "body": "A Marginal Revolution post listed varied topics, from politics to art. But the list included a study on Chicago taxi medallion prices. So readers see economics intersecting with data and math. Yet the post also mentions hidden worlds in Basquiat paintings. Thus, the mix shows how numbers appear in unexpected places. So the article invites curiosity beyond pure equations. Finally, it reminds us math lives in every story we read.",
+     "aha": "Even a simple link list can spark interdisciplinary thinking, showing math’s hidden footprints.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
+     "published": "2026-12-29T17:17:10.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "ae85e47a6649",
+     "topic": "Wow",
+     "emoji": "🪐",
+     "headline": "How did cosmic collisions create planetary rings?",
+     "body": "Galileo first saw Saturn’s “ears,” sparking curiosity about rings. But later scientists found gaps, hinting rings aren’t static. So researchers realized moons smash, scattering debris into rings. But tidal forces also tear moons, feeding ring material. Thus, each ring is a graveyard of broken satellites. So collisions, not calm formation, shape these dazzling bands. Finally, rings will fade as future impacts erase them.",
+     "aha": "Rings are not ancient ornaments; they’re the debris of violent moon‑shattering events.",
+     "source": "Big Think",
+     "url": "https://bigthink.com/starts-with-a-bang/planetary-rings/",
+     "published": "2026-12-29T07:00:00.000Z",
+     "readSec": 25
+    },
+    {
+     "id": "a11ae0c83952",
+     "topic": "Society",
+     "emoji": "🕰️",
+     "headline": "Why might “longstorming” beat hustle culture?",
+     "body": "Vincent Ialenti sees today’s speed causing burnout and emptiness. But he proposes “longstorming,” a creative brainstorm across deep time. So he studies groups like nuclear waste planners and the Long Now Foundation. Yet these “temporal countercultures” think centuries ahead, not minutes. Thus, longstorming reshapes values, urging patience over instant results. So adopting it could calm our hurried minds. Finally, it offers a new way to live wisely into the future.",
+     "aha": "Thinking centuries ahead can actually reduce today’s stress, not just add lofty goals.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+     "published": "2026-12-29T16:00:00.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "94e27862b590",
+    "topic": "Science",
+    "emoji": "🧟‍♂",
+    "title": "Why do zombie‑ant fungi keep dead ants hanging?",
+    "body": "Researchers found infected ants stay attached to leaves for ten months. But this cling time far exceeds other fungus‑killed insects. So the fungus benefits by keeping the host elevated for spore spread. Thus, the study reveals a hidden survival trick of the zombie fungus.",
+    "dig": [
+     {
+      "q": "How long can other insects remain attached?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20long%20can%20other%20insects%20remain%20attached%3F"
+     },
+     {
+      "q": "What triggers the fungus to stop gripping?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20triggers%20the%20fungus%20to%20stop%20gripping%3F"
+     },
+     {
+      "q": "Can this behavior affect forest ecosystems?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20behavior%20affect%20forest%20ecosystems%3F"
+     }
+    ],
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+   },
+   "try": {
+    "id": "1e902d3ea478",
+    "name": "Melbourne Now",
+    "emoji": "🚊",
+    "what": "A live 3‑D map shows Melbourne’s trams, trains and buses moving now. You can watch each vehicle follow its real‑time route on the globe.",
+    "why": "It lets commuters visualize city transport instantly, turning schedules into a moving picture.",
+    "url": "https://melb.now/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-29T21:56:39.340Z",
    "stories": [
     {
@@ -660,95 +757,7 @@
     "source": "PsyPost",
     "url": "https://www.psypost.org/distinct-brain-wiring-patterns-may-buffer-youth-against-adversity-related-distre/"
    }
-  },
-  {
-   "at": "2026-12-28T07:04:11.038Z",
-   "stories": [
-    {
-     "id": "3c00aa057d1c",
-     "topic": "History",
-     "emoji": "🎨",
-     "headline": "Why a century-old art gift is finally finding its home",
-     "body": "Painter Alphonse Mucha gifted twenty huge canvases to Prague with a strict condition. He demanded a purpose-built hall, but legal disputes blocked the plan for years. So the city waited a century while lawyers argued over the display rights. Now a concrete plan is finally taking shape for the permanent exhibition. But the opening remains years away, leaving the art in storage. The story shows how legal delays can stall cultural milestones indefinitely. It matters because art needs stable homes to be seen by the public.",
-     "aha": "Gifts can become legal burdens when donors attach strict conditions that outlast their lifetimes.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
-     "published": "2026-12-23T19:00:11.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "3f04a29fe868",
-     "topic": "History",
-     "emoji": "🏺",
-     "headline": "Why ancient Spanish burials defied the regional shift to individual graves",
-     "body": "Most Iberian communities switched from large communal tombs to small individual graves. But a coastal site in Spain kept using massive burial chambers much longer. Radiocarbon dating showed these tombs were active between 1875 and 1625 BC. This makes them among the last known megalithic sites in the region. Archaeologists suspect the site was built only slightly before these burials. However, powerful winds constantly move sand, threatening to bury the ruins again. Preserving this site is hard because nature actively tries to hide it.",
-     "aha": "Cultural traditions can persist in isolated pockets long after the rest of a region has changed.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-     "published": "2026-12-27T15:36:54.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "19545c2c08e2",
-     "topic": "Science",
-     "emoji": "🌟",
-     "headline": "Did the Star of Bethlehem break the laws of physics",
-     "body": "Biblical accounts say a star guided wise men and then stopped over a house. An MIT physicist simulated over 1.5 billion possible celestial trajectories to check. He tested comets, planets, and supernovae across a wide historical date range. No object could naturally guide travelers and then halt in the sky. So he suggests the star was likely a literary device, not a real event. This ends a centuries-old debate by applying strict physical constraints. It matters because it shows how science can test ancient religious narratives.",
-     "aha": "Mythological events often fail physical scrutiny, suggesting they were symbolic rather than literal.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
-     "published": "2026-12-23T16:19:39.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "38d951a064be",
-     "topic": "Society",
-     "emoji": "🏏",
-     "headline": "How a piece of sandpaper broke Australia's cricket image",
-     "body": "Cricket relies on reverse swing, where a worn ball moves unpredictably. Batsmen became stronger, leaving bowlers with few tools to win matches. So teams began secretly using sandpaper to rough up the ball illegally. In 2018, the Australian team got caught doing this in a major match. The scandal forced Cricket Australia to launch an independent inquiry. This incident damaged the country's self-image as fair and honest sportsmen. It shows how desperation for advantage can destroy a team's reputation.",
-     "aha": "Cheating to fix an unbalanced game can cost a nation more than just the match.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/",
-     "published": "2026-12-24T05:01:53.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "61dc7000aad4",
-     "topic": "Mind",
-     "emoji": "🐶",
-     "headline": "Why seeing a red flag in a puppy is a personal issue",
-     "body": "The author saw a red flag when her fiancé pulled away from a puppy. But she realized the problem was actually with her own expectations. She admits she is the one with the underlying issue. This self-reflection challenges the habit of blaming partners for minor actions.",
-     "aha": "Sometimes the 'red flag' in a partner's behavior is a mirror of your own unresolved needs.",
-     "source": "Psyche",
-     "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
-     "published": "2026-12-23T11:00:00.000Z",
-     "readSec": 22
-    }
-   ],
-   "rabbit": {
-    "id": "36a6736b2728",
-    "topic": "Tech",
-    "emoji": "🛰️",
-    "title": "Why putting data centers in orbit might destroy the night sky",
-    "body": "SpaceX plans to launch up to one million data center satellites. This aims to avoid local backlash against ground-based server farms. However, astronomers warn this would scar the night sky severely. It could also block our ability to study the cosmos effectively.",
-    "dig": [
-     {
-      "q": "How do orbital data centers generate heat?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20orbital%20data%20centers%20generate%20heat%3F"
-     },
-     {
-      "q": "What is a Kardashev II civilization?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20Kardashev%20II%20civilization%3F"
-     },
-     {
-      "q": "Can we shield telescopes from satellite light?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20shield%20telescopes%20from%20satellite%20light%3F"
-     }
-    ],
-    "source": "The Verge AI",
-    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-   }
   }
  ],
- "updated": "2026-12-29T21:56:39.340Z"
+ "updated": "2026-12-30T06:56:27.352Z"
 }
