@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-30T19:02:06.947Z",
+   "stories": [
+    {
+     "id": "a43d9ad39ffc",
+     "topic": "Health",
+     "emoji": "💪",
+     "headline": "Why do most resolutions survive a year?",
+     "body": "People start January with big goals and fresh shoes. but motivation fades and many abandon their plans quickly. so researchers tracked 554 volunteers monthly for a year. but 60% still followed their resolution after twelve months. so traditional advice like friends or SMART goals didn’t help much. but those who got no advice performed just as well. so the key may be simply keeping track, not fancy tricks.",
+     "aha": "Sticking to a goal often works without extra tips; consistent self‑monitoring matters more than clever planning.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "published": "2026-12-30T14:13:57.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "a01eddc9206f",
+     "topic": "Society",
+     "emoji": "🦎",
+     "headline": "How does a gator sanctuary shape teenage identity?",
+     "body": "Lily and Bodhi grew up among alligators, emus, and chameleons. but their remote Colorado home felt both magical and isolating. so filmmaker Freddie Gluck filmed their teenage reflections on family and place. but the siblings still faced ordinary worries about growing up. so the sanctuary’s wild backdrop highlighted how roots influence who we become.",
+     "aha": "Even the most exotic upbringing can’t escape the universal teen struggle of finding self.",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+     "published": "2026-12-24T11:01:00.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "252310b461d4",
+     "topic": "Geopolitics",
+     "emoji": "🗳️",
+     "headline": "Why is Uttar Pradesh’s 2027 vote a litmus test for Modi?",
+     "body": "India’s biggest state prepares for elections in early 2027. but the ruling party performed poorly there in 2024, hurting its image. so Prime Minister Modi sees the next vote as a chance to recover credibility. but opposition leader Yogi Adityanath also needs a win to stay relevant. so the outcome will signal who holds sway in India’s future politics.",
+     "aha": "A single state’s result could reshape power dynamics for both the prime minister and his potential successor.",
+     "source": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/",
+     "published": "2026-12-30T16:15:26.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "ac11ec9619af",
+     "topic": "Business",
+     "emoji": "💰",
+     "headline": "How did fintech and AI dominate India’s 2026 startup money?",
+     "body": "Fintech and AI together attracted $4.42 bn, nearly 40% of all funding. but many other sectors like e‑commerce saw money shrink. so investors poured cash into growth‑stage AI and fintech projects. but traditional fintech funding stayed flat, while AI funding nearly quadrupled. so the surge shows confidence in tech that can scale quickly.",
+     "aha": "Investors are betting on AI’s rapid growth, even as older tech sectors slow down.",
+     "source": "Inc42",
+     "url": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
+     "published": "2026-12-30T15:30:05.000Z",
+     "readSec": 23
+    },
+    {
+     "id": "b6cf5d526ebf",
+     "topic": "Money",
+     "emoji": "✍️",
+     "headline": "What sparked Zarieus’s switch from Harvard to a finance newsletter?",
+     "body": "Zarieus grew up reading pictures, not words, in newspapers. so he later studied at Harvard Business School, researching markets. but a chance to write for The Daily Brief led him to quit academia. so he now juggles stories about fiber optics and AI proxies daily. but the fast‑paced switch taught him to flip mental gears quickly.",
+     "aha": "Career pivots can turn scholarly research into lively storytelling, enriching both the writer and readers.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/meet-the-writer-ftzarieus",
+     "published": "2026-12-29T02:35:07.000Z",
+     "readSec": 24
+    }
+   ],
+   "rabbit": {
+    "id": "8cc4de51b34f",
+    "topic": "AI",
+    "emoji": "🤖",
+    "title": "Why does Meta’s chief AI officer warn of AI‑driven economic collapse?",
+    "body": "Alexandr Wang told founders AI could out‑perform humans in business creation. but Meta publicly claims AI will help workers, not replace them. so Wang fears AI giants might hollow out the economy if left unchecked. but he suggests wealth redistribution could soften the impact, echoing Norway‑style policies.",
+    "dig": [
+     {
+      "q": "What did Wang mean by AI being ‘better than people’?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20did%20Wang%20mean%20by%20AI%20being%20%E2%80%98better%20than%20people%E2%80%99%3F"
+     },
+     {
+      "q": "How might governments actually redistribute AI wealth?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20might%20governments%20actually%20redistribute%20AI%20wealth%3F"
+     },
+     {
+      "q": "Are Meta’s public statements contradictory to internal views?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Are%20Meta%E2%80%99s%20public%20statements%20contradictory%20to%20internal%20views%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+   },
+   "try": {
+    "id": "3415f1ffb9f6",
+    "name": "Windows 3.1 WebAssembly Port",
+    "emoji": "🖥️",
+    "what": "It runs the classic Windows 3.1 OS inside a web browser using WebAssembly. You can explore old software without installing any emulator or virtual machine.",
+    "why": "Experience retro computing instantly, directly from any modern browser.",
+    "url": "https://john-leitch.github.io/win31.html",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-30T15:28:51.205Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "source": "Ars Technica",
     "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
    }
-  },
-  {
-   "at": "2026-12-28T21:57:49.564Z",
-   "stories": [
-    {
-     "id": "f7d0b438f407",
-     "topic": "AI",
-     "emoji": "🕵️",
-     "headline": "How AI found a hidden Shakespeare lawsuit",
-     "body": "Shakespeare was in debt during a deadly plague outbreak. But a specific court record about this debt was missing. So historians searched archives for clues about his early life. Then A.I. tools scanned old documents for them. The machine found a lawsuit from 1593 quickly. It had been hiding in plain sight for years. Now this record sheds new light on his career.",
-     "aha": "Old archives are not just dusty paper; they are datasets waiting for the right search engine to unlock them.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
-     "published": "2026-12-28T13:00:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "c7432ebaf234",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "Can startups survive when giants copy them?",
-     "body": "Founders fear big AI labs will wipe out their apps. But some startups succeeded even in crowded markets. So experts say focus beats fighting the giants. Startups win by executing better and moving faster. Big companies spread their attention too thin. Thus, you can thrive even if they enter. Success comes from a singular, sharp focus.",
-     "aha": "You'd think big tech would crush small players, but their broad focus actually leaves room for specialists to win.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-     "published": "2026-12-28T20:33:01.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "51336362456b",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why being inconsistent might help your brain",
-     "body": "Most people think consistency is always a virtue. But research suggests variability has surprising benefits. So changing your routine boosts adaptability. Stepping away from problems also sparks creativity. Alternating tasks improves learning and memory too. Thus, rigid schedules can actually limit growth. Flexibility helps you handle new challenges better.",
-     "aha": "Rigid routines feel safe, but your brain actually learns and creates better when you break your own patterns.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent/",
-     "published": "2026-12-28T16:00:00.000Z",
-     "readSec": 22
-    },
-    {
-     "id": "43b65cd831d3",
-     "topic": "Science",
-     "emoji": "🎧",
-     "headline": "Do white and pink noises help sleep?",
-     "body": "Many people use white noise to fall asleep. Recent research shows promise for pink noise too. It may help treat conditions like Alzheimer’s. But these sounds can also do harm. Understanding the effect on your brain matters. Choosing the right type is key. Science is still exploring these colored sounds.",
-     "aha": "Noise is not just background static; specific frequencies can actually rewire how your brain processes sleep and memory.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-28T09:00:00.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "997d738926e0",
-     "topic": "Wow",
-     "emoji": "🌌",
-     "headline": "How many black holes hide in space?",
-     "body": "Scientists used to guess how many black holes exist. But new gravitational wave data changed everything. Detectors found hundreds of merging black holes. This gave us a real cosmic census. Estimates now show 40 quintillion black holes. That is one to two percent of stars. Most black holes are smaller than we thought.",
-     "aha": "The universe is far more crowded with black holes than we imagined, and they make up a tiny slice of cosmic energy.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/",
-     "published": "2026-12-28T07:00:00.000Z",
-     "readSec": 25
-    }
-   ],
-   "rabbit": {
-    "id": "51941fe422c7",
-    "topic": "AI",
-    "emoji": "🎲",
-    "title": "Can a word game control AI growth?",
-    "body": "Researchers use a measure called perplexity to track AI. It checks how well models predict the next word. But two different models can have the same score. So this tool might not catch real capability jumps.",
-    "dig": [
-     {
-      "q": "What is AI perplexity exactly?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20AI%20perplexity%20exactly%3F"
-     },
-     {
-      "q": "Why did OpenAI propose this limit?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20OpenAI%20propose%20this%20limit%3F"
-     },
-     {
-      "q": "Can AI safety be measured simply?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20safety%20be%20measured%20simply%3F"
-     }
-    ],
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-   },
-   "try": {
-    "id": "267664bdf588",
-    "name": "N/A",
-    "emoji": "❓",
-    "what": "No specific website or app was provided in the input. Please provide a tool name and description to generate this card.",
-    "why": "Cannot determine usefulness without a specific tool description.",
-    "url": "https://github.com/zhengnanli/round-gauge",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-30T15:28:51.205Z"
+ "updated": "2026-12-30T19:02:06.947Z"
 }
