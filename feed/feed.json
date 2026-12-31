@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2026-12-31T15:37:41.260Z",
+   "stories": [
+    {
+     "id": "e75332014dc8",
+     "topic": "Economics",
+     "emoji": "🎬",
+     "headline": "Do local myths secretly drive global movie box office success?",
+     "body": "Economists wondered why certain films succeed in some countries but fail in others. They suspected that audiences prefer stories matching their own deep cultural beliefs. So the team used machine learning to scan movie plots for traditional motifs. They compared these stories against local tales from different regions worldwide. The analysis revealed a strong link between plot similarity and local success. Films mirroring traditional myths performed better in markets sharing those beliefs. This suggests entertainment spending is driven by shared moral and cultural roots.",
+     "aha": "You'd think marketing budgets decide a film's fate, but ancient local myths might be the real engine behind its global success.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
+     "published": "2026-12-31T08:33:09.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "12f19ea5d118",
+     "topic": "Business",
+     "emoji": "🚗",
+     "headline": "Why did Spinny’s revenue jump while its losses also grew?",
+     "body": "Spinny reported a 25% rise in revenue, reaching nearly 5,800 crore rupees. But its net loss also widened by 10.7% to 469 crore rupees. Higher employee costs and heavy marketing spend pushed expenses up sharply. The company also spent money integrating its new car service arm. This expansion added after-sales services to its used-car retail business. Despite the loss, the loss margin narrowed as revenue grew faster. These results arrive just before Spinny plans its public stock listing.",
+     "aha": "Growing revenue does not always mean better profits, especially when a company is spending heavily to expand its service menu before an IPO.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+     "published": "2026-12-31T13:32:41.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "31d102868141",
+     "topic": "Wow",
+     "emoji": "🍄",
+     "headline": "Why do zombie-ant corpses cling to leaves for ten months?",
+     "body": "Scientists in Borneo found ants killed by a fungus still clinging to plants. These dead bodies remained attached to vegetation for at least ten months. The fungus forces the ant to climb up and grip a leaf before dying. A stalk then grows from the dead ant's head to release spores. This position helps the fungus infect new victims nearby effectively. The tropical heat and humidity create perfect conditions for this cycle. This discovery shows how long fungal manipulation can persist after death.",
+     "aha": "The corpse is not just a dead body; it is a long-lasting launchpad that keeps the fungus alive and spreading for months.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+     "published": "2026-12-29T23:18:10.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "8ed35c3ca49b",
+     "topic": "Mind",
+     "emoji": "🐦",
+     "headline": "Why do male birds with cheating mates scout more new nests?",
+     "body": "Warblers often scout new territories to find better places for nesting. Researchers tracked birds with tags to see who did this scouting. They also tested blood to find out which mates had cheated. Males whose partners had offspring with other males scouted more often. However, the females who actually cheated scouted less than others. This suggests males may be looking for rivals or new options. The exact reason for this behavioral shift remains a mystery.",
+     "aha": "Male birds may not know their mate cheated, but they sense something is wrong and start looking for better options or rivals.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085/",
+     "published": "2026-12-31T13:00:00.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "32b8cd412efe",
+     "topic": "History",
+     "emoji": "🍞",
+     "headline": "Why did scientists mistake ancient Amazonian bread for underground fungus?",
+     "body": "Locals in the Amazon dig up strange lumps and call them bread. For decades, scientists believed these were actually edible underground fungus. Archaeologists finally analyzed 44 of these lumps from the 13th century. Microscopes revealed starch grains, proving they were plant-based breads. Fungi do not contain starch, so the original identification was wrong. The lumps were deliberately buried in soil for long-term storage. This discovery rewrites the history of food preservation in the Amazon.",
+     "aha": "A simple microscope check overturned decades of scientific assumption, proving that local knowledge was right all along.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+     "published": "2026-12-31T13:00:55.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "4955472aa6e4",
+    "topic": "Mind",
+    "emoji": "🧠",
+    "title": "Are humans actually getting smarter, or just testing differently?",
+    "body": "Global IQ scores jumped 30 points between 1909 and 2013. But recent data suggests this trend may be stalling. Researchers found that old and new tests measure different skills. This means we might be comparing apples to oranges.",
+    "dig": [
+     {
+      "q": "What is the Flynn effect?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20Flynn%20effect%3F"
+     },
+     {
+      "q": "Do IQ tests measure real intelligence?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20IQ%20tests%20measure%20real%20intelligence%3F"
+     },
+     {
+      "q": "Why did IQ scores stall recently?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20did%20IQ%20scores%20stall%20recently%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/"
+   }
+  },
+  {
    "at": "2026-12-31T06:58:29.427Z",
    "stories": [
     {
@@ -660,104 +748,7 @@
     "url": "https://kantiai.com/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-29T15:55:42.662Z",
-   "stories": [
-    {
-     "id": "4b307e638d09",
-     "topic": "AI",
-     "emoji": "🌌",
-     "headline": "Why a philosopher thinks space delay kills trillions of lives",
-     "body": "A philosopher argued that unused star energy is a cosmic waste. He believed every human life adds value to the universe. So he calculated how many lives could exist in space. But delaying space travel loses potential future people. His math suggests 10 trillion lives are lost per second. This assumes we eventually populate our local galaxy cluster. It matters because it frames space travel as moral duty.",
-     "aha": "You'd think space exploration is about science, but this philosopher treats delay as a moral crime against future generations.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/books/nick-bostrom-accelerationism/",
-     "published": "2026-12-29T15:30:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "9250b403ffe9",
-     "topic": "Economics",
-     "emoji": "📉",
-     "headline": "Does AI steal the training ground for young workers?",
-     "body": "Many worry AI will replace the junior work young people need. A new economic model looks at how skills are built. It assumes experience is specific to a certain technology. So AI changes where the young learn, not how much. The model suggests the pipeline of experts might survive. This is because AI shifts tasks rather than erasing roles. It matters for understanding how AI reshapes career ladders.",
-     "aha": "AI might not kill junior jobs; it could just move the training ground to a different type of task.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
-     "published": "2026-12-29T07:49:29.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "53b2e7959dd6",
-     "topic": "Mind",
-     "emoji": "📅",
-     "headline": "Why your New Year's resolution fails despite your best efforts",
-     "body": "People write resolutions hoping importance will keep them going. But research shows caring deeply about the payoff rarely works. So the real predictor is whether the activity feels fun. A study tracked 2,000 adults for nearly a full year. Those who found their goal enjoyable were more likely to finish. This pattern held true even in different cultural contexts. It matters because enjoyment, not importance, drives long-term habit.",
-     "aha": "Importance is a weak fuel for habits; enjoyment is the engine that keeps you going when motivation fades.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/what-psychology-research-shows-about-keeping-new-years-resolutions-and-starting-fresh-after-february/",
-     "published": "2026-12-29T15:00:31.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "045fbeabbc97",
-     "topic": "Society",
-     "emoji": "💰",
-     "headline": "How debt became a symbol of masculinity in Turkey",
-     "body": "In many places, debt feels embarrassing and constraining. But among Turkish coal miners, it signals independence. Banks started offering small loans to men with stable jobs. This allowed young men to start families without help. So taking on debt became a mark of responsible manhood. Fathers even used loans to guide their sons' paths. It matters because money can carry deep social meanings.",
-     "aha": "Debt is not always a burden; for some men, it is a badge of honor proving they can stand alone.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/the-masculinity-of-debt/",
-     "published": "2026-12-29T14:37:53.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "91e4d69ff76f",
-     "topic": "Tech",
-     "emoji": "🎮",
-     "headline": "Did Sony secretly use your PlayStation data for AI?",
-     "body": "Sony updated its privacy policy to allow AI training. But the change took effect months before users knew. The policy covers names, emails, and billing information. So your personal data may already be in the models. The company did not offer a clear way to opt out. This silent update raised concerns about user consent. It matters because your data might be powering new tech.",
-     "aha": "Privacy policies can change quietly, meaning your data might be used for new purposes before you even read the email.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "published": "2026-12-29T13:57:14.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "a72cf7805451",
-    "topic": "Geopolitics",
-    "emoji": "🚁",
-    "title": "Is Cuba really a threat to the US today?",
-    "body": "Experts debate if Cuba poses a real security danger. During the Cold War, it was a Soviet proxy. Now, the main threat is to its own people. Understanding this helps separate history from current risk.",
-    "dig": [
-     {
-      "q": "What is an asymmetric security threat?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20an%20asymmetric%20security%20threat%3F"
-     },
-     {
-      "q": "How did Soviet aid change Cuba's power?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20Soviet%20aid%20change%20Cuba's%20power%3F"
-     },
-     {
-      "q": "Why does the US strike Cuban drones?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Why%20does%20the%20US%20strike%20Cuban%20drones%3F"
-     }
-    ],
-    "source": "The Conversation",
-    "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
-   },
-   "try": {
-    "id": "4be397bc358d",
-    "name": "Big Think",
-    "emoji": "💡",
-    "what": "It is a platform for long-form ideas and philosophy. You can read articles on future tech and society.",
-    "why": "It helps you understand the big questions behind the news.",
-    "url": "https://github.com/facebookresearch/stem-fission",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-31T06:58:29.427Z"
+ "updated": "2026-12-31T15:37:41.260Z"
 }
