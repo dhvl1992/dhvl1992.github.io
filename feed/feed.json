@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2026-12-31T06:58:29.427Z",
+   "stories": [
+    {
+     "id": "8c1a54b18f07",
+     "topic": "Business",
+     "emoji": "🖋️",
+     "headline": "How did editing become a daily adrenaline rush?",
+     "body": "Pranav started as a new writer, unsure of editing’s demands. But taking over The Daily Brief revealed massive patience and mental load needed. So he began checking tone, ensuring each story matched the guide’s voice. But translating scientific detail into economics forced him to simplify without losing meaning. So he learned to ask sharp questions, pulling key arguments from tangled drafts. But juggling context for young writers meant constant digging for missing pieces. Finally, the thrill of seeing past stories spark new ideas proved the effort worthwhile.",
+     "aha": "Editing isn’t just polishing text; it builds a feedback loop that fuels fresh content.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/meet-the-writer-ftmanie",
+     "published": "2026-12-30T01:51:39.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "443f8329e5c1",
+     "topic": "Tech",
+     "emoji": "🧠",
+     "headline": "Why train brain‑computer links with a ‘speech coach’?",
+     "body": "Nicholas Card met Casey Harrell, whose ALS stopped spoken words. But implanted electrodes recorded his brain signals, needing a translator algorithm. So Card held 84 sessions, tweaking code until words appeared on screen. But early bugs required rapid fixes, turning each meeting into a test lab. So Harrell soon typed with his mind, controlling his computer cursor too. But the team also recorded games, gathering data for future patients. Finally, the work shows how patient feedback can speed brain‑tech breakthroughs.",
+     "aha": "Patient‑driven training turns experimental implants into practical communication tools.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+     "published": "2026-12-30T10:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "f3f95bf71636",
+     "topic": "Science",
+     "emoji": "🦎",
+     "headline": "How do mice hint at hidden limb‑regrowth plans?",
+     "body": "Scientists compared mouse limbs to axolotl salamanders that regrow fully. But gene maps showed both kept active ‘positional memory’ genes in adults. So researchers saw overlapping patterns in connective tissue that guide growth. But mice still can’t regrow limbs, indicating missing steps beyond memory. So the study suggests mammals retain blueprint fragments for regeneration. But turning those fragments into full limbs will need clever engineering. Finally, knowing the blueprint exists gives hope for future medical repairs.",
+     "aha": "Mammals may already store limb‑growth instructions; we just need to unlock them.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088/",
+     "published": "2026-12-30T15:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "3a96f557cdad",
+     "topic": "Mind",
+     "emoji": "🍽️",
+     "headline": "Why does family teasing shape teen eating habits?",
+     "body": "A teen hears a parent joke about weight during dinner. But that offhand comment plants doubt about body image over time. So the teen begins emotional eating, seeking comfort in food. But repeated teasing links to higher obesity risk years later. So researchers traced this pattern across fifteen years of data. But boys showed different responses, highlighting gender nuances. Finally, the study warns that casual remarks can have lasting health impacts.",
+     "aha": "A single joke at home can echo into lifelong health, outweighing media influences.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-family-weight-teasing-in-teen-girls-is-linked-to-emotional-eating-and-higher-obesity-odds-15-years-later/",
+     "published": "2026-12-30T23:00:08.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "e2571b026218",
+     "topic": "AI",
+     "emoji": "⚔️",
+     "headline": "How might AI turn hackers into mass‑attack factories?",
+     "body": "AI models now decode security flaws faster than humans. But this speed lets them generate countless tiny attacks automatically. So attackers can launch many low‑impact hacks simultaneously. But each small breach can slip past traditional defenses unnoticed. So by 2027, AI‑driven super‑hackers could flood systems with noise. But defenders must adapt, building AI tools to filter and block the flood. Finally, the arms race will hinge on who automates defense faster.",
+     "aha": "Mass‑scale AI attacks shift security from blocking big breaches to filtering endless tiny threats.",
+     "source": "New Scientist",
+     "url": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+     "published": "2026-12-30T07:00:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "8cc4de51b34f",
+    "topic": "Communication & Persuasion",
+    "emoji": "🤖",
+    "title": "What does Meta’s chief AI officer really think about AI’s future?",
+    "body": "Alexandr Wang told founders AI could outcompete humans in business. But Meta publicly claims AI will empower workers, not replace them. So Wang suggested AI might hollow out the economy and reshape wealth distribution. But he later apologized, claiming his remarks were taken out of context.",
+    "dig": [
+     {
+      "q": "Is Meta planning to profit from AI‑driven economic shifts?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Is%20Meta%20planning%20to%20profit%20from%20AI%E2%80%91driven%20economic%20shifts%3F"
+     },
+     {
+      "q": "How does Wang’s view compare to Zuckerberg’s public stance?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Wang%E2%80%99s%20view%20compare%20to%20Zuckerberg%E2%80%99s%20public%20stance%3F"
+     },
+     {
+      "q": "What safeguards does Meta propose for AI‑induced wealth gaps?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20safeguards%20does%20Meta%20propose%20for%20AI%E2%80%91induced%20wealth%20gaps%3F"
+     }
+    ],
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+   },
+   "try": {
+    "id": "a0d88ec87cc2",
+    "name": "Chorus Review",
+    "emoji": "🔍",
+    "what": "A platform that combines code, design, and live previews for reviews. It lets engineers run multiple review agents and see full change context.",
+    "why": "It streamlines collaboration, letting teams catch issues across layers before shipping.",
+    "url": "https://buildwithchorus.com/review",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-30T21:37:06.219Z",
    "stories": [
     {
@@ -660,104 +757,7 @@
     "url": "https://github.com/facebookresearch/stem-fission",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-29T07:30:02.216Z",
-   "stories": [
-    {
-     "id": "0719de06a874",
-     "topic": "Mind",
-     "emoji": "🎯",
-     "headline": "Why action beats avoidance for New Year's goals",
-     "body": "People often fail to keep resolutions made in January. But a study found doing something works better than stopping something. So researchers asked 1,000 adults to track their yearly goals. They noticed active goals like exercise had higher success rates. The team also tested if outside coaching helped people persist. Surprisingly, extra support did not make a significant difference. This suggests focusing on adding positive habits matters most.",
-     "aha": "You'd think professional coaching guarantees success, but simply framing goals as actions works better.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
-     "published": "2026-12-28T23:30:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "de90ef4f71e5",
-     "topic": "Mind",
-     "emoji": "⚖️",
-     "headline": "Why narcissists keep score in close relationships",
-     "body": "Most people give unconditional care to their closest partners. But some individuals keep a strict mental tally of favors. New research links this scorekeeping mindset to narcissism traits. The study surveyed 452 adults about their romantic relationship styles. They found narcissism drives people to monitor what they receive. This defensive strategy protects them from feeling vulnerable or exploited. So close bonds become transactions for those with high narcissism.",
-     "aha": "Scorekeeping in love is not about greed; it is a defensive shield against emotional vulnerability.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/why-some-people-keep-score-even-in-their-closest-relationships/",
-     "published": "2026-12-28T21:00:15.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "a4f8abe55cb7",
-     "topic": "Money",
-     "emoji": "💸",
-     "headline": "How rising costs push families into debt",
-     "body": "Rising living costs are pushing more households into financial trouble. Charities in Guernsey saw a sharp jump in debt advice seekers. One charity shop sold far more items than last November. In Jersey, support groups report record numbers of struggling clients. They simply do not have enough money for everyone. Experts warn festive spending and energy bills make it worse. So early advice is crucial to prevent deeper financial ruin.",
-     "aha": "Charity shops are becoming lifelines for basic needs, not just places for second-hand goods.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T06:28:44.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "ee26c59755b2",
-     "topic": "Communication & Persuasion",
-     "emoji": "🎬",
-     "headline": "How video essays became the new written word",
-     "body": "Video essays started as a niche hobby in 2014. But they now rival written essays in popularity online. Early creators watched Orson Welles to learn film structure. They realized video essays are films, not just talking heads. This approach uses visual storytelling to explain complex ideas. So the format appeals to viewers with shorter attention spans. It has become a dominant way to share intellectual content.",
-     "aha": "The best video essays are structured like movies, not lectures, which keeps viewers engaged.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/high-culture/the-video-essay/",
-     "published": "2026-12-27T16:00:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "05ac9c647981",
-     "topic": "Business",
-     "emoji": "🏗️",
-     "headline": "How L&T and NVIDIA are building AI power",
-     "body": "India needs massive computing power for artificial intelligence models. L&T is planning a huge facility to provide this capacity. NVIDIA invested money to take a small stake in the project. The facility will combine cloud services with managed software. It aims to serve both Indian and global AI developers. This move aligns with national goals for digital infrastructure. So India gains a major hub for training AI models.",
-     "aha": "This is not just a data center; it is a strategic move to make India a global AI hub.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
-     "published": "2026-12-29T06:54:14.000Z",
-     "readSec": 29
-    }
-   ],
-   "rabbit": {
-    "id": "bd74f2f3d6a6",
-    "topic": "Science",
-    "emoji": "🐦",
-    "title": "Why canaries detected toxic gas in mines",
-    "body": "Canaries were used in mines to detect deadly gases. Their unique lungs make them sensitive to carbon monoxide. They would show symptoms before humans noticed danger. Electronic sensors eventually replaced these live warning birds.",
-    "dig": [
-     {
-      "q": "How do canary lungs differ from humans?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20canary%20lungs%20differ%20from%20humans%3F"
-     },
-     {
-      "q": "Did canaries always survive mine accidents?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Did%20canaries%20always%20survive%20mine%20accidents%3F"
-     },
-     {
-      "q": "Who first suggested using birds in mines?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Who%20first%20suggested%20using%20birds%20in%20mines%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959/"
-   },
-   "try": {
-    "id": "fa3cecd4808a",
-    "name": "Yacht Simulator",
-    "emoji": "⛵",
-    "what": "This tool teaches you how to crew and skipper a yacht. It combines theory lessons with 3D simulated exercises.",
-    "why": "It lets you practice sailing skills safely in a virtual environment.",
-    "url": "https://yacht-simulator.up.railway.app",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-30T21:37:06.219Z"
+ "updated": "2026-12-31T06:58:29.427Z"
 }
