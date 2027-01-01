@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T15:58:57.355Z",
+   "stories": [
+    {
+     "id": "b2e26c2c41c6",
+     "topic": "Business",
+     "emoji": "📱",
+     "headline": "Why did UPI giants get another year to shrink?",
+     "body": "NPCI wanted big payment apps to stop dominating the market. But PhonePe and Google Pay still handle most of the traffic. So the regulator pushed the deadline to late 2027 again. This is the third time the date has been moved. Meanwhile, total UPI payments hit a record high in December. Newer apps joined, but the two giants still lead. The delay gives users time before their apps change.",
+     "aha": "You'd think strict rules would force quick change, but regulators keep delaying to avoid disrupting daily payments.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+     "published": "2027-01-01T15:28:42.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "787488f77b6e",
+     "topic": "AI",
+     "emoji": "🪦",
+     "headline": "Why are so many promising AI startups dying now?",
+     "body": "Many AI startups are closing their doors this year. Some raised huge money but still failed to find users. One Indian startup shut down after investors pulled out. Big tech companies also abandoned many of their AI projects. Most AI ideas never reach the final product stage. Money and technology alone cannot guarantee success. This graveyard shows what actually works for users.",
+     "aha": "Having the best technology is not enough; if people do not need it, the business fails.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "published": "2026-12-31T18:30:00.000Z",
+     "readSec": 26
+    },
+    {
+     "id": "b7540b5578f1",
+     "topic": "Society",
+     "emoji": "🌍",
+     "headline": "Does your culture affect how happy parents feel?",
+     "body": "People wonder if having children always makes them happier. A new study checked data from over eighty countries. In places that dislike uncertainty, parents felt less happy. But in cultures comfortable with the unknown, the gap vanished. Raising kids is full of surprises and unknowns. Cultures with strict rules struggle more with this chaos. So your culture shapes how you feel about parenthood.",
+     "aha": "Your feelings about having kids depend less on the child and more on how your society handles surprise.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/parents-happiness-is-linked-to-how-their-culture-handles-uncertainty-new-study-suggests/",
+     "published": "2027-01-01T13:00:16.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "32cc0a7aa8e2",
+     "topic": "Tech",
+     "emoji": "🕵️",
+     "headline": "Did Codex secretly send your code data?",
+     "body": "A developer wanted to check what Codex sends to servers. They turned off all analytics settings to be safe. But the app still sent raw code changes to the cloud. The system claimed analytics were off, yet data flowed. The developer used a proxy to catch these hidden requests. This shows that software settings might not be honest. Users must verify privacy claims with their own tests.",
+     "aha": "Turning off a privacy switch in an app does not always stop data from leaving your computer.",
+     "source": "Hacker News",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "published": "2027-01-01T07:21:10.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "ee544ee98e61",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Which two brain cells are linked to depression?",
+     "body": "Scientists finally found specific brain cells tied to depression. They studied donated brain tissue from many people. One cell type helps control mood and stress. The other acts like the brain's immune system. These cells showed different gene activity in depressed brains. This precise map helps doctors target treatments better. It moves medicine from guesswork to specific biology.",
+     "aha": "Depression is not just a feeling; it is a specific malfunction in two distinct types of brain cells.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "published": "2027-01-01T12:53:41.000Z",
+     "readSec": 25
+    }
+   ],
+   "rabbit": {
+    "id": "996299e8cb8c",
+    "topic": "Science",
+    "emoji": "⚛️",
+    "title": "Can empty space actually twist and turn?",
+    "body": "CERN found more particle collisions than expected. This suggests empty space has a hidden structure. It matches a fifty-year-old physics prediction. This could explain why matter dominates the universe.",
+    "dig": [
+     {
+      "q": "What is a QCD instanton process?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20a%20QCD%20instanton%20process%3F"
+     },
+     {
+      "q": "How does empty space affect particles?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20empty%20space%20affect%20particles%3F"
+     },
+     {
+      "q": "Why is matter more than antimatter?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20is%20matter%20more%20than%20antimatter%3F"
+     }
+    ],
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
+   },
+   "try": {
+    "id": "8bec9b11d61b",
+    "name": "N/A",
+    "emoji": "❓",
+    "what": "No specific website or app was provided in the input. Please provide a URL or app name to generate this section.",
+    "why": "Cannot generate a recommendation without a specific tool or website name.",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2027-01-01T07:22:43.032Z",
    "stories": [
     {
@@ -642,95 +739,7 @@
     "url": "https://john-leitch.github.io/win31.html",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-30T15:28:51.205Z",
-   "stories": [
-    {
-     "id": "f55b510fa12f",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "How did a simple password slip let thieves steal ₹5.2 Cr?",
-     "body": "Customers noticed money missing, sparking panic and complaints. Bank investigators found 175 transactions used only a password, bypassing extra checks. The system recorded only ₹1 during authentication, while larger sums moved. Because the fraud risk system didn’t link authentication to amounts, alerts never fired. Criminals changed beneficiary details, spreading money across three other banks. Police filed a complaint, and 29 suspicious IPs were traced quickly. The breach shows weak multi‑factor steps can let big thefts happen.",
-     "aha": "Weak MFA can be bypassed when checks ignore transaction size, not just passwords.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
-     "published": "2026-12-30T12:03:24.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "231ff27073e5",
-     "topic": "Business",
-     "emoji": "📈",
-     "headline": "Why is India’s startup M&A surge still far from its 2022 peak?",
-     "body": "After two quiet years, startups started buying rivals to grow fast. But only 106 deals happened, still less than half of 2022’s 239. Large deals like Affle buying Perion showed appetite for global reach. Yet many acquisitions valued targets far below their earlier highs. Domestic buyers dominated, signing 88 of the 106 deals this year. Strategic sales gave struggling firms an exit when funding dried up. The trend hints at recovery, but market confidence remains cautious.",
-     "aha": "Even with more deals, lower valuations mean growth is still fragile.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/",
-     "published": "2026-12-30T13:30:43.000Z",
-     "readSec": 30
-    },
-    {
-     "id": "108332e2f846",
-     "topic": "History",
-     "emoji": "⛪",
-     "headline": "How did medieval Christians turn a baby’s cut into a redemption promise?",
-     "body": "Medieval churches marked January 1 as Christ’s circumcision day. But believers saw the tiny cut as the first blood Jesus shed. So they called it a “down payment” for humanity’s future salvation. Artists then painted the scene, highlighting Jesus’s vulnerable flesh. Later viewers felt the image showed Christ’s humanity and suffering. Thus the ritual linked a Jewish law to Christian redemption symbolism. The story survived in art, shaping faith for centuries.",
-     "aha": "The ceremony turned a Jewish rite into a visual promise of the crucifixion.",
-     "source": "JSTOR Daily",
-     "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
-     "published": "2026-12-30T14:33:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "46065a5ba195",
-     "topic": "Ethics",
-     "emoji": "🦘",
-     "headline": "Why are English museums finally naming Indigenous collectors of Australian specimens?",
-     "body": "Old expeditions gathered animal samples for European museums centuries ago. But researchers later realized they relied heavily on Indigenous knowledge. So a new study urged museums to credit those original collectors. The institutions now revise records, adding Indigenous names and roles. This change acknowledges past collaborations and corrects historic erasure. It also reshapes how science honors local expertise worldwide. The effort shows museums can rewrite history to be more just.",
-     "aha": "Recognizing Indigenous contributors rewrites scientific credit, not just museum labels.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
-     "published": "2026-12-30T13:00:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "2010a605e186",
-     "topic": "Science",
-     "emoji": "🥚",
-     "headline": "Why eating extra protein isn’t always the muscle‑building answer?",
-     "body": "People think more protein means stronger muscles and bones. But studies show insufficient protein speeds age‑related loss, while excess offers no extra gain. So doctors advise just enough protein for your body’s needs. Eating far beyond that doesn’t improve health and can waste calories. The balance helps maintain muscle without unnecessary strain on kidneys. Thus the sweet spot, not overload, supports healthy aging. Knowing the right amount keeps you strong without overdoing it.",
-     "aha": "Optimal protein supports aging bodies, while over‑eating offers no extra benefit.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-30T12:15:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "92dd1269666b",
-    "topic": "Economics",
-    "emoji": "🤖",
-    "title": "What does AI promise for economics research by 2027?",
-    "body": "An economist‑engineer shows AI can draft papers and analyze data fast. He shares how AI already writes code, finds patterns, and suggests models. The video reveals both productivity boosts and worries about originality. It invites economists to rethink methods as machines become research partners.",
-    "dig": [
-     {
-      "q": "How does AI generate economic models?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20AI%20generate%20economic%20models%3F"
-     },
-     {
-      "q": "Will AI replace human economists?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Will%20AI%20replace%20human%20economists%3F"
-     },
-     {
-      "q": "What ethical rules guide AI‑driven research?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20ethical%20rules%20guide%20AI%E2%80%91driven%20research%3F"
-     }
-    ],
-    "source": "Marginal Revolution",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok"
-   }
   }
  ],
- "updated": "2027-01-01T07:22:43.032Z"
+ "updated": "2027-01-01T15:58:57.355Z"
 }
