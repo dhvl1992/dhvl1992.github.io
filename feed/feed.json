@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T19:25:59.206Z",
+   "stories": [
+    {
+     "id": "695000c0a345",
+     "topic": "Wow",
+     "emoji": "🐊",
+     "headline": "Why did giant land crocs vanish from Australia?",
+     "body": "For fifty million years, strange crocodiles ruled the Australian land. But these were not the familiar swamp-dwelling reptiles we know today. Some had sharp serrated teeth and likely hunted prey on dry ground. So researchers dug through 129,000 years of broken bones and teeth. They found that humans and crocodiles shared landscapes for millennia. Ancient rock art shows people watching these predators closely for ages. This long coexistence suggests a stable relationship before mass extinction.",
+     "aha": "You'd think humans arrived and immediately dominated the ecosystem, but evidence shows a long, stable coexistence with these predators for thousands of years.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+     "published": "2026-12-31T09:07:41.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "272184720611",
+     "topic": "Economics",
+     "emoji": "📉",
+     "headline": "Why is new research less productive than it used to be?",
+     "body": "Researchers claim US science output has dropped sharply over recent decades. But they argue this is partly because more people now enter the field. So the average skill level of new researchers has actually fallen. This dilution effect makes the whole group look less productive overall. If the number of researchers stops growing, average quality will rise. This means long-term growth predictions might be too pessimistic right now. The real issue is not less effort, but a larger, diluted talent pool.",
+     "aha": "The decline in research productivity is not because scientists are working harder, but because the pool of researchers has grown too large and diluted.",
+     "source": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html?utm_source=rss&utm_medium=rss&utm_campaign=self-selection-and-the-diminishing-returns-from-research",
+     "published": "2027-01-01T18:41:13.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "628e37b40e60",
+     "topic": "Geopolitics",
+     "emoji": "🌎",
+     "headline": "Is Cuba really a military threat to the US?",
+     "body": "Experts say Cuba is not a direct threat to US security today. During the Cold War, Soviet missiles made Cuba a dangerous proxy. But those weapons belonged to Moscow, not to the Cuban government. So Cuba could project power but did not control its own arsenal. Today, the regime mainly threatens the freedom of its own people. This distinction matters because it changes how the US should respond. Understanding the difference between capability and intent prevents unnecessary conflict.",
+     "aha": "Cuba's danger to the US was never its own military strength, but its role as a platform for Soviet power, which no longer exists.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+     "published": "2026-12-28T21:12:17.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "439d625917c9",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Are young people now harsher on each other than themselves?",
+     "body": "People think perfectionism is just about setting high personal goals. But new data shows a much steeper rise in fearing mistakes. Students now believe others expect them to be completely flawless. This social pressure jumped sharply after the year 2000. So the fear of judgment has grown faster than personal ambition. This shift explains why young people feel constantly watched and judged. The problem is less about striving and more about social anxiety.",
+     "aha": "The biggest change in perfectionism is not personal ambition, but the belief that others are constantly judging your every small mistake.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-young-people-havent-only-become-harder-on-themselves-since-the-late-1980s-theyve-become-harder-on-each-other/",
+     "published": "2027-01-01T19:00:28.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "e582cfdc52c1",
+     "topic": "Business",
+     "emoji": "💻",
+     "headline": "Why did Indian SaaS startup funding crash so hard?",
+     "body": "Indian software startups saw funding drop by sixty percent last year. But this is partly because AI is now counted separately. So investors moved their money to the new AI category instead. The remaining SaaS deals became fewer and much larger in size. This means only the biggest companies are still getting big checks. The sector is shrinking but becoming more concentrated among top players. This shift reflects a broader change in where tech investors focus.",
+     "aha": "The drop in SaaS funding is not just a loss of interest, but a reclassification where AI startups are now counted separately.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+     "published": "2027-01-01T07:30:04.000Z",
+     "readSec": 32
+    }
+   ],
+   "rabbit": {
+    "id": "5c367d1af844",
+    "topic": "Science",
+    "emoji": "🦠",
+    "title": "How do dead bacteria reset your internal body clock?",
+    "body": "Scientists found that dead bacteria can shift your circadian rhythms. This happened by accident while testing a control in the lab. The effect works even on plant cells and different animal types. The exact tiny molecule causing this is still a complete mystery.",
+    "dig": [
+     {
+      "q": "What specific molecule in bacteria resets clocks?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20specific%20molecule%20in%20bacteria%20resets%20clocks%3F"
+     },
+     {
+      "q": "Can this effect be used to treat jet lag?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20effect%20be%20used%20to%20treat%20jet%20lag%3F"
+     },
+     {
+      "q": "Do antibiotics disrupt this bacterial clock signal?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Do%20antibiotics%20disrupt%20this%20bacterial%20clock%20signal%3F"
+     }
+    ],
+    "source": "Nautilus",
+    "url": "https://nautil.us/mystery-substance-in-bacteria-can-reset-our-biological-clocks-1288079/"
+   }
+  },
+  {
    "at": "2027-01-01T15:58:57.355Z",
    "stories": [
     {
@@ -642,104 +730,7 @@
     "source": "Nautilus",
     "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/"
    }
-  },
-  {
-   "at": "2026-12-30T19:02:06.947Z",
-   "stories": [
-    {
-     "id": "a43d9ad39ffc",
-     "topic": "Health",
-     "emoji": "💪",
-     "headline": "Why do most resolutions survive a year?",
-     "body": "People start January with big goals and fresh shoes. but motivation fades and many abandon their plans quickly. so researchers tracked 554 volunteers monthly for a year. but 60% still followed their resolution after twelve months. so traditional advice like friends or SMART goals didn’t help much. but those who got no advice performed just as well. so the key may be simply keeping track, not fancy tricks.",
-     "aha": "Sticking to a goal often works without extra tips; consistent self‑monitoring matters more than clever planning.",
-     "source": "ScienceDaily Health",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-     "published": "2026-12-30T14:13:57.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "a01eddc9206f",
-     "topic": "Society",
-     "emoji": "🦎",
-     "headline": "How does a gator sanctuary shape teenage identity?",
-     "body": "Lily and Bodhi grew up among alligators, emus, and chameleons. but their remote Colorado home felt both magical and isolating. so filmmaker Freddie Gluck filmed their teenage reflections on family and place. but the siblings still faced ordinary worries about growing up. so the sanctuary’s wild backdrop highlighted how roots influence who we become.",
-     "aha": "Even the most exotic upbringing can’t escape the universal teen struggle of finding self.",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
-     "published": "2026-12-24T11:01:00.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "252310b461d4",
-     "topic": "Geopolitics",
-     "emoji": "🗳️",
-     "headline": "Why is Uttar Pradesh’s 2027 vote a litmus test for Modi?",
-     "body": "India’s biggest state prepares for elections in early 2027. but the ruling party performed poorly there in 2024, hurting its image. so Prime Minister Modi sees the next vote as a chance to recover credibility. but opposition leader Yogi Adityanath also needs a win to stay relevant. so the outcome will signal who holds sway in India’s future politics.",
-     "aha": "A single state’s result could reshape power dynamics for both the prime minister and his potential successor.",
-     "source": "Foreign Policy",
-     "url": "https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/",
-     "published": "2026-12-30T16:15:26.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "ac11ec9619af",
-     "topic": "Business",
-     "emoji": "💰",
-     "headline": "How did fintech and AI dominate India’s 2026 startup money?",
-     "body": "Fintech and AI together attracted $4.42 bn, nearly 40% of all funding. but many other sectors like e‑commerce saw money shrink. so investors poured cash into growth‑stage AI and fintech projects. but traditional fintech funding stayed flat, while AI funding nearly quadrupled. so the surge shows confidence in tech that can scale quickly.",
-     "aha": "Investors are betting on AI’s rapid growth, even as older tech sectors slow down.",
-     "source": "Inc42",
-     "url": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
-     "published": "2026-12-30T15:30:05.000Z",
-     "readSec": 23
-    },
-    {
-     "id": "b6cf5d526ebf",
-     "topic": "Money",
-     "emoji": "✍️",
-     "headline": "What sparked Zarieus’s switch from Harvard to a finance newsletter?",
-     "body": "Zarieus grew up reading pictures, not words, in newspapers. so he later studied at Harvard Business School, researching markets. but a chance to write for The Daily Brief led him to quit academia. so he now juggles stories about fiber optics and AI proxies daily. but the fast‑paced switch taught him to flip mental gears quickly.",
-     "aha": "Career pivots can turn scholarly research into lively storytelling, enriching both the writer and readers.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/meet-the-writer-ftzarieus",
-     "published": "2026-12-29T02:35:07.000Z",
-     "readSec": 24
-    }
-   ],
-   "rabbit": {
-    "id": "8cc4de51b34f",
-    "topic": "AI",
-    "emoji": "🤖",
-    "title": "Why does Meta’s chief AI officer warn of AI‑driven economic collapse?",
-    "body": "Alexandr Wang told founders AI could out‑perform humans in business creation. but Meta publicly claims AI will help workers, not replace them. so Wang fears AI giants might hollow out the economy if left unchecked. but he suggests wealth redistribution could soften the impact, echoing Norway‑style policies.",
-    "dig": [
-     {
-      "q": "What did Wang mean by AI being ‘better than people’?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20did%20Wang%20mean%20by%20AI%20being%20%E2%80%98better%20than%20people%E2%80%99%3F"
-     },
-     {
-      "q": "How might governments actually redistribute AI wealth?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20might%20governments%20actually%20redistribute%20AI%20wealth%3F"
-     },
-     {
-      "q": "Are Meta’s public statements contradictory to internal views?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Are%20Meta%E2%80%99s%20public%20statements%20contradictory%20to%20internal%20views%3F"
-     }
-    ],
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-   },
-   "try": {
-    "id": "3415f1ffb9f6",
-    "name": "Windows 3.1 WebAssembly Port",
-    "emoji": "🖥️",
-    "what": "It runs the classic Windows 3.1 OS inside a web browser using WebAssembly. You can explore old software without installing any emulator or virtual machine.",
-    "why": "Experience retro computing instantly, directly from any modern browser.",
-    "url": "https://john-leitch.github.io/win31.html",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2027-01-01T15:58:57.355Z"
+ "updated": "2027-01-01T19:25:59.206Z"
 }
