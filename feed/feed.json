@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T04:21:28.968Z",
+   "stories": [
+    {
+     "id": "a1e8725328a2",
+     "topic": "AI",
+     "emoji": "🧠",
+     "headline": "How AI solved math that confuses top experts",
+     "body": "OpenAI sent its agents hunting for new math breakthroughs this fall. They mixed geometry and logic to crack the famous Riemann hypothesis. But top mathematicians admit they do not fully understand the method. One expert says the new math looks totally strange to him. So the AI built theories that humans cannot yet explain. This happened even though humans still created the original questions. It matters because AI is now remixing old ideas into new ones.",
+     "aha": "You'd think AI would just copy old math, but it is creating new theories humans cannot yet decipher.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "published": "2026-12-31T19:27:58.000Z",
+     "readSec": 31
+    },
+    {
+     "id": "5767c1f517f7",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "Will India's startups hit the one trillion dollar mark",
+     "body": "India's digital economy must nearly double to reach one trillion dollars. But startups alone cannot achieve this massive financial goal. So core tech industries still provide sixty percent of the value. However, digital platforms are growing faster than other sectors. Investors will now only fund startups that show real profits. AI companies must charge for results, not just experiments. This shift matters because it separates serious businesses from hype.",
+     "aha": "The climb to one trillion dollars depends on proving profitability, not just growing user numbers.",
+     "source": "Inc42",
+     "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+     "published": "2027-01-01T01:30:00.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "952474abc6f7",
+     "topic": "Money",
+     "emoji": "📉",
+     "headline": "Why stocks had such a bumpy ride in 2026",
+     "body": "Stocks made small gains in 2026 despite a very difficult year. But investors feared AI risks and a war with Iran. So the Federal Reserve also raised interest rates sharply. This created a volatile and challenging market environment. We now wonder if things will change in the new year.",
+     "aha": "Market fear often comes from global events, not just company performance, making predictions hard.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+     "published": "2026-12-31T22:17:39.000Z",
+     "readSec": 22
+    },
+    {
+     "id": "a3c4d5794f86",
+     "topic": "Science",
+     "emoji": "🌌",
+     "headline": "What happened inside a star hours before it died",
+     "body": "NASA's Webb telescope captured a view of a dead star's remains. Astronomers used this to reconstruct the star's internal structure. But they found the star changed shape just hours before exploding. So distinct layers of gas mixed together in a final churn. This merger changed the chemical makeup of the explosion. The dust left behind now holds clues to that final moment. It matters because this reveals how stars create new elements.",
+     "aha": "A star's final hours are chaotic, mixing layers that determine what new planets form later.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+     "published": "2026-12-31T15:38:52.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "2f52edecb70a",
+     "topic": "Mind",
+     "emoji": "🧩",
+     "headline": "Are humans actually getting smarter or just testing differently",
+     "body": "Average IQ scores jumped thirty points between 1909 and 2013. But scores stalled in wealthy countries starting in the 1990s. So researchers wondered if something was wrong with the tests. They analyzed results from 2.5 million people over time. But they found only two percent measured the same thing. So different abilities changed in different ways over decades. This means our idea of intelligence is not a single fixed trait.",
+     "aha": "IQ tests may not measure the same thing across decades, so comparing scores is misleading.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+     "published": "2026-12-30T17:00:00.000Z",
+     "readSec": 28
+    }
+   ],
+   "rabbit": {
+    "id": "81d7cfb0f9a1",
+    "topic": "Communication & Persuasion",
+    "emoji": "📜",
+    "title": "Can Wikipedia truly be neutral in a divided world",
+    "body": "Wikipedia founder Jimmy Wales argues for neutrality in editing. He believes trust comes from people working for love. This raises questions about AI and objective truth. It is worth digging into how neutrality is maintained.",
+    "dig": [
+     {
+      "q": "How does Wikipedia handle biased edits?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Wikipedia%20handle%20biased%20edits%3F"
+     },
+     {
+      "q": "Can AI replace human fact-checking?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20replace%20human%20fact-checking%3F"
+     },
+     {
+      "q": "Who decides what is neutral?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20decides%20what%20is%20neutral%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/series/conversations/jimmy-wales-on-truth/"
+   },
+   "try": {
+    "id": "b94a82344ea6",
+    "name": "Picgrep",
+    "emoji": "🔍",
+    "what": "It is a command-line tool that searches images like text. You can find objects, check layouts, and read text in photos. It runs locally on your computer without sending data online.",
+    "why": "It lets you find specific images instantly without using slow AI vision models.",
+    "url": "https://github.com/sunmodza/picgrep",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2026-12-31T19:29:26.784Z",
    "stories": [
     {
@@ -642,104 +739,7 @@
     "url": "https://melb.now/",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-29T21:56:39.340Z",
-   "stories": [
-    {
-     "id": "6f744fb37646",
-     "topic": "Business",
-     "emoji": "🏈",
-     "headline": "Why did Utah sell its sports assets to private equity?",
-     "body": "The University of Utah’s team stayed unbeaten, yet needed more money. So they looked for investors to fund future growth. But a New York firm, Otro Capital, offered cash for a stake. So Utah sold part of its athletic department assets. But the deal gave the firm control over revenue streams. So the university gained cash while keeping the team. It worked because the partnership blended sports pride with capital.",
-     "aha": "Merging sports success with finance shows even undefeated teams need money to thrive.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
-     "published": "2026-12-29T19:28:20.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "fdc7896ae18d",
-     "topic": "Health",
-     "emoji": "🧪",
-     "headline": "How could a sugar substitute harm brain blood vessels?",
-     "body": "Researchers worried erythritol might affect brain health despite its popularity. So they examined cells lining brain blood vessels in labs. But erythritol disrupted those cells’ ability to control blood flow. So the cells became stressed and struggled to break clots. But this damage could raise stroke risk, the study suggests. So the sweetener’s safety is now questioned by scientists. It matters because many low‑carb foods rely on erythritol.",
-     "aha": "A sweet that protects weight may secretly weaken the brain’s blood‑vessel shield.",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
-     "published": "2026-12-29T16:28:00.000Z",
-     "readSec": 27
-    },
-    {
-     "id": "b773f49cb4f8",
-     "topic": "Mind",
-     "emoji": "🚪",
-     "headline": "Why do doorways make us forget our plans?",
-     "body": "People often lose thoughts right after walking through a doorway. So psychologists called this a “chapter break” in memory. But experiments showed imagined walks caused the same loss. So the brain treats any doorway as a scene shift. But interruptions inside rooms, not at doors, hurt recall more. So the mind’s “scratchpad” gets overloaded during mid‑room tasks. It matters because simple pauses can protect memory.",
-     "aha": "You’d think doorways erase thoughts, but it’s the interruptions inside rooms that hurt memory most.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/walking-through-doorways-can-cause-forgetting-even-when-you-only-imagine-the-walk-with-your-eyes-shut-psychologists-found/",
-     "published": "2026-12-29T19:00:40.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "9228559bb965",
-     "topic": "Business",
-     "emoji": "🤖",
-     "headline": "How can robot profits outpace car sales at XPeng?",
-     "body": "XPeng’s CEO announced robots could beat car earnings soon. So the company started building humanoid machines in 2018. But they reuse 75% of car tech like navigation and AI. So robot production begins in January 2027. But robots need walking, handling, and social skills. So profits may rise faster than car sales. It matters because auto firms can diversify into AI hardware.",
-     "aha": "Reusing car technology lets XPeng turn a familiar platform into a whole new profit engine.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-     "published": "2026-12-29T20:15:00.000Z",
-     "readSec": 26
-    },
-    {
-     "id": "316265e313d8",
-     "topic": "Communication & Persuasion",
-     "emoji": "⚠️",
-     "headline": "Why did Anthropic suspend a tiny startup’s account?",
-     "body": "Little Mochi Scrubs bought a Claude Team plan for $264. So they upgraded and added employees a few days later. But Anthropic abruptly suspended their whole account. So the startup couldn’t access the AI they paid for. But the company gave no reason and rejected appeal. So users fear hidden rules can block essential tools. It matters because trust erodes when services disappear without explanation.",
-     "aha": "A small purchase can trigger a full shutdown, highlighting how opaque AI vendor policies can cripple users.",
-     "source": "Hacker News",
-     "url": "https://osano.ai/words/anthropic-is-evil",
-     "published": "2026-12-29T18:35:08.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "54c55eba9245",
-    "topic": "Science",
-    "emoji": "🧬",
-    "title": "Will in‑body CRISPR soon treat many diseases?",
-    "body": "Scientists aim to edit genes directly inside patients’ bodies. So the first in‑body CRISPR therapy is close to approval. But this method could handle far more conditions than current tricks. It matters because it promises cheaper, simpler treatments for many illnesses.",
-    "dig": [
-     {
-      "q": "How does in‑body CRISPR differ from lab editing?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20in%E2%80%91body%20CRISPR%20differ%20from%20lab%20editing%3F"
-     },
-     {
-      "q": "What diseases could be first targets?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20diseases%20could%20be%20first%20targets%3F"
-     },
-     {
-      "q": "What safety checks are required before approval?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20safety%20checks%20are%20required%20before%20approval%3F"
-     }
-    ],
-    "source": "New Scientist",
-    "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-   },
-   "try": {
-    "id": "25f6944a9deb",
-    "name": "Rogue",
-    "emoji": "🛠️",
-    "what": "Rogue edits open‑weight language models without a refusal filter. It rotates neuron columns to change model behavior without fine‑tuning.",
-    "why": "Try it to explore how subtle weight changes can bypass safety guards.",
-    "url": "https://github.com/italianconcerto/roguelm",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2026-12-31T19:29:26.784Z"
+ "updated": "2027-01-01T04:21:28.968Z"
 }
