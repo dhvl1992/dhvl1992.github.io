@@ -1,6 +1,91 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T21:48:27.019Z",
+   "stories": [
+    {
+     "id": "a654be18792a",
+     "topic": "Business",
+     "emoji": "🛒",
+     "headline": "Why did Zepto sell shares at a discount?",
+     "body": "Zepto needed cash before its public stock listing could begin. So it sold shares to ten big investors at a lower price. This cut the amount it must raise from the public market. The company grew fast but also lost a lot of money. Investors still joined because they believe in its future. The discount made the deal easier for new buyers to accept. Now Zepto has less debt and a clearer path to listing.",
+     "aha": "Selling shares cheaply before an IPO can make the final public offering smaller and safer for the company.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+     "published": "2027-01-01T15:36:39.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "953292800cf8",
+     "topic": "AI",
+     "emoji": "🕵️",
+     "headline": "Did Anthropic accidentally share your chat titles?",
+     "body": "Anthropic admitted it sent user data to a fraud-checking company. This included chat titles and sometimes location details for years. The company said it was an unintentional mistake in its code. Users found out only after the data had already leaked. Anthropic is now working to delete the information from Sift. The firm claims Sift is not using the data for training. This incident reminds us that even big tech can slip up.",
+     "aha": "You might trust AI companies with your secrets, but even they can accidentally send your data to strangers.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "published": "2027-01-01T16:56:47.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "fad64511b3e0",
+     "topic": "Math",
+     "emoji": "🫧",
+     "headline": "How do soap bubbles mimic quantum physics?",
+     "body": "Quantum fluids are hard to study because they need extreme cold. Scientists in China used a simple film of soapy water instead. They moved an object through the film to create ripples. The waves formed a shape seen only in exotic quantum states. This happens because the math governing both systems is similar. The cheap soap experiment revealed patterns in expensive quantum fluids. Now physicists can use soap to test theories about tiny particles.",
+     "aha": "A kitchen sink experiment can solve physics problems that usually require billion-dollar laboratories and extreme cooling.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "published": "2027-01-01T19:01:50.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "dee8233512e6",
+     "topic": "Mind",
+     "emoji": "🧠",
+     "headline": "Could three habits add 13 years to your life?",
+     "body": "Researchers tracked over twelve thousand adults for twenty-six years. They looked at blood pressure, diabetes, and smoking habits. People with no risk factors lived much longer without dementia. Those with all three risks lost nearly thirteen years of health. Keeping blood pressure normal and avoiding smoking helped the most. Women generally lived longer without dementia than men did. Managing these risks in middle age protects the brain later.",
+     "aha": "You might think dementia is just bad luck, but controlling your blood pressure in your 50s could add a decade to your sharp years.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+     "published": "2027-01-01T14:34:43.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "17d4af441326",
+    "topic": "Science",
+    "emoji": "🐍",
+    "title": "Why is this blind snake so hard to find?",
+    "body": "A new blind snake species was found in Brazil after 120 years. It looks like a snake but is actually a frog relative. It lives underground where its tiny eyes are useless. Scientists used DNA and X-rays to finally identify it.",
+    "dig": [
+     {
+      "q": "How do caecilians navigate in total darkness?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20caecilians%20navigate%20in%20total%20darkness%3F"
+     },
+     {
+      "q": "What is microCT imaging used for in biology?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20microCT%20imaging%20used%20for%20in%20biology%3F"
+     },
+     {
+      "q": "Why are caecilians so rare in museums?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Why%20are%20caecilians%20so%20rare%20in%20museums%3F"
+     }
+    ],
+    "source": "ScienceDaily Strange & Offbeat",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
+   },
+   "try": {
+    "id": "9366635a2212",
+    "name": "Cadence",
+    "emoji": "📅",
+    "what": "It is a local Windows app that shows all 12 months on one screen. You can plan your entire year without scrolling or using the cloud.",
+    "why": "It gives you a clear, bird's-eye view of your whole year in one glance.",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2027-01-01T19:25:59.206Z",
    "stories": [
     {
@@ -642,95 +727,7 @@
     "url": "https://buildwithchorus.com/review",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-30T21:37:06.219Z",
-   "stories": [
-    {
-     "id": "9f21ca735090",
-     "topic": "History",
-     "emoji": "📸",
-     "headline": "How AI found a hidden nuclear photo from space.",
-     "body": "Apollo 8 astronauts took photos during their 1968 return trip home. But nobody noticed a bright flash in the images for decades. So an AI researcher asked a new model to scan old space photos. The AI spotted a nuclear blast over western China in the pictures. It turned out China tested a huge hydrogen bomb that day. The explosion was so bright it was visible from orbit. This shows AI can find secrets hiding in plain sight for years.",
-     "aha": "You'd think space photos were fully cataloged, but AI just found a 58-year-old secret in them.",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
-     "published": "2026-12-30T20:58:49.000Z",
-     "readSec": 32
-    },
-    {
-     "id": "d95e79460a39",
-     "topic": "Ethics",
-     "emoji": "⚖️",
-     "headline": "Who pays when AI makes a costly mistake?",
-     "body": "AI systems can make errors that cost businesses real money. But the model, app, and business are often separate companies. So India is asking how to divide responsibility for these harms. The goal is to give victims a clear way to get help. Different companies hold different pieces of the evidence needed. Experts want rules that force quick fixes and clear accountability. This matters because users often pay the price for technical failures.",
-     "aha": "The hardest part isn't the tech, but figuring out which company actually broke the rules.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
-     "published": "2026-12-30T15:08:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "14b2d5809146",
-     "topic": "Business",
-     "emoji": "📉",
-     "headline": "Why Nvidia's AI investments might backfire on them.",
-     "body": "Nvidia funded many new companies that rent out computing power. These neoclouds help keep big tech companies from buying all chips. But Nvidia is also their biggest customer and investor. So the companies rely on the very firm that competes with them. This creates a risky cycle where everyone depends on each other. If demand drops, these funded companies could suddenly struggle. The strategy works now, but it hides a dangerous financial link.",
-     "aha": "Nvidia's strategy creates competition, but it also makes its own investors fragile.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-     "published": "2026-12-30T13:00:00.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "8cc3d0c2edb7",
-     "topic": "Science",
-     "emoji": "🧠",
-     "headline": "Does exercise protect your brain via tiny blood particles?",
-     "body": "Exercise helps memory, but scientists didn't know exactly how. They found tiny particles in blood carry a protein called irisin. But irisin alone doesn't seem to protect the brain well. So researchers tested if the particles themselves were the key. Mice treated with these particles showed better memory performance. The particles also helped prevent memory loss in Alzheimer's models. This suggests the delivery vehicle matters more than the protein.",
-     "aha": "The protein isn't the hero; the tiny package carrying it is what actually works.",
-     "source": "ScienceDaily Mind & Brain",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-     "published": "2026-12-30T16:10:10.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "ec6cf7f9c872",
-     "topic": "History",
-     "emoji": "💢",
-     "headline": "Did George Washington's swearing save the American army?",
-     "body": "Washington was known for being calm and avoiding bad language. But he once broke his own rule during a critical battle. A general made a mistake that threatened the whole army. So Washington rode over and yelled at him very loudly. The shock of the swearing stunned the general into silence. Washington then took command and rallied the confused troops. His outburst may have prevented a total military disaster.",
-     "aha": "Sometimes breaking your own rules is exactly what the situation demands.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/books/profanity-american-character/",
-     "published": "2026-12-30T15:30:00.000Z",
-     "readSec": 26
-    }
-   ],
-   "rabbit": {
-    "id": "4955472aa6e4",
-    "topic": "Mind",
-    "emoji": "🧩",
-    "title": "Are humans actually getting smarter or just testing differently?",
-    "body": "IQ scores rose for a century, then stopped improving. Scientists now think old tests measured different skills. New data suggests abilities change based on era needs. This means we might be comparing apples to oranges.",
-    "dig": [
-     {
-      "q": "What skills are modern IQ tests missing?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20skills%20are%20modern%20IQ%20tests%20missing%3F"
-     },
-     {
-      "q": "Did the Flynn effect really happen?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Did%20the%20Flynn%20effect%20really%20happen%3F"
-     },
-     {
-      "q": "How do we measure intelligence fairly?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20we%20measure%20intelligence%20fairly%3F"
-     }
-    ],
-    "source": "Nautilus",
-    "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/"
-   }
   }
  ],
- "updated": "2027-01-01T19:25:59.206Z"
+ "updated": "2027-01-01T21:48:27.019Z"
 }
