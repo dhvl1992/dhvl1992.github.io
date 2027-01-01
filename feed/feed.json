@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T07:22:43.032Z",
+   "stories": [
+    {
+     "id": "ab9d27f1a042",
+     "topic": "Tech",
+     "emoji": "🚢",
+     "headline": "How will Copenhagen reshape ports for clean shipping?",
+     "body": "Shipping emits most of Denmark’s emissions, yet the city thrives on maritime trade. But the International Maritime Organization demands net‑zero ships by 2050, pressuring ports to change. So Copenhagen stores low‑emission fuels like ammonia, preparing for future vessels. But EU rules from 2030 will force ships to plug into shore power, not burn fuel. So the city already installed electric docks, testing the new system on ferries. But old diesel ships like the 1912 Selandia once pioneered fuel shifts. So focusing on energy efficiency could finally drop shipping emissions, meeting climate goals.",
+     "aha": "Energy efficiency, not just new fuels, is the hidden lever to cut shipping’s carbon footprint.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+     "published": "2026-12-31T10:00:00.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "e59a9fabb748",
+     "topic": "Health",
+     "emoji": "🧪",
+     "headline": "Why are ‘inert’ pesticide ingredients worrying scientists?",
+     "body": "Researchers found nearly 500 chemicals in pesticides that might raise breast cancer risk. But most of these chemicals are called ‘inert,’ meaning they’re rarely tested for safety. So scientists mapped where people encounter them, from products to the environment. But many stimulate hormones like estrogen, which can fuel cancer growth. So the study reveals a regulatory blind spot, ignoring chemicals beyond the active ingredient. But the rise in breast cancer among young women suggests hidden environmental factors. So tighter testing of all pesticide ingredients could better protect public health.",
+     "aha": "Regulators focus on the poison, yet the supposedly harmless additives may be the real threat.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+     "published": "2026-12-31T17:11:49.000Z",
+     "readSec": 33
+    },
+    {
+     "id": "e627eb12077b",
+     "topic": "Business",
+     "emoji": "📈",
+     "headline": "How is MoveInSync planning its massive IPO?",
+     "body": "MoveInSync filed a draft prospectus, aiming to raise up to ₹320 Cr in fresh shares. But the company also offers existing investors a chance to sell 2.8 Cr shares. So Nexus Venture Partners, the biggest holder with 19.2%, will offload many shares. But co‑founders Deepesh and Akash will each sell 14.3 Lakh shares, reducing their stakes. So the proceeds will mostly repay debt, with some set for acquisitions. But other backers like Inventus and Bessemer also plan to sell sizable blocks. So the IPO mixes fresh capital and secondary sales, reshaping ownership while funding growth.",
+     "aha": "Selling existing stakes alongside new shares lets founders cash out while still fueling the company’s expansion.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+     "published": "2027-01-01T03:30:58.000Z",
+     "readSec": 35
+    },
+    {
+     "id": "26c567c4172f",
+     "topic": "Society",
+     "emoji": "🤝",
+     "headline": "Why do women drive prisoner swaps between Russia and Ukraine?",
+     "body": "Peace talks often stall, yet prisoner exchanges repeatedly happen afterwards. But wives and mothers of soldiers organize tirelessly to locate missing relatives. So Ukrainian families scour Russian social media, pressing their own military for answers. But these women also gather at borders, holding photos and shouting regiment names. So their personal advocacy keeps the exchange issue alive on diplomatic tables. But without their pressure, swaps might fade from negotiations. So women’s grassroots efforts turn a diplomatic dead‑end into a humanitarian breakthrough.",
+     "aha": "Behind every official swap lies a network of mothers turning personal grief into diplomatic leverage.",
+     "source": "The Conversation",
+     "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+     "published": "2026-12-30T13:55:25.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "8493987c71c8",
+     "topic": "Money",
+     "emoji": "⛽",
+     "headline": "How did 2026 fuel price chaos affect drivers?",
+     "body": "Fuel prices surged and fell wildly throughout 2026, confusing commuters. But drivers voiced anger at the polls, influencing midterm election debates. So high costs forced many to cut trips, altering daily routines. But the volatility also spurred interest in alternative transport options. So the year highlighted how price swings can reshape consumer behavior and politics.",
+     "aha": "Fuel volatility not only empties wallets but also fuels political change at the ballot box.",
+     "source": "NPR Economy",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+     "published": "2026-12-30T10:00:00.000Z",
+     "readSec": 23
+    }
+   ],
+   "rabbit": {
+    "id": "43df07ab341c",
+    "topic": "Science",
+    "emoji": "🔬",
+    "title": "What does the new determinism debate reveal about Einstein’s theory?",
+    "body": "A recent assessment questions whether Einstein’s relativity implies a deterministic universe. But the claim remains unverified, sparking intense academic debate. So scholars examine probability, hypercomputation, and alternative interpretations. But the discussion shows how even settled physics can still surprise us.",
+    "dig": [
+     {
+      "q": "What is determinism in physics?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20determinism%20in%20physics%3F"
+     },
+     {
+      "q": "How does hypercomputation relate to Einstein?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20hypercomputation%20relate%20to%20Einstein%3F"
+     },
+     {
+      "q": "Who is James Miller and his stance?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Who%20is%20James%20Miller%20and%20his%20stance%3F"
+     }
+    ],
+    "source": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news"
+   }
+  },
+  {
    "at": "2027-01-01T04:21:28.968Z",
    "stories": [
     {
@@ -642,104 +730,7 @@
     "source": "Marginal Revolution",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok"
    }
-  },
-  {
-   "at": "2026-12-30T06:56:27.352Z",
-   "stories": [
-    {
-     "id": "944144f4561b",
-     "topic": "AI",
-     "emoji": "🤖",
-     "headline": "Why can India’s defence AI still miss the mark?",
-     "body": "India’s military gathers tons of data, but decisions stay slow. A drone spots a threat, yet radar and AI platforms stay separate. So engineers built sovereign AI models to link sensors together. But each system still talks in its own language. So startups created unified platforms like EKAM AI for the army. But secure, air‑gapped networks make sharing hard. Thus, connecting every cog will decide if the tech wins or stalls.",
-     "aha": "The real battle is not hardware but stitching data into one trusted decision chain.",
-     "source": "Inc42",
-     "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
-     "published": "2026-12-30T05:30:48.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "8f60cc8265f0",
-     "topic": "Money",
-     "emoji": "💰",
-     "headline": "How can Battery Smart profit while swapping batteries?",
-     "body": "Battery Smart lets drivers use batteries without buying them, simplifying rides. But buying and swapping thousands of batteries costs as much as revenue. So the company built a huge network of stations across cities. But depreciation and finance charges still eat profits. Thus, each battery contributes positive cash monthly, yet overall loss remains. So the upcoming IPO hopes cheaper borrowing will help. Finally, scaling efficiently will decide if the model finally turns profit.",
-     "aha": "Positive per‑battery cash flow isn’t enough; the whole business must outgrow its heavy asset costs.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
-     "published": "2026-12-30T06:22:24.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "229ff109078d",
-     "topic": "Math",
-     "emoji": "🔗",
-     "headline": "Why do assorted links matter to a math reader?",
-     "body": "A Marginal Revolution post listed varied topics, from politics to art. But the list included a study on Chicago taxi medallion prices. So readers see economics intersecting with data and math. Yet the post also mentions hidden worlds in Basquiat paintings. Thus, the mix shows how numbers appear in unexpected places. So the article invites curiosity beyond pure equations. Finally, it reminds us math lives in every story we read.",
-     "aha": "Even a simple link list can spark interdisciplinary thinking, showing math’s hidden footprints.",
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
-     "published": "2026-12-29T17:17:10.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "ae85e47a6649",
-     "topic": "Wow",
-     "emoji": "🪐",
-     "headline": "How did cosmic collisions create planetary rings?",
-     "body": "Galileo first saw Saturn’s “ears,” sparking curiosity about rings. But later scientists found gaps, hinting rings aren’t static. So researchers realized moons smash, scattering debris into rings. But tidal forces also tear moons, feeding ring material. Thus, each ring is a graveyard of broken satellites. So collisions, not calm formation, shape these dazzling bands. Finally, rings will fade as future impacts erase them.",
-     "aha": "Rings are not ancient ornaments; they’re the debris of violent moon‑shattering events.",
-     "source": "Big Think",
-     "url": "https://bigthink.com/starts-with-a-bang/planetary-rings/",
-     "published": "2026-12-29T07:00:00.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "a11ae0c83952",
-     "topic": "Society",
-     "emoji": "🕰️",
-     "headline": "Why might “longstorming” beat hustle culture?",
-     "body": "Vincent Ialenti sees today’s speed causing burnout and emptiness. But he proposes “longstorming,” a creative brainstorm across deep time. So he studies groups like nuclear waste planners and the Long Now Foundation. Yet these “temporal countercultures” think centuries ahead, not minutes. Thus, longstorming reshapes values, urging patience over instant results. So adopting it could calm our hurried minds. Finally, it offers a new way to live wisely into the future.",
-     "aha": "Thinking centuries ahead can actually reduce today’s stress, not just add lofty goals.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
-     "published": "2026-12-29T16:00:00.000Z",
-     "readSec": 27
-    }
-   ],
-   "rabbit": {
-    "id": "94e27862b590",
-    "topic": "Science",
-    "emoji": "🧟‍♂",
-    "title": "Why do zombie‑ant fungi keep dead ants hanging?",
-    "body": "Researchers found infected ants stay attached to leaves for ten months. But this cling time far exceeds other fungus‑killed insects. So the fungus benefits by keeping the host elevated for spore spread. Thus, the study reveals a hidden survival trick of the zombie fungus.",
-    "dig": [
-     {
-      "q": "How long can other insects remain attached?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20long%20can%20other%20insects%20remain%20attached%3F"
-     },
-     {
-      "q": "What triggers the fungus to stop gripping?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20triggers%20the%20fungus%20to%20stop%20gripping%3F"
-     },
-     {
-      "q": "Can this behavior affect forest ecosystems?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20this%20behavior%20affect%20forest%20ecosystems%3F"
-     }
-    ],
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
-   },
-   "try": {
-    "id": "1e902d3ea478",
-    "name": "Melbourne Now",
-    "emoji": "🚊",
-    "what": "A live 3‑D map shows Melbourne’s trams, trains and buses moving now. You can watch each vehicle follow its real‑time route on the globe.",
-    "why": "It lets commuters visualize city transport instantly, turning schedules into a moving picture.",
-    "url": "https://melb.now/",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2027-01-01T04:21:28.968Z"
+ "updated": "2027-01-01T07:22:43.032Z"
 }
