@@ -1,6 +1,103 @@
 {
  "runs": [
   {
+   "at": "2027-01-02T06:52:18.965Z",
+   "stories": [
+    {
+     "id": "3c9f67e8daf7",
+     "topic": "Health",
+     "emoji": "🧬",
+     "headline": "Can a natural molecule cut weight without ruining taste?",
+     "body": "Popular weight-loss drugs often make food taste bland and cause nausea. So many people stop taking them, which leads to weight gain. Scientists at Copenhagen found a new natural peptide called BRP3. When mice took it, they ate less but still enjoyed their meals. The mice lost about ten percent of their body weight in two weeks. This new pathway works differently than current drugs like Ozempic. It offers hope for weight loss without losing the joy of eating.",
+     "aha": "You'd think reducing appetite always kills food pleasure, but this new molecule keeps the reward system intact.",
+     "source": "ScienceDaily Health",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+     "published": "2027-01-02T01:02:57.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "b2b1c1086ee3",
+     "topic": "Business",
+     "emoji": "📉",
+     "headline": "Why is Indian edtech funding shrinking despite a huge market?",
+     "body": "Indian edtech startups raised only $91 million in 2026, a big drop. This happened even though overall startup funding in India rose by eight percent. Big players like PhysicsWallah are now offering full university degrees. Meanwhile, upGrad bought Unacademy to combine test prep with career skills. These moves let companies sell more courses to students they already know. This strategy lowers the cost of finding new customers for them. The sector aims to reach a $29 billion market by 2030.",
+     "aha": "Investors are pulling back, but big companies are merging to keep students longer and cut costs.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+     "published": "2027-01-02T05:00:59.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "67a1fd49f875",
+     "topic": "Science",
+     "emoji": "🕳️",
+     "headline": "Did CERN just find the hidden structure of empty space?",
+     "body": "Physicists at CERN detected proton collisions happening more often than expected. This excess matches a quantum phenomenon predicted fifty years ago. Scientists call these rare events QCD instanton processes or tunneling. They suggest empty space has a twisting structure that affects particles. If confirmed, this proves the Standard Model's long-held prediction. It could also help explain why matter exists more than antimatter. This discovery gives researchers new tools to probe the universe's basics.",
+     "aha": "Empty space is not truly empty; its hidden structure might explain why matter dominates the universe.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+     "published": "2027-01-01T13:46:05.000Z",
+     "readSec": 30
+    },
+    {
+     "id": "6e240492e27f",
+     "topic": "Mind",
+     "emoji": "🫁",
+     "headline": "Do you breathe differently to feel your own heartbeat?",
+     "body": "People naturally adjust their breathing to better sense the world around them. A new study shows we also time breaths to feel internal signals. Participants performed better at spotting faint heartbeats while exhaling. Exhalation seems to sharpen our awareness of our own body's rhythms. This extends the idea of active sensing to internal bodily signals. It suggests our brains actively sample information at favorable moments. This natural rhythm helps us maintain balance and guide everyday behavior.",
+     "aha": "Your breath is not just for air; it is a tool your brain uses to tune in to your body.",
+     "source": "PsyPost",
+     "url": "https://www.psypost.org/people-naturally-time-their-breathing-to-sense-both-heartbeats-and-light-touch/",
+     "published": "2027-01-02T01:00:34.000Z",
+     "readSec": 32
+    },
+    {
+     "id": "4f8a60e64187",
+     "topic": "Society",
+     "emoji": "☕",
+     "headline": "Will climate change make your morning coffee taste worse?",
+     "body": "Climate change could ruin the taste of the world's best coffee. Researchers studied farms in Guatemala where coffee grows in volcanic soil. They projected quality drops under both low and high warming scenarios. Specialty coffee prices depend heavily on flavor and aroma quality. Models predict average prices could fall by more than fifteen percent. This threatens the livelihoods of over 125,000 local farmers. The study shows climate risks extend beyond just crop yield to taste.",
+     "aha": "Climate change doesn't just reduce how much coffee we get; it actually changes how it tastes.",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+     "published": "2027-01-01T14:09:49.000Z",
+     "readSec": 30
+    }
+   ],
+   "rabbit": {
+    "id": "3f8c157eeb55",
+    "topic": "Science",
+    "emoji": "🌀",
+    "title": "Are wormholes actually just quantum entanglement in disguise?",
+    "body": "Einstein's theories linked gravity and quantum mechanics in strange ways. Physicists now think wormholes and entanglement might be the same thing. This idea, called ER=EPR, connects two separate areas of physics. It suggests that entanglement creates tiny tunnels through spacetime.",
+    "dig": [
+     {
+      "q": "Does every entangled pair create a wormhole?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Does%20every%20entangled%20pair%20create%20a%20wormhole%3F"
+     },
+     {
+      "q": "Can we travel through these quantum tunnels?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20travel%20through%20these%20quantum%20tunnels%3F"
+     },
+     {
+      "q": "How does this relate to black holes?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20this%20relate%20to%20black%20holes%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/starts-with-a-bang/er-epr/"
+   },
+   "try": {
+    "id": "5a921afc4a89",
+    "name": "Big Wide",
+    "emoji": "🌐",
+    "what": "It is a decentralized social network built directly on RSS feeds. You can run your own server to host posts, replies, and photos. It adds social features like likes and profiles to standard web feeds.",
+    "why": "It lets you own your data and community without relying on big tech platforms.",
+    "url": "https://bigwide.net/",
+    "source": "Show HN"
+   }
+  },
+  {
    "at": "2027-01-01T21:48:27.019Z",
    "stories": [
     {
@@ -630,104 +727,7 @@
     "source": "Nautilus",
     "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/"
    }
-  },
-  {
-   "at": "2026-12-31T06:58:29.427Z",
-   "stories": [
-    {
-     "id": "8c1a54b18f07",
-     "topic": "Business",
-     "emoji": "🖋️",
-     "headline": "How did editing become a daily adrenaline rush?",
-     "body": "Pranav started as a new writer, unsure of editing’s demands. But taking over The Daily Brief revealed massive patience and mental load needed. So he began checking tone, ensuring each story matched the guide’s voice. But translating scientific detail into economics forced him to simplify without losing meaning. So he learned to ask sharp questions, pulling key arguments from tangled drafts. But juggling context for young writers meant constant digging for missing pieces. Finally, the thrill of seeing past stories spark new ideas proved the effort worthwhile.",
-     "aha": "Editing isn’t just polishing text; it builds a feedback loop that fuels fresh content.",
-     "source": "The Daily Brief (Zerodha)",
-     "url": "https://thedailybrief.zerodha.com/p/meet-the-writer-ftmanie",
-     "published": "2026-12-30T01:51:39.000Z",
-     "readSec": 33
-    },
-    {
-     "id": "443f8329e5c1",
-     "topic": "Tech",
-     "emoji": "🧠",
-     "headline": "Why train brain‑computer links with a ‘speech coach’?",
-     "body": "Nicholas Card met Casey Harrell, whose ALS stopped spoken words. But implanted electrodes recorded his brain signals, needing a translator algorithm. So Card held 84 sessions, tweaking code until words appeared on screen. But early bugs required rapid fixes, turning each meeting into a test lab. So Harrell soon typed with his mind, controlling his computer cursor too. But the team also recorded games, gathering data for future patients. Finally, the work shows how patient feedback can speed brain‑tech breakthroughs.",
-     "aha": "Patient‑driven training turns experimental implants into practical communication tools.",
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-     "published": "2026-12-30T10:00:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "f3f95bf71636",
-     "topic": "Science",
-     "emoji": "🦎",
-     "headline": "How do mice hint at hidden limb‑regrowth plans?",
-     "body": "Scientists compared mouse limbs to axolotl salamanders that regrow fully. But gene maps showed both kept active ‘positional memory’ genes in adults. So researchers saw overlapping patterns in connective tissue that guide growth. But mice still can’t regrow limbs, indicating missing steps beyond memory. So the study suggests mammals retain blueprint fragments for regeneration. But turning those fragments into full limbs will need clever engineering. Finally, knowing the blueprint exists gives hope for future medical repairs.",
-     "aha": "Mammals may already store limb‑growth instructions; we just need to unlock them.",
-     "source": "Nautilus",
-     "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088/",
-     "published": "2026-12-30T15:00:00.000Z",
-     "readSec": 29
-    },
-    {
-     "id": "3a96f557cdad",
-     "topic": "Mind",
-     "emoji": "🍽️",
-     "headline": "Why does family teasing shape teen eating habits?",
-     "body": "A teen hears a parent joke about weight during dinner. But that offhand comment plants doubt about body image over time. So the teen begins emotional eating, seeking comfort in food. But repeated teasing links to higher obesity risk years later. So researchers traced this pattern across fifteen years of data. But boys showed different responses, highlighting gender nuances. Finally, the study warns that casual remarks can have lasting health impacts.",
-     "aha": "A single joke at home can echo into lifelong health, outweighing media influences.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/psychology-says-family-weight-teasing-in-teen-girls-is-linked-to-emotional-eating-and-higher-obesity-odds-15-years-later/",
-     "published": "2026-12-30T23:00:08.000Z",
-     "readSec": 28
-    },
-    {
-     "id": "e2571b026218",
-     "topic": "AI",
-     "emoji": "⚔️",
-     "headline": "How might AI turn hackers into mass‑attack factories?",
-     "body": "AI models now decode security flaws faster than humans. But this speed lets them generate countless tiny attacks automatically. So attackers can launch many low‑impact hacks simultaneously. But each small breach can slip past traditional defenses unnoticed. So by 2027, AI‑driven super‑hackers could flood systems with noise. But defenders must adapt, building AI tools to filter and block the flood. Finally, the arms race will hinge on who automates defense faster.",
-     "aha": "Mass‑scale AI attacks shift security from blocking big breaches to filtering endless tiny threats.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-30T07:00:00.000Z",
-     "readSec": 28
-    }
-   ],
-   "rabbit": {
-    "id": "8cc4de51b34f",
-    "topic": "Communication & Persuasion",
-    "emoji": "🤖",
-    "title": "What does Meta’s chief AI officer really think about AI’s future?",
-    "body": "Alexandr Wang told founders AI could outcompete humans in business. But Meta publicly claims AI will empower workers, not replace them. So Wang suggested AI might hollow out the economy and reshape wealth distribution. But he later apologized, claiming his remarks were taken out of context.",
-    "dig": [
-     {
-      "q": "Is Meta planning to profit from AI‑driven economic shifts?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Is%20Meta%20planning%20to%20profit%20from%20AI%E2%80%91driven%20economic%20shifts%3F"
-     },
-     {
-      "q": "How does Wang’s view compare to Zuckerberg’s public stance?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20does%20Wang%E2%80%99s%20view%20compare%20to%20Zuckerberg%E2%80%99s%20public%20stance%3F"
-     },
-     {
-      "q": "What safeguards does Meta propose for AI‑induced wealth gaps?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20safeguards%20does%20Meta%20propose%20for%20AI%E2%80%91induced%20wealth%20gaps%3F"
-     }
-    ],
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-   },
-   "try": {
-    "id": "a0d88ec87cc2",
-    "name": "Chorus Review",
-    "emoji": "🔍",
-    "what": "A platform that combines code, design, and live previews for reviews. It lets engineers run multiple review agents and see full change context.",
-    "why": "It streamlines collaboration, letting teams catch issues across layers before shipping.",
-    "url": "https://buildwithchorus.com/review",
-    "source": "Show HN"
-   }
   }
  ],
- "updated": "2027-01-01T21:48:27.019Z"
+ "updated": "2027-01-02T06:52:18.965Z"
 }
