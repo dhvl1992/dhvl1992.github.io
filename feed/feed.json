@@ -1,6 +1,94 @@
 {
  "runs": [
   {
+   "at": "2027-01-02T17:52:57.086Z",
+   "stories": [
+    {
+     "id": "492b2b80c89a",
+     "topic": "Money",
+     "emoji": "💾",
+     "headline": "Why are chipmakers spending billions on light machines?",
+     "body": "SK Hynix needs to make tiny circuits for AI chips. But printing them requires special machines from ASML. So the company ordered nearly $7 billion worth of equipment. These machines use light to draw patterns on silicon wafers. The machines will arrive slowly in batches until 2028. This means the new chips will appear gradually over time. This shows how much AI depends on physical factory upgrades.",
+     "aha": "You'd think AI is just code, but it actually requires massive physical hardware orders years in advance.",
+     "source": "The Daily Brief (Zerodha)",
+     "url": "https://thedailybrief.zerodha.com/p/weekly-tidbits-20",
+     "published": "2027-01-02T05:11:06.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "5b931d804040",
+     "topic": "Business",
+     "emoji": "🛵",
+     "headline": "Why did Ola Electric fall to eighth place?",
+     "body": "Electric two-wheeler sales dropped sharply in December this year. But Ola Electric’s numbers fell even faster than the market. So its market share shrank to just 3.2 percent. The company is now selling through dealers instead of stores. This change might lower profits because dealers take a cut. Rivals like TVS and Bajaj kept their top positions. This shows that shifting sales models can hurt short-term rankings.",
+     "aha": "Switching from company stores to dealers can drop a brand’s ranking before it helps long-term growth.",
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/",
+     "published": "2026-12-31T11:19:58.000Z",
+     "readSec": 27
+    },
+    {
+     "id": "cc1c7c93f2de",
+     "topic": "Science",
+     "emoji": "🦠",
+     "headline": "Can dead bacteria actually reset your body clock?",
+     "body": "Scientists were using dead bacteria as a simple test control. But surprisingly, the dead cells changed the body’s internal clock. So the team investigated what substance caused this shift. They found the trigger was tiny and heat-stable. This effect worked in mouse cells and even plant cells. It did not matter which type of bacteria they used. This suggests our bodies sense bacteria in ways we do not understand.",
+     "aha": "Dead bacteria can still send signals to your cells, showing that our internal clocks are more sensitive than expected.",
+     "source": "Nautilus",
+     "url": "https://nautil.us/mystery-substance-in-bacteria-can-reset-our-biological-clocks-1288079/",
+     "published": "2027-01-01T19:00:00.000Z",
+     "readSec": 29
+    },
+    {
+     "id": "425227da0315",
+     "topic": "Wow",
+     "emoji": "🐍",
+     "headline": "How did a blind snake hide for 120 years?",
+     "body": "Researchers found a new blind snake species in Brazil. But it had been living in plain sight for decades. These animals look almost identical to other blind snakes. So scientists now use genetic tests to tell them apart. The new species is named after a famous historical figure. This woman helped plant the Tijuca Forest long ago. This shows how hard it is to spot new species underground.",
+     "aha": "Naming a new animal after a historical figure can help people connect with obscure wildlife discoveries.",
+     "source": "ScienceDaily Strange & Offbeat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+     "published": "2026-12-31T14:48:01.000Z",
+     "readSec": 28
+    },
+    {
+     "id": "81049ba782d5",
+     "topic": "Health",
+     "emoji": "🧠",
+     "headline": "Can a new drug reprogram brain cells for memory?",
+     "body": "Current Alzheimer’s drugs only clear protein deposits from the brain. But this new drug targets the gene activity instead. So it tries to fix how brain cells function directly. The drug stops an enzyme that silences important genes. This allows neurons to strengthen their connections better. Tests in animals showed promising results for memory. This offers a new path beyond just removing brain plaques.",
+     "aha": "Instead of cleaning up the damage, this drug tries to fix the underlying instructions for brain cells.",
+     "source": "ScienceDaily Mind & Brain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+     "published": "2027-01-02T10:13:10.000Z",
+     "readSec": 27
+    }
+   ],
+   "rabbit": {
+    "id": "3f8c157eeb55",
+    "topic": "Science",
+    "emoji": "🕳️",
+    "title": "Does quantum entanglement create tiny wormholes?",
+    "body": "Physicists wonder if entanglement is linked to wormholes. This idea connects Einstein’s gravity with quantum rules. It suggests space itself might be woven from quantum links. Understanding this could explain how gravity works at small scales.",
+    "dig": [
+     {
+      "q": "What is the ER=EPR hypothesis?",
+      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20the%20ER%3DEPR%20hypothesis%3F"
+     },
+     {
+      "q": "How do wormholes differ from tunnels?",
+      "url": "https://en.wikipedia.org/w/index.php?search=How%20do%20wormholes%20differ%20from%20tunnels%3F"
+     },
+     {
+      "q": "Can we test this in a lab?",
+      "url": "https://en.wikipedia.org/w/index.php?search=Can%20we%20test%20this%20in%20a%20lab%3F"
+     }
+    ],
+    "source": "Big Think",
+    "url": "https://bigthink.com/starts-with-a-bang/er-epr/"
+   }
+  },
+  {
    "at": "2027-01-02T14:45:29.519Z",
    "stories": [
     {
@@ -639,95 +727,7 @@
     "url": "https://github.com/sunmodza/picgrep",
     "source": "Show HN"
    }
-  },
-  {
-   "at": "2026-12-31T19:29:26.784Z",
-   "stories": [
-    {
-     "id": "96e97065f090",
-     "topic": "Mind",
-     "emoji": "🧠",
-     "headline": "Why social anxiety keeps waiting for danger that is gone",
-     "body": "People with social anxiety keep bracing for danger even after it is safe. They avoid situations so they never learn if their fear was wrong. A new study tested if simple instructions could break this loop. Participants saw neutral faces, some paired with mild shocks and criticism. The instruction told them to stop avoiding and test their expectations. It reduced avoidance slightly, but their bodies still reacted to threat. This shows that changing thoughts alone is not enough to calm fear.",
-     "aha": "You'd think facing fear would calm the body, but the study shows the body keeps reacting even when the mind agrees it is safe.",
-     "source": "PsyPost",
-     "url": "https://www.psypost.org/socially-anxious-people-keep-bracing-for-a-threat-long-after-its-gone-study-finds/",
-     "published": "2026-12-31T17:00:18.000Z",
-     "readSec": 35
-    },
-    {
-     "id": "7d23d7b4c7f3",
-     "topic": "Math",
-     "emoji": "🤖",
-     "headline": "Can AI finally solve the grand unified theory of math?",
-     "body": "A mysterious post on GitHub claims to prove a famous math bridge. This bridge connects very different fields in the Langlands programme. If true, it would be a huge breakthrough for mathematicians. But no one has checked the work yet to confirm it. So the math world is waiting to see if it holds up.",
-     "aha": "AI might be solving math problems faster than humans can verify them, creating a new kind of trust gap.",
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "published": "2026-12-31T14:39:29.000Z",
-     "readSec": 25
-    },
-    {
-     "id": "20490e05be29",
-     "topic": "Health",
-     "emoji": "🏋️",
-     "headline": "Why lifting weights might beat running for easing depression",
-     "body": "Most people think running or cycling helps most when feeling depressed. But a new study looked at eight hundred clinical trials for clues. It found that lifting weights actually reduced symptoms slightly more. This worked well because lifting gives a clear sense of achievement. Short sessions of thirty minutes or less were especially effective. So you do not need hours at the gym to feel better. This matters because busy people can fit short strength training easily.",
-     "aha": "You'd think endurance exercise builds the most mental strength, but short, frequent strength sessions may help depression more.",
-     "source": "The Conversation",
-     "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
-     "published": "2026-12-30T13:55:27.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "6385cb0e047c",
-     "topic": "Business",
-     "emoji": "🚀",
-     "headline": "How Hyderabad beat the startup funding slowdown in 2026",
-     "body": "Most Indian startup hubs saw their funding drop sharply in 2026. But Hyderabad managed to grow both its deals and money raised. It pulled ahead of Pune and Chennai, which lost significant capital. Advanced hardware and space tech led the city's new investments. Many investors now see Hyderabad as a top hub by 2030. This shows that one city can thrive while others struggle. It matters because it changes where new tech jobs might appear.",
-     "aha": "While the overall market shrank, Hyderabad’s focus on hardware and space tech let it grow against the trend.",
-     "source": "Inc42",
-     "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
-     "published": "2026-12-31T11:30:22.000Z",
-     "readSec": 31
-    },
-    {
-     "id": "75c49ff10779",
-     "topic": "Communication & Persuasion",
-     "emoji": "🗣️",
-     "headline": "How one boss's leaked comment cost a luxury brand millions",
-     "body": "A luxury boss called his customers crazy and said to milk them. The video leaked online, causing immediate outrage among shoppers. The company apologized, but its share price still fell by four percent. Experts say luxury brands rely on emotional connection with buyers. So treating customers like cows broke that essential trust link. This reminds leaders that their microphones are always effectively on. One bad comment can undo years of careful brand building.",
-     "aha": "You'd think an apology fixes a PR mistake, but for luxury brands, the damage to emotional trust is often permanent.",
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-31T12:06:55.000Z",
-     "readSec": 31
-    }
-   ],
-   "rabbit": {
-    "id": "1df022d5de60",
-    "topic": "AI",
-    "emoji": "🧮",
-    "title": "Why AI math proofs confuse even the top experts",
-    "body": "AI agents recently cracked a famous math problem called the Riemann hypothesis. They used a strange new method called tensor geometry to do it. Top mathematicians admit they do not fully understand this new approach. This raises questions about whether AI truly understands the math it creates.",
-    "dig": [
-     {
-      "q": "What is tensor geometry in math?",
-      "url": "https://en.wikipedia.org/w/index.php?search=What%20is%20tensor%20geometry%20in%20math%3F"
-     },
-     {
-      "q": "How did AI solve the Riemann hypothesis?",
-      "url": "https://en.wikipedia.org/w/index.php?search=How%20did%20AI%20solve%20the%20Riemann%20hypothesis%3F"
-     },
-     {
-      "q": "Can AI math be trusted without proof?",
-      "url": "https://en.wikipedia.org/w/index.php?search=Can%20AI%20math%20be%20trusted%20without%20proof%3F"
-     }
-    ],
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-   }
   }
  ],
- "updated": "2027-01-02T14:45:29.519Z"
+ "updated": "2027-01-02T17:52:57.086Z"
 }
